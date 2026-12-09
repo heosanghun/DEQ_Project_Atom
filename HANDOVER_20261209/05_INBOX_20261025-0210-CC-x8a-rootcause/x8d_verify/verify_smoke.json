@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "saved checkpoint equality and manifest probes; not accuracy",
+  "reader_tensors": 21,
+  "same_keys_dtype_shape_values": true,
+  "hashes": {
+    "/tmp/cts_x5/bridge_X5O47.pt": "afbb5fdcfc12a49e0f0df6fd875a755ef27e50e316c32a0965277ed284760e60",
+    "/tmp/cts_x8d_smoke/bridge_S.pt": "a179486f4e668e047d417e306c47a00b431bbeefe2bbce79d38cbbc4fff4e01a",
+    "/tmp/cts_x8d_smoke/deq_S.pt": "48cdc658bfad5a7a8050af89c27fa9c186f693eef47a30af734e868ef1474df6",
+    "/tmp/cts_x8d_smoke/manifest_S.json": "1246d45d98ea279c95162b6d66a2cbec18bb77c161725c21ecc98ca6aab65eea"
+  },
+  "updates": 5,
+  "deq_state_tensors_including_buffers": 436,
+  "read_gradient_min": 4.290329933166504,
+  "read_gradient_max": 6.53816556930542
+}

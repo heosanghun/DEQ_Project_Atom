@@ -1,0 +1,60 @@
+{
+  "experiment": "EXE-261115-59 (M3b stage_r3 smoke)",
+  "agents_md_sha256": "ddbdda11a61ca4145eff8ba453c4f54c6cd4ca83e5d7d59e9d2bd99214f11bb4",
+  "decision_commit": "52cfdc5595cb77ab67af3c953afae4ac3ee0129a",
+  "codex_audit_commit": "7ecebf18e31ac080d649898d651e82ccbc6a58b8",
+  "server_stage_dir": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3",
+  "stage_r3_files_verified": 8,
+  "gpus_claimed": {
+    "UA": {
+      "index": 5,
+      "uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a"
+    },
+    "UB": {
+      "index": 6,
+      "uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c"
+    },
+    "UC": {
+      "index": 7,
+      "uuid": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b"
+    }
+  },
+  "smoke_attempt1": {
+    "out_dir": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke",
+    "rc": 1,
+    "enc_rc": 0,
+    "c1_rc": 0,
+    "train_c2_rc": 1,
+    "error": "ModuleNotFoundError: No module named 'g2v9_train' (PYTHONPATH did not yet include EXE-58 read-only deps/)",
+    "preserved_on_server": true
+  },
+  "smoke_v2": {
+    "out_dir": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke_v2",
+    "pythonpath": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps",
+    "rc": 0,
+    "items": [
+      14,
+      29
+    ],
+    "e_cut_scale_s": 2.8232802360510245,
+    "e_full_scale_s": 2.868885239451985,
+    "e_cut_sha256": "91527af3aa7177058485c296bc4b54f3352898fdb487b8a325158f400f6d968f",
+    "e_full_sha256": "b147f9ec29ad0fee9b6fbf82f43d55bdb9e8cf05b03d550a11a54dfe64908eb4",
+    "c1_n_items": 2,
+    "c1_n_nonfinite": 0,
+    "c1_r_median_nfe20": 0.05073977388383638,
+    "c1_latents_sha256": "609db2d3f3c420d0113b93068abbc232e7e5830fb0377d3cdee742bafdb24caa",
+    "c1_matches_attempt1_sha256": true,
+    "c2_n_updates": 20,
+    "c2_trainable_keys": 436,
+    "c2_trainable_weights": 3980801,
+    "c2_final_aux_last200": 0.260000741481781,
+    "c2_final_lfp_last200": 0.0029088665382005275,
+    "c2_final_res_last200": 0.05311002004891634,
+    "c2_latents_n_items": 2,
+    "c2_latents_n_nonfinite": 0,
+    "c2_latents_r_last_median": 0.05618436262011528,
+    "c2_latents_sha256": "68c58e5af9d0f92b4801d6cd3b1adf964ff1323a55ab24e4fc50e8544fbc8c99"
+  },
+  "full_status": "launched_in_tmux_s5_exe40_exe59_full_same_UUIDs"
+}

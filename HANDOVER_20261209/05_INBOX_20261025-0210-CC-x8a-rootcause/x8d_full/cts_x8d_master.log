@@ -1,0 +1,47 @@
+=== X8-D full start 2026-10-25 08:56:26 launcher_sha 8fc0dc9f2c9122cc11a44f3043bf12b73f2a7cbb4649ae7b28ab5470cd834ddc ===
+7540a7fc3dbd47363502d0f63cd40d095e305c289968c40881283b1858df2eb9  /tmp/cts_x8d_stage/g2v14_x8d_train.py
+6a703251aacb117a9df48a00e668de94c8445db0cd64e83c80c8987c5d3d015f  /tmp/cts_x8d_stage/x8c_objectives.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_x8d_stage/x8b_runtime.py
+cd5a8e093f2a3c0e76e4bbd2a3d096184ce0c01c4aef1d3fd24e95efd78c344c  /tmp/cts_x8b_stage/g2v12_x8b_latents.py
+afbb5fdcfc12a49e0f0df6fd875a755ef27e50e316c32a0965277ed284760e60  /tmp/cts_x5/bridge_X5O47.pt
+ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d  /tmp/cts_x_stage/g2v9_xattn.py
+48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f  /tmp/cts_x_stage/g2v10_train.py
+14e466006b9a29c4d30181c424f5e6fb9872c781d03c3313c71fc433f7c2f3b3  /tmp/cts_x_stage/g2v9_gen.py
+5172ad4a24e9e9f1de75c471ef0a35836f5296f60940c7c83b4245a5bf07dcae  /tmp/cts_x_stage/make_s0spec_x.py
+0c026ea2d7e863d3035a7918cec23dd83206794db7ea2c092ed3aa97c62fad69  results_s7/p6r/g2v9x5base/gen_Ctrain.jsonl
+005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a  results_s7/g2v2/zstar_zsrcinj_train1000.pt
+d43613d6b640b965c9c8a3d6ad422d7a8492fe0b0c2eed9a379064495c200433  results_s7/g2v2/zstar_zsrcinj_dev600.pt
+340ef5c2bfb718fc371c932746476555d8d5a2bcd54c7413acc40e35840e45a7  results_s7/zsrc_train1000_P4.pt
+0da3748af2a3776c7fa91da50268a7829233939f56218d73f4b4511a6a8e5cff  results_s7/zsrc_heldout600.pt
+f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9  /home/shoon/checkpoints/m1_final_frozen.pt
+[SELFTEST-OK] identity-at-init, gate-grad-at-init, effect-after-open, grad-flow, none-latent-identity; params 4098
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+[TR-X8D47] rc=0 09:30:06 [Step 1499] loss 2.4537 ans_ce 2.4519 l_fp 0.01861 res 0.1397 gates [0.001, -0.008, -0.033, 0.024] (1855s)
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_bu
+[TR-X8D50] rc=0 09:30:09 [Step 1499] loss 2.4420 ans_ce 2.4401 l_fp 0.01861 res 0.1397 gates [0.001, -0.008, -0.033, 0.024] (1857s)
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_bu
+[TR-X8D49] rc=0 09:30:14 [Step 1499] loss 2.4506 ans_ce 2.4488 l_fp 0.01860 res 0.1397 gates [0.001, -0.008, -0.033, 0.024] (1861s)
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_bu
+[LAT-X8D47] rc=0 09:31:08 [SAVE] items 600 missing 0 -> /tmp/cts_x8d/latdev_X8D47.pt; res_last mean 0.13553
+/tmp/cts_x8d_stage/cc_x8d.sh: line 35: results_s7/p6r/g2v9x8d/gen_X8D47.jsonl: No such file or directory
+[GEN-X8D47] rc=120 rows= 09:31:10
+/tmp/cts_x8d_stage/cc_x8d.sh: line 35: echo: write error: No space left on device
+[LAT-X8D50] rc=1 09:31:10 
+    _save(
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/torch/serialization.py", line 1313, in _save
+    zip_file.write_record(name, storage, num_bytes)
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/cts_x8b_stage/g2v12_x8b_latents.py", line 75, in <module>
+    main()
+  File "/tmp/cts_x8b_stage/g2v12_x8b_latents.py", line 67, in main
+    save_new(out, a.out)
+  File "/tmp/cts_x8b_stage/x8b_runtime.py", line 201, in save_new
+    torch.save(value, f)
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/torch/serialization.py", line 1003, in save
+    w

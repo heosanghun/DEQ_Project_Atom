@@ -1,0 +1,247 @@
+{
+  "task_id": "EXE-261106-54R",
+  "status_id": "STATUS-EXE54R-7",
+  "directives_and_audits": {
+    "agents_md_sha256": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+    "exe54r_md_sha256": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+    "cc_stage_b_server_md_sha256": "876ffd7a5ea79310840c1bbd25ffa2b00b4e3f2aab2f22e4d065bd4203b30788",
+    "cc_stage_b_gpu13_md_sha256": "6e11f5ac67835e5c351f55dc8cc47a7467007e7e151c683b5f2ab6160c5a027b",
+    "cc_gpu13_claim_resolve_md_sha256": "09255804c639b62a057e992e32c682363912293b69fd8f02b2be52a9469e9af1",
+    "codex_cbae12a_reply_sha256": "4a400fe41f9a04d346591a374dd1f7ce40104f1aa3d9425d986baa64088eaf82",
+    "codex_d1cbbf1_status6_delta_sha256": "41734541d3a987995ca21fe1dca1282d7cc73a0bbe3861641a0930a1e8a3c8a6",
+    "codex_f6b6b03_claim_resolve_delta_sha256": "47095cf3b76c81ac21c1f28e17cf4069bc7aa997bf51e970b86363a0146c6915"
+  },
+  "codex_cbae12a_d1cbbf1_fixes": {
+    "b_resume_1_implemented": true,
+    "b_resume_2_implemented": true,
+    "dev25_item_count": 25,
+    "f_shard_item_count": 600,
+    "f_total_item_count": 1200,
+    "disk_min_required_bytes": 10737418240,
+    "status5_cpu_check2_json_sha256": "643edca0cedc847fe210b881fafb5b332ffab0f8e409b5d4f4525b0782d567f6",
+    "status5_cpu_check2_log_file_sha256": "04d4ccd0de8d992511eb9ef23d004a07100e6ba72490fc3450df7c119bd25773",
+    "status5_cc_note_full_commit_40char": "c514cce48bf7ce9c8d76338048bdf5fac8f28f84",
+    "v3_gpu13_sh_sha256": "4a59802b88a2b5709c0ac276b1f999e37c0b13774a841ec5d42c664b4d521ddd",
+    "v4_gpu13_sh_sha256": "f0178078bd2a9783dbb99eea77970e6f28b79f5886745d61420f56bcc563e509",
+    "v3_to_v4_diff_sha256": "1fcaf38c30a1b60bfdd92c462908f4d160b0dbf0d1e2148e093e6e5ed39e8b20",
+    "merge_v2_py_sha256": "be140cfa7784c028bd1b8916dd9e827e65e46e1a7ad117090f9693429fd0cee6",
+    "merge_v3_py_sha256": "4c1c57d8c139f2c51e4d32fb40b08de51cc5c6f8600fa982475310baaa1eb562",
+    "merge_v2_to_v3_diff_sha256": "dd6f4c000ef12de912994e0237e53546642c59e9389d15da076ec26339801fc5",
+    "sha256sums_v4_txt_sha256": "963033af0b99c4320c86537ef4029dc224b80b3150fd3b8417d10c3d78bdb1bf"
+  },
+  "stage_b_v4_execution": {
+    "mode": "fresh",
+    "start_time_kst": "2026-11-06 13:43:28",
+    "launcher_sha256": "f0178078bd2a9783dbb99eea77970e6f28b79f5886745d61420f56bcc563e509",
+    "disk_avail_bytes": 96268783616,
+    "disk_min_required_bytes": 10737418240,
+    "gpu_claims_pre_sha256": "a2ff150777ad354963b3fd3f65b4afde27cf66cc29c43a6c9d34100120232520",
+    "gpu_claims_claimed_at": "2026-11-06T13:45:05+09:00",
+    "gpu_claims_claimed_sha256": "d0b881001cc9c253a6c0e160e56e00af2e5f727154013337d2a114b23bea299b",
+    "dev25_e_target_uuid": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+    "dev25_e_start_time_kst": "2026-11-06 13:45:05",
+    "dev25_e_rc": 1,
+    "dev25_e_end_time_kst": "2026-11-06 13:45:56",
+    "stage_b_failed_time_kst": "2026-11-06 13:45:56",
+    "gpu_claims_released_at": "2026-11-06T13:45:56+09:00",
+    "gpu_claims_released_sha256": "a59ad9094fe14dc42d276ed97b9d06ab2cea4bcc12294d6537621cf52b1af724",
+    "retrieved_gpu_claims_sha256": "a59ad9094fe14dc42d276ed97b9d06ab2cea4bcc12294d6537621cf52b1af724",
+    "retrieved_master_log_sha256": "29a4a60a5a6a403f82458f1dcd2051dc59af7fd33585d50a574c2dfc64fd0fad",
+    "retrieved_master_log_lines": 59,
+    "retrieved_enc_dev25_log_sha256": "cd5275d938d519f9fd856f3372a1d578c5d0460f6c71e30aee7a81878badf87f",
+    "retrieved_enc_dev25_log_lines": 26,
+    "error_type": "RuntimeError: No CUDA GPUs are available",
+    "error_callsite": "torch._C._cuda_init()"
+  },
+  "server_gpu_diagnosis": {
+    "total_gpus": 8,
+    "requires_reset_gpu_count": 4,
+    "cuda_available_gpu_count": 4,
+    "hrm_occupied_gpu_count": 4,
+    "idle_cuda_available_gpu_count": 0,
+    "hrm_torchrun_pid": 357222,
+    "hrm_cuda_visible_devices_count": 4,
+    "hrm_cuda_visible_devices": [
+      "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+      "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+      "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+      "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b"
+    ],
+    "gpus": [
+      {
+        "nvsmi_index": 0,
+        "uuid": "GPU-71be98b0-6b81-9257-c622-97dc97d46480",
+        "pci_bus_id": "00000000:6F:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[GPU requires reset]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 28,
+        "pstate": "P8",
+        "memory_used_mib": 30,
+        "cuda_is_available": false,
+        "cuda_prop_uuid": "NONE"
+      },
+      {
+        "nvsmi_index": 1,
+        "uuid": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+        "pci_bus_id": "00000000:72:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[GPU requires reset]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 29,
+        "pstate": "P8",
+        "memory_used_mib": 19,
+        "cuda_is_available": false,
+        "cuda_prop_uuid": "NONE"
+      },
+      {
+        "nvsmi_index": 2,
+        "uuid": "GPU-c81311d8-d210-3857-843e-bb38d24771e1",
+        "pci_bus_id": "00000000:76:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[GPU requires reset]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 32,
+        "pstate": "P8",
+        "memory_used_mib": 19,
+        "cuda_is_available": false,
+        "cuda_prop_uuid": "NONE"
+      },
+      {
+        "nvsmi_index": 3,
+        "uuid": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+        "pci_bus_id": "00000000:77:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[GPU requires reset]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 31,
+        "pstate": "P8",
+        "memory_used_mib": 19,
+        "cuda_is_available": false,
+        "cuda_prop_uuid": "NONE"
+      },
+      {
+        "nvsmi_index": 4,
+        "uuid": "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+        "pci_bus_id": "00000000:D1:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[N/A]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 70,
+        "pstate": "P2",
+        "memory_used_mib": 32402,
+        "cuda_is_available": true,
+        "cuda_prop_uuid": "e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5"
+      },
+      {
+        "nvsmi_index": 5,
+        "uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+        "pci_bus_id": "00000000:D2:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[N/A]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 74,
+        "pstate": "P2",
+        "memory_used_mib": 32418,
+        "cuda_is_available": true,
+        "cuda_prop_uuid": "84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a"
+      },
+      {
+        "nvsmi_index": 6,
+        "uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+        "pci_bus_id": "00000000:D5:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[N/A]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 78,
+        "pstate": "P2",
+        "memory_used_mib": 32418,
+        "cuda_is_available": true,
+        "cuda_prop_uuid": "f99bbac4-fb7d-cc1f-3edd-3495951ff44c"
+      },
+      {
+        "nvsmi_index": 7,
+        "uuid": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b",
+        "pci_bus_id": "00000000:D6:00.0",
+        "compute_mode": "Default",
+        "mig_mode_current": "[N/A]",
+        "persistence_mode": "Disabled",
+        "temperature_c": 78,
+        "pstate": "P2",
+        "memory_used_mib": 32402,
+        "cuda_is_available": true,
+        "cuda_prop_uuid": "0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b"
+      }
+    ],
+    "integer_cuda_visible_devices_map": [
+      {
+        "cuda_int_index": 0,
+        "cuda_is_available": true,
+        "prop_uuid": "e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+        "full_uuid": "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+        "mapped_nvsmi_index": 4
+      },
+      {
+        "cuda_int_index": 1,
+        "cuda_is_available": true,
+        "prop_uuid": "84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+        "full_uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+        "mapped_nvsmi_index": 5
+      },
+      {
+        "cuda_int_index": 2,
+        "cuda_is_available": true,
+        "prop_uuid": "f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+        "full_uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+        "mapped_nvsmi_index": 6
+      }
+    ],
+    "diag_tmux_cuda_env_log_sha256": "0c59ed078cd9716cd9530e9686144a18add2d25d7cf5f5d0a2ab35afd1694767",
+    "diag_uuid_visibility_log_sha256": "db1e2d813c2a80b9cd79e29bc104d8ffe27c592f0eb83ca527a2aec4def96cf3",
+    "diag_gpu0123_cuda_rootcause_log_sha256": "48ad83c629c446447063e5369a7d6f5407e83ff70ebdf9d08568c41c2732ea76",
+    "server_v4_launch_log_sha256": "b86f6728f20de786fb597c143f11ca926b6e9f7ed19e874dba42fc2bb454daf7",
+    "sftp_upload_v4_log_sha256": "1ba09d2e7ef43fbe2af1a5c4af57a104a2de662c5a2c42f3852958a5441a3b50"
+  },
+  "recent_ssh_log_entries": [
+    {
+      "timestamp": "2026-11-06 13:42:14",
+      "purpose": "sftp:exe54r_upload_stage_b_v4_gpu13",
+      "exit_code": 0
+    },
+    {
+      "timestamp": "2026-11-06 13:43:20",
+      "purpose": "ssh:exe54r_launch_stage_b_v4_gpu13_and_wait_dev25",
+      "exit_code": 2
+    },
+    {
+      "timestamp": "2026-11-06 13:51:45",
+      "purpose": "ssh:exe54r_diag_tmux_cuda_env",
+      "exit_code": 0
+    },
+    {
+      "timestamp": "2026-11-06 13:53:09",
+      "purpose": "ssh:exe54r_diag_uuid_visibility",
+      "exit_code": 0
+    },
+    {
+      "timestamp": "2026-11-06 13:54:42",
+      "purpose": "ssh:exe54r_diag_uuid_visibility_utf8",
+      "exit_code": 0
+    },
+    {
+      "timestamp": "2026-11-06 13:56:22",
+      "purpose": "ssh:exe54r_diag_gpu0123_cuda_rootcause",
+      "exit_code": 0
+    },
+    {
+      "timestamp": "2026-11-06 13:58:13",
+      "purpose": "sftp:exe54r_sftp_get_v4_logs_and_gpu_claims",
+      "exit_code": 0
+    },
+    {
+      "timestamp": "2026-11-06 14:04:40",
+      "purpose": "sftp:exe54r_sftp_get_v4_logs_and_gpu_claims_batch",
+      "exit_code": 0
+    }
+  ]
+}

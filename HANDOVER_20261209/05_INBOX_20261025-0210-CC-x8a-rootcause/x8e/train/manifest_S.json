@@ -1,0 +1,3707 @@
+{
+ "items": "configs/s7_train_993.json",
+ "zstar": "results_s7/g2v2/zstar_zsrcinj_train1000.pt",
+ "zstar_sha256": "005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a",
+ "zsrc": "results_s7/zsrc_train1000_P4.pt",
+ "zsrc_sha256": "340ef5c2bfb718fc371c932746476555d8d5a2bcd54c7413acc40e35840e45a7",
+ "targets": "results_s7/p6r/g2v9x5base/gen_Ctrain.jsonl",
+ "targets_sha256": "0c026ea2d7e863d3035a7918cec23dd83206794db7ea2c092ed3aa97c62fad69",
+ "backbone_ckpt": "/home/shoon/checkpoints/m1_final_frozen.pt",
+ "backbone_sha256": "f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9",
+ "seed": 2047,
+ "steps": 5,
+ "batch_size": 4,
+ "lr": 0.0003,
+ "lr_deq": 3e-05,
+ "k_unroll": 2,
+ "alpha": 0.25,
+ "g0": 0.25,
+ "lambda_fp": 0.1,
+ "answer_weight": 5.0,
+ "gen_budget": 480,
+ "layers": [
+  10,
+  20,
+  30,
+  40
+ ],
+ "deq_trainable_weights": 3980801,
+ "bridge_params": 20971524,
+ "n_items_trained": 16,
+ "target_counts": {
+  "replaced": 8,
+  "appended": 8,
+  "skip_no_gold": 0,
+  "skip_no_target": 0,
+  "budget_truncated": 5,
+  "skip_answer_truncated": 0,
+  "finished_own": 11
+ },
+ "targets_rows": 993,
+ "n_updates": 5,
+ "n_sample_visits": 20,
+ "n_samples_skipped": 0,
+ "n_unique_ids_contributing_grad": 16,
+ "final_loss_last200": 10.239580464363097,
+ "final_ans_ce_last200": 7.91945629119873,
+ "final_lfp_last200": 2.6202758460414087e-05,
+ "final_res_last200": 0.004540019673731877,
+ "telemetry": [
+  {
+   "step": 0,
+   "loss": 9.19583809375763,
+   "ans_ce": 8.275243163108826,
+   "l_fp": 1.5350181925555262e-07,
+   "res_mean": 0.0004080594480910804,
+   "aux_loss": 0.9205950200557709,
+   "aux_acc": 0.4
+  },
+  {
+   "step": 1,
+   "loss": 11.995094299316406,
+   "ans_ce": 8.600843250751495,
+   "l_fp": 4.246594471624121e-06,
+   "res_mean": 0.0022182427055668086,
+   "aux_loss": 3.3942508548498154,
+   "aux_acc": 0.6
+  },
+  {
+   "step": 2,
+   "loss": 12.06629228591919,
+   "ans_ce": 7.88093113899231,
+   "l_fp": 1.836494993767701e-05,
+   "res_mean": 0.004588163807056844,
+   "aux_loss": 4.185359105467796,
+   "aux_acc": 0.5
+  },
+  {
+   "step": 3,
+   "loss": 8.561790227890015,
+   "ans_ce": 6.660039246082306,
+   "l_fp": 3.857913634419674e-05,
+   "res_mean": 0.006607009039726108,
+   "aux_loss": 1.9017469882965088,
+   "aux_acc": 0.25
+  },
+  {
+   "step": 4,
+   "loss": 9.378887414932251,
+   "ans_ce": 8.180224657058716,
+   "l_fp": 6.966960972931702e-05,
+   "res_mean": 0.008878623368218541,
+   "aux_loss": 1.1986555103212595,
+   "aux_acc": 0.2
+  }
+ ],
+ "aux_lambda": 1.0,
+ "aux_lr": 0.001,
+ "aux_cuts": [
+  0.7781512503836436,
+  1.6901960800285136
+ ],
+ "frozen_reader_check": {
+  "keys": 21,
+  "same_keys_dtype_shape_values": true
+ },
+ "initial_deq": "/tmp/cts_x8e2/initial_S.pt",
+ "initial_deq_sha256": "323ed3dc20a8410a411c86ed9223583133b13942fc5c6ec4bdf4144ccc7ed317",
+ "bridge_init": "/tmp/cts_x5/bridge_X5O47.pt",
+ "bridge_init_sha256": "afbb5fdcfc12a49e0f0df6fd875a755ef27e50e316c32a0965277ed284760e60",
+ "freeze_bridge": true,
+ "repair_contract": {
+  "repair_mode": "T",
+  "reference": "CC X8D 7540a7fc3dbd47363502d0f63cd40d095e305c289968c40881283b1858df2eb9",
+  "fp_measurement_point": "previous iterate z1, not output z2",
+  "fp_objective": "legacy_damped_step_squared",
+  "lambda_effective_on_undamped_previous_r_squared": 0.00625,
+  "read_objective": "answer_span_mean_no_prefix_or_eos",
+  "prefix_input": "unchanged style target in all three modes",
+  "simultaneous_S_T": false,
+  "experiment": "X8D-T-replay",
+  "fp_scale_mode": "legacy",
+  "guarantees_output_convergence": false
+ },
+ "own_sources": {
+  "g2v17_x8e_train.py": "eda48c2f5c557f4cd67c18431d9e85940787ca2db14dc06940059f9ea788691d",
+  "x8c_objectives.py": "6a703251aacb117a9df48a00e668de94c8445db0cd64e83c80c8987c5d3d015f",
+  "x8b_runtime.py": "226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583",
+  "x8d_guards.py": "ad75516a5948d67a6df4757272021f35098f81755d6e8a25eccd2e4b21979317",
+  "x8ds_objectives.py": "03d9e43b9adc174168cec9ca472ae9d39ebd92d28dc655379ca072d4a3caebfe"
+ },
+ "precision_policy": "fp32_trainables_bf16_frozen_v1",
+ "spectral_policy": "legacy",
+ "target_mode": "style",
+ "update_telemetry": [
+  {
+   "step": 0,
+   "task_gradient": {
+    "item": 14,
+    "read": {
+     "l2": 4.72993803024292,
+     "nonzero_tensors": 40,
+     "none_tensors": 178
+    },
+    "fp": {
+     "l2": 0.00011255199206061661,
+     "nonzero_tensors": 40,
+     "none_tensors": 178
+    }
+   },
+   "updates": [
+    {
+     "name": "gamma_param",
+     "dtype": "torch.float32",
+     "numel": 1,
+     "changed": 1,
+     "delta_l2": 3.001093864440918e-05,
+     "grad_l2": 0.007790897972881794
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004232904873788357,
+     "grad_l2": 0.0009682078962214291
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038220277056097984,
+     "grad_l2": 0.004058721009641886
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004248099401593208,
+     "grad_l2": 0.0015074937837198377
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.0019197071669623256,
+     "grad_l2": 0.031184569001197815
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038192428182810545,
+     "grad_l2": 0.001492099603638053
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004291390534490347,
+     "grad_l2": 0.09288282692432404
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004266958683729172,
+     "grad_l2": 0.001870174310170114
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038345183711498976,
+     "grad_l2": 0.017349015921354294
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004279420245438814,
+     "grad_l2": 0.005753320641815662
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.001919937552884221,
+     "grad_l2": 0.15357021987438202
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038329961244016886,
+     "grad_l2": 0.009587164968252182
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004287180490791798,
+     "grad_l2": 0.7730348110198975
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004149309359490871,
+     "grad_l2": 0.0013017161982133985
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038105566054582596,
+     "grad_l2": 0.002196940826252103
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004056919831782579,
+     "grad_l2": 0.0006579743348993361
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.0019182703690603375,
+     "grad_l2": 0.004942351020872593
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.003800831502303481,
+     "grad_l2": 0.0006896493723616004
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004282817710191011,
+     "grad_l2": 0.0167540255934
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0041721537709236145,
+     "grad_l2": 0.001543140970170498
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038097898941487074,
+     "grad_l2": 0.0019520130008459091
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004165096674114466,
+     "grad_l2": 0.0009958627633750439
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.001918109250254929,
+     "grad_l2": 0.004463227931410074
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0037702773697674274,
+     "grad_l2": 0.00039332485175691545
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0042779636569321156,
+     "grad_l2": 0.011430508457124233
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004171145148575306,
+     "grad_l2": 0.0029605943709611893
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.001919677946716547,
+     "grad_l2": 0.03090864047408104
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004262071568518877,
+     "grad_l2": 0.002017915016040206
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.003829012857750058,
+     "grad_l2": 0.005185406189411879
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038180318661034107,
+     "grad_l2": 0.0022436792496591806
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.00429200567305088,
+     "grad_l2": 0.053355421870946884
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004280330613255501,
+     "grad_l2": 0.010707264766097069
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.003817008575424552,
+     "grad_l2": 0.0077467975206673145
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.003803377039730549,
+     "grad_l2": 0.0010281768627464771
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004291975870728493,
+     "grad_l2": 0.06299816071987152
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004283717833459377,
+     "grad_l2": 0.025905940681695938
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038297681603580713,
+     "grad_l2": 0.034745778888463974
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0038287353236228228,
+     "grad_l2": 0.0027453808579593897
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.004292621742933989,
+     "grad_l2": 0.08948298543691635
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "routing_proj.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 48640,
+     "changed": 48640,
+     "delta_l2": 0.006582750007510185,
+     "grad_l2": 0.5919173359870911
+    }
+   ]
+  },
+  {
+   "step": 4,
+   "task_gradient": {
+    "item": 14,
+    "read": {
+     "l2": 5.309041500091553,
+     "nonzero_tensors": 40,
+     "none_tensors": 178
+    },
+    "fp": {
+     "l2": 0.023556942120194435,
+     "nonzero_tensors": 40,
+     "none_tensors": 178
+    }
+   },
+   "updates": [
+    {
+     "name": "gamma_param",
+     "dtype": "torch.float32",
+     "numel": 1,
+     "changed": 1,
+     "delta_l2": 2.905726432800293e-05,
+     "grad_l2": 0.01568230241537094
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.002192162210121751,
+     "grad_l2": 0.0012689278228208423
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.00202904618345201,
+     "grad_l2": 0.005040853284299374
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.003181793726980686,
+     "grad_l2": 0.002523077419027686
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.0015033180825412273,
+     "grad_l2": 0.032052215188741684
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.002717267256230116,
+     "grad_l2": 0.001958814449608326
+    },
+    {
+     "name": "cg.model.language_model.layers.0.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.00342703890055418,
+     "grad_l2": 0.09612920135259628
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0022266791202127934,
+     "grad_l2": 0.001501549850217998
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.002392048481851816,
+     "grad_l2": 0.014912074431777
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0027311216108500957,
+     "grad_l2": 0.0057459501549601555
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.001557183568365872,
+     "grad_l2": 0.16392293572425842
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0021203754004091024,
+     "grad_l2": 0.006267887074500322
+    },
+    {
+     "name": "cg.model.language_model.layers.1.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20479,
+     "delta_l2": 0.0034221087116748095,
+     "grad_l2": 0.8247483372688293
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.2.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.3.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.4.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.5.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.6.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.7.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.8.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.9.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.10.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.11.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.002686189254745841,
+     "grad_l2": 0.001313312677666545
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0021422409918159246,
+     "grad_l2": 0.002004781272262335
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0030139824375510216,
+     "grad_l2": 0.0005082680727355182
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.0013698727125301957,
+     "grad_l2": 0.004057824611663818
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0023346091620624065,
+     "grad_l2": 0.0005688552628271282
+    },
+    {
+     "name": "cg.model.language_model.layers.12.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0032037256751209497,
+     "grad_l2": 0.013957524672150612
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20479,
+     "delta_l2": 0.002152091823518276,
+     "grad_l2": 0.0012348707532510161
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.002054640557616949,
+     "grad_l2": 0.001725591137073934
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0021117369178682566,
+     "grad_l2": 0.0007536853081546724
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.0013697807444259524,
+     "grad_l2": 0.0036085941828787327
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0021624930668622255,
+     "grad_l2": 0.00040501373587176204
+    },
+    {
+     "name": "cg.model.language_model.layers.13.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20479,
+     "delta_l2": 0.002961390418931842,
+     "grad_l2": 0.009547054767608643
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.14.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.15.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.16.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.17.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.18.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.19.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.20.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.21.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.003503405023366213,
+     "grad_l2": 0.0024522366002202034
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 4096,
+     "changed": 4096,
+     "delta_l2": 0.0015040850266814232,
+     "grad_l2": 0.025477884337306023
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.22.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.v_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.v_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 8192,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.23.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.24.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.25.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.26.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.27.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.28.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.29.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.30.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0020404041279107332,
+     "grad_l2": 0.0016849653329700232
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.002055296441540122,
+     "grad_l2": 0.0041479188948869705
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0028080272022634745,
+     "grad_l2": 0.0014941490953788161
+    },
+    {
+     "name": "cg.model.language_model.layers.31.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.003394029103219509,
+     "grad_l2": 0.04375563561916351
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.002477299887686968,
+     "grad_l2": 0.007353849243372679
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.002210643608123064,
+     "grad_l2": 0.005412670783698559
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0022848707158118486,
+     "grad_l2": 0.0007030112901702523
+    },
+    {
+     "name": "cg.model.language_model.layers.32.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0034139675553888083,
+     "grad_l2": 0.051580432802438736
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.0026357814203947783,
+     "grad_l2": 0.01572597585618496
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.0021996537689119577,
+     "grad_l2": 0.021770313382148743
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 16384,
+     "delta_l2": 0.002857594285160303,
+     "grad_l2": 0.0017888856818899512
+    },
+    {
+     "name": "cg.model.language_model.layers.33.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 20480,
+     "delta_l2": 0.003424740396440029,
+     "grad_l2": 0.07112837582826614
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.34.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.35.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.36.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.37.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.38.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.39.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 16384,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.40.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.q_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.q_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.o_proj.lora_A.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 32768,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "cg.model.language_model.layers.41.self_attn.o_proj.lora_B.weight",
+     "dtype": "torch.float32",
+     "numel": 20480,
+     "changed": 0,
+     "delta_l2": 0.0,
+     "grad_l2": null
+    },
+    {
+     "name": "routing_proj.parametrizations.weight.original",
+     "dtype": "torch.float32",
+     "numel": 48640,
+     "changed": 48640,
+     "delta_l2": 0.006410242989659309,
+     "grad_l2": 0.5202149748802185
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "g2v9_xattn": {
+   "path": "/tmp/cts_x_stage/g2v9_xattn.py",
+   "sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+  },
+  "g2v9_train": {
+   "path": "/tmp/cts_x_stage/g2v9_train.py",
+   "sha256": "524df1796848d6d435adbc742071244d7a3b9b0508102b9c77a6b6bea874acbc"
+  },
+  "g2v10_train": {
+   "path": "/tmp/cts_x_stage/g2v10_train.py",
+   "sha256": "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f"
+  },
+  "g2v3_m3_full_train": {
+   "path": "/home/shoon/cts_e1_s5/scripts/g2v3_m3_full_train.py",
+   "sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+  },
+  "g2v3_m3_eval_latents_v2": {
+   "path": "/home/shoon/cts_e1_s5/scripts/g2v3_m3_eval_latents_v2.py",
+   "sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+  },
+  "cts.model.gemma_loader": {
+   "path": "/home/shoon/cts_e1_s5/cts/model/gemma_loader.py",
+   "sha256": "dda80724c3607ba7c06ddf74a1d40c3080fa3287af31b900e0341fe2e620a78d"
+  },
+  "cts.backbone.gemma_adapter": {
+   "path": "/home/shoon/cts_e1_s5/cts/backbone/gemma_adapter.py",
+   "sha256": "0a9a70c68b80de7fac75b6c129cb57985861a29d9eb962f3758200572e1ae903"
+  },
+  "cts.train.lora_compat": {
+   "path": "/home/shoon/cts_e1_s5/cts/train/lora_compat.py",
+   "sha256": "e3a32ea78fefefe1c381a8b0507236a1a754a61afd056cbd4e5231f555c23b04"
+  },
+  "cts.routing.sparse_moe_ref": {
+   "path": "/home/shoon/cts_e1_s5/cts/routing/sparse_moe_ref.py",
+   "sha256": "33028c0b292a8c88feb8b59bade110a4379eaa77504c1bdee53813f87e693b3b"
+  },
+  "cts.deq.gemma_latent_forward": {
+   "path": "/home/shoon/cts_e1_s5/cts/deq/gemma_latent_forward.py",
+   "sha256": "f30de30846e5982f0a19356d9a0a09ce27c51bafad769ab93440dabc16ca2e90"
+  },
+  "cts.model.module_partition": {
+   "path": "/home/shoon/cts_e1_s5/cts/model/module_partition.py",
+   "sha256": "0b117db52c14dffedc4f18420a92db24ac2dd048b496522d0e96ee0076825b37"
+  }
+ },
+ "torch_version": "2.11.0+cu128"
+}

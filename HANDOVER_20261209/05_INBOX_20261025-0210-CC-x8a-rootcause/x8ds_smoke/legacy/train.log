@@ -1,0 +1,18 @@
+[DATA] items 16 of 16 | targets rows dup 0 empty 0 | {'replaced': 8, 'appended': 8, 'skip_no_gold': 0, 'skip_no_target': 0, 'budget_truncated': 5, 'skip_answer_truncated': 0, 'finished_own': 11} | answer_weight 5.0 gen_budget 480 k_unroll 2 lambda_fp 0.1
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 552/2076 [00:00<00:00, 5514.12it/s]Loading weights:  53%|█████▎    | 1104/2076 [00:01<00:01, 489.62it/s]Loading weights:  65%|██████▍   | 1349/2076 [00:02<00:01, 482.95it/s]Loading weights:  72%|███████▏  | 1504/2076 [00:02<00:01, 534.67it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 764.47it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 560/2076 [00:00<00:00, 5525.55it/s]Loading weights:  54%|█████▎    | 1113/2076 [00:01<00:01, 490.82it/s]Loading weights:  65%|██████▌   | 1359/2076 [00:02<00:01, 476.28it/s]Loading weights:  73%|███████▎  | 1513/2076 [00:02<00:01, 530.30it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 755.10it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[CACHE] contexts 16
+/tmp/cts_x8ds_stage/g2v15_x8ds_train.py:159: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  print(f"[BRIDGE-INIT] {a.bridge_init} sha {bridge_init_sha[:12]} gates {[round(float(torch.tanh(ad.gate)), 3) for ad in br.adapters.values()]} center norm/slot {float(br.center.norm(dim=-1).mean()):.1f}", flush=True)
+[BRIDGE-INIT] /tmp/cts_x5/bridge_X5O47.pt sha afbb5fdcfc12 gates [0.001, -0.008, -0.033, 0.024] center norm/slot 101.1
+[X8D] bridge_init True freeze_bridge True optimizer_groups 1 clip_params 218
+[BRIDGE] layers [10, 20, 30, 40], params 20,971,524, center norm/slot 101.1
+[Step    0] loss 8.2752 ans_ce 8.2752 l_fp 0.00000 res 0.0004 gates [0.001, -0.008, -0.033, 0.024] (15s)
+[Step    4] loss 8.2041 ans_ce 8.2041 l_fp 0.00007 res 0.0089 gates [0.001, -0.008, -0.033, 0.024] (20s)
+[SAVE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/bridge.pt /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/deq.pt updates 5 skipped 0

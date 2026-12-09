@@ -1,0 +1,56 @@
+{
+  "status_id": "STATUS-EXE54R-6-GPU-CLAIMS-CHECK-AND-GPU13-STAGE",
+  "created_at_utc": "2026-11-06T04:32:39.146001+00:00",
+  "directive": {
+    "commit": "d29e2548c38a0f05ab3e3184f21c8c812e87385d",
+    "file": "INBOX/20261025-0210-CC-x8a-rootcause/DECISION-CC-EXE54R-STAGE-B-GPU13-20261106.md",
+    "sha256": "6e11f5ac67835e5c351f55dc8cc47a7467007e7e151c683b5f2ab6160c5a027b",
+    "lines": 23,
+    "bytes": 2048
+  },
+  "gpu_claims_inspection": {
+    "check_output_file": "server_gpu_claims_and_gpu13_check.txt",
+    "check_output_sha256": "2ba3e95f04e809d3ec3a6aa3731c0721a6d58db38c928ecb4b1269ca73a022d7",
+    "claims_entries_count": 3,
+    "gpu1_claimed_in_gpu_claims_md": true,
+    "gpu3_claimed_in_gpu_claims_md": true,
+    "conflicting_claim_section": "[HRM_repro] HRM paper reproduction (sims via Antigravity)",
+    "conflicting_claim_claimed_at": "2026-10-30T00:03+09:00",
+    "conflicting_claim_gpu_index_field": "4,5,1,3,6,7",
+    "conflicting_claim_workspace": "/home/shoon/HRM_repro",
+    "conflicting_claim_release_when": "on request / after runs finish",
+    "stopped_before_gpu_start_per_d29e254_sec2_3": true
+  },
+  "gpu_1_and_3_live_status": [
+    {
+      "gpu_index": 1,
+      "gpu_uuid": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+      "pci_bus_id": "00000000:72:00.0",
+      "memory_used_mib": 19,
+      "memory_total_mib": 49140,
+      "compute_apps_count": 0,
+      "listed_in_gpu_claims_md": true
+    },
+    {
+      "gpu_index": 3,
+      "gpu_uuid": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+      "pci_bus_id": "00000000:77:00.0",
+      "memory_used_mib": 19,
+      "memory_total_mib": 49140,
+      "compute_apps_count": 0,
+      "listed_in_gpu_claims_md": true
+    }
+  ],
+  "staged_v3_gpu13_files": {
+    "merge_and_manifest_f1200_server_v2_sha256": "be140cfa7784c028bd1b8916dd9e827e65e46e1a7ad117090f9693429fd0cee6",
+    "merge_and_manifest_f1200_server_v2_lines": 158,
+    "exe54r_stage_b_server_v3_gpu13_sha256": "4a59802b88a2b5709c0ac276b1f999e37c0b13774a841ec5d42c664b4d521ddd",
+    "exe54r_stage_b_server_v3_gpu13_lines": 203,
+    "sha256sums_stage_b_v3_gpu13_sha256": "1dce5e66185907db97eda53bccff82830dc8a5e7503883ea3ff01d2715cb6829",
+    "sftp_upload_exit_code": 0,
+    "num_shards": 2,
+    "items_per_f_shard": 600,
+    "dev25_shard0_items": 13,
+    "dev25_shard1_items": 12
+  }
+}

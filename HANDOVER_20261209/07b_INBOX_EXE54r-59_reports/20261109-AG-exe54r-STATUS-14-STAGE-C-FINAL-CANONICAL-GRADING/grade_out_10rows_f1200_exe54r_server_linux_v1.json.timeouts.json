@@ -1,0 +1,479 @@
+{
+  "grader_wrapper": "codex_grade_server_linux_exe54r_v1.py",
+  "grader_wrapper_sha256": "79baf912e3eca45acb8d43e70c79c49a9f464175de719c1a497f267960bf7366",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "shim_description": "posix: math-verify signal.alarm timeout kept",
+  "os_name": "posix",
+  "platform": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35",
+  "python_version": "3.12.13",
+  "math_verify_version": "unknown",
+  "sympy_version": "1.14.0",
+  "labels": {
+    "row6_R_P_const_seed2047": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 27.797,
+      "max_item_elapsed_seconds": 5.129,
+      "timeout_item_count": 4,
+      "timeout_item_ids_in_order": [
+        4595,
+        3515,
+        3444,
+        4681
+      ],
+      "timeout_item_ids_sorted": [
+        3444,
+        3515,
+        4595,
+        4681
+      ],
+      "timed_out_items_detail": [
+        {
+          "item_id": 4595,
+          "order_index": 213,
+          "elapsed_seconds": 5.048,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2047",
+              "item_id": 4595,
+              "order_index": 213,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        },
+        {
+          "item_id": 3515,
+          "order_index": 450,
+          "elapsed_seconds": 5.129,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2047",
+              "item_id": 3515,
+              "order_index": 450,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        },
+        {
+          "item_id": 3444,
+          "order_index": 675,
+          "elapsed_seconds": 5.013,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2047",
+              "item_id": 3444,
+              "order_index": 675,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        },
+        {
+          "item_id": 4681,
+          "order_index": 1058,
+          "elapsed_seconds": 5.031,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2047",
+              "item_id": 4681,
+              "order_index": 1058,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        }
+      ],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 171,
+        "lenient_correct": 195,
+        "boxed_extracted": 776
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1196,
+        "strict_correct": 171,
+        "lenient_correct": 195,
+        "boxed_extracted": 776
+      }
+    },
+    "row6_R_P_const_seed2049": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 10.522,
+      "max_item_elapsed_seconds": 5.005,
+      "timeout_item_count": 1,
+      "timeout_item_ids_in_order": [
+        3544
+      ],
+      "timeout_item_ids_sorted": [
+        3544
+      ],
+      "timed_out_items_detail": [
+        {
+          "item_id": 3544,
+          "order_index": 786,
+          "elapsed_seconds": 5.005,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2049",
+              "item_id": 3544,
+              "order_index": 786,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        }
+      ],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 181,
+        "lenient_correct": 196,
+        "boxed_extracted": 864
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1199,
+        "strict_correct": 181,
+        "lenient_correct": 196,
+        "boxed_extracted": 864
+      }
+    },
+    "row6_R_P_const_seed2050": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 15.921,
+      "max_item_elapsed_seconds": 5.01,
+      "timeout_item_count": 2,
+      "timeout_item_ids_in_order": [
+        4595,
+        3544
+      ],
+      "timeout_item_ids_sorted": [
+        3544,
+        4595
+      ],
+      "timed_out_items_detail": [
+        {
+          "item_id": 4595,
+          "order_index": 213,
+          "elapsed_seconds": 5.01,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2050",
+              "item_id": 4595,
+              "order_index": 213,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        },
+        {
+          "item_id": 3544,
+          "order_index": 786,
+          "elapsed_seconds": 5.005,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2050",
+              "item_id": 3544,
+              "order_index": 786,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        }
+      ],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 191,
+        "lenient_correct": 208,
+        "boxed_extracted": 812
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1198,
+        "strict_correct": 191,
+        "lenient_correct": 208,
+        "boxed_extracted": 812
+      }
+    },
+    "row4_R_Z_matched_seed2047": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 5.956,
+      "max_item_elapsed_seconds": 0.152,
+      "timeout_item_count": 0,
+      "timeout_item_ids_in_order": [],
+      "timeout_item_ids_sorted": [],
+      "timed_out_items_detail": [],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 160,
+        "lenient_correct": 180,
+        "boxed_extracted": 918
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1200,
+        "strict_correct": 160,
+        "lenient_correct": 180,
+        "boxed_extracted": 918
+      }
+    },
+    "row5_R_Z_shuffled_seed2047": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 10.492,
+      "max_item_elapsed_seconds": 5.006,
+      "timeout_item_count": 1,
+      "timeout_item_ids_in_order": [
+        4595
+      ],
+      "timeout_item_ids_sorted": [
+        4595
+      ],
+      "timed_out_items_detail": [
+        {
+          "item_id": 4595,
+          "order_index": 213,
+          "elapsed_seconds": 5.006,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row5_R_Z_shuffled_seed2047",
+              "item_id": 4595,
+              "order_index": 213,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        }
+      ],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 139,
+        "lenient_correct": 154,
+        "boxed_extracted": 915
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1199,
+        "strict_correct": 139,
+        "lenient_correct": 154,
+        "boxed_extracted": 915
+      }
+    },
+    "row4_R_Z_matched_seed2049": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 5.719,
+      "max_item_elapsed_seconds": 0.194,
+      "timeout_item_count": 0,
+      "timeout_item_ids_in_order": [],
+      "timeout_item_ids_sorted": [],
+      "timed_out_items_detail": [],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 186,
+        "lenient_correct": 194,
+        "boxed_extracted": 919
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1200,
+        "strict_correct": 186,
+        "lenient_correct": 194,
+        "boxed_extracted": 919
+      }
+    },
+    "row5_R_Z_shuffled_seed2049": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 15.562,
+      "max_item_elapsed_seconds": 5.005,
+      "timeout_item_count": 2,
+      "timeout_item_ids_in_order": [
+        2598,
+        3544
+      ],
+      "timeout_item_ids_sorted": [
+        2598,
+        3544
+      ],
+      "timed_out_items_detail": [
+        {
+          "item_id": 2598,
+          "order_index": 39,
+          "elapsed_seconds": 5.005,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row5_R_Z_shuffled_seed2049",
+              "item_id": 2598,
+              "order_index": 39,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        },
+        {
+          "item_id": 3544,
+          "order_index": 786,
+          "elapsed_seconds": 5.004,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row5_R_Z_shuffled_seed2049",
+              "item_id": 3544,
+              "order_index": 786,
+              "func_name": "posix_signal_alarm_5s",
+              "timeout_seconds": 5,
+              "async_exc_rc": 0,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        }
+      ],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 156,
+        "lenient_correct": 165,
+        "boxed_extracted": 917
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1198,
+        "strict_correct": 156,
+        "lenient_correct": 165,
+        "boxed_extracted": 917
+      }
+    },
+    "row4_R_Z_matched_seed2050": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 5.438,
+      "max_item_elapsed_seconds": 0.209,
+      "timeout_item_count": 0,
+      "timeout_item_ids_in_order": [],
+      "timeout_item_ids_sorted": [],
+      "timed_out_items_detail": [],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 175,
+        "lenient_correct": 190,
+        "boxed_extracted": 944
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1200,
+        "strict_correct": 175,
+        "lenient_correct": 190,
+        "boxed_extracted": 944
+      }
+    },
+    "row5_R_Z_shuffled_seed2050": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 5.719,
+      "max_item_elapsed_seconds": 0.298,
+      "timeout_item_count": 0,
+      "timeout_item_ids_in_order": [],
+      "timeout_item_ids_sorted": [],
+      "timed_out_items_detail": [],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 174,
+        "lenient_correct": 188,
+        "boxed_extracted": 955
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1200,
+        "strict_correct": 174,
+        "lenient_correct": 188,
+        "boxed_extracted": 955
+      }
+    },
+    "row1_pure_seed2047": {
+      "n_total": 1200,
+      "row_elapsed_seconds": 6.6,
+      "max_item_elapsed_seconds": 0.198,
+      "timeout_item_count": 0,
+      "timeout_item_ids_in_order": [],
+      "timeout_item_ids_sorted": [],
+      "timed_out_items_detail": [],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 174,
+        "lenient_correct": 215,
+        "boxed_extracted": 480
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1200,
+        "strict_correct": 174,
+        "lenient_correct": 215,
+        "boxed_extracted": 480
+      }
+    }
+  },
+  "total_elapsed_seconds": 111.646
+}

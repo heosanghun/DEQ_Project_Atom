@@ -1,0 +1,8 @@
+[LOCAL-SHIM] windows: math-verify 5s daemon-thread timeout shim with PyThreadState_SetAsyncExc rc check, post-join check, and per-item timeout ID export
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2050 order_idx=213 item_id=4595 events=1 elapsed_s=5.067 flags=[0, 0, 0]
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2050 order_idx=786 item_id=3544 events=1 elapsed_s=5.048 flags=[0, 0, 0]
+[S0] row6_R_P_const_seed2050: n 1200 strict 191 lenient 208 boxed 812 timeout_items 2 ids=[4595, 3544]
+[S0-DONE] D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-10-SEED2050-PCONST-F1200\grade_out_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json timeouts_sidecar: D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-10-SEED2050-PCONST-F1200\grade_out_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json.timeouts.json
+Timeout during comparison
+Timeout during comparison

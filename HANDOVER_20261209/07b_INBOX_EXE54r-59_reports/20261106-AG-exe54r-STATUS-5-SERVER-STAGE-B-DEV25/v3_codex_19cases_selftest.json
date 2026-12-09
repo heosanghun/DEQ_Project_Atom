@@ -1,0 +1,222 @@
+{
+  "runner_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/step3_rgate_gradckpt_eval_memfix_exe54r_v3.py",
+  "runner_sha256": "c8e70fff3c452362c7aa949ec7d882cb2b9e4d1d3a5cccd635b7db8516de9fb1",
+  "selftest_exit_code": 0,
+  "total_cases_count": 23,
+  "codex_19_cases_count": 19,
+  "codex_19_accepted_count": 3,
+  "codex_19_rejected_count": 15,
+  "codex_19_none_count": 1,
+  "codex_3_defects_now_rejected_count": 3,
+  "extra_v3_negative_cases_count": 4,
+  "extra_v3_negative_rejected_count": 4,
+  "cases": [
+    {
+      "case_number": 1,
+      "case": "fixed_F_pure_metadata_accepted",
+      "codex_19_index": 1,
+      "v2_outcome": "accepted",
+      "v3_outcome": "accepted",
+      "expected_v3_outcome": "accepted",
+      "error": null
+    },
+    {
+      "case_number": 2,
+      "case": "reject_dev_order_sha",
+      "codex_19_index": 2,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Custom eval_ids_json SHA256 mismatch against fixed F: got 0000000000000000000000000000000000000000000000000000000000000000 != expected 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "case_number": 3,
+      "case": "reject_dev_order",
+      "codex_19_index": 3,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "F_ids eval_order_json_sha256 mismatch: c8757c74ebc9b1ecf2b358929cfc171a424cfb89b9594e6d93e5cafb7da31d65 != 96246770f0aad1f608fc337dccd228c9d340e78e129a0047e23410e85759a898"
+    },
+    {
+      "case_number": 4,
+      "case": "reject_donor_map_sha256",
+      "codex_19_index": 4,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "F_ids donor_map_sha256 mismatch: 0000000000000000000000000000000000000000000000000000000000000000 != be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d"
+    },
+    {
+      "case_number": 5,
+      "case": "reject_prompt_ids_contract_sha256",
+      "codex_19_index": 5,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "F_ids prompt_ids_contract_sha256 mismatch: 0000000000000000000000000000000000000000000000000000000000000000 != 315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b"
+    },
+    {
+      "case_number": 6,
+      "case": "reject_ordered_prefix_list_sha256",
+      "codex_19_index": 6,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "F_ids ordered_prefix_list_sha256 mismatch: 0000000000000000000000000000000000000000000000000000000000000000 != 9233a76830bb9a5da19785dae0f46dae8990f34b044276e2e168b57feb2e7632"
+    },
+    {
+      "case_number": 7,
+      "case": "reject_z_raw_q_ids",
+      "codex_19_index": 7,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Z latent keys do not match custom eval_order"
+    },
+    {
+      "case_number": 8,
+      "case": "reject_z_has_synthetic_flag",
+      "codex_19_index": 8,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Refusing to run real evaluation with synthetic/mock Z latent file (synthetic_cpu_order_check_only)"
+    },
+    {
+      "case_number": 9,
+      "case": "reject_expected_zstar_latents_sha256",
+      "codex_19_index": 9,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "--expected_zstar_latents_sha256 is required for real custom evaluation using Z latents"
+    },
+    {
+      "case_number": 10,
+      "case": "reject_expected_zstar_latents_sha256",
+      "codex_19_index": 10,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Custom zstar_latents SHA256 mismatch: got aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa != expected bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "case_number": 11,
+      "case": "no_latent_tensor_work_cpu_metadata_mode",
+      "codex_19_index": 11,
+      "v2_outcome": "accepted",
+      "v3_outcome": "accepted",
+      "expected_v3_outcome": "accepted",
+      "error": null
+    },
+    {
+      "case_number": 12,
+      "case": "DEFECT_arbitrary_expected_SHA_bypasses_fixed_F_contracts",
+      "codex_19_index": 12,
+      "v2_outcome": "accepted",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "EXE-54R registered F mode forbids overriding expected_eval_ids_sha256 with non-F SHA256: got bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb != 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "case_number": 13,
+      "case": "post_valid_metadata",
+      "codex_19_index": 13,
+      "v2_outcome": "accepted",
+      "v3_outcome": "accepted",
+      "expected_v3_outcome": "accepted",
+      "error": null
+    },
+    {
+      "case_number": 14,
+      "case": "post_reject_latent_id",
+      "codex_19_index": 14,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Expected shuffled donor latent_id=102 (!= 101) on row5_R_Z_shuffled item 101, got 101"
+    },
+    {
+      "case_number": 15,
+      "case": "post_reject_seed",
+      "codex_19_index": 15,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Row row5_R_Z_shuffled seed/row metadata mismatch on item 101"
+    },
+    {
+      "case_number": 16,
+      "case": "post_reject_prompt_ids_sha256",
+      "codex_19_index": 16,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Row row5_R_Z_shuffled prompt_ids_sha256 list mismatch against prepared contract"
+    },
+    {
+      "case_number": 17,
+      "case": "DEFECT_post_accepts_wrong_summary_file_SHA",
+      "codex_19_index": 17,
+      "v2_outcome": "accepted",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Row row5_R_Z_shuffled generated JSONL SHA256 mismatch against row_outputs_summary: disk 26e5a843fe940e0a918f90f474b7206b2c408147cd9f43de8f9f6c68553583bc != summary 0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "case_number": 18,
+      "case": "DEFECT_post_accepts_wrong_phase_and_prefix_length",
+      "codex_19_index": 18,
+      "v2_outcome": "accepted",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Row row5_R_Z_shuffled generated JSONL SHA256 mismatch against row_outputs_summary: disk 139c6506acaf0bdf7a32fc028e377f35bfff5fac02ea5c170b9c42201874fdcb != summary 26e5a843fe940e0a918f90f474b7206b2c408147cd9f43de8f9f6c68553583bc"
+    },
+    {
+      "case_number": 19,
+      "case": "post_without_generation_returns_none",
+      "codex_19_index": 19,
+      "v2_outcome": "none",
+      "v3_outcome": "none",
+      "expected_v3_outcome": "none",
+      "error": null
+    },
+    {
+      "case_number": 20,
+      "case": "v3_extra_reject_non_F_expected_eval_ids_sha256_with_F_order",
+      "codex_19_index": null,
+      "v2_outcome": "rejected",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "EXE-54R registered F mode forbids overriding expected_eval_ids_sha256 with non-F SHA256: got bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb != 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "case_number": 21,
+      "case": "v3_extra_reject_empty_prompt_mode_on_registered_F",
+      "codex_19_index": null,
+      "v2_outcome": "accepted",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "EXE-54R registered F evaluation requires prompt_mode='full', got 'empty'"
+    },
+    {
+      "case_number": 22,
+      "case": "v3_extra_post_reject_wrong_eval_phase_with_matching_summary_sha",
+      "codex_19_index": null,
+      "v2_outcome": "accepted",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Row row5_R_Z_shuffled record eval_phase must be 'generation_only' on item 101, got 'nll_only'"
+    },
+    {
+      "case_number": 23,
+      "case": "v3_extra_post_reject_wrong_prefix_tokens_len_with_matching_summary_sha_and_phase",
+      "codex_19_index": null,
+      "v2_outcome": "accepted",
+      "v3_outcome": "rejected",
+      "expected_v3_outcome": "rejected",
+      "error": "Row row5_R_Z_shuffled prefix_tokens_len/full_prefix_tokens_len mismatch on item 101: (999, 18) != 18"
+    }
+  ]
+}

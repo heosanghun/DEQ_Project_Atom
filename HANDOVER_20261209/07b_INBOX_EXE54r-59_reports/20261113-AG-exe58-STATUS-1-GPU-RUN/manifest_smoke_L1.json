@@ -1,0 +1,68 @@
+{
+ "condition": "L1",
+ "k_unroll": 4,
+ "aux_weight": 1.0,
+ "items": "configs/s7_train_993.json",
+ "enc31": "results_s7/cc_archive_20261027/enc21/enc31.pt",
+ "enc31_sha256": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+ "backbone_ckpt": "/home/shoon/checkpoints/m1_final_frozen.pt",
+ "backbone_sha256": "f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9",
+ "script_sha256": "0920aebc58f1d1b4f9f4c5a4e391d09e9e930440580e9a363ba1d7929674d15b",
+ "seed": 2047,
+ "steps": 5,
+ "batch_size": 4,
+ "lr_deq": 3e-05,
+ "lr_head": 0.0003,
+ "alpha": 0.25,
+ "g0": 0.25,
+ "lambda_fp": 0.1,
+ "s_e": 285.0537414550781,
+ "n_items_trained": 8,
+ "skip": {
+  "no_gold": 0,
+  "no_memo": 0
+ },
+ "n_updates": 5,
+ "deq_trainable_weights": 3980801,
+ "final_aux_last200": 0.9463982939720154,
+ "final_lfp_last200": 0.004104916309006512,
+ "final_res_last200": 0.06520034819841385,
+ "elapsed_s": 21.1,
+ "telemetry": [
+  {
+   "step": 0,
+   "loss": 0.9932848066091537,
+   "aux": 0.9928663223981857,
+   "l_fp": 0.004184875404462218,
+   "res_last": 0.06265217065811157
+  },
+  {
+   "step": 1,
+   "loss": 1.0870235562324524,
+   "aux": 1.0866288989782333,
+   "l_fp": 0.0039464240544475615,
+   "res_last": 0.0646352618932724
+  },
+  {
+   "step": 2,
+   "loss": 0.8331717103719711,
+   "aux": 0.8327749222517014,
+   "l_fp": 0.003967920609284192,
+   "res_last": 0.06261702626943588
+  },
+  {
+   "step": 3,
+   "loss": 0.9392540603876114,
+   "aux": 0.9388338774442673,
+   "l_fp": 0.004201674950309098,
+   "res_last": 0.06805052608251572
+  },
+  {
+   "step": 4,
+   "loss": 0.88130983710289,
+   "aux": 0.8808874487876892,
+   "l_fp": 0.004223686526529491,
+   "res_last": 0.06804675608873367
+  }
+ ]
+}

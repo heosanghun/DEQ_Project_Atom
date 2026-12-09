@@ -1,0 +1,4 @@
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/enc31_latents_exe54r_v3_r2.py /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/enc31_latents_exe54r_v3_r2.py
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/g2v13_enc_zstar_run_r3_exe54r_v3.py /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/g2v13_enc_zstar_run_r3_exe54r_v3.py
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/exe54r_stage_b_server_v8_r3_auto.sh /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/exe54r_stage_b_server_v8_r3_auto.sh
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/SHA256SUMS_stage_b_v8_r3_auto.txt /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/SHA256SUMS_stage_b_v8_r3_auto.txt

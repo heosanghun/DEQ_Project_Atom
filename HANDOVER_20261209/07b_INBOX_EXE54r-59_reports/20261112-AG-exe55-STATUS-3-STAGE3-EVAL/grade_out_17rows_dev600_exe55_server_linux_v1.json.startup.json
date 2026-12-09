@@ -1,0 +1,89 @@
+{
+  "recorded_at_stage": "wrapper_startup_before_grading",
+  "started_at_utc": "2026-11-12T14:52:13.799987+00:00",
+  "raw_argv": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/codex_grade_exe55_dev600_v1.py",
+    "grade_spec_17rows_dev600_exe55_server_linux_v1.json",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json"
+  ],
+  "python_executable": "/home/shoon/venv_eval/bin/python",
+  "python_executable_realpath": "/home/shoon/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+  "python_version": "3.12.13 (main, Aug  5 2026, 15:44:22) [Clang 22.1.3 ]",
+  "python_version_short": "3.12.13",
+  "os_name": "posix",
+  "platform": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35",
+  "cwd": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1",
+  "wrapper_file": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/codex_grade_exe55_dev600_v1.py",
+  "wrapper_realpath": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/codex_grade_exe55_dev600_v1.py",
+  "wrapper_sha256": "0441c758bfec8344a765a4d281fff4cf16f7e1b927f93456742dad8883e22b51",
+  "scripts_dir": "/home/shoon/cts_e1_s5/scripts",
+  "spec_json_path": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_spec_17rows_dev600_exe55_server_linux_v1.json",
+  "spec_json_sha256": "fd5a4ad3231cb894440a1f03b54be19df9821ece6887d738dc801e935905f627",
+  "dev600_records_path": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/dev600_records.jsonl",
+  "dev600_records_sha256": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+  "locked_grader_expected_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "p6_item_order_expected_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+  "shim_description": "posix: math-verify signal.alarm(5) timeout kept completely unmodified",
+  "timeout_label_definitions": {
+    "관측된 경보": "observed_alarm: timeout exception event directly intercepted by wrapper",
+    "시간 추정": "time_estimated: no direct alarm event intercepted by wrapper; inferred from item_elapsed_seconds >= 4.0"
+  },
+  "package_versions": {
+    "math-verify": "0.9.0",
+    "sympy": "1.14.0",
+    "antlr4-python3-runtime": "4.13.2",
+    "latex2sympy2-extended": "1.11.0",
+    "math_verify_module_dunder_version": null,
+    "sympy_module_dunder_version": "1.14.0"
+  },
+  "imported_helpers": {
+    "s5_eval_grader_v2": {
+      "module_name": "s5_eval_grader_v2",
+      "module_file": "/home/shoon/cts_e1_s5/scripts/s5_eval_grader_v2.py",
+      "realpath": "/home/shoon/cts_e1_s5/scripts/s5_eval_grader_v2.py",
+      "sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+    },
+    "s7_eval_score_p6_v36": {
+      "module_name": "s7_eval_score_p6_v36",
+      "module_file": "/home/shoon/cts_e1_s5/scripts/s7_eval_score_p6_v36.py",
+      "realpath": "/home/shoon/cts_e1_s5/scripts/s7_eval_score_p6_v36.py",
+      "sha256": "547e1d91aa998908a0c436198f9890be961f18d643efec2c43dd700d415587cd"
+    },
+    "math_verify": {
+      "module_name": "math_verify",
+      "module_file": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/__init__.py",
+      "realpath": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/__init__.py",
+      "sha256": "b98dfd79aa33cbb6ee36476a717aca4546b56704af6343b9eb790dca9960c706"
+    },
+    "math_verify.grader": {
+      "module_name": "math_verify.grader",
+      "module_file": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/grader.py",
+      "realpath": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/grader.py",
+      "sha256": "8a789b7a1706333039cb9e3154c651d1dab4fc5d62c16aae0792f546a42a888a"
+    },
+    "math_verify.parser": {
+      "module_name": "math_verify.parser",
+      "module_file": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/parser.py",
+      "realpath": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/parser.py",
+      "sha256": "ea527a5a2403d97109a616bc92b7cc153320d6cecf4f823c070c727f5b77b5d0"
+    },
+    "math_verify.errors": {
+      "module_name": "math_verify.errors",
+      "module_file": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/errors.py",
+      "realpath": "/home/shoon/venv_eval/lib/python3.12/site-packages/math_verify/errors.py",
+      "sha256": "9f2a6839452d578e13ed733c4226e31b5f5b353fb7321a0c4bde2b13d18e9fc8"
+    },
+    "sympy": {
+      "module_name": "sympy",
+      "module_file": "/home/shoon/venv_eval/lib/python3.12/site-packages/sympy/__init__.py",
+      "realpath": "/home/shoon/venv_eval/lib/python3.12/site-packages/sympy/__init__.py",
+      "sha256": "4e9476348ba105feab28d82f5bcf6cdba2e3e84de6e059bbfe7a13728c0a4ab0"
+    },
+    "antlr4": {
+      "module_name": "antlr4",
+      "module_file": "/home/shoon/venv_eval/lib/python3.12/site-packages/antlr4/__init__.py",
+      "realpath": "/home/shoon/venv_eval/lib/python3.12/site-packages/antlr4/__init__.py",
+      "sha256": "83c506a5f96794c59c0322ed8a17a3ceb8003f5528ddbf468707c8f109d98edc"
+    }
+  }
+}

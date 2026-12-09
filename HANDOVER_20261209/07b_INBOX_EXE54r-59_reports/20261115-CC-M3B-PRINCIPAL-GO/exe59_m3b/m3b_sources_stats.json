@@ -1,0 +1,24 @@
+{
+ "n_items": 1593,
+ "n_train": 993,
+ "n_dev": 600,
+ "has_box": {
+  "train": 397,
+  "dev": 236
+ },
+ "removed_tokens_total": 39698,
+ "cut_len_median": 502,
+ "cut_len_min": 3,
+ "n_cut_len_zero": 0,
+ "inputs_sha256": {
+  "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+  "gen_train": "a136528d699441ae58c2eaf485247358fd95f61f1b0ad4814929d2b48174d0c8",
+  "gen_dev": "41ea73b4a93e496793fcaecc6608c64079c9a1abe56cb87c5b0ec85befe8306a",
+  "dev600_records.jsonl": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+  "s7_train_993.json": "3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c",
+  "tokenizer.json": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+  "math_train_prompts_5000.jsonl (whole-file hash; only train993 lines parsed)": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+  "self": "00ead5c7c1be51834d4898332b9e222874fc60f7bc0fa70adb48bd751d1d6e25"
+ },
+ "out_sha256": "868e0b498655a5ae44ccdc1f139f05e7eb1607d25105e4dec466b5b28de56d1e"
+}

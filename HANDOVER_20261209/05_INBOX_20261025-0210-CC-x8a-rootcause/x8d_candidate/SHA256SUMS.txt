@@ -1,0 +1,3 @@
+2413d1844984527a */c/Users/wwwhu/cts_github/INBOX/20261025-0210-CC-x8a-rootcause/x8d_candidate/g2v14_x8d_train.diff
+7540a7fc3dbd4736 */c/Users/wwwhu/cts_github/INBOX/20261025-0210-CC-x8a-rootcause/x8d_candidate/g2v14_x8d_train.py
+8c9ab7cc1d015aef */c/Users/wwwhu/cts_github/INBOX/20261025-0210-CC-x8a-rootcause/x8d_candidate/run_x8d_smoke.sh

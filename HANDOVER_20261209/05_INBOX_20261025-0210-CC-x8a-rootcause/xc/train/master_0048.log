@@ -1,0 +1,25 @@
+=== XC start 2026-10-26 00:05:10 launcher_sha 0c8be8308a1f20c7d80c290d944e481431715e8172d91e748f667a6ea29141c7 ===
+/          1147256832
+/home      2152611840
+g2v16_contrast_train.py: OK
+44c167889537dcc5d8e3a5a725bf52a25f135f5c7dda41b620bf08726d87ee5e  /tmp/cts_xc_stage/g2v16_contrast_train.py
+ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d  /tmp/cts_x_stage/g2v9_xattn.py
+524df1796848d6d435adbc742071244d7a3b9b0508102b9c77a6b6bea874acbc  /tmp/cts_x_stage/g2v9_train.py
+14e466006b9a29c4d30181c424f5e6fb9872c781d03c3313c71fc433f7c2f3b3  /tmp/cts_x_stage/g2v9_gen.py
+5172ad4a24e9e9f1de75c471ef0a35836f5296f60940c7c83b4245a5bf07dcae  /tmp/cts_x_stage/make_s0spec_x.py
+0c026ea2d7e863d3035a7918cec23dd83206794db7ea2c092ed3aa97c62fad69  results_s7/p6r/g2v9x5base/gen_Ctrain.jsonl
+005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a  results_s7/g2v2/zstar_zsrcinj_train1000.pt
+d43613d6b640b965c9c8a3d6ad422d7a8492fe0b0c2eed9a379064495c200433  results_s7/g2v2/zstar_zsrcinj_dev600.pt
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+[SMOKE] rc=0 00:05:49
+[DATA] items 16 of 993 | targets rows dup 0 empty 0 missing 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5
+[BRIDGE] layers [10, 20, 30, 40] of 42, params 20,971,524, center norm/slot 321.3
+[Step    0] loss 1.3529 ans_ce 6.9337 (n 4) gap 0.0000 gates [-0.0, -0.0, -0.0, -0.0] maxmem 21.9GiB (2s)
+[Step    4] loss 1.3649 ans_ce 6.9273 (n 4) gap -0.0253 gates [-0.001, -0.001, -0.0, 0.0] maxmem 27.4GiB (7s)
+[SAVE] /tmp/cts_xc/bridge_S.pt (84,549,695 bytes) updates 5 seq_trunc 0 skipped 0
+[SMOKE-CHECK] contrast_n 20 gap [0.0, -0.019580751657485962, 0.0038383007049560547, -0.006438612937927246, -0.02525925636291504]
+[TR-XC50] rc=0 00:47:51 [Step 1499] loss 0.1992 ans_ce 0.6808 (n 4) gap 1.8366 gates [0.003, 0.015, 0.048, 0.031] maxmem 37.1GiB (2486s)
+[TR-XC47] rc=0 00:47:57 [Step 1499] loss 0.2614 ans_ce 1.0376 (n 4) gap 1.1328 gates [-0.004, -0.012, -0.035, 0.031] maxmem 37.1GiB (2489s)
+[TR-XC49] rc=0 00:48:05 [Step 1499] loss 0.2413 ans_ce 0.8001 (n 4) gap 1.5742 gates [-0.002, -0.013, 0.061, 0.034] maxmem 37.1GiB (2497s)

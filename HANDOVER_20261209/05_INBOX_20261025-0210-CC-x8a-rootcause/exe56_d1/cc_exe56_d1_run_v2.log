@@ -1,0 +1,22 @@
+input self_v1.py 0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8
+input s7_train_993.json 3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c
+input dev600_records.jsonl 6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543
+input enc31_a.pt 576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d
+input zstar31_a.pt 12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d
+input tokenizer.json 12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6
+input model.safetensors 43fb96cec3045b72852c787540300dc5b258634b7a025f7c80355ac0788b9651
+input math_train_prompts_5000.jsonl (whole-file hash only; only train993 rows parsed) f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df
+latent keys match train993 U dev600: 1593
+with gold: train 992/993 dev 600/600
+embed_tokens (262144, 2560)
+enc31_a entry type dict keys ['z_src', 'z_star']
+enc31_a E == zstar31_a z_src on first 50 train items: 50/50
+U size 381; most frequent dev answer '3' x21 (0.0350)
+v2 candidate classes 345 from U 381; classes with >1 answer string 34; dev items whose gold class is shared 182
+Z: alpha=10000.0 cv=0.2924 top1=0.0133 top5=0.0550 mrr=0.0490 | null mean 0.0035 p95 0.0083 max 0.0133
+E: alpha=10000.0 cv=0.3111 top1=0.0150 top5=0.0650 mrr=0.0533 | null mean 0.0033 p95 0.0083 max 0.0150
+BoW: alpha=10000.0 cv=0.2901 top1=0.0200 top5=0.0550 mrr=0.0492 | null mean 0.0039 p95 0.0083 max 0.0150
+Z - BoW: -0.67%p [-1.67, +0.33]
+E - BoW: -0.50%p [-1.67, +0.50]
+Z - E: -0.17%p [-1.00, +0.67]
+CASE D1-b  elapsed 7347.4s

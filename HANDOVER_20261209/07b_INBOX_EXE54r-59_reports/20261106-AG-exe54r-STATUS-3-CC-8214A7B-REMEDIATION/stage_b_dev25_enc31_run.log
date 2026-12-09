@@ -1,0 +1,4 @@
+dev25_ids: 25 [6, 35, 38, 43, 45] [185, 187, 193, 215, 226]
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[SAVE] D:\AI\cts_step3_local\exe54r_inputs\enc_dev25.pt items 25 scale 2.513243087120274 stretched 19

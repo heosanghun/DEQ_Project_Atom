@@ -1,0 +1,621 @@
+--- exe54r_stage_b_server_v4_gpu13.sh
++++ exe54r_stage_b_server_v5_auto.sh
+@@ -1,11 +1,14 @@
+ #!/usr/bin/env bash
+-# EXE-261106-54R Stage B on Server GPUs 1 & 3 (CC 8174d4b / d29e254 / 3e30638 / 3a53787, Codex cbae12a/d1cbbf1 fixes).
+-# Strictly uses ONLY GPU 1 (GPU-9410691f-6857-1642-ec7c-7596970e2f48) and GPU 3 (GPU-a9fed959-7113-e747-dac4-a515ac50c160).
+-# Appends temporary claim to ~/GPU_CLAIMS.md and appends released_at on exit (8174d4b sec 2.2).
+-# Runs background non-CTS process watcher on GPUs 1 & 3 (8174d4b sec 2.3).
+-# Verifies existing dev25_repro_server.json and shard rc/outputs on resume (Codex cbae12a sec 3.1-3.2).
++# EXE-261106-54R Stage B Auto-Start Launcher v5 (CC 122f783 / d6db558 / 8174d4b, Codex aea50ed fixes).
++# Supports 1 to 3 allowed GPUs (nvidia-smi indices 1,3,4,5,6,7 by UUID; NEVER 0 or 2).
++# Fixes B-RESUME-1 (nested input_hashes + per_item/IDs/order/token_ids_sha256 verification),
++# B-RESUME-2 (merge_and_manifest_f1200_server_v4.py full meta/manifest key/order/SHA verification),
++# B-WATCH-1 (watches all active Stage B GPUs, checks PID ancestry + out_dir cmdline, kills ONLY owned
++# child PIDs without global process-name kill, treats watcher query failure/exit as Stage B abort including before
++# STAGE_B_DONE.flag), and sec 3.6 (writes fresh run to new output directory exe54r_stage_b_out_v5).
+ set -uo pipefail
+ MODE=${1:-fresh}
++GPU_UUID_CSV=${2:-"GPU-9410691f-6857-1642-ec7c-7596970e2f48,GPU-a9fed959-7113-e747-dac4-a515ac50c160"}
+ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+ cd /home/shoon/cts_e1_s5
+ 
+@@ -17,22 +20,80 @@
+ 
+ B_ROOT=/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106
+ STAGE=$B_ROOT/exe54r_stage_b_stage
+-O=$B_ROOT/exe54r_stage_b_out
++OLD_FAILED_O=$B_ROOT/exe54r_stage_b_out
++O=${3:-$B_ROOT/exe54r_stage_b_out_v5}
+ CLAIMS_FILE=/home/shoon/GPU_CLAIMS.md
+-
+-U1=GPU-9410691f-6857-1642-ec7c-7596970e2f48
+-U3=GPU-a9fed959-7113-e747-dac4-a515ac50c160
++LAUNCHER_PID=$$
++
+ FORBIDDEN_U0=GPU-71be98b0-6b81-9257-c622-97dc97d46480
+ FORBIDDEN_U2=GPU-c81311d8-d210-3857-843e-bb38d24771e1
+-FORBIDDEN_U4=GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5
++ALLOWED_U1=GPU-9410691f-6857-1642-ec7c-7596970e2f48
++ALLOWED_U3=GPU-a9fed959-7113-e747-dac4-a515ac50c160
++ALLOWED_U4=GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5
++ALLOWED_U5=GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a
++ALLOWED_U6=GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c
++ALLOWED_U7=GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+ 
+ CLAIM_APPENDED=0
+ WATCHER_PID=""
++
++pid_has_ancestor() {
++  local target_pid="$1"
++  local anc_pid="$2"
++  local cur="$target_pid"
++  local hops=0
++  while [ "$hops" -lt 12 ] && [ -n "$cur" ] && [ "$cur" -gt 1 ] 2>/dev/null; do
++    if [ "$cur" = "$anc_pid" ]; then
++      return 0
++    fi
++    cur=$(awk '/^PPid:/ {print $2}' "/proc/$cur/status" 2>/dev/null || true)
++    hops=$((hops + 1))
++  done
++  return 1
++}
++
++is_owned_stage_b_cmd_and_pid() {
++  local pid="$1"
++  local anc_pid="$2"
++  local out_dir="$3"
++  local stage_dir="$4"
++  local st21_dir="$5"
++  local cmdline="$6"
++  [ -n "$cmdline" ] || return 1
++  pid_has_ancestor "$pid" "$anc_pid" || return 1
++  case "$cmdline" in
++    *"$stage_dir/enc31_latents_exe54r.py"*"--out $out_dir/"*) return 0 ;;
++    *"$st21_dir/g2v13_enc_zstar_run_r3.py"*"--out $out_dir/"*) return 0 ;;
++    *) return 1 ;;
++  esac
++}
++
++terminate_owned_children() {
++  local p
++  if [ -f "$O/owned_pids.list" ]; then
++    for p in $(cat "$O/owned_pids.list" 2>/dev/null || true); do
++      if [ -n "$p" ] && [ "$p" != "$LAUNCHER_PID" ] && [ "$p" != "$WATCHER_PID" ]; then
++        if pid_has_ancestor "$p" "$LAUNCHER_PID"; then
++          kill -TERM "$p" 2>/dev/null || true
++        fi
++      fi
++    done
++  fi
++  for s in /proc/[0-9]*/status; do
++    p=$(echo "$s" | cut -d'/' -f3)
++    if [ -n "$p" ] && [ "$p" != "$LAUNCHER_PID" ] && [ "$p" != "$WATCHER_PID" ]; then
++      if pid_has_ancestor "$p" "$LAUNCHER_PID"; then
++        kill -TERM "$p" 2>/dev/null || true
++      fi
++    fi
++  done
++}
+ 
+ cleanup_and_release_claim() {
+   if [ -n "$WATCHER_PID" ]; then
+     kill "$WATCHER_PID" 2>/dev/null || true
+   fi
++  terminate_owned_children
+   if [ "$CLAIM_APPENDED" -eq 1 ]; then
+     REL_TS=$(date '+%Y-%m-%dT%H:%M:%S+09:00')
+     echo "- released_at: $REL_TS" >> "$CLAIMS_FILE"
+@@ -43,15 +104,32 @@
+ trap cleanup_and_release_claim EXIT
+ 
+ fail() { echo "[FATAL] $*"; echo "=== EXE54R STAGE B FAILED $(date '+%F %T') ==="; exit 1; }
+-echo "=== EXE54R STAGE B GPU13 V4 $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) ==="
+-
+-for u in $U1 $U3; do
+-  if [ "$u" = "$FORBIDDEN_U0" ] || [ "$u" = "$FORBIDDEN_U2" ] || [ "$u" = "$FORBIDDEN_U4" ]; then
+-    fail "Forbidden GPU UUID in target list: $u"
+-  fi
++echo "=== EXE54R STAGE B V5 AUTO $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) gpus=$GPU_UUID_CSV out=$O ==="
++
++[ "$O" != "$OLD_FAILED_O" ] || fail "Refusing to reuse old failed output dir $OLD_FAILED_O (d6db558 sec 3.6)"
++
++IFS=',' read -r -a TARGET_UUIDS <<< "$GPU_UUID_CSV"
++NUM_SHARDS=${#TARGET_UUIDS[@]}
++[ "$NUM_SHARDS" -ge 1 ] && [ "$NUM_SHARDS" -le 3 ] || fail "NUM_SHARDS must be 1..3, got $NUM_SHARDS"
++
++SEEN_UUIDS=" "
++for u in "${TARGET_UUIDS[@]}"; do
++  [ -n "$u" ] || fail "Empty GPU UUID in GPU_UUID_CSV"
++  if [ "$u" = "$FORBIDDEN_U0" ] || [ "$u" = "$FORBIDDEN_U2" ]; then
++    fail "Forbidden GPU UUID (0 or 2) in target list: $u"
++  fi
++  case "$u" in
++    "$ALLOWED_U1"|"$ALLOWED_U3"|"$ALLOWED_U4"|"$ALLOWED_U5"|"$ALLOWED_U6"|"$ALLOWED_U7") ;;
++    *) fail "Unrecognized or disallowed GPU UUID: $u" ;;
++  esac
++  case "$SEEN_UUIDS" in
++    *" $u "*) fail "Duplicate GPU UUID in target list: $u" ;;
++  esac
++  SEEN_UUIDS="$SEEN_UUIDS $u "
+ done
+-
+-(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v4_gpu13.txt) || fail "stage_b_v4_gpu13 SHA mismatch"
++U_PRIMARY="${TARGET_UUIDS[0]}"
++
++(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v5_auto.txt) || fail "stage_b_v5_auto SHA mismatch"
+ (cd $ST21 && sha256sum -c SHA256SUMS.txt && sha256sum -c SHA256SUMS_r3.txt) || fail "enc21_stage SHA mismatch"
+ sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
+ 
+@@ -62,130 +140,199 @@
+ 
+ if [ "$MODE" = resume ]; then
+   [ -d "$O" ] || fail "resume without $O"
++elif [ "$MODE" = fresh ]; then
++  if [ -e "$O" ]; then
++    fail "output dir already exists in fresh mode: $O"
++  fi
++  mkdir -m 700 -p "$O"
+ else
+-  if [ -d "$O" ] && [ -z "$(ls -A "$O")" ]; then
+-    echo "[OUT_DIR] reusing empty directory $O created prior to pre-flight stop"
+-  elif [ -e "$O" ]; then
+-    fail "non-empty output dir already exists: $O"
+-  else
+-    mkdir -m 700 -p "$O"
+-  fi
++  fail "Unknown MODE=$MODE (expected fresh or resume)"
+ fi
++touch "$O/owned_pids.list"
+ 
+ AV=$(df -B1 --output=avail "$B_ROOT" | tail -n 1 | tr -d ' ')
+ echo "[DISK] avail_bytes=$AV min_required_bytes=10737418240"
+ [ "$AV" -ge 10737418240 ] || fail "disk avail < 10GiB (10737418240 bytes)"
+ 
++CLAIMED_INDICES_CSV=""
+ check_gpus_and_log_pci() {
+-  for u in $U1 $U3; do
+-    bus=$(nvidia-smi --query-gpu=pci.bus_id --format=csv,noheader -i $u | tr -d ' ')
+-    idx=$(nvidia-smi --query-gpu=index --format=csv,noheader -i $u | tr -d ' ')
+-    m=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -i $u | tr -d ' ')
+-    a=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i $u | grep -c '^[0-9]' || true)
++  local idx_list=()
++  for u in "${TARGET_UUIDS[@]}"; do
++    bus=$(nvidia-smi --query-gpu=pci.bus_id --format=csv,noheader -i "$u" | tr -d ' ') || fail "nvidia-smi pci query failed for $u"
++    idx=$(nvidia-smi --query-gpu=index --format=csv,noheader -i "$u" | tr -d ' ') || fail "nvidia-smi index query failed for $u"
++    m=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -i "$u" | tr -d ' ') || fail "nvidia-smi mem query failed for $u"
++    q_apps=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i "$u" 2>&1) || fail "nvidia-smi compute-apps query failed for $u"
++    a=$(printf '%s
++' "$q_apps" | tr -d ' ' | grep -c '^[0-9]' || true)
+     echo "[GPU_CHECK_PCI] index=$idx uuid=$u pci_bus_id=$bus mem_mib=$m apps=$a"
+     [ "$m" -lt 1024 ] && [ "$a" -eq 0 ] || fail "GPU busy: $u (pci=$bus, mem=$m, apps=$a)"
+-  done
++    $PY - "$u" "$LAUNCHER_PID" <<'PYEOF' || fail "Another running process references $u in CUDA_VISIBLE_DEVICES (CC 122f783 sec 2.1)"
++import glob, os, sys
++u, my_pid = sys.argv[1], int(sys.argv[2])
++my_anc = {my_pid, os.getpid(), os.getppid()}
++for env_p in glob.glob("/proc/[0-9]*/environ"):
++    try:
++        pid = int(env_p.split("/")[2])
++        if pid in my_anc:
++            continue
++        raw = open(env_p, "rb").read().decode("utf-8", errors="ignore")
++        for item in raw.split(" "):
++            if item.startswith("CUDA_VISIBLE_DEVICES=") and u in item:
++                cmd = open(f"/proc/{pid}/cmdline", "rb").read().replace(b" ", b" ").decode("utf-8", errors="ignore").strip()
++                if "exe54r_stage_b_server_v5_auto.sh" in cmd:
++                    continue
++                print(f"[ENV_CONFLICT] pid={pid} uuid={u} cmd={cmd[:120]}")
++                sys.exit(1)
++    except Exception:
++        continue
++print(f"[ENV_CHECK_OK] uuid={u} no_other_job_environ=True")
++PYEOF
++    CUDA_VISIBLE_DEVICES="$u" $PY - "$u" <<'PYEOF' || fail "torch.cuda.is_available() is False on $u (CC 122f783 sec 2.1)"
++import sys, torch
++u = sys.argv[1]
++ok = bool(torch.cuda.is_available())
++print(f"[CUDA_AVAIL_CHECK] uuid={u} cuda_is_available={ok}")
++sys.exit(0 if ok else 1)
++PYEOF
++    idx_list+=("$idx")
++  done
++  CLAIMED_INDICES_CSV=$(IFS=','; echo "${idx_list[*]}")
+ }
+ 
+ check_gpus_and_log_pci
+ 
+-# Append temporary claim to ~/GPU_CLAIMS.md per CC 8174d4b sec 2.2
++# Append temporary claim to ~/GPU_CLAIMS.md per CC 8174d4b sec 2.2 & 122f783 sec 2.1
+ echo "[GPU_CLAIMS_PRE] sha256=$(sha256sum "$CLAIMS_FILE" | cut -d' ' -f1)"
+ CLAIM_TS=$(date '+%Y-%m-%dT%H:%M:%S+09:00')
+ cat >> "$CLAIMS_FILE" <<EOF
+ 
+-## [CTS_EXE54R] EXE-54R stage B (CC DECISION GPU13-CLAIM-RESOLVE)
++## [CTS_EXE54R] EXE-54R stage B (CC DECISION 122f783 / 8174d4b)
+ - claimed_at: $CLAIM_TS
+-- gpu_index: 1,3  (uuid GPU-9410691f-6857-1642-ec7c-7596970e2f48, GPU-a9fed959-7113-e747-dac4-a515ac50c160)
+-- note: [HRM_repro] lists 1,3 but its running torchrun uses only 4-7; temporary use requested by CC on behalf of the same Principal
++- gpu_index: $CLAIMED_INDICES_CSV  (uuid $GPU_UUID_CSV)
++- note: auto-started on idle allowed GPUs per CC 122f783 sec 2.1 and 8174d4b sec 2.2
+ - expected duration: ~5 h
+ - release_when: stage B finished or failed
+ EOF
+ CLAIM_APPENDED=1
+-echo "[GPU_CLAIMS_CLAIMED] claimed_at=$CLAIM_TS sha256=$(sha256sum "$CLAIMS_FILE" | cut -d' ' -f1)"
+-
+-# Background watcher: if any non-CTS process appears on GPU 1 or GPU 3, stop our Stage B children immediately (8174d4b sec 2.3)
++echo "[GPU_CLAIMS_CLAIMED] claimed_at=$CLAIM_TS indices=$CLAIMED_INDICES_CSV uuids=$GPU_UUID_CSV sha256=$(sha256sum "$CLAIMS_FILE" | cut -d' ' -f1)"
++
++# Background watcher covering all TARGET_UUIDS (CC d6db558 sec 2 / Codex aea50ed sec 3.4 B-WATCH-1)
+ (
++  cycle=0
+   while true; do
+     sleep 30
+-    for u in $U1 $U3; do
+-      for pid in $(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i $u 2>/dev/null | tr -d ' ' | grep '^[0-9]' || true); do
+-        cmdline=$(tr '\0' ' ' < /proc/$pid/cmdline 2>/dev/null || true)
+-        if [ -n "$cmdline" ]; then
+-          case "$cmdline" in
+-            *enc31_latents_exe54r.py*|*g2v13_enc_zstar_run_r3.py*|*system1_5*) ;;
+-            *)
+-              echo "[INTRUSION_ABORT] Non-CTS process on $u: pid=$pid cmd=$cmdline" | tee "$O/NON_CTS_GPU_INTRUSION.flag"
+-              pkill -TERM -f "enc31_latents_exe54r.py" 2>/dev/null || true
+-              pkill -TERM -f "g2v13_enc_zstar_run_r3.py" 2>/dev/null || true
+-              exit 1
+-              ;;
+-          esac
++    cycle=$((cycle + 1))
++    echo "[WATCHER_CYCLE] cycle=$cycle ts=$(date '+%F %T')" >> "$O/watcher_heartbeat.log"
++    for u in "${TARGET_UUIDS[@]}"; do
++      q_out=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i "$u" 2>&1)
++      q_rc=$?
++      if [ "$q_rc" -ne 0 ]; then
++        echo "[WATCHER_QUERY_FAIL] uuid=$u rc=$q_rc out=$q_out" | tee "$O/WATCHER_ERROR.flag"
++        terminate_owned_children
++        exit 1
++      fi
++      for pid in $(printf '%s
++' "$q_out" | tr -d ' ' | grep '^[0-9]' || true); do
++        if [ ! -d "/proc/$pid" ]; then
++          continue
++        fi
++        cmdline=$(tr ' ' ' ' < "/proc/$pid/cmdline" 2>/dev/null || true)
++        if ! is_owned_stage_b_cmd_and_pid "$pid" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$cmdline"; then
++          echo "[INTRUSION_ABORT] Unowned or non-CTS process on $u: pid=$pid cmd=$cmdline" | tee "$O/NON_CTS_GPU_INTRUSION.flag"
++          terminate_owned_children
++          exit 1
+         fi
+       done
+     done
+   done
+ ) &
+ WATCHER_PID=$!
++echo "[WATCHER_STARTED] watcher_pid=$WATCHER_PID launcher_pid=$LAUNCHER_PID target_uuids=$GPU_UUID_CSV"
++
++check_watcher_ok() {
++  [ ! -e "$O/NON_CTS_GPU_INTRUSION.flag" ] || fail "Aborted due to non-CTS GPU intrusion ($(cat "$O/NON_CTS_GPU_INTRUSION.flag" 2>/dev/null))"
++  [ ! -e "$O/WATCHER_ERROR.flag" ] || fail "Aborted due to GPU watcher query failure ($(cat "$O/WATCHER_ERROR.flag" 2>/dev/null))"
++  if [ -z "$WATCHER_PID" ] || ! kill -0 "$WATCHER_PID" 2>/dev/null; then
++    fail "GPU watcher process ($WATCHER_PID) is not alive"
++  fi
++}
+ 
+ # ==============================================================================
+ # STEP 1: dev600 first 25 items E & Z reproduction check (Stop Point 1 on Server)
+ # ==============================================================================
++check_watcher_ok
+ if [ ! -e "$O/enc_dev25.pt" ]; then
+-  echo "[DEV25_E] start on U1 ($U1) $(date '+%F %T')"
+-  CUDA_VISIBLE_DEVICES=$U1 nice -n 10 $PY -B $STAGE/enc31_latents_exe54r.py     --helper $ST21/enc_helpers.py     --ids_json $STAGE/dev25_ids.json     --out $O/enc_dev25.pt     --scale_s 2.513243087120274 > $O/enc_dev25.log 2>&1
++  echo "[DEV25_E] start on U_PRIMARY ($U_PRIMARY) $(date '+%F %T')"
++  CUDA_VISIBLE_DEVICES="$U_PRIMARY" nice -n 10 $PY -B "$STAGE/enc31_latents_exe54r.py"     --helper "$ST21/enc_helpers.py"     --ids_json "$STAGE/dev25_ids.json"     --out "$O/enc_dev25.pt"     --scale_s 2.513243087120274 > "$O/enc_dev25.log" 2>&1 &
++  PID_E25=$!
++  echo "$PID_E25" >> "$O/owned_pids.list"
++  wait "$PID_E25"
+   rc=$?
+-  echo "[DEV25_E] rc=$rc $(date '+%F %T') $(grep -h SAVE $O/enc_dev25.log | cut -c1-200)"
+-  [ ! -e "$O/NON_CTS_GPU_INTRUSION.flag" ] || fail "Aborted due to non-CTS GPU intrusion"
+-  [ $rc -eq 0 ] && [ -s "$O/enc_dev25.pt" ] || { tail -n 25 $O/enc_dev25.log; fail "enc_dev25 failed"; }
++  echo "[DEV25_E] rc=$rc $(date '+%F %T') $(grep -h SAVE "$O/enc_dev25.log" | cut -c1-200)"
++  check_watcher_ok
++  [ $rc -eq 0 ] && [ -s "$O/enc_dev25.pt" ] && [ -s "$O/enc_dev25.pt.meta.json" ] || { tail -n 25 "$O/enc_dev25.log"; fail "enc_dev25 failed"; }
+ else
+   echo "[DEV25_E] reuse existing $O/enc_dev25.pt"
++  [ -s "$O/enc_dev25.pt" ] && [ -s "$O/enc_dev25.pt.meta.json" ] || fail "existing enc_dev25.pt or meta missing/empty"
+ fi
+ 
+ if [ ! -e "$O/zstar_dev25.pt" ]; then
+-  $PY - "$STAGE/dev25_ids.json" "$O" <<'PYEOF'
++  $PY - "$STAGE/dev25_ids.json" "$O" "$NUM_SHARDS" <<'PYEOF' || fail "dev25 shard setup/check failed"
+ import json, os, sys
+-dv_p, out_d = sys.argv[1:3]
+-ids = [int(x) for x in json.load(open(dv_p))]
+-for i in range(2):
++dv_p, out_d, n_sh = sys.argv[1], sys.argv[2], int(sys.argv[3])
++ids = [int(x) for x in json.load(open(dv_p, encoding="utf-8"))]
++assert len(ids) == 25, f"expected 25 dev25_ids, got {len(ids)}"
++for extra in range(n_sh, 8):
++    if os.path.exists(f"{out_d}/dev25_shard{extra}.json") or os.path.exists(f"{out_d}/zstar_dev25_s{extra}.pt"):
++        raise SystemExit(f"[FATAL] unexpected extra dev25 shard {extra} for num_shards={n_sh}")
++for i in range(n_sh):
+     sp = f"{out_d}/dev25_shard{i}.json"
+-    if not os.path.exists(sp):
+-        json.dump(ids[i::2], open(sp, "x"))
+-print("[DEV25_SHARDS_2GPU]", [len(ids[i::2]) for i in range(2)])
++    want = ids[i::n_sh]
++    if os.path.exists(sp):
++        got = [int(x) for x in json.load(open(sp, encoding="utf-8"))]
++        if got != want:
++            raise SystemExit(f"[FATAL] existing {sp} mismatch against num_shards={n_sh}")
++    else:
++        with open(sp, "x", encoding="utf-8") as fh:
++            json.dump(want, fh)
++print(f"[DEV25_SHARDS_{n_sh}GPU]", [len(ids[i::n_sh]) for i in range(n_sh)])
+ PYEOF
+ 
+   run_dev25_deq() {
+     if [ -s "$O/zstar_dev25_s$1.pt" ]; then
+       [ -f "$O/rc_dev25_s$1" ] && [ "$(cat "$O/rc_dev25_s$1")" = "0" ] || return 1
+-      echo 1 > $O/reused_dev25_s$1
++      echo 1 > "$O/reused_dev25_s$1"
+       return 0
+     fi
+-    echo 0 > $O/reused_dev25_s$1
+-    CUDA_VISIBLE_DEVICES=$2 nice -n 10 $PY -B $ST21/g2v13_enc_zstar_run_r3.py       --items $O/dev25_shard$1.json       --enc $O/enc_dev25.pt       --helper $ST21/enc_helpers.py       --out $O/zstar_dev25_s$1.pt       --chunk 25 >> $O/zstar_dev25_s$1.log 2>&1
+-    echo $? > $O/rc_dev25_s$1
++    echo 0 > "$O/reused_dev25_s$1"
++    CUDA_VISIBLE_DEVICES="$2" nice -n 10 $PY -B "$ST21/g2v13_enc_zstar_run_r3.py"       --items "$O/dev25_shard$1.json"       --enc "$O/enc_dev25.pt"       --helper "$ST21/enc_helpers.py"       --out "$O/zstar_dev25_s$1.pt"       --chunk 25 >> "$O/zstar_dev25_s$1.log" 2>&1
++    echo $? > "$O/rc_dev25_s$1"
+   }
+ 
+-  echo "[DEV25_Z] start 2 shards on U1/U3 $(date '+%F %T')"
+-  run_dev25_deq 0 $U1 &
+-  PID_S0=$!
+-  run_dev25_deq 1 $U3 &
+-  PID_S1=$!
+-  wait $PID_S0 $PID_S1
+-
+-  [ ! -e "$O/NON_CTS_GPU_INTRUSION.flag" ] || fail "Aborted due to non-CTS GPU intrusion"
+-  for i in 0 1; do
++  echo "[DEV25_Z] start $NUM_SHARDS shard(s) on $GPU_UUID_CSV $(date '+%F %T')"
++  DEV25_PIDS=()
++  for ((i=0; i<NUM_SHARDS; i++)); do
++    run_dev25_deq "$i" "${TARGET_UUIDS[$i]}" &
++    pid_i=$!
++    echo "$pid_i" >> "$O/owned_pids.list"
++    DEV25_PIDS+=("$pid_i")
++  done
++  wait "${DEV25_PIDS[@]}"
++
++  check_watcher_ok
++  for ((i=0; i<NUM_SHARDS; i++)); do
+     [ -f "$O/rc_dev25_s$i" ] || fail "Missing rc_dev25_s$i"
+-    r=$(cat $O/rc_dev25_s$i)
+-    echo "[DEV25_Z s$i] rc=$r $(grep -h SAVE $O/zstar_dev25_s$i.log | tail -n 1 | cut -c1-200)"
+-    [ "$r" -eq 0 ] && [ -s "$O/zstar_dev25_s$i.pt" ] || { tail -n 20 $O/zstar_dev25_s$i.log; fail "zstar_dev25 shard $i failed"; }
+-  done
+-
+-  $PY - "$STAGE/dev25_ids.json" "$O" <<'PYEOF'
++    r=$(cat "$O/rc_dev25_s$i")
++    echo "[DEV25_Z s$i] rc=$r $(grep -h SAVE "$O/zstar_dev25_s$i.log" | tail -n 1 | cut -c1-200)"
++    [ "$r" -eq 0 ] && [ -s "$O/zstar_dev25_s$i.pt" ] || { tail -n 20 "$O/zstar_dev25_s$i.log"; fail "zstar_dev25 shard $i failed"; }
++  done
++
++  $PY - "$STAGE/dev25_ids.json" "$O" "$NUM_SHARDS" <<'PYEOF'
+ import json, sys, torch
+-dv_p, O = sys.argv[1:3]
+-ids = [int(x) for x in json.load(open(dv_p))]
++dv_p, O, n_sh = sys.argv[1], sys.argv[2], int(sys.argv[3])
++ids = [int(x) for x in json.load(open(dv_p, encoding="utf-8"))]
+ raw = {}
+-for i in range(2):
++for i in range(n_sh):
+     d = torch.load(f"{O}/zstar_dev25_s{i}.pt", map_location="cpu", weights_only=False)
+     if set(d) & set(raw):
+         raise SystemExit("[FATAL] duplicate keys in dev25 shards")
+@@ -200,98 +347,153 @@
+   echo "[DEV25_Z] reuse existing $O/zstar_dev25.pt"
+ fi
+ 
++check_watcher_ok
+ if [ ! -e "$O/dev25_repro_server.json" ]; then
+-  $PY -B $STAGE/compare_dev25_server.py     --dev25_ids $STAGE/dev25_ids.json     --enc_new $O/enc_dev25.pt     --enc_ref $ENC_REF     --zstar_new $O/zstar_dev25.pt     --zstar_ref $ZSTAR_REF     --out_json $O/dev25_repro_server.json > $O/compare_dev25_server.log 2>&1
++  $PY -B "$STAGE/compare_dev25_server.py"     --dev25_ids "$STAGE/dev25_ids.json"     --enc_new "$O/enc_dev25.pt"     --enc_ref "$ENC_REF"     --zstar_new "$O/zstar_dev25.pt"     --zstar_ref "$ZSTAR_REF"     --out_json "$O/dev25_repro_server.json" > "$O/compare_dev25_server.log" 2>&1
+   rc_cmp=$?
+-  cat $O/compare_dev25_server.log
++  cat "$O/compare_dev25_server.log"
+   [ $rc_cmp -eq 0 ] && [ -s "$O/dev25_repro_server.json" ] || fail "Stop Point 1 failed on server (rc=$rc_cmp)"
+ else
+-  echo "[DEV25_CMP] verifying existing $O/dev25_repro_server.json before reuse (Codex cbae12a sec 3.1)"
+-  $PY - "$O/dev25_repro_server.json" "$O/enc_dev25.pt" "$O/zstar_dev25.pt" "$ENC_REF" "$ZSTAR_REF" <<'PYEOF'
++  echo "[DEV25_CMP] verifying existing $O/dev25_repro_server.json before reuse (Codex aea50ed sec 3.2 B-RESUME-1)"
++  $PY - "$O/dev25_repro_server.json" "$STAGE/dev25_ids.json" "$O/enc_dev25.pt" "$O/enc_dev25.pt.meta.json" "$O/zstar_dev25.pt" "$ENC_REF" "$ENC_REF.meta.json" "$ZSTAR_REF" <<'PYEOF'
+ import hashlib, json, sys
+ from pathlib import Path
+-j_p, e_new, z_new, e_ref, z_ref = [Path(x) for x in sys.argv[1:6]]
++j_p, ids_p, e_new, e_new_m, z_new, e_ref, e_ref_m, z_ref = [Path(x) for x in sys.argv[1:9]]
+ def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+ d = json.loads(j_p.read_text(encoding="utf-8"))
++ids = [int(x) for x in json.loads(ids_p.read_text(encoding="utf-8"))]
++assert len(ids) == 25, "dev25_ids length != 25"
+ assert d.get("all_criteria_met") is True, "all_criteria_met is not True"
+ assert d.get("n_items") == 25, "n_items != 25"
+ assert d.get("e_within_1e3_count") == 25, "e_within_1e3_count != 25"
+ assert d.get("z_within_1e2_count") == 25, "z_within_1e2_count != 25"
+ assert d.get("converged_match_count") == 25, "converged_match_count != 25"
+ assert d.get("token_ids_sha256_match_count") == 25, "token_ids_sha256_match_count != 25"
+-assert d.get("enc_new_sha256") == sha(e_new), "enc_new_sha256 mismatch"
+-assert d.get("zstar_new_sha256") == sha(z_new), "zstar_new_sha256 mismatch"
+-assert d.get("enc_ref_sha256") == sha(e_ref), "enc_ref_sha256 mismatch"
+-assert d.get("zstar_ref_sha256") == sha(z_ref), "zstar_ref_sha256 mismatch"
+-print("[DEV25_CMP_REUSE_VERIFIED] all_criteria_met=True shas_matched=True")
++ih = d.get("input_hashes")
++assert isinstance(ih, dict), "input_hashes missing or not a dict"
++expected_ih_keys = [
++    "dev25_ids_sha256",
++    "enc_new_sha256",
++    "enc_new_meta_sha256",
++    "enc_ref_sha256",
++    "enc_ref_meta_sha256",
++    "zstar_new_sha256",
++    "zstar_ref_sha256",
++]
++assert list(ih.keys()) == expected_ih_keys, "input_hashes keys/order mismatch"
++assert ih.get("dev25_ids_sha256") == sha(ids_p), "dev25_ids_sha256 mismatch"
++assert ih.get("enc_new_sha256") == sha(e_new), "enc_new_sha256 mismatch"
++assert ih.get("enc_new_meta_sha256") == sha(e_new_m), "enc_new_meta_sha256 mismatch"
++assert ih.get("enc_ref_sha256") == sha(e_ref), "enc_ref_sha256 mismatch"
++assert ih.get("enc_ref_meta_sha256") == sha(e_ref_m), "enc_ref_meta_sha256 mismatch"
++assert ih.get("zstar_new_sha256") == sha(z_new), "zstar_new_sha256 mismatch"
++assert ih.get("zstar_ref_sha256") == sha(z_ref), "zstar_ref_sha256 mismatch"
++en_meta = json.loads(e_new_m.read_text(encoding="utf-8"))
++er_meta = json.loads(e_ref_m.read_text(encoding="utf-8"))
++rows = d.get("per_item")
++assert isinstance(rows, list) and len(rows) == 25, "per_item length != 25"
++for idx_pos, q in enumerate(ids):
++    r = rows[idx_pos]
++    assert isinstance(r, dict), f"per_item[{idx_pos}] not a dict"
++    assert r.get("pos") == idx_pos, f"per_item[{idx_pos}] pos mismatch"
++    assert r.get("item_id") == q, f"per_item[{idx_pos}] item_id mismatch"
++    assert r.get("key") == f"q{q:04d}", f"per_item[{idx_pos}] key mismatch"
++    assert r.get("e_within_1e3") is True and 0.0 <= float(r.get("e_rel_l2", 1.0)) < 1e-3, f"per_item[{idx_pos}] e_rel_l2 invalid"
++    assert r.get("z_within_1e2") is True and 0.0 <= float(r.get("z_rel_l2", 1.0)) < 1e-2, f"per_item[{idx_pos}] z_rel_l2 invalid"
++    assert r.get("converged_match") is True and bool(r.get("converged_new")) == bool(r.get("converged_ref")), f"per_item[{idx_pos}] converged mismatch"
++    assert r.get("token_ids_sha256_match") is True, f"per_item[{idx_pos}] token_ids_sha256_match not True"
++    t_new = en_meta.get("per_item", {}).get(str(q), {}).get("token_ids_sha256")
++    t_ref = er_meta.get("per_item", {}).get(str(q), {}).get("token_ids_sha256")
++    assert isinstance(t_new, str) and len(t_new) == 64, f"enc_new_meta missing token_ids_sha256 for {q}"
++    assert t_new == t_ref == r.get("token_ids_sha256_new") == r.get("token_ids_sha256_ref"), f"per_item[{idx_pos}] token hash mismatch against meta"
++print("[DEV25_CMP_REUSE_VERIFIED] all_criteria_met=True nested_input_hashes=True per_item_25=True")
+ PYEOF
+   [ $? -eq 0 ] || fail "Existing dev25_repro_server.json failed verification on resume"
+-  cat $O/compare_dev25_server.log
++  cat "$O/compare_dev25_server.log" 2>/dev/null || true
+ fi
+ 
+-touch $O/DEV25_PASS.flag
++check_watcher_ok
++touch "$O/DEV25_PASS.flag"
+ echo "=== STEP 1 (DEV25 REPRO) PASSED $(date '+%F %T') ==="
+ 
+ # ==============================================================================
+-# STEP 2: F (1,200 items) encF.pt and zstarF.pt across GPUs 1 & 3 (600 items/shard)
++# STEP 2: F (1,200 items) encF.pt and zstarF.pt across NUM_SHARDS GPUs
+ # ==============================================================================
+-check_gpus_and_log_pci
++check_watcher_ok
+ 
+ if [ ! -e "$O/encF.pt" ]; then
+-  echo "[F_E] start on U1 ($U1) $(date '+%F %T')"
+-  CUDA_VISIBLE_DEVICES=$U1 nice -n 10 $PY -B $STAGE/enc31_latents_exe54r.py     --helper $ST21/enc_helpers.py     --ids_json $STAGE/F_ids.json     --out $O/encF.pt     --scale_s 2.513243087120274 > $O/encF.log 2>&1
++  echo "[F_E] start on U_PRIMARY ($U_PRIMARY) $(date '+%F %T')"
++  CUDA_VISIBLE_DEVICES="$U_PRIMARY" nice -n 10 $PY -B "$STAGE/enc31_latents_exe54r.py"     --helper "$ST21/enc_helpers.py"     --ids_json "$STAGE/F_ids.json"     --out "$O/encF.pt"     --scale_s 2.513243087120274 > "$O/encF.log" 2>&1 &
++  PID_EF=$!
++  echo "$PID_EF" >> "$O/owned_pids.list"
++  wait "$PID_EF"
+   rc=$?
+-  echo "[F_E] rc=$rc $(date '+%F %T') $(grep -h SAVE $O/encF.log | cut -c1-200)"
+-  [ ! -e "$O/NON_CTS_GPU_INTRUSION.flag" ] || fail "Aborted due to non-CTS GPU intrusion"
+-  [ $rc -eq 0 ] && [ -s "$O/encF.pt" ] || { tail -n 25 $O/encF.log; fail "encF failed"; }
++  echo "[F_E] rc=$rc $(date '+%F %T') $(grep -h SAVE "$O/encF.log" | cut -c1-200)"
++  check_watcher_ok
++  [ $rc -eq 0 ] && [ -s "$O/encF.pt" ] && [ -s "$O/encF.pt.meta.json" ] || { tail -n 25 "$O/encF.log"; fail "encF failed"; }
+ else
+   echo "[F_E] reuse existing $O/encF.pt"
++  [ -s "$O/encF.pt" ] && [ -s "$O/encF.pt.meta.json" ] || fail "existing encF.pt or meta missing/empty"
+ fi
+ 
+-$PY - "$STAGE/F_ids.json" "$O" <<'PYEOF'
++$PY - "$STAGE/F_ids.json" "$O" "$NUM_SHARDS" <<'PYEOF' || fail "F shard setup/check failed"
+ import json, os, sys
+-f_p, out_d = sys.argv[1:3]
+-ids = [int(x) for x in json.load(open(f_p))]
+-assert len(ids) == 1200
+-for i in range(2):
++f_p, out_d, n_sh = sys.argv[1], sys.argv[2], int(sys.argv[3])
++ids = [int(x) for x in json.load(open(f_p, encoding="utf-8"))]
++assert len(ids) == 1200, f"expected 1200 F_ids, got {len(ids)}"
++for extra in range(n_sh, 8):
++    if os.path.exists(f"{out_d}/F_shard{extra}.json") or os.path.exists(f"{out_d}/zstarF_s{extra}.pt"):
++        raise SystemExit(f"[FATAL] unexpected extra F shard {extra} for num_shards={n_sh}")
++for i in range(n_sh):
+     sp = f"{out_d}/F_shard{i}.json"
+-    if not os.path.exists(sp):
+-        json.dump(ids[i::2], open(sp, "x"))
+-print("[F_SHARDS_2GPU]", [len(ids[i::2]) for i in range(2)])
++    want = ids[i::n_sh]
++    if os.path.exists(sp):
++        got = [int(x) for x in json.load(open(sp, encoding="utf-8"))]
++        if got != want:
++            raise SystemExit(f"[FATAL] existing {sp} mismatch against num_shards={n_sh}")
++    else:
++        with open(sp, "x", encoding="utf-8") as fh:
++            json.dump(want, fh)
++print(f"[F_SHARDS_{n_sh}GPU]", [len(ids[i::n_sh]) for i in range(n_sh)])
+ PYEOF
+ 
+ run_f_deq() {
+   if [ -s "$O/zstarF_s$1.pt" ]; then
+     echo "[F_Z s$1] already exists; verifying preserved rc_F_s$1==0 (Codex cbae12a sec 3.2)"
+     [ -f "$O/rc_F_s$1" ] && [ "$(cat "$O/rc_F_s$1")" = "0" ] || return 1
+-    echo 1 > $O/reused_F_s$1
++    echo 1 > "$O/reused_F_s$1"
+     return 0
+   fi
+-  echo 0 > $O/reused_F_s$1
+-  CUDA_VISIBLE_DEVICES=$2 nice -n 10 $PY -B $ST21/g2v13_enc_zstar_run_r3.py     --items $O/F_shard$1.json     --enc $O/encF.pt     --helper $ST21/enc_helpers.py     --out $O/zstarF_s$1.pt     --chunk 25 >> $O/zstarF_s$1.log 2>&1
+-  echo $? > $O/rc_F_s$1
+-}
+-
+-echo "[F_Z] start 2 shards (600 items/shard) on U1/U3 $(date '+%F %T')"
+-run_f_deq 0 $U1 &
+-PID_F0=$!
+-run_f_deq 1 $U3 &
+-PID_F1=$!
+-wait $PID_F0 $PID_F1
+-
+-[ ! -e "$O/NON_CTS_GPU_INTRUSION.flag" ] || fail "Aborted due to non-CTS GPU intrusion"
+-for i in 0 1; do
++  echo 0 > "$O/reused_F_s$1"
++  CUDA_VISIBLE_DEVICES="$2" nice -n 10 $PY -B "$ST21/g2v13_enc_zstar_run_r3.py"     --items "$O/F_shard$1.json"     --enc "$O/encF.pt"     --helper "$ST21/enc_helpers.py"     --out "$O/zstarF_s$1.pt"     --chunk 25 >> "$O/zstarF_s$1.log" 2>&1
++  echo $? > "$O/rc_F_s$1"
++}
++
++echo "[F_Z] start $NUM_SHARDS shard(s) on $GPU_UUID_CSV $(date '+%F %T')"
++F_PIDS=()
++for ((i=0; i<NUM_SHARDS; i++)); do
++  run_f_deq "$i" "${TARGET_UUIDS[$i]}" &
++  pid_i=$!
++  echo "$pid_i" >> "$O/owned_pids.list"
++  F_PIDS+=("$pid_i")
++done
++wait "${F_PIDS[@]}"
++
++check_watcher_ok
++for ((i=0; i<NUM_SHARDS; i++)); do
+   [ -f "$O/rc_F_s$i" ] || fail "Missing rc_F_s$i"
+-  r=$(cat $O/rc_F_s$i)
+-  echo "[F_Z s$i] rc=$r $(grep -h SAVE $O/zstarF_s$i.log | tail -n 1 | cut -c1-200)"
+-  [ "$r" -eq 0 ] && [ -s "$O/zstarF_s$i.pt" ] || { tail -n 20 $O/zstarF_s$i.log; fail "zstarF shard $i failed"; }
++  r=$(cat "$O/rc_F_s$i")
++  echo "[F_Z s$i] rc=$r $(grep -h SAVE "$O/zstarF_s$i.log" | tail -n 1 | cut -c1-200)"
++  [ "$r" -eq 0 ] && [ -s "$O/zstarF_s$i.pt" ] || { tail -n 20 "$O/zstarF_s$i.log"; fail "zstarF shard $i failed"; }
+ done
+ 
+-$PY -B $STAGE/merge_and_manifest_f1200_server_v3.py   --out_dir $O   --stage_dir $STAGE   --f_ids $STAGE/F_ids.json   --enc_f $O/encF.pt   --zstar_f $O/zstarF.pt   --num_shards 2 > $O/merge_f1200.log 2>&1
++$PY -B "$STAGE/merge_and_manifest_f1200_server_v4.py"   --out_dir "$O"   --stage_dir "$STAGE"   --f_ids "$STAGE/F_ids.json"   --enc_f "$O/encF.pt"   --zstar_f "$O/zstarF.pt"   --num_shards "$NUM_SHARDS"   --gpus_used_csv "$GPU_UUID_CSV" > "$O/merge_f1200.log" 2>&1
+ rc_m=$?
+-cat $O/merge_f1200.log
+-[ $rc_m -eq 0 ] && [ -s "$O/zstarF.pt" ] && [ -s "$O/stage_b_server_manifest.json" ] || fail "merge_and_manifest_f1200_v3 failed"
+-
+-sha256sum $STAGE/* $O/enc_dev25.pt $O/enc_dev25.pt.meta.json $O/zstar_dev25.pt $O/dev25_repro_server.json $O/encF.pt $O/encF.pt.meta.json $O/zstarF.pt $O/zstarF.pt.meta.json $O/stage_b_server_manifest.json > $O/SHA256SUMS_out.txt || fail "sha256sum out"
+-touch $O/STAGE_B_DONE.flag
++cat "$O/merge_f1200.log"
++check_watcher_ok
++[ $rc_m -eq 0 ] && [ -s "$O/zstarF.pt" ] && [ -s "$O/stage_b_server_manifest.json" ] || fail "merge_and_manifest_f1200_v4 failed"
++
++sha256sum "$STAGE"/* "$O/enc_dev25.pt" "$O/enc_dev25.pt.meta.json" "$O/zstar_dev25.pt" "$O/dev25_repro_server.json" "$O/encF.pt" "$O/encF.pt.meta.json" "$O/zstarF.pt" "$O/zstarF.pt.meta.json" "$O/stage_b_server_manifest.json" > "$O/SHA256SUMS_out.txt" || fail "sha256sum out"
++check_watcher_ok
++touch "$O/STAGE_B_DONE.flag"
+ echo "=== EXE54R STAGE B ALL DONE $(date '+%F %T') ==="

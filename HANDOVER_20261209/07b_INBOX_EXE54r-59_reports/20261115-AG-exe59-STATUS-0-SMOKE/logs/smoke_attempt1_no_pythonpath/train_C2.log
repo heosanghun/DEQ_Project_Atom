@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_train.py", line 28, in <module>
+    from g2v9_train import DATA
+ModuleNotFoundError: No module named 'g2v9_train'

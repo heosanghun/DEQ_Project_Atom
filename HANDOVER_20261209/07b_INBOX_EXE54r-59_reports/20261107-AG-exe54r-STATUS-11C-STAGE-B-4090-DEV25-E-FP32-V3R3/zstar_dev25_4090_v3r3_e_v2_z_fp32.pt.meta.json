@@ -1,0 +1,247 @@
+{
+ "f_ids_sha256": "7de09940d1e4f33285b85af507dad95065115af54a3b509e72b8644df026a3e1",
+ "script_sha256": "c5bb32e7449656f98e68dd9851b010a1a85987161f53f980d2d4fc143a12bb8d",
+ "model_snapshot_sha256": "f2de993f88422ed9c9f9e5245489197d4fbf190ddf2fd987cf724dfd3316ed8b",
+ "scale_s": 2.513243087120274,
+ "shard_ids_sha256": "7de09940d1e4f33285b85af507dad95065115af54a3b509e72b8644df026a3e1",
+ "helper_sha256": "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e",
+ "harness_sha256": "56a02e6ec3c5d8291429a32aeb4138cf9800709e6264de4155605e433d17215e",
+ "data_sha256": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+ "enc_sha256": "9adda8d3a3b6fbf0e0446dc4565745e2a6970ed4caed857e07081930a3becc82",
+ "max_nfe": 1000,
+ "model_components": {
+  "gemma_snapshot_sha256": "6479bca18201206a4f1037013208383e8c14ac0624eef3bf0e75ff7c91769335",
+  "frozen_ckpt_sha256": "f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9",
+  "zstar_cfg_sha256": "bd8e4e96cf971de37c518dd09bf90dae2a38c22e59da664a5786ff64c7ef2157",
+  "harness_sha256": "56a02e6ec3c5d8291429a32aeb4138cf9800709e6264de4155605e433d17215e",
+  "enc_sha256": "9adda8d3a3b6fbf0e0446dc4565745e2a6970ed4caed857e07081930a3becc82"
+ },
+ "deq_fp32_module_audit": [
+  {
+   "module_name": "lm.layers.31",
+   "dtype": "torch.float32",
+   "param_count": 90526464,
+   "buffer_count": 4625
+  },
+  {
+   "module_name": "lm.layers.31.self_attn.q_norm",
+   "dtype": "torch.float32",
+   "param_count": 256,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.layers.31.input_layernorm",
+   "dtype": "torch.float32",
+   "param_count": 2560,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.layers.31.post_attention_layernorm",
+   "dtype": "torch.float32",
+   "param_count": 2560,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.layers.31.pre_feedforward_layernorm",
+   "dtype": "torch.float32",
+   "param_count": 2560,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.layers.31.post_feedforward_layernorm",
+   "dtype": "torch.float32",
+   "param_count": 2560,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.layers.31.post_per_layer_input_norm",
+   "dtype": "torch.float32",
+   "param_count": 2560,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.layers (all 0..41)",
+   "dtype": "torch.float32",
+   "param_count": 3949756672,
+   "buffer_count": 270218
+  },
+  {
+   "module_name": "lm.rotary_emb",
+   "dtype": "torch.float32",
+   "param_count": 0,
+   "buffer_count": 768
+  },
+  {
+   "module_name": "lm.norm",
+   "dtype": "torch.float32",
+   "param_count": 2560,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.per_layer_model_projection",
+   "dtype": "torch.float32",
+   "param_count": 27525120,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "lm.per_layer_projection_norm",
+   "dtype": "torch.float32",
+   "param_count": 256,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "bb.routing_proj",
+   "dtype": "torch.float32",
+   "param_count": 48640,
+   "buffer_count": 2579
+  },
+  {
+   "module_name": "bb._blend",
+   "dtype": "torch.float32",
+   "param_count": 6556160,
+   "buffer_count": 0
+  },
+  {
+   "module_name": "bb.w_proj",
+   "dtype": "torch.float32",
+   "param_count": 6553600,
+   "buffer_count": 5120
+  },
+  {
+   "module_name": "bb.gamma_param",
+   "dtype": "torch.float32",
+   "param_count": 1,
+   "buffer_count": 0
+  }
+ ],
+ "checkpoint_layer31_dtype_audit": {
+  "safetensors_path": "\\home\\shoon\\.cache\\huggingface\\hub\\models--google--gemma-4-e4b\\snapshots\\58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377\\model.safetensors",
+  "all_tensor_dtype_counts": {
+   "BF16": 2130
+  },
+  "layer31_tensor_count": 17,
+  "layer31_tensors": {
+   "model.language_model.layers.31.input_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560
+    ]
+   },
+   "model.language_model.layers.31.layer_scalar": {
+    "dtype": "BF16",
+    "shape": [
+     1
+    ]
+   },
+   "model.language_model.layers.31.mlp.down_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560,
+     10240
+    ]
+   },
+   "model.language_model.layers.31.mlp.gate_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     10240,
+     2560
+    ]
+   },
+   "model.language_model.layers.31.mlp.up_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     10240,
+     2560
+    ]
+   },
+   "model.language_model.layers.31.per_layer_input_gate.weight": {
+    "dtype": "BF16",
+    "shape": [
+     256,
+     2560
+    ]
+   },
+   "model.language_model.layers.31.per_layer_projection.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560,
+     256
+    ]
+   },
+   "model.language_model.layers.31.post_attention_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560
+    ]
+   },
+   "model.language_model.layers.31.post_feedforward_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560
+    ]
+   },
+   "model.language_model.layers.31.post_per_layer_input_norm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560
+    ]
+   },
+   "model.language_model.layers.31.pre_feedforward_layernorm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560
+    ]
+   },
+   "model.language_model.layers.31.self_attn.k_norm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     256
+    ]
+   },
+   "model.language_model.layers.31.self_attn.k_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     512,
+     2560
+    ]
+   },
+   "model.language_model.layers.31.self_attn.o_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2560,
+     2048
+    ]
+   },
+   "model.language_model.layers.31.self_attn.q_norm.weight": {
+    "dtype": "BF16",
+    "shape": [
+     256
+    ]
+   },
+   "model.language_model.layers.31.self_attn.q_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     2048,
+     2560
+    ]
+   },
+   "model.language_model.layers.31.self_attn.v_proj.weight": {
+    "dtype": "BF16",
+    "shape": [
+     512,
+     2560
+    ]
+   }
+  },
+  "m1_final_frozen_all_dtype_counts": {
+   "torch.float32": 441,
+   "torch.bfloat16": 2077
+  },
+  "m1_final_frozen_layer31_dtype_counts": {
+   "torch.bfloat16": 14,
+   "torch.float32": 8
+  }
+ },
+ "n_items": 25,
+ "out_sha256": "c95a5805350e99d1a0f280c418b0f889427152a6fbb1c2986396e0c38bb87b35"
+}

@@ -1,0 +1,21 @@
+﻿input self_v1.py 0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8
+input s7_train_993.json 3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c
+input dev600_records.jsonl 6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543
+input enc31_a.pt 576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d
+input zstar31_a.pt 7cfbded8e1fdf6904f71bbc0ef691162a56caf93c2b2c5e5daa21bddf7a716ce
+input tokenizer.json 12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6
+input model.safetensors 43fb96cec3045b72852c787540300dc5b258634b7a025f7c80355ac0788b9651
+input math_train_prompts_5000.jsonl (whole-file hash only; only train993 rows parsed) f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df
+latent keys match train993 U dev600: 1593
+with gold: train 992/993 dev 600/600
+python : Windows fatal exception: access violation
+At line:1 char:583
++ ... L0","L2") { python -X faulthandler cc_m3alite_q_eval.py $c "$L\latent ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Windows fatal e...ccess violation:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Current thread 0x0000adf8 (most recent call first):
+  File "C:\Users\Sims\AppData\Roaming\Python\Python313\site-packages\torch\storage.py", line 466 in __getitem__
+  File "D:\AI\CTS_file\INBOX\20261025-0210-CC-x8a-rootcause\exe58_m3alite\cc_m3alite_q_eval.py", line 105 in <module>

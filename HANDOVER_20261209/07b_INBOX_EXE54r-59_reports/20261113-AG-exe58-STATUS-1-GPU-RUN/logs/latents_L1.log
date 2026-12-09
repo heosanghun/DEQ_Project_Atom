@@ -1,0 +1,20 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 591/2076 [00:00<00:00, 5898.00it/s]Loading weights:  57%|█████▋    | 1181/2076 [00:01<00:01, 529.38it/s]Loading weights:  70%|██████▉   | 1443/2076 [00:02<00:01, 537.64it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 837.86it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[LAT] 0/1593 r_last 0.0689 (0s)
+[LAT] 100/1593 r_last 0.0723 (7s)
+[LAT] 200/1593 r_last 0.0651 (13s)
+[LAT] 300/1593 r_last 0.0658 (20s)
+[LAT] 400/1593 r_last 0.0639 (26s)
+[LAT] 500/1593 r_last 0.0721 (33s)
+[LAT] 600/1593 r_last 0.0656 (39s)
+[LAT] 700/1593 r_last 0.0679 (46s)
+[LAT] 800/1593 r_last 0.0670 (52s)
+[LAT] 900/1593 r_last 0.0714 (59s)
+[LAT] 1000/1593 r_last 0.0678 (66s)
+[LAT] 1100/1593 r_last 0.0653 (72s)
+[LAT] 1200/1593 r_last 0.0584 (79s)
+[LAT] 1300/1593 r_last 0.0665 (85s)
+[LAT] 1400/1593 r_last 0.0675 (91s)
+[LAT] 1500/1593 r_last 0.0679 (98s)
+[SAVE] /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L1.pt items 1593 nonfinite 0 r_last median 0.0672 max 0.0858

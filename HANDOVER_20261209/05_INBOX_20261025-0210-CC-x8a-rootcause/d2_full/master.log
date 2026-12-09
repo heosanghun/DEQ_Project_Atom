@@ -1,0 +1,69 @@
+=== D2 full start 2026-10-25 08:39:31 ===
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+[LAT-train-X8A47] rc=0 [SAVE] items 993 missing 0 -> /tmp/cts_d2_full/lat_train_X8A47.pt; res_last mean 0.03533
+[LAT-train-X8B47] rc=0 [SAVE] items 993 missing 0 -> /tmp/cts_d2_full/lat_train_X8B47.pt; res_last mean 0.05009
+[D2-X8A47-dev-own] rc=0 08:41:56 [D2-DONE] /tmp/cts_d2_full/d2_X8A47_dev200_own.jsonl
+[D2-X8B47-dev-own] rc=0 08:41:56 [D2-DONE] /tmp/cts_d2_full/d2_X8B47_dev200_own.jsonl
+[D2-X5O47-dev-own] rc=0 08:41:57 [D2-DONE] /tmp/cts_d2_full/d2_X5O47_dev200_own.jsonl
+[D2-X8A47-dev-empty] rc=0 08:42:41 [D2-DONE] /tmp/cts_d2_full/d2_X8A47_dev200_empty.jsonl
+[D2-X8B47-dev-empty] rc=0 08:42:41 [D2-DONE] /tmp/cts_d2_full/d2_X8B47_dev200_empty.jsonl
+[D2-X5O47-dev-empty] rc=0 08:42:42 [D2-DONE] /tmp/cts_d2_full/d2_X5O47_dev200_empty.jsonl
+[D2-X5O47-train-own] rc=0 08:43:43 [D2-DONE] /tmp/cts_d2_full/d2_X5O47_train200_own.jsonl
+[D2-X8B47-train-own] rc=0 08:43:43 [D2-DONE] /tmp/cts_d2_full/d2_X8B47_train200_own.jsonl
+[D2-X8A47-train-own] rc=0 08:43:43 [D2-DONE] /tmp/cts_d2_full/d2_X8A47_train200_own.jsonl
+[D2-X5O47-train-empty] rc=0 08:44:27 [D2-DONE] /tmp/cts_d2_full/d2_X5O47_train200_empty.jsonl
+[D2-X8A47-train-empty] rc=0 08:44:27 [D2-DONE] /tmp/cts_d2_full/d2_X8A47_train200_empty.jsonl
+[D2-X8B47-train-empty] rc=0 08:44:28 [D2-DONE] /tmp/cts_d2_full/d2_X8B47_train200_empty.jsonl
+[D2-X7E47-dev-own] rc=0 08:45:32 [D2-DONE] /tmp/cts_d2_full/d2_X7E47_dev200_own.jsonl
+[D2-X7A47-dev-own] rc=0 08:45:33 [D2-DONE] /tmp/cts_d2_full/d2_X7A47_dev200_own.jsonl
+[D2-X7E47-dev-empty] rc=0 08:46:15 [D2-DONE] /tmp/cts_d2_full/d2_X7E47_dev200_empty.jsonl
+[D2-X7A47-dev-empty] rc=0 08:46:19 [D2-DONE] /tmp/cts_d2_full/d2_X7A47_dev200_empty.jsonl
+[D2-X7E47-train-own] rc=0 08:47:15 [D2-DONE] /tmp/cts_d2_full/d2_X7E47_train200_own.jsonl
+[D2-X7A47-train-own] rc=0 08:47:22 [D2-DONE] /tmp/cts_d2_full/d2_X7A47_train200_own.jsonl
+[D2-X7E47-train-empty] rc=0 08:47:59 [D2-DONE] /tmp/cts_d2_full/d2_X7E47_train200_empty.jsonl
+[D2-X7A47-train-empty] rc=0 08:48:08 [D2-DONE] /tmp/cts_d2_full/d2_X7A47_train200_empty.jsonl
+1e11af827515eb73415bdc5cb284b16a26837ac7d207dd6d9e478ace0453c286  /tmp/cts_d2_full/d2_X5O47_dev200_empty.jsonl
+939e42216e1426769e424c5ee6d95d6959169a2113491afe51306bafd81dee5e  /tmp/cts_d2_full/d2_X5O47_dev200_own.jsonl
+f484c708dec5658aec3ceb11e05d39d2db049d5857de68574bea97a872e88862  /tmp/cts_d2_full/d2_X5O47_train200_empty.jsonl
+d95b451ae7a06acf39ce81da01f2582b7e104728358e20e8f0fb8d2d60295d26  /tmp/cts_d2_full/d2_X5O47_train200_own.jsonl
+afee4c21d4bc475cda50ef1c2278fad3fcfb0988914b1d2b0fc91cfa53eca1d3  /tmp/cts_d2_full/d2_X7A47_dev200_empty.jsonl
+da723aa95130efbe8efad440474afa856511a15b426b1166c980afd295266123  /tmp/cts_d2_full/d2_X7A47_dev200_own.jsonl
+ae823c4b55386500d08822c8bc23451bfa3e15e34911b55acb18a0d38d191678  /tmp/cts_d2_full/d2_X7A47_train200_empty.jsonl
+89e245b09de800213ec90bf928cfa8e8c46e18e6feee43349ac0abcffad8611e  /tmp/cts_d2_full/d2_X7A47_train200_own.jsonl
+2a4df1af75263bd353782dfd1a15b3e13cf45970add68793b3e8c9f857031f6f  /tmp/cts_d2_full/d2_X7E47_dev200_empty.jsonl
+3e6ed60c24f335816e5ba24707c455787d08d8d5e74cc6716a7d173e71217211  /tmp/cts_d2_full/d2_X7E47_dev200_own.jsonl
+4f957a5a02a736885899f284e033a6b3acc482ffb16092c7f888f13cf0c66c35  /tmp/cts_d2_full/d2_X7E47_train200_empty.jsonl
+5fa703bcf901c27f175a8f33a9ddfa2f03005c229a9c98b319181847652f16f3  /tmp/cts_d2_full/d2_X7E47_train200_own.jsonl
+cdeada34cc905a36ba93fc74e0c1e80f5286baadd19af2c6c0e62f8df5436a04  /tmp/cts_d2_full/d2_X8A47_dev200_empty.jsonl
+90fc12c797cacf9b7ef774d8984b0f55e9fa76f0f13ea74515ad1f2cae8ccade  /tmp/cts_d2_full/d2_X8A47_dev200_own.jsonl
+c19a7aa86935d2eef5a8b0f16aad7388fe885502e27431c352ed03ed0b390551  /tmp/cts_d2_full/d2_X8A47_train200_empty.jsonl
+8580fa9c104bf08c62fcfba504a95f3ae43c6925c9774fd1e435dbf77bf80307  /tmp/cts_d2_full/d2_X8A47_train200_own.jsonl
+a29714441cf539e8c336445fe6a88a53010ecf4f326966a393d03c627304eabf  /tmp/cts_d2_full/d2_X8B47_dev200_empty.jsonl
+e7962b5b96ae8cb3eb7ae8197833d555a005a3889d94877cd7ed2f21a8fe589d  /tmp/cts_d2_full/d2_X8B47_dev200_own.jsonl
+f3dae2b3039f7d8c04197b281bbbe35eab795adce557f732086a3399885e1755  /tmp/cts_d2_full/d2_X8B47_train200_empty.jsonl
+b7e3e5bcdf62d97a539457cd5ebc3dbfae98c15c4c86d30ebfe0bfccc56a9e8a  /tmp/cts_d2_full/d2_X8B47_train200_own.jsonl
+c67dc9041e60b9c2d11d0cc1942d2e9cc5c9849ed4f1bb73e8403c99774d5bf5  /tmp/cts_d2_full/d2_X5O47_dev200_empty.summary.json
+5adecb0d8c77ddd9dc00689ab8743bb3597624b27342e73f6f2a289f0b70f3f3  /tmp/cts_d2_full/d2_X5O47_dev200_own.summary.json
+c91a92597b0f43aae3c77c7a1302a9a26aa25ea590a764985be176256e7f9ff2  /tmp/cts_d2_full/d2_X5O47_train200_empty.summary.json
+4c417c938536c84265c135a9533a2589edfae03c21566ebda9b7a74103d612c2  /tmp/cts_d2_full/d2_X5O47_train200_own.summary.json
+1566d8244052a3d35b1ec2c59cafcc811583a50d0cd79109fd072ffbad9d2d1e  /tmp/cts_d2_full/d2_X7A47_dev200_empty.summary.json
+816a72449408ebf0e9b0096612c3e9258b277027df2576379d7099d368edd02c  /tmp/cts_d2_full/d2_X7A47_dev200_own.summary.json
+7552b861f918df9da9c87c4916a49e1296b23931f4cac338f65a8e399c998b27  /tmp/cts_d2_full/d2_X7A47_train200_empty.summary.json
+c591f38bcfa3987cceddd79049c496bfcb3aa30e65d0cab737c57bcec22ccd13  /tmp/cts_d2_full/d2_X7A47_train200_own.summary.json
+969010c5118b2319aa0c90d6a3227fdef47bb626060da26b3b5261cd85ecb3c2  /tmp/cts_d2_full/d2_X7E47_dev200_empty.summary.json
+8e8b99343760f57308a21542a603440462c6f1328f4051e591ab26c69370604b  /tmp/cts_d2_full/d2_X7E47_dev200_own.summary.json
+1ed9cde9c30d673a7c97d5365c0b031845f46623a808052397dfb94d76694d44  /tmp/cts_d2_full/d2_X7E47_train200_empty.summary.json
+c3f4d865b82787f330632af04a3c39ab8048fb3ef62a4ab2f8a27439e5adda1e  /tmp/cts_d2_full/d2_X7E47_train200_own.summary.json
+0e6229906752ce570f9a737ab98bf855e82ebc5c195c8947532e456457f3de66  /tmp/cts_d2_full/d2_X8A47_dev200_empty.summary.json
+389ff7d689872121d8accab54cecc7d2ee817e37aaadd6b56473c6662ab24c23  /tmp/cts_d2_full/d2_X8A47_dev200_own.summary.json
+d81cb4d57eb0da2f37965cf1715cf96ec41acd859330cdb00d6f7c53cfc4ce7f  /tmp/cts_d2_full/d2_X8A47_train200_empty.summary.json
+3adb685a53cc496df230dffd7faa52d7d2704e679fdf4acc1431f7a571509ee1  /tmp/cts_d2_full/d2_X8A47_train200_own.summary.json
+00f2004af943baf3d715111d6a1a38cb26db69ab0e51c3d334c88cd215ad1f38  /tmp/cts_d2_full/d2_X8B47_dev200_empty.summary.json
+05397cb5ac71ee8156e5b46282bb7a9bade811ac2297f7a728042320c330a515  /tmp/cts_d2_full/d2_X8B47_dev200_own.summary.json
+363e22cbc113b69c24775972eb2ca23ee2e2fd3ebb9499933308434eb774f6f7  /tmp/cts_d2_full/d2_X8B47_train200_empty.summary.json
+ab8606fe518e2ed39f25bfb3cd7280f212061aee3915e72fa4f5079dfa8aa5a1  /tmp/cts_d2_full/d2_X8B47_train200_own.summary.json
+3023d71ffa101852afa9925fde18562cf92ec57addbe3032635563f0d2ece891  /tmp/cts_d2_full/lat_train_X8A47.pt
+d9c4f9a8b632c13242a8761ede31ba6362f178c4182b8a928eb242589ba03f7c  /tmp/cts_d2_full/lat_train_X8B47.pt
+=== D2 full end 2026-10-25 08:48:20 ===

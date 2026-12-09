@@ -1,0 +1,354 @@
+{
+  "task": "EXE-261113-58 (M3a-lite r2) Steps 3-5 GPU Run & Retrieval",
+  "generator": "cite_exe58_status1_v2.py",
+  "agents_md_sha256": "42bd40d7f13af1b4493cac958778b491474e17fba373c1d6859409804a95cdf6",
+  "server_sha256_verified_count": 20,
+  "interruption_count": 0,
+  "interruption_hits": [],
+  "gpu_claims_lines": [
+    "| 2026-11-13T16:42:06+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | L1 (K=4, aux=1.0, seed=2047) smoke+1500st+1593lat | tmux:s5_exe40 | ACTIVE |",
+    "| 2026-11-13T16:42:06+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | L0 (K=4, aux=0.0, seed=2047) smoke+1500st+1593lat | tmux:s5_exe40 | ACTIVE |",
+    "| 2026-11-13T16:42:06+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | L2 (K=1, aux=1.0, seed=2047) smoke+1500st+1593lat | tmux:s5_exe40 | ACTIVE |",
+    "| 2026-11-13T17:06:09+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | L1 completed (rc=0) | tmux:s5_exe40 | RELEASED |",
+    "| 2026-11-13T17:06:09+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | L0 completed (rc=0) | tmux:s5_exe40 | RELEASED |",
+    "| 2026-11-13T17:06:09+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | L2 completed (rc=0) | tmux:s5_exe40 | RELEASED |"
+  ],
+  "smoke_summary": {
+    "conditions": {
+      "L1": {
+        "n_items_trained": 8,
+        "steps": 5,
+        "last_loss": 0.88130983710289,
+        "last_aux": 0.8808874487876892,
+        "last_l_fp": 0.004223686526529491,
+        "last_res": 0.06804675608873367,
+        "latents_n_items": 5,
+        "latents_n_nonfinite": 0,
+        "latents_r_last_median": 0.0625896155834198,
+        "latents_r_last_max": 0.06458404660224915
+      },
+      "L0": {
+        "n_items_trained": 8,
+        "steps": 5,
+        "last_loss": 0.00041652733489172533,
+        "last_aux": 0.0,
+        "last_l_fp": 0.004165273276157677,
+        "last_res": 0.0666213408112526,
+        "latents_n_items": 5,
+        "latents_n_nonfinite": 0,
+        "latents_r_last_median": 0.062257468700408936,
+        "latents_r_last_max": 0.06480797380208969
+      },
+      "L2": {
+        "n_items_trained": 8,
+        "steps": 5,
+        "last_loss": 0.8939603194594383,
+        "last_aux": 0.8930654525756836,
+        "last_l_fp": 0.008948795031756163,
+        "last_res": 0.09776803851127625,
+        "latents_n_items": 5,
+        "latents_n_nonfinite": 0,
+        "latents_r_last_median": 0.09058138728141785,
+        "latents_r_last_max": 0.09372785687446594
+      }
+    },
+    "all_ok": true
+  },
+  "conditions": {
+    "L1": {
+      "condition": "L1",
+      "k_unroll": 4,
+      "aux_weight": 1.0,
+      "seed": 2047,
+      "steps": 1500,
+      "n_updates": 1500,
+      "batch_size": 4,
+      "lr_deq": 3e-05,
+      "lr_head": 0.0003,
+      "alpha": 0.25,
+      "g0": 0.25,
+      "lambda_fp": 0.1,
+      "s_e": 290.4469299316406,
+      "n_items_trained": 992,
+      "skip": {
+        "no_gold": 1,
+        "no_memo": 0
+      },
+      "deq_trainable_weights": 3980801,
+      "n_trainable_keys": 436,
+      "loss_last200_mean": 0.58308911629254,
+      "aux_last200_mean": 0.5826385132223367,
+      "l_fp_last200_mean": 0.0045060325568192635,
+      "train_res_last200_mean": 0.06682755356654525,
+      "train_res_all1500_median_std": 0.0645538978278637,
+      "train_res_all1500_max": 0.07957614958286285,
+      "train_res_last200_median_std": 0.06708726659417152,
+      "train_res_last200_max": 0.07555097341537476,
+      "latents_n_items": 1593,
+      "latents_r_last_median": 0.06722492724657059,
+      "latents_r_last_max": 0.08579063415527344,
+      "latents_r_last_min": 0.05382685735821724,
+      "latents_r_last_mean": 0.06717773666517658,
+      "n_nonfinite_train_steps": 0,
+      "n_nonfinite_latents_items": 0,
+      "train_loop_elapsed_s": 1106.4,
+      "train_wall_s": 1157,
+      "latents_wall_s": 145,
+      "total_wall_s": 1302,
+      "deq_state_local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\deq_state_L1.pt",
+      "deq_state_sha256": "9bcbbeded36fa44658598dee1d97709216a3562d1f8f05a516e65f7c57822fd0",
+      "deq_state_bytes": 34928575,
+      "latents_local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\latents_L1.pt",
+      "latents_sha256": "7cfbded8e1fdf6904f71bbc0ef691162a56caf93c2b2c5e5daa21bddf7a716ce",
+      "latents_bytes": 1044464795,
+      "manifest_local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\manifest_L1.json",
+      "manifest_sha256": "dba4e59664fdcad056ba336bd276285387c981b783e833927b4342b37c697abc",
+      "meta_local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\meta_L1.json",
+      "meta_sha256": "5e170a530ae927078ee3ba0fa6d7f458a6afc207943494764dc1c7ff16cf1bec"
+    },
+    "L0": {
+      "condition": "L0",
+      "k_unroll": 4,
+      "aux_weight": 0.0,
+      "seed": 2047,
+      "steps": 1500,
+      "n_updates": 1500,
+      "batch_size": 4,
+      "lr_deq": 3e-05,
+      "lr_head": 0.0003,
+      "alpha": 0.25,
+      "g0": 0.25,
+      "lambda_fp": 0.1,
+      "s_e": 290.4469299316406,
+      "n_items_trained": 992,
+      "skip": {
+        "no_gold": 1,
+        "no_memo": 0
+      },
+      "deq_trainable_weights": 3980801,
+      "n_trainable_keys": 436,
+      "loss_last200_mean": 7.643667328011361e-05,
+      "aux_last200_mean": 0.0,
+      "l_fp_last200_mean": 0.0007643667185038794,
+      "train_res_last200_mean": 0.02749827112071216,
+      "train_res_all1500_median_std": 0.029008028097450733,
+      "train_res_all1500_max": 0.07190503180027008,
+      "train_res_last200_median_std": 0.027069740928709507,
+      "train_res_last200_max": 0.03853428363800049,
+      "latents_n_items": 1593,
+      "latents_r_last_median": 0.027021659538149834,
+      "latents_r_last_max": 0.03418666496872902,
+      "latents_r_last_min": 0.02436700090765953,
+      "latents_r_last_mean": 0.02734890695233354,
+      "n_nonfinite_train_steps": 0,
+      "n_nonfinite_latents_items": 0,
+      "train_loop_elapsed_s": 1108.3,
+      "train_wall_s": 1156,
+      "latents_wall_s": 147,
+      "total_wall_s": 1303,
+      "deq_state_local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\deq_state_L0.pt",
+      "deq_state_sha256": "53fd3404959fab76f412d9714a832fad9417df070086a636683282d27d1932b8",
+      "deq_state_bytes": 8703225,
+      "latents_local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\latents_L0.pt",
+      "latents_sha256": "c45aaf5fdf517b23bd2f2e748cb2c1f4f974dc7085ec5f51f1b8fc68e24eedcc",
+      "latents_bytes": 1044464795,
+      "manifest_local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\manifest_L0.json",
+      "manifest_sha256": "5187117709ddc56a7b7f8a27111dd0fa859ecd8207055a2a594ec8dee8d6d33d",
+      "meta_local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\meta_L0.json",
+      "meta_sha256": "84405ef92f18614ac0f699a922464b580d14563c44dc540fe1d99ac544f76174"
+    },
+    "L2": {
+      "condition": "L2",
+      "k_unroll": 1,
+      "aux_weight": 1.0,
+      "seed": 2047,
+      "steps": 1500,
+      "n_updates": 1500,
+      "batch_size": 4,
+      "lr_deq": 3e-05,
+      "lr_head": 0.0003,
+      "alpha": 0.25,
+      "g0": 0.25,
+      "lambda_fp": 0.1,
+      "s_e": 290.4469299316406,
+      "n_items_trained": 992,
+      "skip": {
+        "no_gold": 1,
+        "no_memo": 0
+      },
+      "deq_trainable_weights": 3980801,
+      "n_trainable_keys": 436,
+      "loss_last200_mean": 0.5974832686223089,
+      "aux_last200_mean": 0.5965667792409658,
+      "l_fp_last200_mean": 0.009164897179580293,
+      "train_res_last200_mean": 0.0954344592243433,
+      "train_res_all1500_median_std": 0.09131782501935959,
+      "train_res_all1500_max": 0.11451604962348938,
+      "train_res_last200_median_std": 0.09433288872241974,
+      "train_res_last200_max": 0.11451604962348938,
+      "latents_n_items": 1593,
+      "latents_r_last_median": 0.09508652240037918,
+      "latents_r_last_max": 0.11926543712615967,
+      "latents_r_last_min": 0.07195021957159042,
+      "latents_r_last_mean": 0.09576274495284212,
+      "n_nonfinite_train_steps": 0,
+      "n_nonfinite_latents_items": 0,
+      "train_loop_elapsed_s": 311.0,
+      "train_wall_s": 361,
+      "latents_wall_s": 65,
+      "total_wall_s": 426,
+      "deq_state_local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\deq_state_L2.pt",
+      "deq_state_sha256": "ec2d9c761c6b6100e60d3e43b6139dcc0de0c44721f35d2be41e7881b2ceb728",
+      "deq_state_bytes": 34928575,
+      "latents_local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\latents_L2.pt",
+      "latents_sha256": "4413451c4115d9b8ff486feb3275e6405a0a21fa6531936d8b0bfa258555a8cc",
+      "latents_bytes": 1044464795,
+      "manifest_local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\manifest_L2.json",
+      "manifest_sha256": "898d4f17cc060ac54c25afa34fc01e82bc395818194d89be0e096e7a7b46fa76",
+      "meta_local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\meta_L2.json",
+      "meta_sha256": "d579ff21986d94ab2d4315d57b32609f412a25c4d2418c16e1c6c1ddb89d3e29"
+    }
+  },
+  "server_sha256_entries": [
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/deq_state_L0.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\deq_state_L0.pt",
+      "sha256": "53fd3404959fab76f412d9714a832fad9417df070086a636683282d27d1932b8",
+      "bytes": 8703225,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/manifest_L0.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\manifest_L0.json",
+      "sha256": "5187117709ddc56a7b7f8a27111dd0fa859ecd8207055a2a594ec8dee8d6d33d",
+      "bytes": 216398,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L0.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\latents_L0.pt",
+      "sha256": "c45aaf5fdf517b23bd2f2e748cb2c1f4f974dc7085ec5f51f1b8fc68e24eedcc",
+      "bytes": 1044464795,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/meta_L0.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\meta_L0.json",
+      "sha256": "84405ef92f18614ac0f699a922464b580d14563c44dc540fe1d99ac544f76174",
+      "bytes": 111157,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/deq_state_L1.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\deq_state_L1.pt",
+      "sha256": "9bcbbeded36fa44658598dee1d97709216a3562d1f8f05a516e65f7c57822fd0",
+      "bytes": 34928575,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/manifest_L1.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\manifest_L1.json",
+      "sha256": "dba4e59664fdcad056ba336bd276285387c981b783e833927b4342b37c697abc",
+      "bytes": 232285,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L1.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\latents_L1.pt",
+      "sha256": "7cfbded8e1fdf6904f71bbc0ef691162a56caf93c2b2c5e5daa21bddf7a716ce",
+      "bytes": 1044464795,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/meta_L1.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\meta_L1.json",
+      "sha256": "5e170a530ae927078ee3ba0fa6d7f458a6afc207943494764dc1c7ff16cf1bec",
+      "bytes": 110050,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/deq_state_L2.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\deq_state_L2.pt",
+      "sha256": "ec2d9c761c6b6100e60d3e43b6139dcc0de0c44721f35d2be41e7881b2ceb728",
+      "bytes": 34928575,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/manifest_L2.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\manifest_L2.json",
+      "sha256": "898d4f17cc060ac54c25afa34fc01e82bc395818194d89be0e096e7a7b46fa76",
+      "bytes": 231679,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L2.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe58_m3alite\\latents_L2.pt",
+      "sha256": "4413451c4115d9b8ff486feb3275e6405a0a21fa6531936d8b0bfa258555a8cc",
+      "bytes": 1044464795,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/meta_L2.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\meta_L2.json",
+      "sha256": "d579ff21986d94ab2d4315d57b32609f412a25c4d2418c16e1c6c1ddb89d3e29",
+      "bytes": 109933,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/smoke/smoke_verification_summary.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\smoke_verification_summary.json",
+      "sha256": "1f5a5f568ac65ef224b49f3ebeda167b5513eb866057721598ac4005ff71f679",
+      "bytes": 1174,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/train_L0.log",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\train_L0.log",
+      "sha256": "b48896ba1a1bda1922aa2896a8c4e11f6eb56d3657635be44ad8dc07fbc36115",
+      "bytes": 5322,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/latents_L0.log",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\latents_L0.log",
+      "sha256": "9692d922cd4aa9c557863d1586ddcbcb94cbd6b7670912152fd8baf1cbebc534",
+      "bytes": 1367,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/train_L1.log",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\train_L1.log",
+      "sha256": "6e1fb7c388e975f2aabe6651608f6040a4b5c83a3499f276fd798998488374ed",
+      "bytes": 5328,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/latents_L1.log",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\latents_L1.log",
+      "sha256": "9ed4c6119ee674c1e1cad1d330ec59e4b8cc24e0e6018e75eabb9bbe59ceef9b",
+      "bytes": 1285,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/train_L2.log",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\train_L2.log",
+      "sha256": "c3e0b2cd14a88aaa8149ede27a7b960d70d52ea200c8a8005d0e369b01746614",
+      "bytes": 5226,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/latents_L2.log",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\latents_L2.log",
+      "sha256": "b021348cdc13ce613bc47265a851a1363d9a0d97f356e84edef630d7d6fb7f48",
+      "bytes": 1367,
+      "match": true
+    },
+    {
+      "server_path": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/gpu_claims_added.txt",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261113-AG-exe58-STATUS-1-GPU-RUN\\logs\\gpu_claims_added.txt",
+      "sha256": "53cf1421435bb5c2aab26cef1684f7ee44fd2f583f1abedd390524c4028c39be",
+      "bytes": 1074,
+      "match": true
+    }
+  ]
+}

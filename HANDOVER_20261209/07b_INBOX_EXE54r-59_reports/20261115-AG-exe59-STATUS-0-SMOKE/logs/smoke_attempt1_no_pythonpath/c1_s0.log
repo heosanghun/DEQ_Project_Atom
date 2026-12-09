@@ -1,0 +1,7 @@
+[RESUME] parts already saved: 0 items (unreadable parts ignored: 0)
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 370/2076 [00:00<00:00, 3682.63it/s]Loading weights:  36%|███▌      | 739/2076 [00:00<00:00, 3670.25it/s]Loading weights:  53%|█████▎    | 1107/2076 [00:03<00:03, 247.16it/s]Loading weights:  63%|██████▎   | 1312/2076 [00:04<00:02, 256.65it/s]Loading weights:  70%|██████▉   | 1448/2076 [00:04<00:02, 271.44it/s]Loading weights:  97%|█████████▋| 2021/2076 [00:04<00:00, 567.88it/s]Loading weights: 100%|██████████| 2076/2076 [00:04<00:00, 454.28it/s]
+[0001/0002] q0014 r_1000 5.074e-02 r_lowest 5.074e-02 k* 20 (0.8s)
+[0002/0002] q0029 r_1000 4.544e-02 r_lowest 4.544e-02 k* 20 (0.7s)
+[PART] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke/c1_s0.pt.part0000.pt items 2
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke/c1_s0.pt items 2 r_1000<1e-2 0/2 median 5.074e-02 total 2s

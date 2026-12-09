@@ -1,0 +1,33 @@
+{
+  "recorded_at_stage": "post_completion_outer_runner",
+  "runner_file": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\run_grade_exe55_dev600_v1.py",
+  "runner_sha256": "5356d7eb79b66f97b0353e6175f6a874e548872396a9ca755b7864e1f2ab03f4",
+  "runner_raw_argv": [
+    "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\run_grade_exe55_dev600_v1.py",
+    "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_spec_17rows_dev600_exe55_local_win_v1.json",
+    "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json"
+  ],
+  "child_raw_argv": [
+    "C:\\Python313\\python.exe",
+    "-B",
+    "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\codex_grade_exe55_dev600_v1.py",
+    "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_spec_17rows_dev600_exe55_local_win_v1.json",
+    "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json"
+  ],
+  "os_name": "nt",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "started_at_utc": "2026-11-12T14:42:30.063638+00:00",
+  "finished_at_utc": "2026-11-12T14:43:52.822457+00:00",
+  "elapsed_seconds": 82.759,
+  "exit_code": 0,
+  "outputs": {
+    "out_json": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json",
+    "out_json_sha256": "d48b0526ecef66a889882c5593e0d7abf92dc7815f3248003bbdfe7bc8057d36",
+    "startup_json": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json.startup.json",
+    "startup_json_sha256": "b90984c8b198018e5419e2a8c6867f790b18efc9681b289f9aa99ec01382c026",
+    "timeouts_json": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json.timeouts.json",
+    "timeouts_json_sha256": "33ce8844664b3d5070f43008c6a27c71a665292682e3dae3a84832a063b08e80",
+    "mem_log": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json.mem.log",
+    "mem_log_sha256": "1fd4f1cfea5cdfae9e9bd060797acdb0df1026b9a38cd3da127e3ebddaa82acc"
+  }
+}

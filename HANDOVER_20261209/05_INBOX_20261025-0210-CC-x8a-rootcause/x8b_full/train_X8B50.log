@@ -1,0 +1,75 @@
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_budget 480 k_unroll 2 lambda_fp 0.1
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 504/2076 [00:00<00:00, 4995.54it/s]Loading weights:  48%|████▊     | 1004/2076 [00:01<00:02, 449.64it/s]Loading weights:  59%|█████▉    | 1226/2076 [00:02<00:01, 460.98it/s]Loading weights:  66%|██████▌   | 1370/2076 [00:02<00:01, 464.58it/s]Loading weights:  71%|███████   | 1476/2076 [00:02<00:01, 510.74it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 721.68it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  25%|██▍       | 510/2076 [00:00<00:00, 5051.89it/s]Loading weights:  49%|████▉     | 1016/2076 [00:01<00:02, 467.08it/s]Loading weights:  60%|█████▉    | 1241/2076 [00:02<00:01, 477.73it/s]Loading weights:  67%|██████▋   | 1387/2076 [00:02<00:01, 481.11it/s]Loading weights:  79%|███████▉  | 1647/2076 [00:02<00:00, 664.19it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 745.92it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[CACHE] contexts 992
+[BRIDGE] layers [10, 20, 30, 40], params 20,971,524, center norm/slot 312.5
+/tmp/cts_x8b_stage/g2v12_x8b_train.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  gates = [round(float(torch.tanh(ad.gate)), 3) for ad in br.adapters.values()]
+[Step    0] loss 0.8529 ans_ce 6.9337 l_fp 0.00000 res 0.0004 gates [-0.0, -0.0, 0.0, 0.0] (2s)
+[Step   25] loss 0.5529 ans_ce 3.5763 l_fp 0.00162 res 0.0425 gates [-0.007, -0.007, -0.002, 0.007] (30s)
+[Step   50] loss 0.3675 ans_ce 1.2696 l_fp 0.00260 res 0.0531 gates [-0.005, -0.008, -0.011, 0.015] (59s)
+[Step   75] loss 0.2106 ans_ce 0.7770 l_fp 0.00320 res 0.0587 gates [-0.002, -0.006, -0.019, 0.017] (88s)
+[Step  100] loss 0.2378 ans_ce 1.6984 l_fp 0.00392 res 0.0647 gates [-0.002, -0.007, -0.026, 0.017] (118s)
+[Step  125] loss 0.1710 ans_ce 1.0412 l_fp 0.00483 res 0.0716 gates [-0.002, -0.009, -0.029, 0.017] (149s)
+[Step  150] loss 0.1757 ans_ce 1.2204 l_fp 0.00552 res 0.0767 gates [-0.0, -0.009, -0.031, 0.017] (184s)
+[Step  175] loss 0.2176 ans_ce 1.8185 l_fp 0.00532 res 0.0755 gates [-0.001, -0.009, -0.033, 0.016] (217s)
+[Step  200] loss 0.2389 ans_ce 1.2379 l_fp 0.00578 res 0.0784 gates [-0.001, -0.009, -0.034, 0.016] (250s)
+[Step  225] loss 0.1700 ans_ce 1.0440 l_fp 0.00559 res 0.0778 gates [-0.001, -0.01, -0.035, 0.016] (282s)
+[Step  250] loss 0.1347 ans_ce 0.6990 l_fp 0.00538 res 0.0767 gates [-0.001, -0.009, -0.036, 0.016] (310s)
+[Step  275] loss 0.1604 ans_ce 0.8244 l_fp 0.00449 res 0.0715 gates [-0.001, -0.007, -0.037, 0.015] (338s)
+[Step  300] loss 0.1645 ans_ce 0.6860 l_fp 0.00543 res 0.0762 gates [-0.001, -0.008, -0.037, 0.016] (366s)
+[Step  325] loss 0.1136 ans_ce 0.6793 l_fp 0.00605 res 0.0810 gates [-0.002, -0.007, -0.036, 0.016] (396s)
+[Step  350] loss 0.2055 ans_ce 1.3226 l_fp 0.00602 res 0.0807 gates [-0.002, -0.008, -0.037, 0.015] (426s)
+[Step  375] loss 0.1104 ans_ce 0.8002 l_fp 0.00556 res 0.0781 gates [-0.001, -0.009, -0.039, 0.015] (457s)
+[Step  400] loss 0.1051 ans_ce 0.4388 l_fp 0.00588 res 0.0802 gates [-0.0, -0.009, -0.038, 0.015] (492s)
+[Step  425] loss 0.1330 ans_ce 0.7133 l_fp 0.00560 res 0.0782 gates [-0.001, -0.011, -0.037, 0.016] (525s)
+[Step  450] loss 0.1256 ans_ce 0.6691 l_fp 0.00508 res 0.0746 gates [-0.002, -0.011, -0.037, 0.016] (557s)
+[Step  475] loss 0.0949 ans_ce 0.7901 l_fp 0.00559 res 0.0785 gates [-0.002, -0.012, -0.038, 0.016] (589s)
+[Step  500] loss 0.1214 ans_ce 0.4953 l_fp 0.00427 res 0.0691 gates [-0.001, -0.013, -0.037, 0.016] (618s)
+[Step  525] loss 0.1012 ans_ce 0.2742 l_fp 0.00413 res 0.0683 gates [-0.002, -0.011, -0.037, 0.016] (646s)
+[Step  550] loss 0.0700 ans_ce 0.2130 l_fp 0.00404 res 0.0669 gates [-0.002, -0.011, -0.037, 0.016] (674s)
+[Step  575] loss 0.0572 ans_ce 0.1170 l_fp 0.00424 res 0.0687 gates [-0.002, -0.01, -0.036, 0.015] (704s)
+[Step  600] loss 0.0945 ans_ce 0.5854 l_fp 0.00408 res 0.0677 gates [-0.002, -0.012, -0.037, 0.015] (734s)
+[Step  625] loss 0.0636 ans_ce 0.4874 l_fp 0.00449 res 0.0699 gates [-0.001, -0.012, -0.039, 0.014] (765s)
+[Step  650] loss 0.0643 ans_ce 0.3225 l_fp 0.00351 res 0.0628 gates [-0.002, -0.012, -0.038, 0.014] (800s)
+[Step  675] loss 0.0798 ans_ce 0.7095 l_fp 0.00393 res 0.0665 gates [-0.001, -0.015, -0.039, 0.016] (834s)
+[Step  700] loss 0.1520 ans_ce 1.0526 l_fp 0.00343 res 0.0619 gates [-0.001, -0.015, -0.039, 0.016] (866s)
+[Step  725] loss 0.0973 ans_ce 0.4633 l_fp 0.00384 res 0.0655 gates [-0.002, -0.015, -0.04, 0.017] (897s)
+[Step  750] loss 0.0847 ans_ce 0.4474 l_fp 0.00335 res 0.0616 gates [-0.002, -0.014, -0.041, 0.017] (925s)
+[Step  775] loss 0.0608 ans_ce 0.1285 l_fp 0.00301 res 0.0592 gates [-0.001, -0.013, -0.04, 0.017] (953s)
+[Step  800] loss 0.0762 ans_ce 0.5743 l_fp 0.00363 res 0.0645 gates [-0.002, -0.013, -0.041, 0.019] (982s)
+[Step  825] loss 0.1594 ans_ce 0.6630 l_fp 0.00325 res 0.0616 gates [-0.002, -0.012, -0.041, 0.018] (1011s)
+[Step  850] loss 0.0298 ans_ce 0.0937 l_fp 0.00370 res 0.0645 gates [-0.002, -0.013, -0.042, 0.019] (1042s)
+[Step  875] loss 0.0646 ans_ce 0.2458 l_fp 0.00253 res 0.0544 gates [-0.001, -0.014, -0.042, 0.018] (1073s)
+[Step  900] loss 0.0962 ans_ce 0.4470 l_fp 0.00277 res 0.0570 gates [-0.001, -0.014, -0.042, 0.018] (1108s)
+[Step  925] loss 0.1020 ans_ce 0.4708 l_fp 0.00279 res 0.0560 gates [-0.002, -0.016, -0.043, 0.02] (1141s)
+[Step  950] loss 0.0635 ans_ce 0.4695 l_fp 0.00308 res 0.0593 gates [-0.002, -0.016, -0.043, 0.02] (1173s)
+[Step  975] loss 0.0722 ans_ce 0.5182 l_fp 0.00230 res 0.0516 gates [-0.002, -0.016, -0.044, 0.02] (1204s)
+[Step 1000] loss 0.0579 ans_ce 0.3562 l_fp 0.00264 res 0.0549 gates [-0.0, -0.013, -0.043, 0.02] (1232s)
+[Step 1025] loss 0.0366 ans_ce 0.1690 l_fp 0.00309 res 0.0591 gates [-0.002, -0.014, -0.044, 0.021] (1260s)
+[Step 1050] loss 0.0303 ans_ce 0.1999 l_fp 0.00267 res 0.0556 gates [-0.002, -0.015, -0.045, 0.021] (1288s)
+[Step 1075] loss 0.0617 ans_ce 0.2774 l_fp 0.00212 res 0.0497 gates [-0.001, -0.014, -0.044, 0.02] (1318s)
+[Step 1100] loss 0.1341 ans_ce 0.2911 l_fp 0.00226 res 0.0513 gates [-0.001, -0.015, -0.045, 0.022] (1348s)
+[Step 1125] loss 0.0644 ans_ce 0.2915 l_fp 0.00298 res 0.0582 gates [-0.001, -0.015, -0.045, 0.021] (1380s)
+[Step 1150] loss 0.0678 ans_ce 0.3057 l_fp 0.00244 res 0.0544 gates [-0.002, -0.014, -0.046, 0.022] (1414s)
+[Step 1175] loss 0.0657 ans_ce 0.5190 l_fp 0.00343 res 0.0620 gates [-0.002, -0.016, -0.045, 0.022] (1448s)
+[Step 1200] loss 0.0389 ans_ce 0.3274 l_fp 0.00259 res 0.0545 gates [-0.002, -0.016, -0.047, 0.023] (1480s)
+[Step 1225] loss 0.0694 ans_ce 0.4878 l_fp 0.00186 res 0.0470 gates [-0.002, -0.015, -0.047, 0.023] (1511s)
+[Step 1250] loss 0.1609 ans_ce 0.3485 l_fp 0.00320 res 0.0598 gates [-0.0, -0.015, -0.048, 0.023] (1539s)
+[Step 1275] loss 0.0326 ans_ce 0.1250 l_fp 0.00211 res 0.0506 gates [-0.002, -0.014, -0.048, 0.024] (1567s)
+[Step 1300] loss 0.0443 ans_ce 0.1416 l_fp 0.00170 res 0.0446 gates [-0.002, -0.015, -0.049, 0.025] (1595s)
+[Step 1325] loss 0.1556 ans_ce 0.8299 l_fp 0.00223 res 0.0516 gates [-0.002, -0.013, -0.049, 0.025] (1625s)
+[Step 1350] loss 0.0569 ans_ce 0.4252 l_fp 0.00258 res 0.0553 gates [-0.001, -0.015, -0.052, 0.026] (1655s)
+[Step 1375] loss 0.0566 ans_ce 0.2974 l_fp 0.00175 res 0.0463 gates [-0.002, -0.015, -0.051, 0.025] (1688s)
+[Step 1400] loss 0.0184 ans_ce 0.0328 l_fp 0.00218 res 0.0508 gates [-0.001, -0.016, -0.051, 0.026] (1721s)
+[Step 1425] loss 0.0655 ans_ce 0.5651 l_fp 0.00179 res 0.0461 gates [-0.001, -0.017, -0.051, 0.027] (1755s)
+[Step 1450] loss 0.2124 ans_ce 0.3537 l_fp 0.00227 res 0.0525 gates [-0.001, -0.016, -0.051, 0.027] (1787s)
+[Step 1475] loss 0.0160 ans_ce 0.0272 l_fp 0.00242 res 0.0521 gates [-0.001, -0.015, -0.051, 0.028] (1818s)
+[Step 1499] loss 0.0653 ans_ce 0.2386 l_fp 0.00210 res 0.0508 gates [-0.001, -0.016, -0.051, 0.028] (1845s)
+[SAVE] /tmp/cts_x8b/bridge_X8B50.pt /tmp/cts_x8b/deq_X8B50.pt updates 1500 skipped 0

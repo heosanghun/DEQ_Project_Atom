@@ -1,0 +1,16 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[FP32-E-V3R3-AUDIT] module=lm.layers.31 dtype=torch.float32 param_count=90452736 buffer_count=1
+[FP32-E-V3R3-AUDIT] module=lm.layers.31.self_attn.q_norm dtype=torch.float32 param_count=256 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.layers.31.input_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.layers.31.post_attention_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.layers.31.pre_feedforward_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.layers.31.post_feedforward_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.layers.31.post_per_layer_input_norm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.layers (all 0..41) dtype=torch.float32 param_count=3945824512 buffer_count=42
+[FP32-E-V3R3-AUDIT] module=lm.rotary_emb dtype=torch.float32 param_count=0 buffer_count=768
+[FP32-E-V3R3-AUDIT] module=lm.norm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.per_layer_model_projection dtype=torch.float32 param_count=27525120 buffer_count=0
+[FP32-E-V3R3-AUDIT] module=lm.per_layer_projection_norm dtype=torch.float32 param_count=256 buffer_count=0
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\dev25_v3r3_fp32\enc_dev25_4090_v3r3_fp32.pt.part0000.pt items 25
+[SAVE] D:\AI\cts_step3_local\exe54r_stage_b_4090\dev25_v3r3_fp32\enc_dev25_4090_v3r3_fp32.pt items 25 scale 2.513243087120274 stretched 19

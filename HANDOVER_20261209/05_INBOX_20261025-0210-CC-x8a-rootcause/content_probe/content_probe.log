@@ -1,0 +1,19 @@
+[A] zsrc       subject         acc 0.590  permuted 0.290  majority 0.327
+[A] zsrc       level           acc 0.352  permuted 0.282  majority 0.335
+[A] zsrc       answer_integer  acc 0.672  permuted 0.608  majority 0.655
+[B] zsrc       subject         acc 0.607  permuted 0.262
+[B] zsrc       level           acc 0.380  permuted 0.285
+[B] zsrc       answer_integer  acc 0.692  permuted 0.633
+[A] zstar      subject         acc 0.610  permuted 0.293  majority 0.327
+[A] zstar      level           acc 0.340  permuted 0.247  majority 0.335
+[A] zstar      answer_integer  acc 0.657  permuted 0.608  majority 0.655
+[B] zstar      subject         acc 0.633  permuted 0.280
+[B] zstar      level           acc 0.360  permuted 0.275
+[B] zstar      answer_integer  acc 0.692  permuted 0.640
+[A] X8D0       subject         acc 0.617  permuted 0.292  majority 0.327
+[A] X8D0       level           acc 0.342  permuted 0.272  majority 0.335
+[A] X8D0       answer_integer  acc 0.677  permuted 0.580  majority 0.655
+[A] X8D47      subject         acc 0.613  permuted 0.303  majority 0.327
+[A] X8D47      level           acc 0.345  permuted 0.272  majority 0.335
+[A] X8D47      answer_integer  acc 0.663  permuted 0.578  majority 0.655
+[SAVE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/content_probe/content_probe.json

@@ -1,0 +1,45 @@
+{
+ "comparator_sha_recorded_in_result": "33640efc5f1a64eb02c676892e6dfa75c5664faaace06507bad2a1951a4c8210",
+ "comparator_sha_in_d1_SHA256SUMS": "33640efc5f1a64eb02c676892e6dfa75c5664faaace06507bad2a1951a4c8210",
+ "shape_check": {
+  "Z_slot": [
+   [
+    64,
+    2560
+   ]
+  ],
+  "E_slot": [
+   [
+    64,
+    2560
+   ]
+  ]
+ },
+ "features": {
+  "Z_slot": {
+   "alpha": 1000000.0,
+   "P_raw_norm_finite": true,
+   "P_raw_norm_min": 0.02018776040648368,
+   "P_raw_norm_max": 0.1872420883345767,
+   "S_finite": true,
+   "rank_min": 0,
+   "rank_max": 342,
+   "items_with_score_ties_at_gold_class": 0,
+   "top1": 0.015,
+   "top1_matches_saved_npy": true
+  },
+  "E_slot": {
+   "alpha": 1000000.0,
+   "P_raw_norm_finite": true,
+   "P_raw_norm_min": 0.02519750788626327,
+   "P_raw_norm_max": 0.21450048230088364,
+   "S_finite": true,
+   "rank_min": 0,
+   "rank_max": 342,
+   "items_with_score_ties_at_gold_class": 0,
+   "top1": 0.013333333333333334,
+   "top1_matches_saved_npy": true
+  }
+ },
+ "comparator_sha_match": true
+}

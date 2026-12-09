@@ -1,0 +1,38 @@
+{
+  "grader_wrapper": "codex_grade_local_exe54r_v3.py",
+  "grader_wrapper_sha256": "499e6f35ee955126f32f6bf09487b252cb57be2242693d4c6dd70782afd8af25",
+  "grader_v2_to_v3_diff_file": "codex_grade_local_v2_to_v3.diff",
+  "grader_v2_to_v3_diff_sha256": "0b511930882873417b2e1441c1edfa24bb3fa3f92f14a5ddb6c06725bcc67448",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "argv": [
+    "C:\\Python313\\python.exe",
+    "-B",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\\codex_grade_local_exe54r_v3.py",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\\grade_spec_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\\grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json"
+  ],
+  "start_time_utc": "2026-11-06T10:08:02.778669+00:00",
+  "end_time_utc": "2026-11-06T10:09:23.521080+00:00",
+  "elapsed_seconds": 80.74,
+  "returncode": 0,
+  "grade_spec_file": "grade_spec_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json",
+  "grade_spec_sha256": "0c223eb3015558641b52219c1807827e7911266b0aa3d74424f17920078ddc2c",
+  "grade_out_file": "grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json",
+  "grade_out_sha256": "d2cd288d4d5b854cbbada913bea9d0183f1da54c210915edea7b275712f9d026",
+  "grade_log_file": "grade_seed2047_row6_R_P_const_f1200_exe54r_r1_v3.log",
+  "grade_log_sha256": "67c995607859b7fad17e701fb4902c4e049a9840965b686640c759ffa9575b49",
+  "summary": {
+    "label": "row6_R_P_const_seed2047",
+    "n": 1200,
+    "strict_correct": 171,
+    "strict_rate": 0.1425,
+    "strict_pct": 14.25,
+    "lenient_correct": 195,
+    "lenient_rate": 0.1625,
+    "lenient_pct": 16.25,
+    "boxed_extracted": 776,
+    "boxed_rate": 0.646667,
+    "boxed_pct": 64.67,
+    "order_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+  }
+}

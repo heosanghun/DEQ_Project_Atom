@@ -1,0 +1,18 @@
+[WAIT] start 2026-10-26 01:03:20
+[GEN-XC50] rc=0 rows=600 03:51:14
+[GEN-XC47] rc=0 rows=600 03:53:52
+[GEN-XC49] rc=0 rows=600 03:58:46
+[XCM-GRADE] rc=0 03:59:46
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] XC47: n 600 strict 81 lenient 95 boxed 285
+[S0] XC49: n 600 strict 55 lenient 64 boxed 341
+[S0] XC50: n 600 strict 73 lenient 84 boxed 282
+[S0-DONE] /tmp/cc_audit/xc_matched_items.json
+[VERIFY-XC47]   "status": "PASS",
+[VERIFY-XC49]   "status": "PASS",
+[VERIFY-XC50]   "status": "PASS",
+a9f98f5efcc02bac3fbd870b193f81150233892f66d17679801e5efb5eec88ba  /tmp/cc_audit/xc_matched_items.json
+b4f35578227723956dd8531da5aaed4c2c2454b3d0bc96a7692691d4659f1ede  results_s7/p6r/g2v9xc/gen_XC47.jsonl
+195af415bdad600d2463121251b51ee65acd1bcdbfe3ed341c0065b1d7d1d302  results_s7/p6r/g2v9xc/gen_XC49.jsonl
+662b6065f5fe5fc3a5d4cbc1ddc16308adbaf789f049994563a624c3fd3eaa25  results_s7/p6r/g2v9xc/gen_XC50.jsonl

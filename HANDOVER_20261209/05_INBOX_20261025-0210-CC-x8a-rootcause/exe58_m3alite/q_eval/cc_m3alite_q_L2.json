@@ -1,0 +1,77 @@
+{
+ "version": "EXE58-Q-r2",
+ "condition": "L2",
+ "latents_sha256": "4413451c4115d9b8ff486feb3275e6405a0a21fa6531936d8b0bfa258555a8cc",
+ "meta_sha256": "d579ff21986d94ab2d4315d57b32609f412a25c4d2418c16e1c6c1ddb89d3e29",
+ "dev_order_sha256": "e93611a3994ce1aec34d1900955e511f2f699750b90bd2803d65b7ed0969f61d",
+ "inputs_sha256": {
+  "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+  "s7_train_993.json": "3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c",
+  "dev600_records.jsonl": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+  "enc31_a.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+  "zstar31_a.pt": "4413451c4115d9b8ff486feb3275e6405a0a21fa6531936d8b0bfa258555a8cc",
+  "tokenizer.json": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+  "model.safetensors": "43fb96cec3045b72852c787540300dc5b258634b7a025f7c80355ac0788b9651",
+  "math_train_prompts_5000.jsonl (whole-file hash only; only train993 rows parsed)": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df"
+ },
+ "d1v2_per_item_sha256": "33640efc5f1a64eb02c676892e6dfa75c5664faaace06507bad2a1951a4c8210",
+ "n_train": 992,
+ "n_dev": 600,
+ "n_classes": 345,
+ "features": {
+  "N": {
+   "alpha_cv": {
+    "0.1": 0.188375,
+    "1.0": 0.193362,
+    "10.0": 0.212264,
+    "100.0": 0.260846,
+    "1000.0": 0.318618,
+    "10000.0": 0.346986,
+    "100000.0": 0.321014,
+    "1000000.0": 0.268833
+   },
+   "alpha": 10000.0,
+   "alpha_at_grid_edge": false,
+   "top1": 0.015,
+   "top1_count": 9,
+   "top5": 0.07,
+   "mrr": 0.05359109092550187,
+   "null_mean": 0.0032333333333333337,
+   "null_p95_idx189": 0.006666666666666667,
+   "null_max": 0.015,
+   "null_alpha_counts": {
+    "0.1": 32,
+    "1.0": 13,
+    "10.0": 21,
+    "100.0": 20,
+    "1000.0": 23,
+    "10000.0": 23,
+    "100000.0": 18,
+    "1000000.0": 50
+   },
+   "real_pred_raw_norm_finite": true,
+   "real_pred_raw_norm_min": 0.030369378073823346,
+   "real_pred_raw_norm_max": 0.32312544404629867
+  }
+ },
+ "contrasts": {
+  "N - BoW": [
+   -0.005,
+   -0.016667,
+   0.005
+  ],
+  "N - E_ref": [
+   0.0,
+   -0.005,
+   0.005
+  ]
+ },
+ "Q": {
+  "q1_beats_own_null": true,
+  "q2_lower_vs_BoW_gt0": false,
+  "q3_lower_vs_Eref_gt0": false,
+  "pass": false
+ },
+ "elapsed_s": 2467.8,
+ "per_item_npy_sha256": "93ff42d1b1056dfc2af90088f9693854a848a6f9bdc418703a0fc8e5b5e4b531"
+}

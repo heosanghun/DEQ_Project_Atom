@@ -1,0 +1,25 @@
+=== EXE59 smoke start 2026-11-15 14:17:23 launcher_sha cf64bccfd7b4bda25024a187a2072772cfbaf77eb1c429b9139a8da1ca88d207 ===
+cc_m3b_enc.py: OK
+cc_m3b_zstar_run.py: OK
+cc_m3b_train.py: OK
+cc_m3b_latents.py: OK
+enc_helpers.py: OK
+m3b_sources.json: OK
+cc_m3b_run_r3.sh: OK
+3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c  configs/s7_train_993.json
+6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c  results_s7/p6_item_order.json
+f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9  /home/shoon/checkpoints/m1_final_frozen.pt
+7024f1f2d9ff534c3ec43251ac9c8177fa0e384717e8752b330481f6aed91650  cts/deq/zstar_inject_v2.py
+bd8e4e96cf971de37c518dd09bf90dae2a38c22e59da664a5786ff64c7ef2157  configs/zstar_canonical.yaml
+[DISK] avail 77036658688
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a index=5 mem=19 apps=0
+[SMOKE] ids 14,29
+[ENC] rc=0 14:18:49
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke_v2/e_cut.pt items 2 scale 2.823280 zsrc_norm 315.55 enc_norm 111.77
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke_v2/e_full.pt items 2 scale 2.868885 zsrc_norm 315.55 enc_norm 109.99
+[SHARDS] [2]
+[C1 rc_c1_s0] rc=0 [SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke_v2/c1_s0.pt items 2 r_1000<1e-2 0/2 median 5.074e-02 total 2s
+[MERGE C1] items 2 nonfinite 0 sha 609db2d3f3c420d0113b93068abbc232e7e5830fb0377d3cdee742bafdb24caa
+[TRAIN C2] rc=0 14:20:12
+[LAT C2] rc=0 14:20:48 [SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke_v2/latents_C2.pt items 2 nonfinite 0 r_last median 0.0562 max 0.0562
+=== EXE59 smoke end 2026-11-15 14:20:48 ===

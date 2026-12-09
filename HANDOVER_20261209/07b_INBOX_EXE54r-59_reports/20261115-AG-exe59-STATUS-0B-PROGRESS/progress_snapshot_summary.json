@@ -1,0 +1,152 @@
+{
+  "report_id": "STATUS-EXE59-0B-PROGRESS",
+  "request_ref": "INBOX/20261115-CC-M3B-PRINCIPAL-GO/REQUEST-CC-EXE59-PROGRESS-SNAPSHOT-20261115.md",
+  "request_sha256": "e8c650d80cfab66d153ca3f913a259a04717d2189a84aab7d111dd5805acfac0",
+  "agents_md_sha256": "ddbdda11a61ca4145eff8ba453c4f54c6cd4ca83e5d7d59e9d2bd99214f11bb4",
+  "snapshot_kst": "2026-11-15 20:40:14 +0900",
+  "snapshot_utc": "2026-11-15T11:40:14Z",
+  "server_out_dir": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full",
+  "enc_status": {
+    "e_cut_bytes": 2088887589,
+    "e_full_bytes": 2088887589,
+    "items": 1593,
+    "finished_kst": "2026-11-15 14:29:19 +0900",
+    "rc": 0
+  },
+  "c1_progress": {
+    "snapshot_epoch": 1794742814.1456628,
+    "e_full_mtime_epoch": 1794720556.6970932,
+    "c1_wall_elapsed_sec_since_e_full": 22257.44856953621,
+    "shards": {
+      "s0": {
+        "done": 412,
+        "total": 531,
+        "remaining": 119,
+        "pct": 77.59,
+        "parsed_item_lines": 412,
+        "last_qid": "q3217",
+        "sum_item_sec": 22204.8,
+        "mean_sec_all": 53.895,
+        "median_sec_all": 59.0,
+        "mean_sec_last50": 58.356,
+        "mean_sec_last100": 55.026,
+        "min_sec": 17.7,
+        "max_sec": 144.6,
+        "eta_c1_sec_by_mean_all": 6413.5,
+        "eta_c1_min_by_mean_all": 106.89,
+        "eta_c1_sec_by_last100": 6548.1,
+        "eta_c1_min_by_last100": 109.13,
+        "nonfinite_or_err_lines": 0,
+        "log_mtime_age_sec": 9.71
+      },
+      "s1": {
+        "done": 416,
+        "total": 531,
+        "remaining": 115,
+        "pct": 78.34,
+        "parsed_item_lines": 416,
+        "last_qid": "q3305",
+        "sum_item_sec": 22201.3,
+        "mean_sec_all": 53.369,
+        "median_sec_all": 58.6,
+        "mean_sec_last50": 57.666,
+        "mean_sec_last100": 54.761,
+        "min_sec": 16.7,
+        "max_sec": 133.6,
+        "eta_c1_sec_by_mean_all": 6137.4,
+        "eta_c1_min_by_mean_all": 102.29,
+        "eta_c1_sec_by_last100": 6297.5,
+        "eta_c1_min_by_last100": 104.96,
+        "nonfinite_or_err_lines": 0,
+        "log_mtime_age_sec": 12.12
+      },
+      "s2": {
+        "done": 418,
+        "total": 531,
+        "remaining": 113,
+        "pct": 78.72,
+        "parsed_item_lines": 418,
+        "last_qid": "q3338",
+        "sum_item_sec": 22177.5,
+        "mean_sec_all": 53.056,
+        "median_sec_all": 56.2,
+        "mean_sec_last50": 63.832,
+        "mean_sec_last100": 58.241,
+        "min_sec": 19.5,
+        "max_sec": 134.0,
+        "eta_c1_sec_by_mean_all": 5995.4,
+        "eta_c1_min_by_mean_all": 99.92,
+        "eta_c1_sec_by_last100": 6581.2,
+        "eta_c1_min_by_last100": 109.69,
+        "nonfinite_or_err_lines": 0,
+        "log_mtime_age_sec": 36.23
+      }
+    },
+    "total_done": 1246,
+    "total_items": 1593,
+    "total_pct": 78.22,
+    "max_shard_eta_c1_min_by_mean_all": 106.89,
+    "max_shard_eta_c1_min_by_last100": 109.69
+  },
+  "c2_status": {
+    "train_C2_log_exists": false,
+    "latents_C2_log_exists": false,
+    "note": "cc_m3b_run_r3.sh full waits for C1 3 shards + merge before starting C2 train (1500 steps, seed 2047) and 1593-item latents on GPU 5",
+    "estimated_duration_min_range": [
+      22.0,
+      28.0
+    ]
+  },
+  "overall_remaining_estimate_from_2040_kst": {
+    "c1_bottleneck_min_by_overall_mean": 106.89,
+    "c1_bottleneck_min_by_last100_mean": 109.69,
+    "total_remaining_min_range": [
+      128.9,
+      137.7
+    ],
+    "estimated_c1_finish_kst": "2026-11-15 22:27 ~ 22:30 KST",
+    "estimated_full_finish_kst": "2026-11-15 22:50 ~ 23:00 KST"
+  },
+  "gpus_5_6_7": [
+    {
+      "index": 5,
+      "uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+      "pid": 1180522,
+      "role": "c1_s0 (shard0.json)",
+      "mem_used_mib": 31350,
+      "mem_total_mib": 49140,
+      "util_pct": 96,
+      "temp_c": 71,
+      "power_w": 297.38
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+      "pid": 1180523,
+      "role": "c1_s1 (shard1.json)",
+      "mem_used_mib": 31290,
+      "mem_total_mib": 49140,
+      "util_pct": 99,
+      "temp_c": 83,
+      "power_w": 298.5
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b",
+      "pid": 1180524,
+      "role": "c1_s2 (shard2.json)",
+      "mem_used_mib": 31290,
+      "mem_total_mib": 49140,
+      "util_pct": 99,
+      "temp_c": 79,
+      "power_w": 298.72
+    }
+  ],
+  "tmux_s5_exe40": {
+    "alive": true,
+    "active_window": "1: exe59_full*",
+    "pane_pid": 1179347,
+    "pane_dead": 0
+  },
+  "mutations_or_kills_performed": 0
+}

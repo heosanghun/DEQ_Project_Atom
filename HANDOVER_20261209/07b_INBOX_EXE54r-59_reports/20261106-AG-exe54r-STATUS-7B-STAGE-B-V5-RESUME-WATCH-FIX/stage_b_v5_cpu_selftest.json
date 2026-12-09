@@ -1,0 +1,181 @@
+{
+  "launcher_v5_sha256": "f6445a34de287336b5c0690a55cb8b32cd20d2296b75625d334aa0a406642087",
+  "merge_v4_sha256": "66eb7ed537ad174cd3d55a0c805e108240ea8e20c7217913e112036d4336eaec",
+  "diff_launcher_sha256": "c0327ae44cd13c3a40a1a2b2f187bef76e14b844754917c6f24ce2c40cd11ded",
+  "diff_merge_sha256": "5649a255c381430117934c9400f81f85d249170c108f97f96a658aacbf859429",
+  "stage_sums_sha256": "e3e70107a3dbc7eb19bc5582c5365caa0580bd8c33191a2f7aaa03511a0ab266",
+  "runner_v4_sha256": "d40c931bfcddfd88ecf25abd6bf48d31e5963d6ce1dd575ac85b397f3459da22",
+  "runner_v4_diff_sha256": "4e8fb2d830339c5963e9010bb87ec4b3f7c500615db1d825228f73fa1ee8905b",
+  "grader_exe54r_sha256": "976bdd519d7579bbd4289fb673ceb9cfce430c560f518c9eb863742cd814ac25",
+  "grader_exe54r_diff_sha256": "5532ec10e0c7ab21701d8461b9b29e7d08fc6290d7aee38ab2f098b55a3e6b13",
+  "b_resume_1_case_count": 13,
+  "b_resume_1_accepted_count": 1,
+  "b_resume_1_rejected_count": 12,
+  "b_resume_1_cases": [
+    {
+      "case": "valid_producer_nested_schema",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "case": "false_all_criteria_met",
+      "accepted": false,
+      "error": "all_criteria_met is not True"
+    },
+    {
+      "case": "incomplete_n_items_24",
+      "accepted": false,
+      "error": "n_items != 25"
+    },
+    {
+      "case": "missing_input_hashes",
+      "accepted": false,
+      "error": "input_hashes missing or not a dict"
+    },
+    {
+      "case": "reordered_input_hashes_keys",
+      "accepted": false,
+      "error": "input_hashes keys/order mismatch"
+    },
+    {
+      "case": "stale_dev25_ids_sha",
+      "accepted": false,
+      "error": "dev25_ids_sha256 mismatch"
+    },
+    {
+      "case": "stale_enc_new_sha",
+      "accepted": false,
+      "error": "enc_new_sha256 mismatch"
+    },
+    {
+      "case": "stale_enc_new_meta_sha",
+      "accepted": false,
+      "error": "enc_new_meta_sha256 mismatch"
+    },
+    {
+      "case": "stale_enc_ref_meta_sha",
+      "accepted": false,
+      "error": "enc_ref_meta_sha256 mismatch"
+    },
+    {
+      "case": "empty_per_item",
+      "accepted": false,
+      "error": "per_item length != 25"
+    },
+    {
+      "case": "wrong_per_item_order",
+      "accepted": false,
+      "error": "per_item[0] pos mismatch"
+    },
+    {
+      "case": "wrong_per_item_token_sha",
+      "accepted": false,
+      "error": "per_item[0] token hash mismatch against meta"
+    },
+    {
+      "case": "wrong_per_item_e_rel_l2",
+      "accepted": false,
+      "error": "per_item[0] e_rel_l2 invalid"
+    }
+  ],
+  "b_resume_2_case_count": 10,
+  "b_resume_2_accepted_count": 2,
+  "b_resume_2_rejected_count": 8,
+  "b_resume_2_cases": [
+    {
+      "case": "meta_valid_orig_to_resume",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "case": "meta_reordered_keys",
+      "accepted": false,
+      "error": "zstar_meta top-level keys or key order mismatch"
+    },
+    {
+      "case": "meta_stale_encF_meta_sha256",
+      "accepted": false,
+      "error": "zstar_meta[encF_meta_sha256] value mismatch against current merge"
+    },
+    {
+      "case": "meta_stale_r_lowest_max",
+      "accepted": false,
+      "error": "zstar_meta[r_lowest_max] value mismatch against current merge"
+    },
+    {
+      "case": "meta_stale_shard_provenance_pt_sha",
+      "accepted": false,
+      "error": "zstar_meta[shard_provenance][shard_0][pt_sha256] value mismatch"
+    },
+    {
+      "case": "meta_reordered_shard_sha_keys",
+      "accepted": false,
+      "error": "zstar_meta[shard_sha256] dict keys/order/value mismatch"
+    },
+    {
+      "case": "manifest_valid_orig_to_resume",
+      "accepted": true,
+      "error": null
+    },
+    {
+      "case": "manifest_stale_dev25_summary_sha",
+      "accepted": false,
+      "error": "manifest[dev25_repro_summary] dict keys/order/value mismatch"
+    },
+    {
+      "case": "manifest_stale_f1200_encF_meta_sha",
+      "accepted": false,
+      "error": "manifest[f1200_outputs][encF_meta_sha256] value mismatch against current merge"
+    },
+    {
+      "case": "manifest_reordered_keys",
+      "accepted": false,
+      "error": "manifest top-level keys or key order mismatch"
+    }
+  ],
+  "b_watch_1_case_count": 6,
+  "b_watch_1_accepted_count": 2,
+  "b_watch_1_rejected_count": 4,
+  "b_watch_1_cases": [
+    {
+      "case": "owned_enc31_in_out_v5",
+      "has_ancestor": true,
+      "cmdline": "/home/shoon/system1_5/.venv/bin/python -B /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/enc31_latents_exe54r.py --out /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v5/encF.pt",
+      "accepted": true
+    },
+    {
+      "case": "owned_deq_in_out_v5",
+      "has_ancestor": true,
+      "cmdline": "/home/shoon/system1_5/.venv/bin/python -B /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21_stage/g2v13_enc_zstar_run_r3.py --out /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v5/zstarF_s0.pt",
+      "accepted": true
+    },
+    {
+      "case": "unrelated_system1_5_venv_job",
+      "has_ancestor": false,
+      "cmdline": "/home/shoon/system1_5/.venv/bin/python unrelated_job.py",
+      "accepted": false
+    },
+    {
+      "case": "other_run_same_script_basename",
+      "has_ancestor": false,
+      "cmdline": "python /other/run/g2v13_enc_zstar_run_r3.py --out /other/out.pt",
+      "accepted": false
+    },
+    {
+      "case": "unowned_pid_even_with_matching_cmd",
+      "has_ancestor": false,
+      "cmdline": "/home/shoon/system1_5/.venv/bin/python -B /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/enc31_latents_exe54r.py --out /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v5/encF.pt",
+      "accepted": false
+    },
+    {
+      "case": "hrm_repro_train",
+      "has_ancestor": false,
+      "cmdline": "python /home/shoon/HRM_repro/train.py",
+      "accepted": false
+    }
+  ],
+  "no_global_pkill_f": true,
+  "final_watcher_check_before_done_flag": true,
+  "new_fresh_output_dir": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v5",
+  "old_failed_output_dir_preserved": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out"
+}

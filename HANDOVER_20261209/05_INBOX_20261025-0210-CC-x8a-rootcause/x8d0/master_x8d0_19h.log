@@ -1,0 +1,13 @@
+[WAITER] resume finished at 2026-10-25 15:55:39; flag=yes
+=== X8D0 start 2026-10-25 15:56:09 launcher_sha b9627f3aa37f40ca82b92cb952869350462ddf173c02ec225687ef376e218ea7 GPU0=GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a ===
+/dev/sda3       436G  412G  1.2G 100% /
+/dev/sdc1       3.6T  3.4T  3.3G 100% /home
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[INIT-2047] rc=0 [INITIAL-ONLY] /tmp/cts_x8d0/deq_initial2047.pt sha256 02a70021166b1059b907f1b90b103289b93246b79f20d9552f8618cb28c29aa9; zero optimizer updates
+[INIT-2049] rc=0 [INITIAL-ONLY] /tmp/cts_x8d0/deq_initial2049.pt sha256 fa206b0335051b0d673e11dba503cb8581167e18b85d7ddec89c3fb0d6758f1a; zero optimizer updates
+[INIT-EQ] seeds 2047 vs 2049 identical: True | tensors 436 | dtypes ['torch.float32']
+[LAT-X8D0] rc=0 15:58:46 [SAVE] items 600 missing 0 -> /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8d0/latdev_X8D0.pt; res_last mean 0.00040
+[GEN-X8D0] rc=0 rows=600 19:08:30
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] X8D0: n 600 strict 76 lenient 95 boxed 241
+[S0-DONE] /tmp/cts_x8d0/x8d0_matched_items.json

@@ -1,0 +1,35 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[TRAIN-R policy=self_v1 seed=2049 step=   0] loss=0.4452 grad=0.1352 gates=[0.0003, -0.0003, -0.0003, 0.0003]
+[TRAIN-R policy=self_v1 seed=2049 step= 100] loss=0.1876 grad=8.2180 gates=[0.0018, -0.0095, -0.0173, 0.0134]
+[TRAIN-R policy=self_v1 seed=2049 step= 200] loss=0.4452 grad=4.1970 gates=[0.0021, -0.0089, -0.0194, 0.0142]
+[TRAIN-R policy=self_v1 seed=2049 step= 300] loss=0.4950 grad=7.9973 gates=[0.0011, -0.0076, -0.0208, 0.0145]
+[TRAIN-R policy=self_v1 seed=2049 step= 400] loss=0.2080 grad=13.4326 gates=[0.0009, -0.007, -0.0209, 0.0121]
+[TRAIN-R policy=self_v1 seed=2049 step= 500] loss=0.1353 grad=2.0732 gates=[0.0017, -0.0068, -0.0202, 0.0126]
+[TRAIN-R policy=self_v1 seed=2049 step= 600] loss=0.3702 grad=10.4074 gates=[0.0017, -0.0064, -0.0198, 0.0129]
+[TRAIN-R policy=self_v1 seed=2049 step= 700] loss=0.1750 grad=1.8029 gates=[0.0014, -0.0062, -0.0213, 0.0138]
+[TRAIN-R policy=self_v1 seed=2049 step= 800] loss=0.2478 grad=7.2368 gates=[0.0018, -0.0071, -0.0193, 0.0133]
+[TRAIN-R policy=self_v1 seed=2049 step= 900] loss=0.2064 grad=5.9668 gates=[0.0015, -0.0067, -0.0208, 0.013]
+[TRAIN-R policy=self_v1 seed=2049 step=1000] loss=0.2388 grad=11.3718 gates=[0.0012, -0.0069, -0.0202, 0.0121]
+[TRAIN-R policy=self_v1 seed=2049 step=1100] loss=0.3266 grad=6.9186 gates=[0.0014, -0.007, -0.0232, 0.013]
+[TRAIN-R policy=self_v1 seed=2049 step=1200] loss=0.3002 grad=11.1264 gates=[0.0015, -0.007, -0.0214, 0.0133]
+[TRAIN-R policy=self_v1 seed=2049 step=1300] loss=0.1110 grad=9.2157 gates=[0.0009, -0.006, -0.0222, 0.0125]
+[TRAIN-R policy=self_v1 seed=2049 step=1400] loss=0.6474 grad=28.8701 gates=[0.0009, -0.0056, -0.0207, 0.0143]
+[TRAIN-R policy=self_v1 seed=2049 step=1499] loss=0.2194 grad=10.9550 gates=[0.001, -0.005, -0.0236, 0.0132]
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=   0] loss=0.4435 grad=0.0061 ||P||=1802.5049 ||P-ctr||=1347.1739
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 100] loss=0.4145 grad=0.0053 ||P||=1801.5122 ||P-ctr||=1347.2213
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 200] loss=0.7208 grad=0.0057 ||P||=1800.7137 ||P-ctr||=1347.3005
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 300] loss=0.9703 grad=0.0068 ||P||=1800.0058 ||P-ctr||=1347.3718
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 400] loss=0.3986 grad=0.0041 ||P||=1799.2676 ||P-ctr||=1347.4429
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 500] loss=0.3228 grad=0.0056 ||P||=1798.5205 ||P-ctr||=1347.5264
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 600] loss=0.4868 grad=0.0027 ||P||=1797.7609 ||P-ctr||=1347.6241
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 700] loss=0.3649 grad=0.0032 ||P||=1797.0023 ||P-ctr||=1347.7338
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 800] loss=0.4831 grad=0.0048 ||P||=1796.2440 ||P-ctr||=1347.8574
+[TRAIN-P_CONST policy=self_v1 seed=2049 step= 900] loss=0.4648 grad=0.0049 ||P||=1795.5258 ||P-ctr||=1347.9937
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=1000] loss=0.4200 grad=0.0042 ||P||=1794.8153 ||P-ctr||=1348.1451
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=1100] loss=0.4904 grad=0.0033 ||P||=1794.1355 ||P-ctr||=1348.3014
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=1200] loss=0.4866 grad=0.0057 ||P||=1793.4694 ||P-ctr||=1348.4627
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=1300] loss=0.2074 grad=0.0025 ||P||=1792.8415 ||P-ctr||=1348.6318
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=1400] loss=0.9135 grad=0.0079 ||P||=1792.2220 ||P-ctr||=1348.8012
+[TRAIN-P_CONST policy=self_v1 seed=2049 step=1499] loss=0.4199 grad=0.0043 ||P||=1791.6140 ||P-ctr||=1348.9772
+[TRAIN-R-AND-PCONST-DONE] policy=self_v1 seed=2049 r=D:\AI\cts_step3_local\out_step3t_exe55\stage2_train\bridge_R_seed2049.pt p=D:\AI\cts_step3_local\out_step3t_exe55\stage2_train\p_const_seed2049.pt

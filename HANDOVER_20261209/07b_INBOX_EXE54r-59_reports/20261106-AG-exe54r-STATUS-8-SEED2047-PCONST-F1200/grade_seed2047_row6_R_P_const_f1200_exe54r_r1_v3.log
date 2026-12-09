@@ -1,0 +1,8 @@
+[LOCAL-SHIM] windows: math-verify 5s daemon-thread timeout shim (matches POSIX signal.alarm timeout_seconds=5)
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0] row6_R_P_const_seed2047: n 1200 strict 171 lenient 195 boxed 776
+[S0-DONE] D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json
+Timeout during comparison
+Timeout during comparison
+Timeout during comparison
+Timeout during comparison

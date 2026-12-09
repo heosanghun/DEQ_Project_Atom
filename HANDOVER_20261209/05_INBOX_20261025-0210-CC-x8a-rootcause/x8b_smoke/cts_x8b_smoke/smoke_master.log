@@ -1,0 +1,21 @@
+=== X8-B smoke start 2026-10-25 01:54:11 ===
+cd5a8e093f2a3c0e76e4bbd2a3d096184ce0c01c4aef1d3fd24e95efd78c344c  /tmp/cts_x8b_stage/g2v12_x8b_latents.py
+2ed1c05a6059d1b127ad881ef587d892c66b16e1d043a928f4bf1f99ef0803fb  /tmp/cts_x8b_stage/g2v12_x8b_train.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_x8b_stage/x8b_runtime.py
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[TR-smoke] rc=0 01:55:05
+[DATA] items 16 of 16 | targets rows dup 0 empty 0 | {'replaced': 8, 'appended': 8, 'skip_no_gold': 0, 'skip_no_target': 0, 'budget_truncated': 5, 'skip_answer_truncated': 0, 'finished_own': 11} | answer_weight 5.0 gen_budget 480 k_unroll 2
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[BRIDGE] layers [10, 20, 30, 40], params 20,971,524, center norm/slot 321.3
+[Step    0] loss 1.0568 ans_ce 8.0479 l_fp 0.00000 res 0.0004 gates [0.0, -0.0, -0.0, -0.0] (1s)
+[Step    4] loss 0.5590 ans_ce 6.8019 l_fp 0.00004 res 0.0071 gates [0.001, -0.0, 0.0, -0.001] (4s)
+[SAVE] /tmp/cts_x8b_smoke/bridge_S.pt /tmp/cts_x8b_smoke/deq_S.pt updates 5 skipped 0
+[LAT-smoke] rc=0 01:55:30 [SAVE] items 8 missing 0 -> /tmp/cts_x8b_smoke/lat_S.pt; res_last mean 0.00767
+[PROBE] torch 2.11.0+cu128 policy fp32_trainables_bf16_frozen_v1
+[PROBE] step 0 changed_elems 680420/3980801 (0.171) tensors_changed 40/218 task_grad {'item': 14, 'read': {'l2': 0.0, 'nonzero_tensors': 0, 'none_tensors': 178}, 'fp': {'l2': 0.00011255199206061661, 'nonzero_tensors': 40, 'none_tensors': 178}}
+[PROBE] step 1 changed_elems 687611/3980801 (0.173) tensors_changed 40/218 task_grad {'item': 30, 'read': {'l2': 0.002909068949520588, 'nonzero_tensors': 40, 'none_tensors': 178}, 'fp': {'l2': 0.0050392295233905315, 'nonzero_tensors': 40, 'none_tensors': 178}}
+[PROBE] step 2 changed_elems 687602/3980801 (0.173) tensors_changed 40/218 task_grad {'item': 41, 'read': {'l2': 0.008246532641351223, 'nonzero_tensors': 40, 'none_tensors': 178}, 'fp': {'l2': 0.010570365935564041, 'nonzero_tensors': 40, 'none_tensors': 178}}
+[PROBE] step 3 changed_elems 687606/3980801 (0.173) tensors_changed 40/218 task_grad {'item': 55, 'read': {'l2': 0.004730229265987873, 'nonzero_tensors': 40, 'none_tensors': 178}, 'fp': {'l2': 0.011009221896529198, 'nonzero_tensors': 40, 'none_tensors': 178}}
+[PROBE] step 4 changed_elems 687605/3980801 (0.173) tensors_changed 40/218 task_grad {'item': 75, 'read': {'l2': 0.023977531120181084, 'nonzero_tensors': 40, 'none_tensors': 178}, 'fp': {'l2': 0.019584152847528458, 'nonzero_tensors': 40, 'none_tensors': 178}}
+[PROBE] dtypes ['torch.float32']
+=== X8-B smoke end 2026-10-25 01:55:30 ===

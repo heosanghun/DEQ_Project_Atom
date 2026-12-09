@@ -1,0 +1,23 @@
+{
+ "L1 - L0": [
+  -0.006667,
+  -0.015,
+  0.0
+ ],
+ "L1 - L2": [
+  -0.003333,
+  -0.011667,
+  0.005
+ ],
+ "counts": {
+  "L0": 11,
+  "L1": 7,
+  "L2": 9
+ },
+ "dev_order_sha256": "e93611a3994ce1aec34d1900955e511f2f699750b90bd2803d65b7ed0969f61d",
+ "latents_sha256": {
+  "L0": "c45aaf5fdf517b23bd2f2e748cb2c1f4f974dc7085ec5f51f1b8fc68e24eedcc",
+  "L1": "7cfbded8e1fdf6904f71bbc0ef691162a56caf93c2b2c5e5daa21bddf7a716ce",
+  "L2": "4413451c4115d9b8ff486feb3275e6405a0a21fa6531936d8b0bfa258555a8cc"
+ }
+}

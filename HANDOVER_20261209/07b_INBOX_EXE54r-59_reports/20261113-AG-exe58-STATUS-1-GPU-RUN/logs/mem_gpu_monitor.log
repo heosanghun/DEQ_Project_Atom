@@ -1,0 +1,65 @@
+=== MONITOR 2026-11-13T16:42:06+09:00 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251           3         207           0          40         246
+Swap:              1           0           1
+index, uuid, memory.used [MiB], utilization.gpu [%]
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, 29 MiB, 0 %
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, 19 MiB, 0 %
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, 19 MiB, 0 %
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, 19 MiB, 0 %
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 19 MiB, 0 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 19 MiB, 0 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 19 MiB, 0 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 19 MiB, 0 %
+=== MONITOR 2026-11-13T16:47:06+09:00 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251          21         188           0          41         227
+Swap:              1           0           1
+index, uuid, memory.used [MiB], utilization.gpu [%]
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, 29 MiB, 0 %
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, 19 MiB, 0 %
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, 19 MiB, 0 %
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, 19 MiB, 0 %
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 19 MiB, 0 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 18770 MiB, 47 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 18474 MiB, 34 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 17876 MiB, 29 %
+=== MONITOR 2026-11-13T16:52:07+09:00 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251          16         192           0          42         233
+Swap:              1           0           1
+index, uuid, memory.used [MiB], utilization.gpu [%]
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, 29 MiB, 0 %
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, 19 MiB, 0 %
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, 19 MiB, 0 %
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, 19 MiB, 0 %
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 19 MiB, 0 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 18436 MiB, 33 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 18072 MiB, 35 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 19 MiB, 0 %
+=== MONITOR 2026-11-13T16:57:07+09:00 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251          16         193           0          42         233
+Swap:              1           0           1
+index, uuid, memory.used [MiB], utilization.gpu [%]
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, 29 MiB, 0 %
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, 19 MiB, 0 %
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, 19 MiB, 0 %
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, 19 MiB, 0 %
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 19 MiB, 0 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 18852 MiB, 43 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 18522 MiB, 45 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 19 MiB, 0 %
+=== MONITOR 2026-11-13T17:02:07+09:00 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251          16         193           0          42         233
+Swap:              1           0           1
+index, uuid, memory.used [MiB], utilization.gpu [%]
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, 29 MiB, 0 %
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, 19 MiB, 0 %
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, 19 MiB, 0 %
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, 19 MiB, 0 %
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 19 MiB, 0 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 18926 MiB, 42 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 17936 MiB, 37 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 19 MiB, 0 %

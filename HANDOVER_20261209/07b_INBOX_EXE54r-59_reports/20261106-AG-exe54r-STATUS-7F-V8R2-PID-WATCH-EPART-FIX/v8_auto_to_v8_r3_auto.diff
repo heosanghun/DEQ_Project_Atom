@@ -1,0 +1,609 @@
+--- exe54r_stage_b_server_v8_auto.sh
++++ exe54r_stage_b_server_v8_r3_auto.sh
+@@ -1,19 +1,20 @@
+ #!/usr/bin/env bash
+-# EXE-261106-54R Stage B Auto-Start Launcher v8 (CC b84c0b12 / 598f3d9 / 122f783 / d6db558 / a1724e38 / 8174d4b, Codex 3c8375f / 944bf4b).
++# EXE-261106-54R Stage B Auto-Start Launcher v8_r3 (CC 6d0d840 / b84c0b12 / 598f3d9 / 122f783 / d6db558 / a1724e38 / 8174d4b, Codex 53fbdcf / 2ec2006 / 3c8375f / 944bf4b).
+ # Supports 1 to 3 allowed GPUs (nvidia-smi indices 1,3,4,5,6,7 by UUID; NEVER 0 or 2).
+-# Cooperative STOP design (CC b84c0b12):
++# Cooperative STOP design (CC b84c0b12) + Codex 2ec2006 §3.1-3.3 hardening:
+ # 1. Zero 0x00 NUL bytes and zero signal calls in launcher.
+-# 2. If the watcher detects a non-CTS process on target GPUs or if the watcher query fails, it ONLY creates
+-#    $O/STOP in the current run output folder $O (plus NON_CTS_GPU_INTRUSION.flag or WATCHER_ERROR.flag) and exits.
+-#    No signals are sent to any process.
+-# 3. Compute scripts (enc31_latents_exe54r_v2.py, g2v13_enc_zstar_run_r3_exe54r_v2.py) record their own PID and
++# 2. Watcher creates $O/STOP on foreign GPU process, watcher query error, or unexpected watcher exit;
++#    check_watcher_ok also creates $O/STOP if watcher PID is not alive in $PROC_ROOT.
++#    Watcher exit flag is scoped to current run ($O/WATCHER_EXIT_${RUN_INSTANCE_ID}.flag) so prior flags never stop a new watcher.
++# 3. Compute scripts (enc31_latents_exe54r_v3.py, g2v13_enc_zstar_run_r3_exe54r_v2.py) record self PID and
+ #    CTS_STAGE_B_RUN_ID to $O/pids/<shard>.pid at startup, save 25-item chunks, and exit cleanly with rc 3
+ #    immediately after saving a 25-item chunk if $O/STOP exists.
+-# 4. Shards are launched directly via nohup "$PY" -B script.py ... & without shell wrapper functions.
+-# 5. Claim release condition: cleanup_and_release_claim polls all PIDs in $O/pids/*.pid up to 30 minutes
+-#    (1800s default, configurable via CTS_STAGE_B_WAIT_MAX_SEC) and appends released_at to ~/GPU_CLAIMS.md
+-#    ONLY after confirming /proc/<pid> no longer exists for every recorded PID. If any recorded PID remains
+-#    alive after the timeout, it writes $O/STILL_ALIVE_PID.flag, does NOT release ~/GPU_CLAIMS.md, and exits 1.
++# 4. Existing shard files/rc are pre-validated before launching any background shard. Every launched $! PID is
++#    immediately recorded in $O/launched_compute_pids.list and LAUNCHED_COMPUTE_PIDS.
++# 5. Claim release condition: cleanup_and_release_claim checks the union of $O/pids/*.pid, $O/launched_compute_pids.list,
++#    and shell PID arrays (LAUNCHED_COMPUTE_PIDS, DEV25_PIDS, F_PIDS, PIDS_DEV, PIDS_F). If any .pid file is partial/invalid,
++#    or any launched child never completed registration in $O/pids/*.pid, or any tracked PID still has $PROC_ROOT/<pid>
++#    after up to 30 minutes (1800s default), it writes $O/STILL_ALIVE_PID.flag, does NOT release ~/GPU_CLAIMS.md, and exits 1.
+ # 6. Fresh mode directory validation occurs before installing EXIT trap so fresh rejection never touches $O or ~/GPU_CLAIMS.md.
+ set -uo pipefail
+ MODE=${1:-fresh}
+@@ -33,14 +34,16 @@
+ OLD_V5_O=$B_ROOT/exe54r_stage_b_out_v5
+ OLD_V6_O=$B_ROOT/exe54r_stage_b_out_v6
+ OLD_V7_O=$B_ROOT/exe54r_stage_b_out_v7_r2
+-O=${3:-$B_ROOT/exe54r_stage_b_out_v8}
++O=${3:-$B_ROOT/exe54r_stage_b_out_v8_r3}
+ CLAIMS_FILE=/home/shoon/GPU_CLAIMS.md
+ PROC_ROOT=${CTS_STAGE_B_PROC_ROOT:-/proc}
+ WAIT_MAX_SEC=${CTS_STAGE_B_WAIT_MAX_SEC:-1800}
+ WATCHER_INTERVAL_SEC=${CTS_STAGE_B_WATCHER_INTERVAL_SEC:-30}
++PID_REG_WAIT_SEC=${CTS_STAGE_B_PID_REG_WAIT_SEC:-30}
+ LAUNCHER_PID=$$
+ RUN_INSTANCE_ID="exe54r_b_${LAUNCHER_PID}_$(date '+%s')"
+ export CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID"
++WATCHER_EXIT_FLAG="$O/WATCHER_EXIT_${RUN_INSTANCE_ID}.flag"
+ 
+ FORBIDDEN_U0=GPU-71be98b0-6b81-9257-c622-97dc97d46480
+ FORBIDDEN_U2=GPU-c81311d8-d210-3857-843e-bb38d24771e1
+@@ -55,6 +58,11 @@
+ CLAIM_APPENDED=0
+ WATCHER_PID=""
+ STILL_ALIVE_REMAINING=0
++LAUNCHED_COMPUTE_PIDS=()
++DEV25_PIDS=()
++F_PIDS=()
++PIDS_DEV=()
++PIDS_F=()
+ 
+ read_proc_cmdline_spaces() {
+   local cfile="$1"
+@@ -79,18 +87,56 @@
+   esac
+ }
+ 
+-read_recorded_pids() {
++extract_pid_from_file() {
++  local f="$1"
++  [ -f "$f" ] || return 1
++  local extracted
++  extracted=$(grep -o '"pid":[[:space:]]*[0-9][0-9]*' "$f" 2>/dev/null | grep -o '[0-9][0-9]*$' || true)
++  if [ -z "$extracted" ]; then
++    extracted=$(tr -d ' \r' < "$f" 2>/dev/null | grep '^[0-9][0-9]*$' || true)
++  fi
++  if [ -n "$extracted" ]; then
++    echo "$extracted"
++    return 0
++  fi
++  return 1
++}
++
++record_launcher_pid() {
++  local child_pid="$1"
++  local shard_tag="$2"
++  local pids_dir="${3:-$O/pids}"
++  local out_dir
++  out_dir=$(dirname "$pids_dir")
++  mkdir -p "$pids_dir" || return 1
++  case "$child_pid" in
++    ''|*[!0-9]*)
++      echo "[LAUNCHER_PID_INVALID] shard=$shard_tag pid=$child_pid ts=$(date '+%F %T')" | tee -a "$out_dir/STOP" >&2
++      return 1
++      ;;
++  esac
++  local lfile="$pids_dir/${shard_tag}.launcher.pid"
++  if [ -e "$lfile" ]; then
++    lfile="$pids_dir/${shard_tag}_${RUN_INSTANCE_ID:-$$}_${child_pid}.launcher.pid"
++  fi
++  if ! printf '{"pid": %s, "run_id": "%s", "shard": "%s", "source": "launcher"}\n' "$child_pid" "${RUN_INSTANCE_ID:-}" "$shard_tag" > "$lfile"; then
++    echo "[LAUNCHER_PID_WRITE_FAIL] shard=$shard_tag file=$lfile ts=$(date '+%F %T')" | tee -a "$out_dir/STOP" >&2
++    return 1
++  fi
++  echo "$child_pid" >> "$out_dir/launched_compute_pids.list"
++  LAUNCHED_COMPUTE_PIDS+=("$child_pid")
++  return 0
++}
++
++read_recorded_launcher_pids() {
+   local pids_dir="$1"
+   [ -d "$pids_dir" ] || return 0
+   local f
+   local extracted
+   local seen=" "
+-  for f in "$pids_dir"/*.pid; do
++  for f in "$pids_dir"/*.launcher.pid; do
+     [ -f "$f" ] || continue
+-    extracted=$(grep -o '"pid":[[:space:]]*[0-9][0-9]*' "$f" 2>/dev/null | grep -o '[0-9][0-9]*$' || true)
+-    if [ -z "$extracted" ]; then
+-      extracted=$(tr -d ' \r' < "$f" 2>/dev/null | grep '^[0-9][0-9]*$' || true)
+-    fi
++    extracted=$(extract_pid_from_file "$f" || true)
+     if [ -n "$extracted" ]; then
+       case "$seen" in
+         *" $extracted "*) ;;
+@@ -103,6 +149,119 @@
+   done
+ }
+ 
++read_recorded_python_pids() {
++  local pids_dir="$1"
++  [ -d "$pids_dir" ] || return 0
++  local f
++  local extracted
++  local seen=" "
++  for f in "$pids_dir"/*.pid; do
++    [ -f "$f" ] || continue
++    case "$f" in
++      *.launcher.pid) continue ;;
++    esac
++    extracted=$(extract_pid_from_file "$f" || true)
++    if [ -n "$extracted" ]; then
++      case "$seen" in
++        *" $extracted "*) ;;
++        *)
++          seen="$seen $extracted "
++          echo "$extracted"
++          ;;
++      esac
++    fi
++  done
++}
++
++read_recorded_pids() {
++  local pids_dir="$1"
++  [ -d "$pids_dir" ] || return 0
++  local p
++  local seen=" "
++  for p in $(read_recorded_launcher_pids "$pids_dir") $(read_recorded_python_pids "$pids_dir"); do
++    case "$seen" in
++      *" $p "*) ;;
++      *)
++        seen="$seen $p "
++        echo "$p"
++        ;;
++    esac
++  done
++}
++
++count_invalid_pid_files() {
++  local pids_dir="$1"
++  [ -d "$pids_dir" ] || { echo 0; return 0; }
++  local f
++  local extracted
++  local bad=0
++  for f in "$pids_dir"/*.launcher.pid "$pids_dir"/*.pid; do
++    [ -f "$f" ] || continue
++    extracted=$(extract_pid_from_file "$f" || true)
++    if [ -z "$extracted" ]; then
++      bad=$((bad + 1))
++    fi
++  done
++  echo "$bad"
++}
++
++read_launched_pids() {
++  local out_dir="$1"
++  local p
++  local seen=" "
++  if [ -f "$out_dir/launched_compute_pids.list" ]; then
++    for p in $(tr -d '\r' < "$out_dir/launched_compute_pids.list" 2>/dev/null || true); do
++      case "$p" in
++        ''|*[!0-9]*) ;;
++        *)
++          case "$seen" in
++            *" $p "*) ;;
++            *) seen="$seen $p "; echo "$p" ;;
++          esac
++          ;;
++      esac
++    done
++  fi
++  local arr_pids=()
++  if [ "${#LAUNCHED_COMPUTE_PIDS[@]}" -gt 0 ]; then arr_pids+=("${LAUNCHED_COMPUTE_PIDS[@]}"); fi
++  if [ "${#DEV25_PIDS[@]}" -gt 0 ]; then arr_pids+=("${DEV25_PIDS[@]}"); fi
++  if [ "${#F_PIDS[@]}" -gt 0 ]; then arr_pids+=("${F_PIDS[@]}"); fi
++  if [ "${#PIDS_DEV[@]}" -gt 0 ]; then arr_pids+=("${PIDS_DEV[@]}"); fi
++  if [ "${#PIDS_F[@]}" -gt 0 ]; then arr_pids+=("${PIDS_F[@]}"); fi
++  if [ "${#arr_pids[@]}" -gt 0 ]; then
++    for p in "${arr_pids[@]}"; do
++      case "$p" in
++        ''|*[!0-9]*) ;;
++        *)
++          case "$seen" in
++            *" $p "*) ;;
++            *) seen="$seen $p "; echo "$p" ;;
++          esac
++          ;;
++      esac
++    done
++  fi
++}
++
++wait_for_child_pid_registration() {
++  local child_pid="$1"
++  local pids_dir="$2"
++  local proc_root="${3:-$PROC_ROOT}"
++  local max_reg_wait="${4:-${PID_REG_WAIT_SEC:-30}}"
++  local w=0
++  while [ "$w" -lt "$max_reg_wait" ]; do
++    if pid_in_recorded_pids "$child_pid" "$pids_dir"; then
++      return 0
++    fi
++    if [ ! -d "$proc_root/$child_pid" ]; then
++      break
++    fi
++    sleep 1
++    w=$((w + 1))
++  done
++  pid_in_recorded_pids "$child_pid" "$pids_dir"
++}
++
+ pid_in_recorded_pids() {
+   local target_pid="$1"
+   local pids_dir="$2"
+@@ -121,7 +280,10 @@
+   local cmdline="$3"
+   [ -n "$cmdline" ] || return 1
+   case "$cmdline" in
++    *"$stage_dir/enc31_latents_exe54r_v3_r2.py"*"--out $out_dir/"*) return 0 ;;
++    *"$stage_dir/enc31_latents_exe54r_v3.py"*"--out $out_dir/"*) return 0 ;;
+     *"$stage_dir/enc31_latents_exe54r_v2.py"*"--out $out_dir/"*) return 0 ;;
++    *"$stage_dir/g2v13_enc_zstar_run_r3_exe54r_v3.py"*"--out $out_dir/"*) return 0 ;;
+     *"$stage_dir/g2v13_enc_zstar_run_r3_exe54r_v2.py"*"--out $out_dir/"*) return 0 ;;
+     *) return 1 ;;
+   esac
+@@ -147,20 +309,36 @@
+   local pids_dir="$1"
+   local proc_root="${2:-$PROC_ROOT}"
+   local max_wait_sec="${3:-$WAIT_MAX_SEC}"
++  local out_dir
++  out_dir=$(dirname "$pids_dir")
+   local waited=0
+   local alive_count=0
++  local invalid_files=0
++  local unreg_count=0
+   local p
+-  local recorded_list=()
+   while [ "$waited" -lt "$max_wait_sec" ]; do
+     alive_count=0
+-    recorded_list=()
++    invalid_files=$(count_invalid_pid_files "$pids_dir")
++    unreg_count=0
++    local rec_seen=" "
+     for p in $(read_recorded_pids "$pids_dir"); do
+-      recorded_list+=("$p")
++      rec_seen="$rec_seen $p "
+       if [ -d "$proc_root/$p" ]; then
+         alive_count=$((alive_count + 1))
+       fi
+     done
+-    if [ "$alive_count" -eq 0 ]; then
++    for p in $(read_launched_pids "$out_dir"); do
++      case "$rec_seen" in
++        *" $p "*) ;;
++        *)
++          unreg_count=$((unreg_count + 1))
++          if [ -d "$proc_root/$p" ]; then
++            alive_count=$((alive_count + 1))
++          fi
++          ;;
++      esac
++    done
++    if [ "$alive_count" -eq 0 ] && [ "$invalid_files" -eq 0 ] && [ "$unreg_count" -eq 0 ]; then
+       break
+     fi
+     sleep 1
+@@ -168,20 +346,38 @@
+   done
+ 
+   alive_count=0
++  invalid_files=$(count_invalid_pid_files "$pids_dir")
++  unreg_count=0
++  local recorded_list=()
+   local alive_list=()
+-  recorded_list=()
++  local unreg_list=()
++  local rec_seen=" "
+   for p in $(read_recorded_pids "$pids_dir"); do
+     recorded_list+=("$p")
++    rec_seen="$rec_seen $p "
+     if [ -d "$proc_root/$p" ]; then
+       alive_count=$((alive_count + 1))
+       alive_list+=("$p")
+     fi
+   done
+-
+-  echo "[WAIT_RECORDED_PIDS] recorded_count=${#recorded_list[@]} waited_s=$waited max_wait_s=$max_wait_sec remaining_alive=$alive_count"
+-  if [ "$alive_count" -gt 0 ]; then
++  for p in $(read_launched_pids "$out_dir"); do
++    case "$rec_seen" in
++      *" $p "*) ;;
++      *)
++        unreg_count=$((unreg_count + 1))
++        unreg_list+=("$p")
++        if [ -d "$proc_root/$p" ]; then
++          alive_count=$((alive_count + 1))
++          alive_list+=("$p")
++        fi
++        ;;
++    esac
++  done
++
++  echo "[WAIT_RECORDED_PIDS] recorded_count=${#recorded_list[@]} invalid_pid_files=$invalid_files unregistered_launched=$unreg_count waited_s=$waited max_wait_s=$max_wait_sec remaining_alive=$alive_count"
++  if [ "$alive_count" -gt 0 ] || [ "$invalid_files" -gt 0 ] || [ "$unreg_count" -gt 0 ]; then
+     STILL_ALIVE_REMAINING=1
+-    echo "[STILL_ALIVE_PID] remaining_pids=${alive_list[*]:-} after ${waited}s (max=${max_wait_sec}s)" | tee "$O/STILL_ALIVE_PID.flag"
++    echo "[STILL_ALIVE_PID] remaining_pids=${alive_list[*]:-} invalid_pid_files=$invalid_files unregistered_launched=${unreg_list[*]:-} after ${waited}s (max=${max_wait_sec}s)" | tee "$out_dir/STILL_ALIVE_PID.flag"
+     return 1
+   fi
+   return 0
+@@ -193,11 +389,12 @@
+   if [ "$OWNERSHIP_ACQUIRED" -ne 1 ]; then
+     return 0
+   fi
+-  touch "$O/WATCHER_EXIT.flag" 2>/dev/null || true
++  local exit_flag="${WATCHER_EXIT_FLAG:-$O/WATCHER_EXIT_${RUN_INSTANCE_ID:-default}.flag}"
++  touch "$exit_flag" 2>/dev/null || true
+   wait_recorded_pids_and_check "$O/pids" "$proc_root" "$max_wait_sec"
+   local wait_rc=$?
+   if [ "$wait_rc" -ne 0 ] || [ "$STILL_ALIVE_REMAINING" -eq 1 ] || [ -e "$O/STILL_ALIVE_PID.flag" ]; then
+-    echo "[FATAL] Recorded compute process in $O/pids/*.pid remained alive after ${max_wait_sec}s wait; refusing to release $CLAIMS_FILE (CC b84c0b12 sec 2.4)"
++    echo "[FATAL] Recorded or launched compute process in $O remained alive or unregistered after ${max_wait_sec}s wait; refusing to release $CLAIMS_FILE (CC b84c0b12 sec 2.4 / Codex 2ec2006 sec 3.1)"
+     return 1
+   fi
+   if [ "$CLAIM_APPENDED" -eq 1 ]; then
+@@ -209,8 +406,39 @@
+   return 0
+ }
+ 
++wait_compute_pid_with_watcher_check() {
++  local target_pid="$1"
++  local stage_label="${2:-compute}"
++  local proc_root="${3:-$PROC_ROOT}"
++  local watcher_died=0
++  while [ -d "$proc_root/$target_pid" ]; do
++    if [ -z "${WATCHER_PID:-}" ] || [ ! -d "$proc_root/$WATCHER_PID" ]; then
++      if [ ! -e "$O/STOP" ]; then
++        echo "[WATCHER_DEAD_DURING_WAIT] watcher_pid=${WATCHER_PID:-none} target_pid=$target_pid stage=$stage_label ts=$(date '+%F %T')" | tee "$O/WATCHER_ERROR.flag" >> "$O/STOP"
++      fi
++      watcher_died=1
++    fi
++    sleep 1
++  done
++  wait "$target_pid"
++  local w_rc=$?
++  if [ -z "${WATCHER_PID:-}" ] || [ ! -d "$proc_root/$WATCHER_PID" ]; then
++    if [ ! -e "$O/STOP" ]; then
++      echo "[WATCHER_DEAD_AFTER_WAIT] watcher_pid=${WATCHER_PID:-none} target_pid=$target_pid stage=$stage_label ts=$(date '+%F %T')" | tee "$O/WATCHER_ERROR.flag" >> "$O/STOP"
++    fi
++    watcher_died=1
++  fi
++  if [ "$w_rc" -ne 0 ]; then
++    return "$w_rc"
++  fi
++  if [ "$watcher_died" -ne 0 ]; then
++    return 1
++  fi
++  return 0
++}
++
+ fail() { echo "[FATAL] $*"; echo "=== EXE54R STAGE B FAILED $(date '+%F %T') ==="; exit 1; }
+-echo "=== EXE54R STAGE B V8 AUTO $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) gpus=$GPU_UUID_CSV out=$O run_id=$RUN_INSTANCE_ID ==="
++echo "=== EXE54R STAGE B V8_R3 AUTO $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) gpus=$GPU_UUID_CSV out=$O run_id=$RUN_INSTANCE_ID ==="
+ 
+ # Validate $O and mode BEFORE installing EXIT trap so fresh rejection NEVER calls cleanup_and_release_claim (CC 598f3d9 L6)
+ [ "$O" != "$OLD_FAILED_O" ] && [ "$O" != "$OLD_V5_O" ] && [ "$O" != "$OLD_V6_O" ] && [ "$O" != "$OLD_V7_O" ] || fail "Refusing to reuse previous output dir $O"
+@@ -253,10 +481,11 @@
+ OWNERSHIP_ACQUIRED=1
+ trap 'cleanup_and_release_claim "$PROC_ROOT" "$WAIT_MAX_SEC" || exit 1' EXIT
+ echo "$RUN_INSTANCE_ID" >> "$O/run_instance_ids.list"
+-
+-(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v8_auto.txt) || fail "stage_b_v8_auto SHA mismatch"
++touch "$O/launched_compute_pids.list"
++
++(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v8_r3_auto.txt) || fail "stage_b_v8_r3_auto SHA mismatch"
+ (cd $ST21 && sha256sum -c SHA256SUMS.txt && sha256sum -c SHA256SUMS_r3.txt) || fail "enc21_stage SHA mismatch"
+-sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $STAGE/enc31_latents_exe54r_v2.py $STAGE/g2v13_enc_zstar_run_r3_exe54r_v2.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
++sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $STAGE/enc31_latents_exe54r_v3_r2.py $STAGE/g2v13_enc_zstar_run_r3_exe54r_v3.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
+ 
+ [ "$(sha256sum $ST21/enc_helpers.py | cut -d' ' -f1)" = "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e" ] || fail "enc_helpers sha"
+ [ "$(sha256sum $ST21/g2v13_enc_zstar_run_r3.py | cut -d' ' -f1)" = "fe41a35625a052522adee04bebe07053fafdab282b9cff8e9bd71346375ec6cb" ] || fail "g2v13_r3 sha"
+@@ -308,7 +537,7 @@
+                     cmd = open(f"{proc_root}/{pid}/cmdline", "rb").read().decode("utf-8", errors="ignore").replace(nul_sep, " ").strip()
+                 except Exception:
+                     cmd = "<unreadable>"
+-                if "exe54r_stage_b_server_v8_auto.sh" in cmd:
++                if "exe54r_stage_b_server_v8" in cmd:
+                     continue
+                 print(f"[ENV_CONFLICT] pid={pid} uuid={u} idx={idx_str} cvd={val} cmd={cmd[:120]}")
+                 sys.exit(1)
+@@ -335,21 +564,30 @@
+ ## [CTS_EXE54R] EXE-54R stage B (CC DECISION 122f783 / 8174d4b / b84c0b12)
+ - claimed_at: $CLAIM_TS
+ - gpu_index: $CLAIMED_INDICES_CSV  (uuid $GPU_UUID_CSV)
+-- note: auto-started on idle allowed GPUs per CC 122f783 sec 2.1 and b84c0b12 v8 cooperative STOP
++- note: auto-started on idle allowed GPUs per CC 122f783 sec 2.1 and b84c0b12 v8_r3 cooperative STOP
+ - expected duration: ~5 h
+-- release_when: stage B finished or failed (after all pids/*.pid terminate)
++- release_when: stage B finished or failed (after all pids/*.pid and launched children terminate)
+ EOF
+ CLAIM_APPENDED=1
+ echo "[GPU_CLAIMS_CLAIMED] claimed_at=$CLAIM_TS indices=$CLAIMED_INDICES_CSV uuids=$GPU_UUID_CSV sha256=$(sha256sum "$CLAIMS_FILE" | cut -d' ' -f1)"
+ 
+-# Background watcher (CC b84c0b12 sec 2.1): creates $O/STOP ONLY on foreign process or query error; sends zero signals.
++# Background watcher (CC b84c0b12 sec 2.1 & Codex 2ec2006 sec 3.2):
++# Creates $O/STOP on foreign process, query error, or unexpected watcher exit; uses run-scoped WATCHER_EXIT_FLAG; sends zero signals.
+ (
+   WATCHER_SELF_PID=$BASHPID
++  local_exit_flag="${WATCHER_EXIT_FLAG:-$O/WATCHER_EXIT_${RUN_INSTANCE_ID:-default}.flag}"
++  watcher_unexpected_exit_trap() {
++    local w_rc=$?
++    if [ ! -e "$O/STAGE_B_DONE.flag" ] && [ ! -e "$local_exit_flag" ] && [ ! -e "$O/STOP" ]; then
++      echo "[WATCHER_UNEXPECTED_EXIT] watcher_pid=${WATCHER_SELF_PID:-} rc=$w_rc ts=$(date '+%F %T')" | tee "$O/WATCHER_ERROR.flag" >> "$O/STOP"
++    fi
++  }
++  trap watcher_unexpected_exit_trap EXIT
+   cycle=0
+-  while [ ! -e "$O/STOP" ] && [ ! -e "$O/STAGE_B_DONE.flag" ] && [ ! -e "$O/WATCHER_EXIT.flag" ]; do
++  while [ ! -e "$O/STOP" ] && [ ! -e "$O/STAGE_B_DONE.flag" ] && [ ! -e "$local_exit_flag" ]; do
+     s_i=0
+     while [ "$s_i" -lt "$WATCHER_INTERVAL_SEC" ]; do
+-      if [ -e "$O/STOP" ] || [ -e "$O/STAGE_B_DONE.flag" ] || [ -e "$O/WATCHER_EXIT.flag" ]; then
++      if [ -e "$O/STOP" ] || [ -e "$O/STAGE_B_DONE.flag" ] || [ -e "$local_exit_flag" ]; then
+         exit 0
+       fi
+       sleep 1
+@@ -373,7 +611,7 @@
+           continue
+         fi
+         cmdline=$(read_proc_cmdline_spaces "$PROC_ROOT/$pid/cmdline")
+-        if ! is_owned_stage_b_compute_pid "$pid" "$O" "$STAGE" "$cmdline" "$PROC_ROOT" "$RUN_INSTANCE_ID"; then
++        if ! is_owned_stage_b_compute_pid "$pid" "$O" "$STAGE" "$cmdline" "$PROC_ROOT" "${RUN_INSTANCE_ID:-}"; then
+           msg="[INTRUSION_STOP] Non-CTS process on $u: pid=$pid cmd=$cmdline ts=$(date '+%F %T')"
+           echo "$msg" | tee "$O/NON_CTS_GPU_INTRUSION.flag" >> "$O/STOP"
+           exit 1
+@@ -383,16 +621,18 @@
+   done
+ ) &
+ WATCHER_PID=$!
+-echo "[WATCHER_STARTED] watcher_pid=$WATCHER_PID launcher_pid=$LAUNCHER_PID target_uuids=$GPU_UUID_CSV"
++echo "[WATCHER_STARTED] watcher_pid=$WATCHER_PID launcher_pid=$LAUNCHER_PID target_uuids=$GPU_UUID_CSV exit_flag=$WATCHER_EXIT_FLAG"
+ 
+ check_watcher_ok() {
++  if [ -z "${WATCHER_PID:-}" ] || [ ! -d "$PROC_ROOT/$WATCHER_PID" ]; then
++    msg="[WATCHER_DEAD_STOP] GPU watcher process (${WATCHER_PID:-none}) is not alive in $PROC_ROOT ts=$(date '+%F %T')"
++    echo "$msg" | tee "$O/WATCHER_ERROR.flag" >> "$O/STOP"
++    fail "GPU watcher process (${WATCHER_PID:-none}) is not alive in $PROC_ROOT (STOP written)"
++  fi
+   [ ! -e "$O/NON_CTS_GPU_INTRUSION.flag" ] || fail "Cooperative STOP triggered by non-CTS GPU process ($(cat "$O/NON_CTS_GPU_INTRUSION.flag" 2>/dev/null))"
+   [ ! -e "$O/WATCHER_ERROR.flag" ] || fail "Cooperative STOP triggered by GPU watcher query failure ($(cat "$O/WATCHER_ERROR.flag" 2>/dev/null))"
+   [ ! -e "$O/STOP" ] || fail "Cooperative STOP file present ($O/STOP: $(cat "$O/STOP" 2>/dev/null))"
+   [ ! -e "$O/STILL_ALIVE_PID.flag" ] || fail "Aborted due to remaining compute process ($(cat "$O/STILL_ALIVE_PID.flag" 2>/dev/null))"
+-  if [ -z "$WATCHER_PID" ] || [ ! -d "$PROC_ROOT/$WATCHER_PID" ]; then
+-    fail "GPU watcher process ($WATCHER_PID) is not alive in $PROC_ROOT"
+-  fi
+ }
+ 
+ # ==============================================================================
+@@ -401,9 +641,11 @@
+ check_watcher_ok
+ if [ ! -e "$O/enc_dev25.pt" ]; then
+   echo "[DEV25_E] start on U_PRIMARY ($U_PRIMARY) $(date '+%F %T')"
+-  CUDA_VISIBLE_DEVICES="$U_PRIMARY" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/enc31_latents_exe54r_v2.py"     --helper "$ST21/enc_helpers.py"     --ids_json "$STAGE/dev25_ids.json"     --out "$O/enc_dev25.pt"     --scale_s 2.513243087120274     --chunk 25     --shard_id "enc_dev25" > "$O/enc_dev25.log" 2>&1 &
++  CUDA_VISIBLE_DEVICES="$U_PRIMARY" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/enc31_latents_exe54r_v3_r2.py"     --helper "$ST21/enc_helpers.py"     --ids_json "$STAGE/dev25_ids.json"     --f_ids_json "$STAGE/F_ids.json"     --out "$O/enc_dev25.pt"     --scale_s 2.513243087120274     --chunk 25     --shard_id "enc_dev25" > "$O/enc_dev25.log" 2>&1 &
+   PID_E25=$!
+-  wait "$PID_E25"
++  record_launcher_pid "$PID_E25" "enc_dev25" "$O/pids" || fail "Failed to record launcher PID for enc_dev25"
++  wait_for_child_pid_registration "$PID_E25" "$O/pids" "$PROC_ROOT" "$PID_REG_WAIT_SEC" || true
++  wait_compute_pid_with_watcher_check "$PID_E25" "enc_dev25" "$PROC_ROOT"
+   rc=$?
+   echo "$rc" > "$O/rc_enc_dev25"
+   echo "[DEV25_E] pid=$PID_E25 rc=$rc $(date '+%F %T') $(grep -h -E 'SAVE|STOP' "$O/enc_dev25.log" | tail -n 1 | cut -c1-200)"
+@@ -439,25 +681,37 @@
+ print(f"[DEV25_SHARDS_{n_sh}GPU]", [len(ids[i::n_sh]) for i in range(n_sh)])
+ PYEOF
+ 
++  # Pre-validate all existing dev25 shards BEFORE launching any background shard (Codex 2ec2006 sec 3.1)
++  for ((i=0; i<NUM_SHARDS; i++)); do
++    if [ -s "$O/zstar_dev25_s$i.pt" ]; then
++      [ -f "$O/rc_dev25_s$i" ] && [ "$(cat "$O/rc_dev25_s$i")" = "0" ] || fail "Existing zstar_dev25_s$i.pt without rc=0"
++    fi
++  done
++
+   echo "[DEV25_Z] start $NUM_SHARDS shard(s) on $GPU_UUID_CSV $(date '+%F %T')"
+   DEV25_PIDS=()
+   DEV25_SHARD_IDXS=()
+   for ((i=0; i<NUM_SHARDS; i++)); do
+     if [ -s "$O/zstar_dev25_s$i.pt" ]; then
+-      [ -f "$O/rc_dev25_s$i" ] && [ "$(cat "$O/rc_dev25_s$i")" = "0" ] || fail "Existing zstar_dev25_s$i.pt without rc=0"
+       echo 1 > "$O/reused_dev25_s$i"
+     else
+       echo 0 > "$O/reused_dev25_s$i"
+-      CUDA_VISIBLE_DEVICES="${TARGET_UUIDS[$i]}" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/g2v13_enc_zstar_run_r3_exe54r_v2.py"         --items "$O/dev25_shard$i.json"         --enc "$O/enc_dev25.pt"         --helper "$ST21/enc_helpers.py"         --out "$O/zstar_dev25_s$i.pt"         --chunk 25         --shard_id "zstar_dev25_s$i" >> "$O/zstar_dev25_s$i.log" 2>&1 &
+-      DEV25_PIDS+=("$!")
++      CUDA_VISIBLE_DEVICES="${TARGET_UUIDS[$i]}" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/g2v13_enc_zstar_run_r3_exe54r_v3.py"         --items "$O/dev25_shard$i.json"         --f_ids_json "$STAGE/F_ids.json"         --scale_s 2.513243087120274         --enc "$O/enc_dev25.pt"         --helper "$ST21/enc_helpers.py"         --out "$O/zstar_dev25_s$i.pt"         --chunk 25         --shard_id "zstar_dev25_s$i" >> "$O/zstar_dev25_s$i.log" 2>&1 &
++      sh_pid=$!
++      record_launcher_pid "$sh_pid" "zstar_dev25_s$i" "$O/pids" || fail "Failed to record launcher PID for zstar_dev25_s$i"
++      DEV25_PIDS+=("$sh_pid")
++      PIDS_DEV+=("$sh_pid")
+       DEV25_SHARD_IDXS+=("$i")
+     fi
+   done
+   if [ "${#DEV25_PIDS[@]}" -gt 0 ]; then
++    for pid_reg in "${DEV25_PIDS[@]}"; do
++      wait_for_child_pid_registration "$pid_reg" "$O/pids" "$PROC_ROOT" "$PID_REG_WAIT_SEC" || true
++    done
+     for idx_k in "${!DEV25_PIDS[@]}"; do
+       pid_i="${DEV25_PIDS[$idx_k]}"
+       sh_i="${DEV25_SHARD_IDXS[$idx_k]}"
+-      wait "$pid_i"
++      wait_compute_pid_with_watcher_check "$pid_i" "zstar_dev25_s$sh_i" "$PROC_ROOT"
+       echo $? > "$O/rc_dev25_s$sh_i"
+     done
+   fi
+@@ -569,9 +823,11 @@
+ 
+ if [ ! -e "$O/encF.pt" ]; then
+   echo "[F_E] start on U_PRIMARY ($U_PRIMARY) $(date '+%F %T')"
+-  CUDA_VISIBLE_DEVICES="$U_PRIMARY" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/enc31_latents_exe54r_v2.py"     --helper "$ST21/enc_helpers.py"     --ids_json "$STAGE/F_ids.json"     --out "$O/encF.pt"     --scale_s 2.513243087120274     --chunk 25     --shard_id "encF" > "$O/encF.log" 2>&1 &
++  CUDA_VISIBLE_DEVICES="$U_PRIMARY" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/enc31_latents_exe54r_v3_r2.py"     --helper "$ST21/enc_helpers.py"     --ids_json "$STAGE/F_ids.json"     --f_ids_json "$STAGE/F_ids.json"     --out "$O/encF.pt"     --scale_s 2.513243087120274     --chunk 25     --shard_id "encF" > "$O/encF.log" 2>&1 &
+   PID_EF=$!
+-  wait "$PID_EF"
++  record_launcher_pid "$PID_EF" "encF" "$O/pids" || fail "Failed to record launcher PID for encF"
++  wait_for_child_pid_registration "$PID_EF" "$O/pids" "$PROC_ROOT" "$PID_REG_WAIT_SEC" || true
++  wait_compute_pid_with_watcher_check "$PID_EF" "encF" "$PROC_ROOT"
+   rc=$?
+   echo "$rc" > "$O/rc_encF"
+   echo "[F_E] pid=$PID_EF rc=$rc $(date '+%F %T') $(grep -h -E 'SAVE|STOP' "$O/encF.log" | tail -n 1 | cut -c1-200)"
+@@ -606,25 +862,37 @@
+ print(f"[F_SHARDS_{n_sh}GPU]", [len(ids[i::n_sh]) for i in range(n_sh)])
+ PYEOF
+ 
++# Pre-validate all existing F shards BEFORE launching any background shard (Codex 2ec2006 sec 3.1)
++for ((i=0; i<NUM_SHARDS; i++)); do
++  if [ -s "$O/zstarF_s$i.pt" ]; then
++    [ -f "$O/rc_F_s$i" ] && [ "$(cat "$O/rc_F_s$i")" = "0" ] || fail "Existing zstarF_s$i.pt without rc=0"
++  fi
++done
++
+ echo "[F_Z] start $NUM_SHARDS shard(s) on $GPU_UUID_CSV $(date '+%F %T')"
+ F_PIDS=()
+ F_SHARD_IDXS=()
+ for ((i=0; i<NUM_SHARDS; i++)); do
+   if [ -s "$O/zstarF_s$i.pt" ]; then
+-    [ -f "$O/rc_F_s$i" ] && [ "$(cat "$O/rc_F_s$i")" = "0" ] || fail "Existing zstarF_s$i.pt without rc=0"
+     echo 1 > "$O/reused_F_s$i"
+   else
+     echo 0 > "$O/reused_F_s$i"
+-    CUDA_VISIBLE_DEVICES="${TARGET_UUIDS[$i]}" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/g2v13_enc_zstar_run_r3_exe54r_v2.py"       --items "$O/F_shard$i.json"       --enc "$O/encF.pt"       --helper "$ST21/enc_helpers.py"       --out "$O/zstarF_s$i.pt"       --chunk 25       --shard_id "zstarF_s$i" >> "$O/zstarF_s$i.log" 2>&1 &
+-    F_PIDS+=("$!")
++    CUDA_VISIBLE_DEVICES="${TARGET_UUIDS[$i]}" CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" nohup "$PY" -B "$STAGE/g2v13_enc_zstar_run_r3_exe54r_v3.py"       --items "$O/F_shard$i.json"       --f_ids_json "$STAGE/F_ids.json"       --scale_s 2.513243087120274       --enc "$O/encF.pt"       --helper "$ST21/enc_helpers.py"       --out "$O/zstarF_s$i.pt"       --chunk 25       --shard_id "zstarF_s$i" >> "$O/zstarF_s$i.log" 2>&1 &
++    sh_pid=$!
++    record_launcher_pid "$sh_pid" "zstarF_s$i" "$O/pids" || fail "Failed to record launcher PID for zstarF_s$i"
++    F_PIDS+=("$sh_pid")
++    PIDS_F+=("$sh_pid")
+     F_SHARD_IDXS+=("$i")
+   fi
+ done
+ if [ "${#F_PIDS[@]}" -gt 0 ]; then
++  for pid_reg in "${F_PIDS[@]}"; do
++    wait_for_child_pid_registration "$pid_reg" "$O/pids" "$PROC_ROOT" "$PID_REG_WAIT_SEC" || true
++  done
+   for idx_k in "${!F_PIDS[@]}"; do
+     pid_f="${F_PIDS[$idx_k]}"
+     sh_f="${F_SHARD_IDXS[$idx_k]}"
+-    wait "$pid_f"
++    wait_compute_pid_with_watcher_check "$pid_f" "zstarF_s$sh_f" "$PROC_ROOT"
+     echo $? > "$O/rc_F_s$sh_f"
+   done
+ fi
+@@ -649,4 +917,4 @@
+ sha256sum "$STAGE"/* "$O/enc_dev25.pt" "$O/enc_dev25.pt.meta.json" "$O/zstar_dev25.pt" "$O/dev25_repro_server.json" "$O/encF.pt" "$O/encF.pt.meta.json" "$O/zstarF.pt" "$O/zstarF.pt.meta.json" "$O/stage_b_server_manifest.json" > "$O/SHA256SUMS_out.txt" || fail "sha256sum out"
+ check_watcher_ok
+ touch "$O/STAGE_B_DONE.flag"
+-echo "=== EXE54R STAGE B V8 AUTO DONE $(date '+%F %T') ==="
++echo "=== EXE54R STAGE B V8_R3 AUTO DONE $(date '+%F %T') ==="

@@ -1,0 +1,8 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 577/2076 [00:00<00:00, 5743.67it/s]Loading weights:  55%|█████▌    | 1152/2076 [00:01<00:01, 537.49it/s]Loading weights:  68%|██████▊   | 1408/2076 [00:02<00:01, 528.67it/s]Loading weights:  99%|█████████▊| 2050/2076 [00:02<00:00, 966.25it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 842.71it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[DATA] condition C2 K 4 aux 1.0 items 2 of 2 skip {'no_gold': 0, 'no_memo': 0} s_e 315.554
+[DEQ] trainable 3,980,801 head 6,556,160 contexts 2
+[Step    0] loss 1.0035 aux 1.0032 l_fp 0.00293 res_last 0.0567 (1s)
+[Step   19] loss 0.0308 aux 0.0305 l_fp 0.00289 res_last 0.0531 (15s)
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_smoke_v2/deq_state_C2.pt updates 20

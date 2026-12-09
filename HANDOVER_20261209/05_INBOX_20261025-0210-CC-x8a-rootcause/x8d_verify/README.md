@@ -1,0 +1,1 @@
+verify_frozen_reader.py (Codex b24af807…, package SHA256SUMS 검증 OK) on /tmp/cts_x8d_smoke: rc=0, status PASS. 서버 원본 /tmp/cts_x8d_codex_review/verify_smoke.json (stdout 전사본, 동일 내용). 완료된 시드 체크포인트 검증은 X8-D 재개 종료 뒤 추가.

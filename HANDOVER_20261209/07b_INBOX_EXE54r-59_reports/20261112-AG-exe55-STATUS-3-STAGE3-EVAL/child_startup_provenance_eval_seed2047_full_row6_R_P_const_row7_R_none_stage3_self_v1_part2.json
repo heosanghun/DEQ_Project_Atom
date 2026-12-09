@@ -1,0 +1,135 @@
+{
+  "collected_at_utc": "2026-11-10T15:27:30.437891+00:00",
+  "child_pid": 42124,
+  "argv": [
+    "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN\\step3t_rgate_gradckpt_eval_memfix_exe55_v2.py",
+    "--mode",
+    "eval_rows",
+    "--seed",
+    "2047",
+    "--target_policy",
+    "self_v1",
+    "--rows",
+    "row6_R_P_const,row7_R_none",
+    "--prompt_mode",
+    "full",
+    "--max_new_tokens",
+    "512",
+    "--device",
+    "cuda:0",
+    "--host_profile",
+    "local4090",
+    "--source_root",
+    "D:\\AI\\cts_step3_local\\source_root",
+    "--dev_items",
+    "D:\\AI\\cts_step3_local\\source_root\\results_s7\\p6_item_order.json",
+    "--data",
+    "D:\\AI\\cts\\data\\stage2\\math_train_prompts_5000.jsonl",
+    "--enc31_latents",
+    "D:\\AI\\cts_step3_local\\source_root\\results_s7\\cc_archive_20261027\\enc21\\enc31.pt",
+    "--zstar31_latents",
+    "D:\\AI\\cts_step3_local\\source_root\\results_s7\\cc_archive_20261027\\enc21b\\zstar31.pt",
+    "--work_dir",
+    "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage2_train",
+    "--eval_out_dir",
+    "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval",
+    "--out_r_ckpt",
+    "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage2_train\\bridge_R_seed2047.pt",
+    "--out_p_ckpt",
+    "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage2_train\\p_const_seed2047.pt",
+    "--train_manifest_json",
+    "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage2_train\\train_manifest_seed2047_stage2_self_v1.json",
+    "--gpu_claims_path",
+    "D:\\AI\\cts_step3_local\\GPU_CLAIMS_LOCAL4090.md",
+    "--run_id",
+    "stage3_self_v1_part2",
+    "--reuse_pure_gen_jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\gen_row1_pure_seed2047_full.jsonl",
+    "--reuse_pure_nll_jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\nll_row1_pure_seed2047_full.jsonl",
+    "--reuse_pure_eval_manifest_json",
+    "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\eval_manifest_seed2047_full_all.json",
+    "--expected_pure_gen_sha256",
+    "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+    "--expected_pure_nll_sha256",
+    "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+    "--reuse_pure_binding_json",
+    "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\pure_seed2047_reuse_binding.json"
+  ],
+  "sitecustomize_loaded": false,
+  "usercustomize_loaded": false,
+  "sys_flags": {
+    "debug": 0,
+    "inspect": 0,
+    "interactive": 0,
+    "optimize": 0,
+    "dont_write_bytecode": 0,
+    "no_user_site": 0,
+    "no_site": 0,
+    "ignore_environment": 0,
+    "verbose": 0,
+    "bytes_warning": 0,
+    "quiet": 0,
+    "hash_randomization": 1,
+    "isolated": 0,
+    "utf8_mode": 1,
+    "safe_path": 0,
+    "int_max_str_digits": 4300
+  },
+  "site_status": {
+    "sitecustomize_loaded": false,
+    "usercustomize_loaded": false,
+    "enable_user_site": true,
+    "user_site": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages",
+    "pythonpath_env": ""
+  },
+  "p_core_pin_info": {
+    "pinned": true,
+    "affinity_mask": "0xFFFF",
+    "priority_class": "HIGH_PRIORITY_CLASS",
+    "set_priority_rc": 1,
+    "set_affinity_rc": 1
+  },
+  "oom_and_memory_config": {
+    "gradient_checkpointing_enabled": false,
+    "gradient_checkpointing_detail": null,
+    "cuda_per_process_memory_fraction": null,
+    "pytorch_cuda_alloc_conf": "",
+    "module_params_sha256_mode": "chunked_cpu_16777216_elems_zero_gpu_copy_if_contiguous",
+    "explicit_microbatch_and_post_loop_cleanup": true
+  },
+  "runtime_loaded_modules": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "self_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1.py",
+      "module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  }
+}

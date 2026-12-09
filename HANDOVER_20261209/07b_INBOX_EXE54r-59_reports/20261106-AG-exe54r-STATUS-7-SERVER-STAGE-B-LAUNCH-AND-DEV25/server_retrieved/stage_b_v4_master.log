@@ -1,0 +1,59 @@
+=== EXE54R STAGE B GPU13 V4 fresh start 2026-11-06 13:43:28 launcher_sha f0178078bd2a9783dbb99eea77970e6f28b79f5886745d61420f56bcc563e509 ===
+enc31_latents_exe54r.py: OK
+dev25_ids.json: OK
+F_ids.json: OK
+compare_dev25_server.py: OK
+merge_and_manifest_f1200_server_v3.py: OK
+exe54r_stage_b_server_v4_gpu13.sh: OK
+enc_helpers.py: OK
+info_probe_feat.py: OK
+enc31_latents.py: OK
+g2v13_enc_zstar_run.py: OK
+c21_compare.py: OK
+g2v13_enc_zstar_run_r3.py: OK
+fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21_stage/enc_helpers.py
+fe41a35625a052522adee04bebe07053fafdab282b9cff8e9bd71346375ec6cb  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21_stage/g2v13_enc_zstar_run_r3.py
+576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21/enc31.pt
+acb7001f9b1f5ccf011bf1eaf16dd0ce7c297898996bbfede2dc04aba59bb6cb  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21/enc31.pt.meta.json
+12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21b/zstar31.pt
+f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df  data/stage2/math_train_prompts_5000.jsonl
+f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9  /home/shoon/checkpoints/m1_final_frozen.pt
+5fb768a8f56add15c7cdca069f5e1a7f80d16fd231f8ecae1fca4fcf6920bf52  /home/shoon/cts_e1/scratch/harness_A_v1.py
+7024f1f2d9ff534c3ec43251ac9c8177fa0e384717e8752b330481f6aed91650  cts/deq/zstar_inject_v2.py
+bd8e4e96cf971de37c518dd09bf90dae2a38c22e59da664a5786ff64c7ef2157  configs/zstar_canonical.yaml
+[OUT_DIR] reusing empty directory /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out created prior to pre-flight stop
+[DISK] avail_bytes=96268783616 min_required_bytes=10737418240
+[GPU_CHECK_PCI] index=1 uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 pci_bus_id=00000000:72:00.0 mem_mib=19 apps=0
+[GPU_CHECK_PCI] index=3 uuid=GPU-a9fed959-7113-e747-dac4-a515ac50c160 pci_bus_id=00000000:77:00.0 mem_mib=19 apps=0
+[GPU_CLAIMS_PRE] sha256=a2ff150777ad354963b3fd3f65b4afde27cf66cc29c43a6c9d34100120232520
+[GPU_CLAIMS_CLAIMED] claimed_at=2026-11-06T13:45:05+09:00 sha256=d0b881001cc9c253a6c0e160e56e00af2e5f727154013337d2a114b23bea299b
+[DEV25_E] start on U1 (GPU-9410691f-6857-1642-ec7c-7596970e2f48) 2026-11-06 13:45:05
+[DEV25_E] rc=1 2026-11-06 13:45:56 
+Traceback (most recent call last):
+  File "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/enc31_latents_exe54r.py", line 100, in <module>
+    main()
+  File "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/enc31_latents_exe54r.py", line 46, in main
+    gem, tok = e.load_gemma4_e4b(model_id=e.DEFAULT_PURE_GEMMA_SNAPSHOT, device_map=a.device, torch_dtype=torch.bfloat16, offload_vision_audio=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shoon/cts_e1/cts/model/gemma_loader.py", line 94, in load_gemma4_e4b
+    model = Gemma4ForConditionalGeneration.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4308, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4389, in _load_pretrained_model
+    caching_allocator_warmup(model, expanded_device_map, load_config.hf_quantizer)
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 5032, in caching_allocator_warmup
+    free_device_memory, total_device_memory = accelerator_module.mem_get_info(index)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/torch/cuda/memory.py", line 842, in mem_get_info
+    return torch.cuda.cudart().cudaMemGetInfo(device)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 555, in cudart
+    _lazy_init()
+  File "/home/shoon/system1_5/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available
+[FATAL] enc_dev25 failed
+=== EXE54R STAGE B FAILED 2026-11-06 13:45:56 ===
+[GPU_CLAIMS_RELEASED] released_at=2026-11-06T13:45:56+09:00 sha256=a59ad9094fe14dc42d276ed97b9d06ab2cea4bcc12294d6537621cf52b1af724

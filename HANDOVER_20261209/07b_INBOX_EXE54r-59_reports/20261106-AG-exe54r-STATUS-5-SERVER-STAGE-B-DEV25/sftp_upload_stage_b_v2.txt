@@ -1,0 +1,5 @@
+cd /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+lcd D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage
+put exe54r_stage_b_server_v2.sh
+put SHA256SUMS_stage_b_v2.txt
+ls -l

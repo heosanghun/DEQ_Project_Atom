@@ -1,0 +1,4 @@
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/enc31_latents_exe54r_v2.py /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/enc31_latents_exe54r_v2.py
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/g2v13_enc_zstar_run_r3_exe54r_v2.py /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/g2v13_enc_zstar_run_r3_exe54r_v2.py
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/exe54r_stage_b_server_v8_auto.sh /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/exe54r_stage_b_server_v8_auto.sh
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/SHA256SUMS_stage_b_v8_auto.txt /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage/SHA256SUMS_stage_b_v8_auto.txt

@@ -1,0 +1,104 @@
+{
+  "status": "OK",
+  "elapsed_seconds": 17.077,
+  "launcher_v7_r2_sha256": "8c20052dfdd2d3369a7e6c2f2992c31d31bec291692e836e1e3c13435493755e",
+  "launcher_v7_r2_bytes": 36484,
+  "launcher_v7_r2_lines": 832,
+  "launcher_v7_r2_nul_byte_count": 0,
+  "launcher_v7_r2_tr_octal_escape_count": 2,
+  "launcher_v7_r2_py_hex_escape_count": 1,
+  "diff_v6_to_v7_r2_sha256": "229356568b1b6dc9fc0c017ad956b1e76009c5a59b5a4a249ff8a23c27da2c8b",
+  "stage_sums_v7_r2_sha256": "0e902bacfd5bbaac8680994f50fd379833daf06a49de8312f704d71370c71d0c",
+  "sec33_ownership_before_term": {
+    "clean_case_rc": 0,
+    "clean_case_signaled_order": "1020 1010",
+    "clean_case_skipped_unowned_count": 4,
+    "reparented_owned_case_rc": 1,
+    "reparented_owned_signals_sent": 0,
+    "reparented_owned_blocks_claim_release": true,
+    "stdout_lines": [
+      "[SKIP_TERM] role=python pid=7201 alive=1 has_out_dir=0 has_launcher_ancestor=0 cmd=python /other/foreign_job.py --out /other/job/out.pt",
+      "[SKIP_TERM] role=python pid=7203 alive=1 has_out_dir=0 has_launcher_ancestor=1 cmd=/home/shoon/system1_5/.venv/bin/python -B /stage/enc31_latents_exe54r.py --out /other/out_dir/encF.pt",
+      "[SKIP_TERM] role=python pid=7204 alive=0 has_out_dir=0 has_launcher_ancestor=0 cmd=",
+      "[SKIP_TERM] role=wrapper pid=7202 alive=1 has_out_dir=0 has_launcher_ancestor=0 cmd=bash /other/foreign_wrapper.sh",
+      "[TERMINATE_OWNED] caller=4892 py_signaled=1 wrap_signaled=1 skipped=4 reparented_owned=0 waited_s=0 remaining_alive=0",
+      "[GPU_CLAIMS_RELEASED] released_at=2026-11-06T15:56:06+09:00 sha256=b2c3c6d6068e7b7c85f376c91dd073f1336d2b2d4241231a2d467d84cf312447",
+      "SEC33_CASE_A rc=0 order=1020 1010 released_lines=1",
+      "[SKIP_TERM] role=python pid=1025 alive=1 has_out_dir=1 has_launcher_ancestor=0 cmd=/home/shoon/system1_5/.venv/bin/python -B /st21/g2v13_enc_zstar_run_r3.py --out C:/Users/Sims/AppData/Local/Temp/cts_v7r",
+      "[SKIP_TERM_REPARENTED_OWNED] pid=1025 tracked_for_orphan_check=1",
+      "[SKIP_TERM] role=python pid=7201 alive=1 has_out_dir=0 has_launcher_ancestor=0 cmd=python /other/foreign_job.py --out /other/job/out.pt",
+      "[SKIP_TERM] role=wrapper pid=7202 alive=1 has_out_dir=0 has_launcher_ancestor=0 cmd=bash /other/foreign_wrapper.sh",
+      "[SKIP_TERM] role=descendant pid=7203 alive=1 has_out_dir=0 has_launcher_ancestor=1 cmd=/home/shoon/system1_5/.venv/bin/python -B /stage/enc31_latents_exe54r.py --out /other/out_dir/encF.pt",
+      "[TERMINATE_OWNED] caller=4892 py_signaled=0 wrap_signaled=0 skipped=4 reparented_owned=1 waited_s=2 remaining_alive=1",
+      "[ORPHAN_OWNED_CHILD] remaining_pids=1025 after 2s",
+      "[FATAL] Owned child process remained alive after 2s wait; refusing to release C:/Users/Sims/AppData/Local/Temp/cts_v7r2_sec33_ntl41gqg/GPU_CLAIMS.md (CC a1724e38 sec 2 / 598f3d9)",
+      "SEC33_CASE_B rc=1 signals_sent=0 flag_exists=1 released_lines=1"
+    ]
+  },
+  "sec34_fresh_reject_no_cleanup": {
+    "existing_dir_reject_rc": 1,
+    "existing_dir_cleanup_called": false,
+    "existing_dir_files_untouched": true,
+    "existing_dir_claims_untouched": true,
+    "new_dir_accept_rc": 0,
+    "new_dir_ownership_acquired": 1,
+    "neg_stdout": [
+      "=== EXE54R STAGE B V7_R2 AUTO fresh start 2026-11-06 15:56:13 launcher_sha \\1fe48d32ee10cd77434a94e19bfc4c1f68596aa8abb5f47e96e61791cf1d7825 gpus=GPU-9410691f-6857-1642-ec7c-7596970e2f48 out=C:/Users/Sims/AppData/Local/Temp/cts_v7r2_sec34_2x3n9x_d/existing_out_v7_r2 run_id=exe54r_b_2000_1 ===",
+      "[FATAL] output dir already exists in fresh mode: C:/Users/Sims/AppData/Local/Temp/cts_v7r2_sec34_2x3n9x_d/existing_out_v7_r2",
+      "=== EXE54R STAGE B FAILED 2026-11-06 15:56:13 ==="
+    ],
+    "pos_stdout": [
+      "=== EXE54R STAGE B V7_R2 AUTO fresh start 2026-11-06 15:56:13 launcher_sha \\5a3a7f33c424edcad1524b2d10c0612653f9f1316e0bf1906078914b34135325 gpus=GPU-9410691f-6857-1642-ec7c-7596970e2f48 out=C:/Users/Sims/AppData/Local/Temp/cts_v7r2_sec34_2x3n9x_d/new_out_v7_r2 run_id=exe54r_b_2001_1 ===",
+      "FRESH_POS_ACQUIRED=1 dir_exists=1",
+      "[TERMINATE_OWNED] caller=5047 py_signaled=0 wrap_signaled=0 skipped=0 reparented_owned=0 waited_s=0 remaining_alive=0"
+    ]
+  },
+  "sec35_na_and_cuda_eligibility": {
+    "case_count": 3,
+    "accepted_count": 1,
+    "rejected_count": 2,
+    "cases": [
+      {
+        "case": "na_mem19_cuda_true_eligible",
+        "mem_mib": 19,
+        "compute_apps_raw": "[N/A]",
+        "cuda_is_available": true,
+        "rc": 0,
+        "expected_rc": 0,
+        "stdout": [
+          "[GPU_CHECK_PCI] index=1 uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 pci_bus_id=00000000:1B:00.0 mem_mib=19 numeric_apps=0 na_rows=1 process_info_status=unavailable_NA(프로세스_정보_확인_불가)",
+          "[ENV_CHECK_OK] uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 idx=1 no_other_job_environ=True",
+          "[CUDA_AVAIL_CHECK] uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 cuda_is_available=True",
+          "CLAIMED_INDICES_CSV=1"
+        ]
+      },
+      {
+        "case": "na_mem19_cuda_false_rejected",
+        "mem_mib": 19,
+        "compute_apps_raw": "[N/A]",
+        "cuda_is_available": false,
+        "rc": 1,
+        "expected_rc": 1,
+        "stdout": [
+          "[GPU_CHECK_PCI] index=1 uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 pci_bus_id=00000000:1B:00.0 mem_mib=19 numeric_apps=0 na_rows=1 process_info_status=unavailable_NA(프로세스_정보_확인_불가)",
+          "[ENV_CHECK_OK] uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 idx=1 no_other_job_environ=True",
+          "[CUDA_AVAIL_CHECK] uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 cuda_is_available=False",
+          "[FATAL] torch.cuda.is_available() is False on GPU-9410691f-6857-1642-ec7c-7596970e2f48 (CC 122f783 sec 2.1 / 598f3d9 L7)"
+        ]
+      },
+      {
+        "case": "numeric_pid_mem32402_busy_rejected",
+        "mem_mib": 32402,
+        "compute_apps_raw": "357229",
+        "cuda_is_available": true,
+        "rc": 1,
+        "expected_rc": 1,
+        "stdout": [
+          "[GPU_CHECK_PCI] index=1 uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 pci_bus_id=00000000:1B:00.0 mem_mib=32402 numeric_apps=1 na_rows=0 process_info_status=numeric_pids_present",
+          "[FATAL] GPU busy: GPU-9410691f-6857-1642-ec7c-7596970e2f48 (pci=00000000:1B:00.0, mem=32402, numeric_apps=1, process_info_status=numeric_pids_present)"
+        ]
+      }
+    ]
+  },
+  "new_fresh_output_dir": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v7_r2"
+}

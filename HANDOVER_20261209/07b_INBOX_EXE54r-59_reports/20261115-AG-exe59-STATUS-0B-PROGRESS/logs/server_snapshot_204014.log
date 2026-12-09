@@ -1,0 +1,333 @@
+=== SNAPSHOT_TIME ===
+2026-11-15 20:40:14 +0900
+2026-11-15T11:40:14Z
+=== 1_LS_LA_OUT_R3_FULL ===
+total 5617820
+drwx------ 2 shoon shoon       4096 11월 15 20:28 .
+drwxrwxr-x 6 shoon shoon       4096 11월 15 14:24 ..
+-rw-rw-r-- 1 shoon shoon      30931 11월 15 20:40 c1_s0.log
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 14:50 c1_s0.pt.part0000.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:12 c1_s0.pt.part0001.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:34 c1_s0.pt.part0002.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:56 c1_s0.pt.part0003.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 16:22 c1_s0.pt.part0004.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 16:48 c1_s0.pt.part0005.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:16 c1_s0.pt.part0006.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:37 c1_s0.pt.part0007.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:57 c1_s0.pt.part0008.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:16 c1_s0.pt.part0009.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:36 c1_s0.pt.part0010.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:57 c1_s0.pt.part0011.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:18 c1_s0.pt.part0012.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:41 c1_s0.pt.part0013.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 20:03 c1_s0.pt.part0014.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 20:28 c1_s0.pt.part0015.pt
+-rw-rw-r-- 1 shoon shoon      31226 11월 15 20:40 c1_s1.log
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 14:48 c1_s1.pt.part0000.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:10 c1_s1.pt.part0001.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:32 c1_s1.pt.part0002.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:56 c1_s1.pt.part0003.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 16:23 c1_s1.pt.part0004.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 16:46 c1_s1.pt.part0005.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:10 c1_s1.pt.part0006.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:33 c1_s1.pt.part0007.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:55 c1_s1.pt.part0008.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:13 c1_s1.pt.part0009.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:34 c1_s1.pt.part0010.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:55 c1_s1.pt.part0011.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:15 c1_s1.pt.part0012.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:38 c1_s1.pt.part0013.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 20:01 c1_s1.pt.part0014.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 20:25 c1_s1.pt.part0015.pt
+-rw-rw-r-- 1 shoon shoon      31679 11월 15 20:39 c1_s2.log
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 14:50 c1_s2.pt.part0000.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:10 c1_s2.pt.part0001.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:32 c1_s2.pt.part0002.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 15:52 c1_s2.pt.part0003.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 16:18 c1_s2.pt.part0004.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 16:42 c1_s2.pt.part0005.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:04 c1_s2.pt.part0006.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:27 c1_s2.pt.part0007.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 17:45 c1_s2.pt.part0008.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:05 c1_s2.pt.part0009.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:26 c1_s2.pt.part0010.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 18:48 c1_s2.pt.part0011.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:07 c1_s2.pt.part0012.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:31 c1_s2.pt.part0013.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 19:54 c1_s2.pt.part0014.pt
+-rw-rw-r-- 1 shoon shoon   32794445 11월 15 20:20 c1_s2.pt.part0015.pt
+-rw-rw-r-- 1 shoon shoon 2088887589 11월 15 14:29 e_cut.pt
+-rw-rw-r-- 1 shoon shoon     241279 11월 15 14:29 e_cut.pt.meta.json
+-rw-rw-r-- 1 shoon shoon 2088887589 11월 15 14:29 e_full.pt
+-rw-rw-r-- 1 shoon shoon     241290 11월 15 14:29 e_full.pt.meta.json
+-rw-rw-r-- 1 shoon shoon        937 11월 15 14:29 enc.log
+-rw-rw-r-- 1 shoon shoon       3075 11월 15 14:29 shard0.json
+-rw-rw-r-- 1 shoon shoon       3077 11월 15 14:29 shard1.json
+-rw-rw-r-- 1 shoon shoon       3080 11월 15 14:29 shard2.json
+=== 1B_LS_LA_PARENT ===
+total 96
+drwxrwxr-x  6 shoon shoon  4096 11월 15 14:24 .
+drwxrwxr-x 40 shoon shoon  4096 11월 15 14:10 ..
+-rw-rw-r--  1 shoon shoon   672 11월 15 14:17 deps_sha256.txt
+-rw-rw-r--  1 shoon shoon  1293 11월 15 14:29 full_console.log
+-rwx------  1 shoon shoon  1296 11월 15 14:23 launch_full.sh
+-rwx------  1 shoon shoon   437 11월 15 14:13 launch_smoke.sh
+-rwx------  1 shoon shoon   520 11월 15 14:17 launch_smoke_v2.sh
+-rw-rw-r--  1 shoon shoon 25384 11월 15 20:38 mem_gpu_monitor_full.log
+drwx------  2 shoon shoon  4096 11월 15 20:28 out_r3_full
+drwx------  2 shoon shoon  4096 11월 15 14:15 out_r3_smoke
+drwx------  2 shoon shoon  4096 11월 15 14:20 out_r3_smoke_v2
+-rw-rw-r--  1 shoon shoon  1696 11월 15 14:15 smoke_console.log
+-rw-rw-r--  1 shoon shoon     2 11월 15 14:15 smoke.rc
+-rw-rw-r--  1 shoon shoon  1624 11월 15 14:20 smoke_v2_console.log
+-rw-rw-r--  1 shoon shoon     2 11월 15 14:20 smoke_v2.rc
+drwx------  2 shoon shoon  4096 11월 15 14:12 stage_r3
+-rw-rw-r--  1 shoon shoon   222 11월 15 14:13 stage_r3_sha256_verify.log
+=== 2A_TAIL15_ENC_LOG ===
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  30%|███       | 627/2076 [00:00<00:00, 6223.93it/s]
+Loading weights:  60%|██████    | 1250/2076 [00:01<00:01, 561.81it/s]
+Loading weights:  74%|███████▎  | 1527/2076 [00:02<00:00, 622.35it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 899.98it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[200/1593]
+[400/1593]
+[600/1593]
+[800/1593]
+[1000/1593]
+[1200/1593]
+[1400/1593]
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt items 1593 scale 2.608383 zsrc_norm 290.45 enc_norm 111.35
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_full.pt items 1593 scale 2.618935 zsrc_norm 290.45 enc_norm 110.90
+=== 2B_TAIL15_C1_S0_LOG ===
+[0399/0531] q3020 r_1000 6.029e-03 r_lowest 6.029e-03 k* 1000 (71.2s)
+[PART] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s0.pt.part0015.pt items 25
+[0400/0531] q3034 r_1000 8.951e-03 r_lowest 8.239e-03 k* 700 (81.7s)
+[0401/0531] q3044 r_1000 6.326e-03 r_lowest 6.288e-03 k* 987 (66.5s)
+[0402/0531] q3070 r_1000 7.272e-03 r_lowest 4.443e-03 k* 998 (62.2s)
+[0403/0531] q3088 r_1000 6.187e-03 r_lowest 5.113e-03 k* 819 (68.4s)
+[0404/0531] q3102 r_1000 1.402e-03 r_lowest 1.372e-03 k* 971 (37.0s)
+[0405/0531] q3135 r_1000 9.900e-03 r_lowest 9.900e-03 k* 1000 (70.8s)
+[0406/0531] q3149 r_1000 8.899e-03 r_lowest 7.273e-03 k* 676 (73.9s)
+[0407/0531] q3158 r_1000 1.028e-02 r_lowest 8.936e-03 k* 795 (82.1s)
+[0408/0531] q3164 r_1000 4.753e-03 r_lowest 4.386e-03 k* 612 (48.0s)
+[0409/0531] q3176 r_1000 2.793e-03 r_lowest 2.793e-03 k* 1000 (32.9s)
+[0410/0531] q3190 r_1000 1.274e-03 r_lowest 1.274e-03 k* 1000 (65.0s)
+[0411/0531] q3201 r_1000 1.868e-03 r_lowest 1.868e-03 k* 1000 (76.9s)
+[0412/0531] q3217 r_1000 3.953e-03 r_lowest 3.449e-03 k* 932 (40.2s)
+=== 2C_TAIL15_C1_S1_LOG ===
+[0402/0531] q3071 r_1000 8.553e-03 r_lowest 6.864e-03 k* 816 (72.1s)
+[0403/0531] q3098 r_1000 4.797e-04 r_lowest 4.797e-04 k* 1000 (80.9s)
+[0404/0531] q3109 r_1000 7.995e-03 r_lowest 7.995e-03 k* 1000 (33.8s)
+[0405/0531] q3139 r_1000 2.135e-02 r_lowest 1.928e-02 k* 367 (33.8s)
+[0406/0531] q3154 r_1000 7.181e-03 r_lowest 5.708e-03 k* 839 (60.5s)
+[0407/0531] q3159 r_1000 4.595e-03 r_lowest 3.632e-03 k* 725 (33.5s)
+[0408/0531] q3167 r_1000 3.419e-03 r_lowest 3.419e-03 k* 1000 (37.4s)
+[0409/0531] q3184 r_1000 9.517e-03 r_lowest 8.975e-03 k* 983 (60.6s)
+[0410/0531] q3193 r_1000 9.392e-03 r_lowest 8.198e-03 k* 901 (38.4s)
+[0411/0531] q3206 r_1000 4.614e-03 r_lowest 4.559e-03 k* 991 (60.3s)
+[0412/0531] q3223 r_1000 4.062e-04 r_lowest 4.062e-04 k* 1000 (66.5s)
+[0413/0531] q3244 r_1000 1.891e-03 r_lowest 1.891e-03 k* 1000 (59.9s)
+[0414/0531] q3266 r_1000 2.509e-03 r_lowest 2.421e-03 k* 966 (59.9s)
+[0415/0531] q3269 r_1000 1.924e-04 r_lowest 1.924e-04 k* 1000 (32.2s)
+[0416/0531] q3305 r_1000 8.322e-03 r_lowest 7.510e-03 k* 845 (78.1s)
+=== 2D_TAIL15_C1_S2_LOG ===
+[0404/0531] q3134 r_1000 8.585e-03 r_lowest 8.427e-03 k* 843 (81.9s)
+[0405/0531] q3141 r_1000 1.771e-02 r_lowest 1.283e-02 k* 959 (97.1s)
+[0406/0531] q3157 r_1000 1.253e-02 r_lowest 1.091e-02 k* 777 (60.5s)
+[0407/0531] q3163 r_1000 3.770e-03 r_lowest 3.452e-03 k* 767 (60.8s)
+[0408/0531] q3174 r_1000 1.011e-02 r_lowest 2.978e-03 k* 986 (53.0s)
+[0409/0531] q3186 r_1000 3.555e-03 r_lowest 3.553e-03 k* 997 (55.9s)
+[0410/0531] q3199 r_1000 3.371e-03 r_lowest 1.946e-03 k* 998 (22.3s)
+[0411/0531] q3213 r_1000 7.629e-03 r_lowest 6.364e-03 k* 876 (49.7s)
+[0412/0531] q3225 r_1000 2.348e-03 r_lowest 2.348e-03 k* 1000 (39.5s)
+[0413/0531] q3251 r_1000 6.857e-03 r_lowest 5.245e-03 k* 911 (67.8s)
+[0414/0531] q3267 r_1000 4.924e-03 r_lowest 4.423e-03 k* 827 (43.5s)
+[0415/0531] q3291 r_1000 8.192e-03 r_lowest 8.192e-03 k* 1000 (60.5s)
+[0416/0531] q3307 r_1000 1.776e-03 r_lowest 1.776e-03 k* 1000 (72.3s)
+[0417/0531] q3322 r_1000 5.245e-03 r_lowest 4.353e-03 k* 732 (82.1s)
+[0418/0531] q3338 r_1000 4.119e-03 r_lowest 4.020e-03 k* 967 (91.4s)
+=== 2E_TAIL15_TRAIN_C2_AND_LATENTS_C2 ===
+[NOT_CREATED_YET] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/train_C2.log
+[NOT_CREATED_YET] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/latents_C2.log
+=== 2F_TAIL15_FULL_CONSOLE_AND_MEM_MONITOR ===
+--- full_console.log ---
+m3b_sources.json: OK
+cc_m3b_run_r3.sh: OK
+3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c  configs/s7_train_993.json
+6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c  results_s7/p6_item_order.json
+f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9  /home/shoon/checkpoints/m1_final_frozen.pt
+7024f1f2d9ff534c3ec43251ac9c8177fa0e384717e8752b330481f6aed91650  cts/deq/zstar_inject_v2.py
+bd8e4e96cf971de37c518dd09bf90dae2a38c22e59da664a5786ff64c7ef2157  configs/zstar_canonical.yaml
+[DISK] avail 76987125760
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a index=5 mem=19 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c index=6 mem=19 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b index=7 mem=19 apps=0
+[ENC] rc=0 14:29:19
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt items 1593 scale 2.608383 zsrc_norm 290.45 enc_norm 111.35
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_full.pt items 1593 scale 2.618935 zsrc_norm 290.45 enc_norm 110.90
+[SHARDS] [531, 531, 531]
+--- mem_gpu_monitor_full.log ---
+Swap:              1           0           1
+Invalid combination of input arguments. Only one device modification may be done at a time.
+
+=== 2026-11-15 20:33:17 +0900 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251          26         173           0          50         222
+Swap:              1           0           1
+Invalid combination of input arguments. Only one device modification may be done at a time.
+
+=== 2026-11-15 20:38:17 +0900 ===
+               total        used        free      shared  buff/cache   available
+Mem:             251          26         173           0          50         222
+Swap:              1           0           1
+Invalid combination of input arguments. Only one device modification may be done at a time.
+
+=== 3_SHARD_STATS_JSON ===
+{
+  "snapshot_epoch": 1794742814.1456628,
+  "e_full_mtime_epoch": 1794720556.6970932,
+  "c1_wall_elapsed_sec_since_e_full": 22257.44856953621,
+  "shards": {
+    "s0": {
+      "done": 412,
+      "total": 531,
+      "remaining": 119,
+      "pct": 77.59,
+      "parsed_item_lines": 412,
+      "last_qid": "q3217",
+      "sum_item_sec": 22204.8,
+      "mean_sec_all": 53.895,
+      "median_sec_all": 59.0,
+      "mean_sec_last50": 58.356,
+      "mean_sec_last100": 55.026,
+      "min_sec": 17.7,
+      "max_sec": 144.6,
+      "eta_c1_sec_by_mean_all": 6413.5,
+      "eta_c1_min_by_mean_all": 106.89,
+      "eta_c1_sec_by_last100": 6548.1,
+      "eta_c1_min_by_last100": 109.13,
+      "nonfinite_or_err_lines": 0,
+      "log_mtime_age_sec": 9.71
+    },
+    "s1": {
+      "done": 416,
+      "total": 531,
+      "remaining": 115,
+      "pct": 78.34,
+      "parsed_item_lines": 416,
+      "last_qid": "q3305",
+      "sum_item_sec": 22201.3,
+      "mean_sec_all": 53.369,
+      "median_sec_all": 58.6,
+      "mean_sec_last50": 57.666,
+      "mean_sec_last100": 54.761,
+      "min_sec": 16.7,
+      "max_sec": 133.6,
+      "eta_c1_sec_by_mean_all": 6137.4,
+      "eta_c1_min_by_mean_all": 102.29,
+      "eta_c1_sec_by_last100": 6297.5,
+      "eta_c1_min_by_last100": 104.96,
+      "nonfinite_or_err_lines": 0,
+      "log_mtime_age_sec": 12.12
+    },
+    "s2": {
+      "done": 418,
+      "total": 531,
+      "remaining": 113,
+      "pct": 78.72,
+      "parsed_item_lines": 418,
+      "last_qid": "q3338",
+      "sum_item_sec": 22177.5,
+      "mean_sec_all": 53.056,
+      "median_sec_all": 56.2,
+      "mean_sec_last50": 63.832,
+      "mean_sec_last100": 58.241,
+      "min_sec": 19.5,
+      "max_sec": 134.0,
+      "eta_c1_sec_by_mean_all": 5995.4,
+      "eta_c1_min_by_mean_all": 99.92,
+      "eta_c1_sec_by_last100": 6581.2,
+      "eta_c1_min_by_last100": 109.69,
+      "nonfinite_or_err_lines": 0,
+      "log_mtime_age_sec": 36.23
+    }
+  },
+  "total_done": 1246,
+  "total_items": 1593,
+  "total_pct": 78.22,
+  "max_shard_eta_c1_min_by_mean_all": 106.89,
+  "max_shard_eta_c1_min_by_last100": 109.69
+}
+=== 4A_NVIDIA_SMI_GPU_5_6_7_SUMMARY ===
+Sun Nov 15 20:40:14 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 590.48.01              Driver Version: 590.48.01      CUDA Version: 13.1     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   5  NVIDIA RTX A6000               Off |   00000000:D2:00.0 Off |                  Off |
+|100%   72C    P2            296W /  300W |   31350MiB /  49140MiB |     96%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA RTX A6000               Off |   00000000:D5:00.0 Off |                  Off |
+|100%   83C    P2            299W /  300W |   31290MiB /  49140MiB |     99%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA RTX A6000               Off |   00000000:D6:00.0 Off |                  Off |
+|100%   79C    P2            298W /  300W |   31290MiB /  49140MiB |     99%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    5   N/A  N/A            5746      G   /usr/lib/xorg/Xorg                       12MiB |
+|    5   N/A  N/A         1180522      C   ...on/system1_5/.venv/bin/python      31324MiB |
+|    6   N/A  N/A            5746      G   /usr/lib/xorg/Xorg                       12MiB |
+|    6   N/A  N/A         1180523      C   ...on/system1_5/.venv/bin/python      31264MiB |
+|    7   N/A  N/A            5746      G   /usr/lib/xorg/Xorg                       12MiB |
+|    7   N/A  N/A         1180524      C   ...on/system1_5/.venv/bin/python      31264MiB |
++-----------------------------------------------------------------------------------------+
+=== 4B_NVIDIA_SMI_GPU_5_6_7_CSV ===
+index, uuid, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%], temperature.gpu, power.draw [W]
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, NVIDIA RTX A6000, 31350 MiB, 49140 MiB, 96 %, 71, 297.38 W
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, NVIDIA RTX A6000, 31290 MiB, 49140 MiB, 99 %, 83, 298.50 W
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, NVIDIA RTX A6000, 31290 MiB, 49140 MiB, 99 %, 79, 298.72 W
+=== 4C_NVIDIA_SMI_COMPUTE_APPS_5_6_7 ===
+gpu_uuid, pid, process_name, used_gpu_memory [MiB]
+GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 1180522, /home/shoon/system1_5/.venv/bin/python, 31324 MiB
+GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 1180523, /home/shoon/system1_5/.venv/bin/python, 31264 MiB
+GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 1180524, /home/shoon/system1_5/.venv/bin/python, 31264 MiB
+=== 4D_PS_EXE59_PROCESSES ===
+1179347 1175659    06:17:04  0.0  3456 bash /home/shoon/cts_e1_s5/exe59_m3b_20261115/launch_full.sh
+1179350 1179347    06:17:04  0.0  1920 bash /home/shoon/cts_e1_s5/exe59_m3b_20261115/launch_full.sh
+1179351 1179347    06:17:04  0.0  3456 bash /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_run_r3.sh full
+1180519 1179351    06:10:55  0.0  1536 bash /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_run_r3.sh full
+1180520 1179351    06:10:55  0.0  1536 bash /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_run_r3.sh full
+1180521 1179351    06:10:55  0.0  1536 bash /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_run_r3.sh full
+1180522 1180519    06:10:55  101 7635556 /home/shoon/system1_5/.venv/bin/python -B /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_zstar_run.py --items /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/shard0.json --enc /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt --helper /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/enc_helpers.py --sources /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/m3b_sources.json --ctx_field ctx_cut --out /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s0.pt --max_nfe 1000
+1180523 1180520    06:10:55  101 8110176 /home/shoon/system1_5/.venv/bin/python -B /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_zstar_run.py --items /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/shard1.json --enc /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt --helper /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/enc_helpers.py --sources /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/m3b_sources.json --ctx_field ctx_cut --out /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s1.pt --max_nfe 1000
+1180524 1180521    06:10:55  101 8161344 /home/shoon/system1_5/.venv/bin/python -B /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_zstar_run.py --items /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/shard2.json --enc /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt --helper /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/enc_helpers.py --sources /home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/m3b_sources.json --ctx_field ctx_cut --out /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s2.pt --max_nfe 1000
+=== 4E_GPU_CLAIMS_TAIL ===
+| 2026-11-13T16:42:06+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | L1 (K=4, aux=1.0, seed=2047) smoke+1500st+1593lat | tmux:s5_exe40 | ACTIVE |
+| 2026-11-13T16:42:06+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | L0 (K=4, aux=0.0, seed=2047) smoke+1500st+1593lat | tmux:s5_exe40 | ACTIVE |
+| 2026-11-13T16:42:06+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | L2 (K=1, aux=1.0, seed=2047) smoke+1500st+1593lat | tmux:s5_exe40 | ACTIVE |
+| 2026-11-13T17:06:09+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | L1 completed (rc=0) | tmux:s5_exe40 | RELEASED |
+| 2026-11-13T17:06:09+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | L0 completed (rc=0) | tmux:s5_exe40 | RELEASED |
+| 2026-11-13T17:06:09+09:00 | AG | EXE-261113-58 (M3a-lite r2) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | L2 completed (rc=0) | tmux:s5_exe40 | RELEASED |
+| 2026-11-15T14:13:22+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | E_cut/E_full + C1 shard0 + C2 train/latents (smoke+full) | tmux:s5_exe40 | ACTIVE |
+| 2026-11-15T14:13:22+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | C1 shard1 (smoke standby + full) | tmux:s5_exe40 | ACTIVE |
+| 2026-11-15T14:13:22+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | C1 shard2 (smoke standby + full) | tmux:s5_exe40 | ACTIVE |
+=== 5_TMUX_S5_EXE40 ===
+TMUX_S5_EXE40_ALIVE=yes
+s5_exe40: 2 windows (created Sun Nov 15 14:13:22 2026)
+0: init- (1 panes) [80x24] [layout b25d,80x24,0,0,0] @0
+1: exe59_full* (1 panes) [80x24] [layout b260,80x24,0,0,3] @3 (active)
+window=exe59_full pane_pid=1179347 cmd=bash dead=0

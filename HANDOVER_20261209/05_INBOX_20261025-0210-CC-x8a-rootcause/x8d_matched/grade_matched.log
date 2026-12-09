@@ -1,0 +1,6 @@
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] X8D47: n 600 strict 100 lenient 117 boxed 274
+[S0] X8D49: n 600 strict 100 lenient 111 boxed 283
+[S0] X8D50: n 600 strict 97 lenient 110 boxed 282
+[S0-DONE] /tmp/cc_audit/x8d_matched_items.json

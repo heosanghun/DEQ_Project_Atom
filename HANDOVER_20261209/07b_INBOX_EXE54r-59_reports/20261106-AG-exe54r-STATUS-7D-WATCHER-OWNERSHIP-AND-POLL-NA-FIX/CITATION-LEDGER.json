@@ -1,0 +1,1143 @@
+{
+  "report_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/STATUS-EXE54R-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX.md",
+  "report_sha256": "db10547eb14589e9de47a348bfc93ad9905e2e4881fe289023cf970b655c2075",
+  "manifest_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+  "manifest_sha256": "68a3ff4323929395797627a0cc23793dcff194cc9c64e3ca2e138fb29461cee6",
+  "citation_count": 162,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.launcher_v7_r2_lines",
+      "value": 832,
+      "rendered": "832"
+    },
+    {
+      "index": 2,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.launcher_v7_r2_bytes",
+      "value": 36484,
+      "rendered": "36484"
+    },
+    {
+      "index": 3,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.launcher_v7_r2_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 4,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 5,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:58:00+09:00",
+      "rendered": "2026-11-06T15:58:00+09:00"
+    },
+    {
+      "index": 6,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.cuda_probed_gpu_count",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 7,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 8,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 9,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_skipped_unowned_count",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 10,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_signaled_order",
+      "value": "1020 1010",
+      "rendered": "1020 1010"
+    },
+    {
+      "index": 11,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 12,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.reparented_owned_signals_sent",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 13,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.reparented_owned_blocks_claim_release",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 14,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.reparented_owned_case_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 15,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_reject_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 16,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_cleanup_called",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 17,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_files_untouched",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 18,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_claims_untouched",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 19,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.new_dir_accept_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 20,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.new_dir_ownership_acquired",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 21,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.case_count",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 22,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[0].rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 23,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[1].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 24,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[2].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 25,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:58:00+09:00",
+      "rendered": "2026-11-06T15:58:00+09:00"
+    },
+    {
+      "index": 26,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.exec_meta.sftp_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 27,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.exec_meta.ssh_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 28,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.remote_v7_r2_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 29,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 30,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 31,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 32,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 33,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 34,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 35,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 36,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 37,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.autostart_triggered",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 38,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_skipped_unowned_count",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 39,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 40,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_signaled_order",
+      "value": "1020 1010",
+      "rendered": "1020 1010"
+    },
+    {
+      "index": 41,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.clean_case_skipped_unowned_count",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 42,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.reparented_owned_case_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 43,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.reparented_owned_signals_sent",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 44,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec33_ownership_before_term.reparented_owned_blocks_claim_release",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 45,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_reject_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 46,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_cleanup_called",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 47,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.existing_dir_claims_untouched",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 48,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.new_dir_accept_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 49,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec34_fresh_reject_no_cleanup.new_dir_ownership_acquired",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 50,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[0].mem_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 51,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[0].cuda_is_available",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 52,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[0].rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 53,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[1].mem_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 54,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 55,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[1].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 56,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[2].mem_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 57,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.selftest.sec35_na_and_cuda_eligibility.cases[2].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 58,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:58:00+09:00",
+      "rendered": "2026-11-06T15:58:00+09:00"
+    },
+    {
+      "index": 59,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].index",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 60,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 61,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].mem_used_mib",
+      "value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 62,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 63,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 64,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 65,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 66,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 67,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 68,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[0].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 69,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].index",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 70,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 71,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 72,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 73,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 74,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 75,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 76,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 77,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 78,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 79,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].index",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 80,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 81,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 82,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 83,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 84,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 85,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 86,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 87,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 88,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[2].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 89,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].index",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 90,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 91,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 92,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 93,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 94,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 95,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 96,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 97,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 98,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[3].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 99,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].index",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 100,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 101,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 102,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 103,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 104,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 105,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 106,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 107,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 108,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[4].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 109,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].index",
+      "value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 110,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 111,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 112,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 113,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 114,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 115,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 116,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 117,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 118,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[5].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 119,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].index",
+      "value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 120,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 121,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 122,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 123,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 124,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 125,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 126,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 127,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 128,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[6].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 129,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].index",
+      "value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 130,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 131,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 132,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 133,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 134,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 135,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 136,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 137,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 138,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[7].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 139,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:58:00+09:00",
+      "rendered": "2026-11-06T15:58:00+09:00"
+    },
+    {
+      "index": 140,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 141,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 142,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 143,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 144,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.agents_md_sha256",
+      "value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "index": 145,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.exe54r_md_sha256",
+      "value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "index": 146,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.cc_decision_no_server_reorder_sha256",
+      "value": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda",
+      "rendered": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda"
+    },
+    {
+      "index": 147,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.cc_note_resume_fix_sha256",
+      "value": "c5855112835b3387a968be7cc051399a7b68ac52ac8b6c1d1b9816d202920546",
+      "rendered": "c5855112835b3387a968be7cc051399a7b68ac52ac8b6c1d1b9816d202920546"
+    },
+    {
+      "index": 148,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.cc_note_grader_watcher_sha256",
+      "value": "d1da43a485f971806a1040fa9c701327d541063f1bc800ab2f2283e5cf1bd7f5",
+      "rendered": "d1da43a485f971806a1040fa9c701327d541063f1bc800ab2f2283e5cf1bd7f5"
+    },
+    {
+      "index": 149,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.cc_note_watcher_ownership_sha256",
+      "value": "3a18265aaf5547c4112e34333174c5e076340f5ea88f459d3e15242c1ab8ce3f",
+      "rendered": "3a18265aaf5547c4112e34333174c5e076340f5ea88f459d3e15242c1ab8ce3f"
+    },
+    {
+      "index": 150,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.codex_audit_7c_sha256",
+      "value": "e4a80233be5b4460e8ca42d09857a02dfddcfd6b03fb3c7dd66eff491f420d25",
+      "rendered": "e4a80233be5b4460e8ca42d09857a02dfddcfd6b03fb3c7dd66eff491f420d25"
+    },
+    {
+      "index": 151,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.codex_audit_cc_ownership_sha256",
+      "value": "0fa4d6b10f5849437382d3d6e4c2be90d33e1b30fb7a1b94436e0b4a3f2fea52",
+      "rendered": "0fa4d6b10f5849437382d3d6e4c2be90d33e1b30fb7a1b94436e0b4a3f2fea52"
+    },
+    {
+      "index": 152,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.launcher_v7_r3_auto_sha256",
+      "value": "8c20052dfdd2d3369a7e6c2f2992c31d31bec291692e836e1e3c13435493755e",
+      "rendered": "8c20052dfdd2d3369a7e6c2f2992c31d31bec291692e836e1e3c13435493755e"
+    },
+    {
+      "index": 153,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.diff_v6_to_v7_r3_sha256",
+      "value": "229356568b1b6dc9fc0c017ad956b1e76009c5a59b5a4a249ff8a23c27da2c8b",
+      "rendered": "229356568b1b6dc9fc0c017ad956b1e76009c5a59b5a4a249ff8a23c27da2c8b"
+    },
+    {
+      "index": 154,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.stage_sums_v7_r3_sha256",
+      "value": "0e902bacfd5bbaac8680994f50fd379833daf06a49de8312f704d71370c71d0c",
+      "rendered": "0e902bacfd5bbaac8680994f50fd379833daf06a49de8312f704d71370c71d0c"
+    },
+    {
+      "index": 155,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.prepare_script_v7_r2_sha256",
+      "value": "95670de0732889d19864d8b5bbba1e81db9507a96abdcbd30a42c1a715ce6d68",
+      "rendered": "95670de0732889d19864d8b5bbba1e81db9507a96abdcbd30a42c1a715ce6d68"
+    },
+    {
+      "index": 156,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.selftest_v7_r2_json_sha256",
+      "value": "da733a9a5f32bfde8ccf603d60f4dc1b35b89ba1fbc146b75bcd5edf9fecb11d",
+      "rendered": "da733a9a5f32bfde8ccf603d60f4dc1b35b89ba1fbc146b75bcd5edf9fecb11d"
+    },
+    {
+      "index": 157,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.selftest_v7_r2_log_sha256",
+      "value": "9f0a21f4e5c3ccdf41afdaf1caf1db3d18465e5451f15efeb62920ecd2e2956e",
+      "rendered": "9f0a21f4e5c3ccdf41afdaf1caf1db3d18465e5451f15efeb62920ecd2e2956e"
+    },
+    {
+      "index": 158,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.upload_script_v7_r2_sha256",
+      "value": "43471694d25e0291385f6266573acd7abf9e9aaa74eebc32393fd9132c2b80b1",
+      "rendered": "43471694d25e0291385f6266573acd7abf9e9aaa74eebc32393fd9132c2b80b1"
+    },
+    {
+      "index": 159,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.sftp_batch_v7_r2_sha256",
+      "value": "15e1a3506000f88c981780a208858b2b41891277cdebf46768d10f91bb717395",
+      "rendered": "15e1a3506000f88c981780a208858b2b41891277cdebf46768d10f91bb717395"
+    },
+    {
+      "index": 160,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.exec_meta_json_sha256",
+      "value": "d38d0c844d526d134b6e75c3bfc4d3019907c92d0408f608e3b52b09c9bab1ea",
+      "rendered": "d38d0c844d526d134b6e75c3bfc4d3019907c92d0408f608e3b52b09c9bab1ea"
+    },
+    {
+      "index": 161,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.poll_json_sha256",
+      "value": "b1796f399877740220496c0a86e726529e6b6ac3afd233e35e98326da27d8abd",
+      "rendered": "b1796f399877740220496c0a86e726529e6b6ac3afd233e35e98326da27d8abd"
+    },
+    {
+      "index": 162,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7D-WATCHER-OWNERSHIP-AND-POLL-NA-FIX/status7d_watcher_ownership_and_poll_na_manifest.json",
+      "json_path": "$.hashes.poll_log_sha256",
+      "value": "8bb7c12c07d6dd7c26c1fc5ba17f184e5455796fd65f1a77a7f7237935a043f4",
+      "rendered": "8bb7c12c07d6dd7c26c1fc5ba17f184e5455796fd65f1a77a7f7237935a043f4"
+    }
+  ]
+}

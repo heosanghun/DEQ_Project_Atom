@@ -1,0 +1,65 @@
+{
+  "all_tests_rc_zero": true,
+  "test1_static_audit": {
+    "bash_syntax_rc": 0,
+    "v8_sh_nul_byte_count": 0,
+    "enc31_v2_nul_byte_count": 0,
+    "g2v13_v2_nul_byte_count": 0,
+    "v8_sh_kill_or_pkill_token_count": 0,
+    "v8_sh_kill_substring_count": 0,
+    "v8_sh_terminate_owned_children_count": 0,
+    "v8_sh_wrapper_function_count": 0,
+    "v8_sh_direct_nohup_python_launch_count": 4,
+    "wait_max_sec_default": 1800
+  },
+  "test2_cooperative_stop_sequence": {
+    "event_sequence": [
+      "pid_recorded",
+      "stop_file_created",
+      "chunk_25_saved",
+      "rc3_exit_on_stop",
+      "claim_released"
+    ],
+    "chronological_order_verified": true,
+    "recorded_pid": 25924,
+    "recorded_run_id": "test2_run_1001",
+    "saved_part_items_count": 25,
+    "final_pt_exists": false,
+    "shard_exit_rc": 3,
+    "cleanup_rc": 0,
+    "claims_released_at_count": 1
+  },
+  "test3_alive_pid_blocks_release": {
+    "alive_pid": 54321,
+    "wait_max_sec_tested": 2,
+    "cleanup_rc": 1,
+    "still_alive_flag_written": true,
+    "claims_released_at_count": 0,
+    "claims_file_unmodified": true
+  },
+  "test4_fresh_pretrap_rejection": {
+    "fresh_existing_dir_rc": 1,
+    "cleanup_called": false,
+    "claims_file_unmodified": true,
+    "existing_out_dir_files_after": [
+      "keep.txt"
+    ]
+  },
+  "test5_watcher_stop_creation": {
+    "owned_pid_11111_accepted": true,
+    "foreign_pid_99999_rejected": true,
+    "stop_file_created_on_foreign_pid": true,
+    "intrusion_flag_created_on_foreign_pid": true,
+    "signals_sent_count": 0
+  },
+  "test6_actual_scripts_stop_and_resume": {
+    "enc_v2_stop_rc": 3,
+    "enc_v2_part0_items": 25,
+    "enc_v2_resume_rc": 0,
+    "enc_v2_final_items": 50,
+    "g2v13_v2_stop_rc": 3,
+    "g2v13_v2_part0_items": 25,
+    "g2v13_v2_resume_rc": 0,
+    "g2v13_v2_final_items": 50
+  }
+}

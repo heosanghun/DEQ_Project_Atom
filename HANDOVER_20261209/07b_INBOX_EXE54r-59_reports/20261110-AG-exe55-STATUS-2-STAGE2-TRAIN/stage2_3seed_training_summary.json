@@ -1,0 +1,679 @@
+{
+  "stage": "EXE-55 Stage 2 — 3-seed (2047, 2049, 2050) Common Reader R and P_const training under self_v1",
+  "pre_run_server_gpu_observation": {
+    "log_file": "INBOX/20261110-AG-exe55-STATUS-1B-GPU-TABLE-CORRECTION/server_gpu_probe_20261110.log",
+    "log_sha256": "352460858097a3626083a57532c15d4476ec9cbc42344a5bd4d520ec5efb8d54",
+    "observed_at": "2026-11-10T03:30:07+09:00",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-71be98b0-6b81-9257-c622-97dc97d46480",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "30 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "[N/A]",
+        "compute_pid": "[N/A]",
+        "compute_process_name": "[N/A]",
+        "compute_used_memory": "[N/A]",
+        "probe_lines": []
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "19 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "[N/A]",
+        "compute_pid": "[N/A]",
+        "compute_process_name": "[N/A]",
+        "compute_used_memory": "[N/A]",
+        "probe_lines": [
+          "host cuInit(0)= 100",
+          "Error response from daemon: container 2b1726a8e31b2a507d92d4ca449d0ce5e13e12284da6751a923ae99efc7f669b is not running"
+        ]
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-c81311d8-d210-3857-843e-bb38d24771e1",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "19 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "[N/A]",
+        "compute_pid": "[N/A]",
+        "compute_process_name": "[N/A]",
+        "compute_used_memory": "[N/A]",
+        "probe_lines": []
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "19 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "[N/A]",
+        "compute_pid": "[N/A]",
+        "compute_process_name": "[N/A]",
+        "compute_used_memory": "[N/A]",
+        "probe_lines": [
+          "host cuInit(0)= 100",
+          "Error response from daemon: container 2b1726a8e31b2a507d92d4ca449d0ce5e13e12284da6751a923ae99efc7f669b is not running"
+        ]
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "32538 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "100 %",
+        "compute_pid": "2294896",
+        "compute_process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "compute_used_memory": "32512 MiB",
+        "probe_lines": []
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "32554 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "100 %",
+        "compute_pid": "2294897",
+        "compute_process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "compute_used_memory": "32528 MiB",
+        "probe_lines": []
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "32554 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "100 %",
+        "compute_pid": "2294898",
+        "compute_process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "compute_used_memory": "32528 MiB",
+        "probe_lines": []
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b",
+        "name": "NVIDIA RTX A6000",
+        "memory_used": "32538 MiB",
+        "memory_total": "49140 MiB",
+        "utilization": "100 %",
+        "compute_pid": "2294899",
+        "compute_process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "compute_used_memory": "32512 MiB",
+        "probe_lines": []
+      }
+    ],
+    "probes": {
+      "1": {
+        "uuid": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+        "lines": [
+          "host cuInit(0)= 100",
+          "Error response from daemon: container 2b1726a8e31b2a507d92d4ca449d0ce5e13e12284da6751a923ae99efc7f669b is not running"
+        ]
+      },
+      "3": {
+        "uuid": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+        "lines": [
+          "host cuInit(0)= 100",
+          "Error response from daemon: container 2b1726a8e31b2a507d92d4ca449d0ce5e13e12284da6751a923ae99efc7f669b is not running"
+        ]
+      }
+    }
+  },
+  "seeds": {
+    "2047": {
+      "seed": 2047,
+      "start_time_utc": "2026-11-09T18:33:34.743254+00:00",
+      "end_time_utc": "2026-11-09T19:19:02.879250+00:00",
+      "elapsed_seconds": 2728.14,
+      "git_commit_at_run_start": "9a6c12823223f2ebdcd760c6a649f7e03c709b51",
+      "runner_script_sha256": "482fe517cb28507c6958995a7bd63bb1a5d2983cd191e66defc3bb9cfc2292c2",
+      "self_v1_module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+      "train_pure_gen_sha256": "a136528d699441ae58c2eaf485247358fd95f61f1b0ad4814929d2b48174d0c8",
+      "gpu_mode": "cuda_local4090_uuid_verified",
+      "gpu_uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_pci_bus_id": "00000000:01:00.0",
+      "post_init_bus_verified": true,
+      "target_policy": "self_v1",
+      "train_subset_policy": "self_v1_train992",
+      "max_train_target_tokens": 480,
+      "answer_weight": 5.0,
+      "n_eligible_train_items": 992,
+      "eligible_train_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+      "skipped_train_items_count": 1,
+      "skipped_train_items": [
+        {
+          "id": 1011,
+          "exclusion_category": "no_gold_box",
+          "reason": "no_gold_box"
+        }
+      ],
+      "schedule_sha256": "5687b3221d506b327406712c50a12f51858386625cb0cf68d79d858a5429b79a",
+      "r_supervised_target_tokens_total": 2364152,
+      "r_sequence_tokens_total": 2695808,
+      "r_skipped_training_samples_count": 0,
+      "p_const_supervised_target_tokens_total": 1182076,
+      "p_const_sequence_tokens_total": 1347904,
+      "p_const_skipped_training_samples_count": 0,
+      "step0_pure_identity_max_abs_diff": 0.0,
+      "gemma_params_sha256_before": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+      "gemma_params_sha256_after": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+      "gemma_unchanged": true,
+      "r_params_sha256_init_before_training": "730cb54f1317a0a73b6cbd7ea505b15006e44cddad0a7ce1aaecf9d4358e437f",
+      "r_params_sha256_frozen": "31b12b92090150164dc324ed991682b58eb3733714f75286a19248b88fc1b685",
+      "r_params_sha256_after_p_const": "31b12b92090150164dc324ed991682b58eb3733714f75286a19248b88fc1b685",
+      "r_unchanged_during_p_const": true,
+      "r_ckpt_file": "bridge_R_seed2047.pt",
+      "r_ckpt_bytes": 84552498,
+      "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+      "p_const_ckpt_file": "p_const_seed2047.pt",
+      "p_const_ckpt_bytes": 658792,
+      "p_const_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+      "p_const_bound_r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+      "train_manifest_file": "train_manifest_seed2047_stage2_self_v1.json",
+      "train_manifest_sha256": "30c1e4f3a813ddce8a5efeee28af59303887fae7e0a00b6fb74dfee15c04b951",
+      "startup_provenance_file": "child_startup_provenance_train_seed2047.json",
+      "startup_provenance_sha256": "2f2799dfeb13af83ed2f1deed29e86437013976e850091382e97ba9012e09e9b",
+      "train_log_file": "train_seed2047_self_v1.log",
+      "train_log_sha256": "c0bb64812292f6894549a4eaaed9132d9de8c6c6a27520cf1cfcbcf512d21acf",
+      "final_gates_raw": {
+        "10": 0.001015,
+        "20": 0.007468,
+        "30": -0.027167,
+        "40": 0.015092
+      },
+      "final_gates_tanh": {
+        "10": 0.001015,
+        "20": 0.007467,
+        "30": -0.02716,
+        "40": 0.015091
+      },
+      "p_const_init_l2_norm": 1802.535614,
+      "p_const_init_diff_from_center_l2_norm": 1347.261348,
+      "p_const_final_l2_norm": 1794.543179,
+      "p_const_final_diff_from_center_l2_norm": 1349.19205,
+      "r_loss_checkpoints": {
+        "step_0": {
+          "step": 0,
+          "loss_box_plus_eos": 0.560426,
+          "loss_box_only": 0.326932,
+          "loss_eos_only": 1.332137,
+          "grad_norm_pre_clip": 0.192297,
+          "loss_self_weighted_plus_eos": 0.560426,
+          "loss_self_unweighted_plus_eos": 0.329026,
+          "loss_self_body_only": 0.326932,
+          "loss_final_boxed_in_self_only": 3.913749
+        },
+        "step_500": {
+          "step": 500,
+          "loss_box_plus_eos": 0.163425,
+          "loss_box_only": 0.083587,
+          "loss_eos_only": 0.330564,
+          "grad_norm_pre_clip": 9.202189,
+          "loss_self_weighted_plus_eos": 0.163425,
+          "loss_self_unweighted_plus_eos": 0.084407,
+          "loss_self_body_only": 0.083587,
+          "loss_final_boxed_in_self_only": 0.924172
+        },
+        "step_1000": {
+          "step": 1000,
+          "loss_box_plus_eos": 0.305009,
+          "loss_box_only": 0.269752,
+          "loss_eos_only": 0.219053,
+          "grad_norm_pre_clip": 20.516199,
+          "loss_self_weighted_plus_eos": 0.305009,
+          "loss_self_unweighted_plus_eos": 0.269666,
+          "loss_self_body_only": 0.269752,
+          "loss_final_boxed_in_self_only": 0.997118
+        },
+        "step_1499": {
+          "step": 1499,
+          "loss_box_plus_eos": 0.24028,
+          "loss_box_only": 0.179154,
+          "loss_eos_only": 0.252628,
+          "grad_norm_pre_clip": 4.323841,
+          "loss_self_weighted_plus_eos": 0.24028,
+          "loss_self_unweighted_plus_eos": 0.179421,
+          "loss_self_body_only": 0.179154,
+          "loss_final_boxed_in_self_only": 1.184087
+        },
+        "mean_steps_0_to_99": {
+          "loss_self_weighted_plus_eos": 0.378583,
+          "loss_self_unweighted_plus_eos": 0.286249,
+          "loss_self_body_only": 0.284346,
+          "loss_final_boxed_in_self_only": 1.58687,
+          "loss_eos_only": 1.037895,
+          "grad_norm_pre_clip": 5.585972
+        },
+        "mean_steps_1400_to_1499": {
+          "loss_self_weighted_plus_eos": 0.244426,
+          "loss_self_unweighted_plus_eos": 0.201418,
+          "loss_self_body_only": 0.201064,
+          "loss_final_boxed_in_self_only": 0.745855,
+          "loss_eos_only": 0.254543,
+          "grad_norm_pre_clip": 11.552329
+        }
+      },
+      "p_const_loss_checkpoints": {
+        "step_0": {
+          "step": 0,
+          "loss_box_plus_eos": 0.563665,
+          "grad_norm_pre_clip": 0.006719,
+          "p_const_l2_norm": 1802.526845,
+          "p_const_diff_from_center_l2_norm": 1347.261916,
+          "loss_self_weighted_plus_eos": 0.563665,
+          "loss_self_unweighted_plus_eos": 0.33433
+        },
+        "step_500": {
+          "step": 500,
+          "loss_box_plus_eos": 0.444185,
+          "grad_norm_pre_clip": 0.006075,
+          "p_const_l2_norm": 1799.505558,
+          "p_const_diff_from_center_l2_norm": 1347.694948,
+          "loss_self_weighted_plus_eos": 0.444185,
+          "loss_self_unweighted_plus_eos": 0.192044
+        },
+        "step_1000": {
+          "step": 1000,
+          "loss_box_plus_eos": 0.411224,
+          "grad_norm_pre_clip": 0.00515,
+          "p_const_l2_norm": 1796.99054,
+          "p_const_diff_from_center_l2_norm": 1348.411765,
+          "loss_self_weighted_plus_eos": 0.411224,
+          "loss_self_unweighted_plus_eos": 0.321197
+        },
+        "step_1499": {
+          "step": 1499,
+          "loss_box_plus_eos": 0.320925,
+          "grad_norm_pre_clip": 0.00428,
+          "p_const_l2_norm": 1794.543179,
+          "p_const_diff_from_center_l2_norm": 1349.19205,
+          "loss_self_weighted_plus_eos": 0.320925,
+          "loss_self_unweighted_plus_eos": 0.217512
+        },
+        "mean_steps_0_to_99": {
+          "loss_self_weighted_plus_eos": 0.570873,
+          "loss_self_unweighted_plus_eos": 0.354065,
+          "grad_norm_pre_clip": 0.007421
+        },
+        "mean_steps_1400_to_1499": {
+          "loss_self_weighted_plus_eos": 0.308229,
+          "loss_self_unweighted_plus_eos": 0.245794,
+          "grad_norm_pre_clip": 0.004887
+        }
+      }
+    },
+    "2049": {
+      "seed": 2049,
+      "start_time_utc": "2026-11-09T19:19:06.371073+00:00",
+      "end_time_utc": "2026-11-09T20:04:20.556936+00:00",
+      "elapsed_seconds": 2714.19,
+      "git_commit_at_run_start": "2f8ddba9232ebc97e35c0bdd28c8a07dc7f6d326",
+      "runner_script_sha256": "482fe517cb28507c6958995a7bd63bb1a5d2983cd191e66defc3bb9cfc2292c2",
+      "self_v1_module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+      "train_pure_gen_sha256": "a136528d699441ae58c2eaf485247358fd95f61f1b0ad4814929d2b48174d0c8",
+      "gpu_mode": "cuda_local4090_uuid_verified",
+      "gpu_uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_pci_bus_id": "00000000:01:00.0",
+      "post_init_bus_verified": true,
+      "target_policy": "self_v1",
+      "train_subset_policy": "self_v1_train992",
+      "max_train_target_tokens": 480,
+      "answer_weight": 5.0,
+      "n_eligible_train_items": 992,
+      "eligible_train_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+      "skipped_train_items_count": 1,
+      "skipped_train_items": [
+        {
+          "id": 1011,
+          "exclusion_category": "no_gold_box",
+          "reason": "no_gold_box"
+        }
+      ],
+      "schedule_sha256": "1deb65007eec7831ff5ae391c56faba61845ae5434633b26e668b01e11b6e114",
+      "r_supervised_target_tokens_total": 2363682,
+      "r_sequence_tokens_total": 2695160,
+      "r_skipped_training_samples_count": 0,
+      "p_const_supervised_target_tokens_total": 1181841,
+      "p_const_sequence_tokens_total": 1347580,
+      "p_const_skipped_training_samples_count": 0,
+      "step0_pure_identity_max_abs_diff": 0.0,
+      "gemma_params_sha256_before": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+      "gemma_params_sha256_after": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+      "gemma_unchanged": true,
+      "r_params_sha256_init_before_training": "44b8b5f18cf649c2557fd6316cb81f220fef5f108721465a205bf2b2b490c8df",
+      "r_params_sha256_frozen": "9a37a530a83c388e5711dac34032afabd5a2e2ed53c0c534bf79fa3742329806",
+      "r_params_sha256_after_p_const": "9a37a530a83c388e5711dac34032afabd5a2e2ed53c0c534bf79fa3742329806",
+      "r_unchanged_during_p_const": true,
+      "r_ckpt_file": "bridge_R_seed2049.pt",
+      "r_ckpt_bytes": 84552498,
+      "r_ckpt_sha256": "cc472e83f9f216329b9266346822a7a94666c94912c721e42111339107e6215d",
+      "p_const_ckpt_file": "p_const_seed2049.pt",
+      "p_const_ckpt_bytes": 658792,
+      "p_const_ckpt_sha256": "e95054788f4fe1741a98fad7821e8f97102e5fa57f3b4c67d1d4bd70da1c7d57",
+      "p_const_bound_r_ckpt_sha256": "cc472e83f9f216329b9266346822a7a94666c94912c721e42111339107e6215d",
+      "train_manifest_file": "train_manifest_seed2049_stage2_self_v1.json",
+      "train_manifest_sha256": "c8053633d70fe55e9b8f25018c2bd01e2aa9041adcee70cf8f10d561a2360535",
+      "startup_provenance_file": "child_startup_provenance_train_seed2049.json",
+      "startup_provenance_sha256": "92aed10a379424b5b72e5b8f218aa6bd606cd4b3d269bf991b3a9875f7c1aa8e",
+      "train_log_file": "train_seed2049_self_v1.log",
+      "train_log_sha256": "e316d95a8035bfcca81f61f0e1d3bd22814096ca16c7a350c76389916f93a9ba",
+      "final_gates_raw": {
+        "10": 0.001012,
+        "20": -0.005037,
+        "30": -0.02359,
+        "40": 0.013224
+      },
+      "final_gates_tanh": {
+        "10": 0.001012,
+        "20": -0.005037,
+        "30": -0.023586,
+        "40": 0.013224
+      },
+      "p_const_init_l2_norm": 1802.516259,
+      "p_const_init_diff_from_center_l2_norm": 1347.173446,
+      "p_const_final_l2_norm": 1791.614028,
+      "p_const_final_diff_from_center_l2_norm": 1348.977197,
+      "r_loss_checkpoints": {
+        "step_0": {
+          "step": 0,
+          "loss_box_plus_eos": 0.445156,
+          "loss_box_only": 0.251019,
+          "loss_eos_only": 1.391329,
+          "grad_norm_pre_clip": 0.135211,
+          "loss_self_weighted_plus_eos": 0.445156,
+          "loss_self_unweighted_plus_eos": 0.253394,
+          "loss_self_body_only": 0.251019,
+          "loss_final_boxed_in_self_only": 4.002602
+        },
+        "step_500": {
+          "step": 500,
+          "loss_box_plus_eos": 0.135253,
+          "loss_box_only": 0.109648,
+          "loss_eos_only": 0.096799,
+          "grad_norm_pre_clip": 2.073165,
+          "loss_self_weighted_plus_eos": 0.135253,
+          "loss_self_unweighted_plus_eos": 0.109608,
+          "loss_self_body_only": 0.109648,
+          "loss_final_boxed_in_self_only": 0.419145
+        },
+        "step_1000": {
+          "step": 1000,
+          "loss_box_plus_eos": 0.23884,
+          "loss_box_only": 0.197346,
+          "loss_eos_only": 0.34976,
+          "grad_norm_pre_clip": 11.371826,
+          "loss_self_weighted_plus_eos": 0.23884,
+          "loss_self_unweighted_plus_eos": 0.197813,
+          "loss_self_body_only": 0.197346,
+          "loss_final_boxed_in_self_only": 0.89608
+        },
+        "step_1499": {
+          "step": 1499,
+          "loss_box_plus_eos": 0.219408,
+          "loss_box_only": 0.172517,
+          "loss_eos_only": 0.07244,
+          "grad_norm_pre_clip": 10.955008,
+          "loss_self_weighted_plus_eos": 0.219408,
+          "loss_self_unweighted_plus_eos": 0.172238,
+          "loss_self_body_only": 0.172517,
+          "loss_final_boxed_in_self_only": 0.907736
+        },
+        "mean_steps_0_to_99": {
+          "loss_self_weighted_plus_eos": 0.40927,
+          "loss_self_unweighted_plus_eos": 0.305494,
+          "loss_self_body_only": 0.303463,
+          "loss_final_boxed_in_self_only": 1.684369,
+          "loss_eos_only": 1.078011,
+          "grad_norm_pre_clip": 5.448751
+        },
+        "mean_steps_1400_to_1499": {
+          "loss_self_weighted_plus_eos": 0.248641,
+          "loss_self_unweighted_plus_eos": 0.202985,
+          "loss_self_body_only": 0.202936,
+          "loss_final_boxed_in_self_only": 0.77319,
+          "loss_eos_only": 0.189268,
+          "grad_norm_pre_clip": 16.410582
+        }
+      },
+      "p_const_loss_checkpoints": {
+        "step_0": {
+          "step": 0,
+          "loss_box_plus_eos": 0.443492,
+          "grad_norm_pre_clip": 0.006065,
+          "p_const_l2_norm": 1802.504858,
+          "p_const_diff_from_center_l2_norm": 1347.173899,
+          "loss_self_weighted_plus_eos": 0.443492,
+          "loss_self_unweighted_plus_eos": 0.257683
+        },
+        "step_500": {
+          "step": 500,
+          "loss_box_plus_eos": 0.322753,
+          "grad_norm_pre_clip": 0.005586,
+          "p_const_l2_norm": 1798.520505,
+          "p_const_diff_from_center_l2_norm": 1347.526435,
+          "loss_self_weighted_plus_eos": 0.322753,
+          "loss_self_unweighted_plus_eos": 0.208618
+        },
+        "step_1000": {
+          "step": 1000,
+          "loss_box_plus_eos": 0.41998,
+          "grad_norm_pre_clip": 0.00421,
+          "p_const_l2_norm": 1794.815306,
+          "p_const_diff_from_center_l2_norm": 1348.145099,
+          "loss_self_weighted_plus_eos": 0.41998,
+          "loss_self_unweighted_plus_eos": 0.273064
+        },
+        "step_1499": {
+          "step": 1499,
+          "loss_box_plus_eos": 0.419937,
+          "grad_norm_pre_clip": 0.004314,
+          "p_const_l2_norm": 1791.614028,
+          "p_const_diff_from_center_l2_norm": 1348.977197,
+          "loss_self_weighted_plus_eos": 0.419937,
+          "loss_self_unweighted_plus_eos": 0.26633
+        },
+        "mean_steps_0_to_99": {
+          "loss_self_weighted_plus_eos": 0.60839,
+          "loss_self_unweighted_plus_eos": 0.381282,
+          "grad_norm_pre_clip": 0.008672
+        },
+        "mean_steps_1400_to_1499": {
+          "loss_self_weighted_plus_eos": 0.369298,
+          "loss_self_unweighted_plus_eos": 0.275114,
+          "grad_norm_pre_clip": 0.003706
+        }
+      }
+    },
+    "2050": {
+      "seed": 2050,
+      "start_time_utc": "2026-11-09T20:04:24.036467+00:00",
+      "end_time_utc": "2026-11-09T20:49:57.313435+00:00",
+      "elapsed_seconds": 2733.28,
+      "git_commit_at_run_start": "2f8ddba9232ebc97e35c0bdd28c8a07dc7f6d326",
+      "runner_script_sha256": "482fe517cb28507c6958995a7bd63bb1a5d2983cd191e66defc3bb9cfc2292c2",
+      "self_v1_module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+      "train_pure_gen_sha256": "a136528d699441ae58c2eaf485247358fd95f61f1b0ad4814929d2b48174d0c8",
+      "gpu_mode": "cuda_local4090_uuid_verified",
+      "gpu_uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_pci_bus_id": "00000000:01:00.0",
+      "post_init_bus_verified": true,
+      "target_policy": "self_v1",
+      "train_subset_policy": "self_v1_train992",
+      "max_train_target_tokens": 480,
+      "answer_weight": 5.0,
+      "n_eligible_train_items": 992,
+      "eligible_train_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+      "skipped_train_items_count": 1,
+      "skipped_train_items": [
+        {
+          "id": 1011,
+          "exclusion_category": "no_gold_box",
+          "reason": "no_gold_box"
+        }
+      ],
+      "schedule_sha256": "5277a46e0338bd567241f7a8f04a8b89cc552c6469c7cf920e1433baf10e020f",
+      "r_supervised_target_tokens_total": 2366120,
+      "r_sequence_tokens_total": 2700926,
+      "r_skipped_training_samples_count": 0,
+      "p_const_supervised_target_tokens_total": 1183060,
+      "p_const_sequence_tokens_total": 1350463,
+      "p_const_skipped_training_samples_count": 0,
+      "step0_pure_identity_max_abs_diff": 0.0,
+      "gemma_params_sha256_before": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+      "gemma_params_sha256_after": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+      "gemma_unchanged": true,
+      "r_params_sha256_init_before_training": "e58d939e79597f4dd8fb59ce1cf6f2b2b6eca313f453c592016cfc9b04f63c0f",
+      "r_params_sha256_frozen": "d985c24e78aa6090aefe007443d0846332b188b9e9c55b79e0f1795f32b7d006",
+      "r_params_sha256_after_p_const": "d985c24e78aa6090aefe007443d0846332b188b9e9c55b79e0f1795f32b7d006",
+      "r_unchanged_during_p_const": true,
+      "r_ckpt_file": "bridge_R_seed2050.pt",
+      "r_ckpt_bytes": 84552498,
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_const_ckpt_file": "p_const_seed2050.pt",
+      "p_const_ckpt_bytes": 658792,
+      "p_const_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "p_const_bound_r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "train_manifest_file": "train_manifest_seed2050_stage2_self_v1.json",
+      "train_manifest_sha256": "7c7947dfa135456c927858606c048656fe25cdc55905d720f5eb43e87c9b187f",
+      "startup_provenance_file": "child_startup_provenance_train_seed2050.json",
+      "startup_provenance_sha256": "d45c28af337762077c4d559e4277c2a38b4afbf72c01edff5884a173e3d7c745",
+      "train_log_file": "train_seed2050_self_v1.log",
+      "train_log_sha256": "600bf658f515ad50fb9c116a01c270018d21a06da49d2cb9ceb293010e52c200",
+      "final_gates_raw": {
+        "10": 0.000334,
+        "20": 0.005993,
+        "30": -0.021291,
+        "40": -0.012935
+      },
+      "final_gates_tanh": {
+        "10": 0.000334,
+        "20": 0.005993,
+        "30": -0.021288,
+        "40": -0.012935
+      },
+      "p_const_init_l2_norm": 1802.447139,
+      "p_const_init_diff_from_center_l2_norm": 1347.196419,
+      "p_const_final_l2_norm": 1791.76726,
+      "p_const_final_diff_from_center_l2_norm": 1349.3126,
+      "r_loss_checkpoints": {
+        "step_0": {
+          "step": 0,
+          "loss_box_plus_eos": 0.499352,
+          "loss_box_only": 0.227412,
+          "loss_eos_only": 0.789797,
+          "grad_norm_pre_clip": 0.178189,
+          "loss_self_weighted_plus_eos": 0.499352,
+          "loss_self_unweighted_plus_eos": 0.229406,
+          "loss_self_body_only": 0.227412,
+          "loss_final_boxed_in_self_only": 3.780523
+        },
+        "step_500": {
+          "step": 500,
+          "loss_box_plus_eos": 0.214126,
+          "loss_box_only": 0.184411,
+          "loss_eos_only": 0.182862,
+          "grad_norm_pre_clip": 10.11779,
+          "loss_self_weighted_plus_eos": 0.214126,
+          "loss_self_unweighted_plus_eos": 0.184322,
+          "loss_self_body_only": 0.184411,
+          "loss_final_boxed_in_self_only": 0.411393
+        },
+        "step_1000": {
+          "step": 1000,
+          "loss_box_plus_eos": 0.25377,
+          "loss_box_only": 0.228457,
+          "loss_eos_only": 0.037933,
+          "grad_norm_pre_clip": 5.342007,
+          "loss_self_weighted_plus_eos": 0.25377,
+          "loss_self_unweighted_plus_eos": 0.22785,
+          "loss_self_body_only": 0.228457,
+          "loss_final_boxed_in_self_only": 0.644268
+        },
+        "step_1499": {
+          "step": 1499,
+          "loss_box_plus_eos": 0.160551,
+          "loss_box_only": 0.132616,
+          "loss_eos_only": 0.160873,
+          "grad_norm_pre_clip": 37.86092,
+          "loss_self_weighted_plus_eos": 0.160551,
+          "loss_self_unweighted_plus_eos": 0.132675,
+          "loss_self_body_only": 0.132616,
+          "loss_final_boxed_in_self_only": 0.706705
+        },
+        "mean_steps_0_to_99": {
+          "loss_self_weighted_plus_eos": 0.395879,
+          "loss_self_unweighted_plus_eos": 0.293701,
+          "loss_self_body_only": 0.291711,
+          "loss_final_boxed_in_self_only": 1.647161,
+          "loss_eos_only": 1.048872,
+          "grad_norm_pre_clip": 5.767839
+        },
+        "mean_steps_1400_to_1499": {
+          "loss_self_weighted_plus_eos": 0.240872,
+          "loss_self_unweighted_plus_eos": 0.197922,
+          "loss_self_body_only": 0.19769,
+          "loss_final_boxed_in_self_only": 0.783727,
+          "loss_eos_only": 0.252916,
+          "grad_norm_pre_clip": 18.039174
+        }
+      },
+      "p_const_loss_checkpoints": {
+        "step_0": {
+          "step": 0,
+          "loss_box_plus_eos": 0.508347,
+          "grad_norm_pre_clip": 0.010644,
+          "p_const_l2_norm": 1802.438764,
+          "p_const_diff_from_center_l2_norm": 1347.196826,
+          "loss_self_weighted_plus_eos": 0.508347,
+          "loss_self_unweighted_plus_eos": 0.233369
+        },
+        "step_500": {
+          "step": 500,
+          "loss_box_plus_eos": 0.563436,
+          "grad_norm_pre_clip": 0.008475,
+          "p_const_l2_norm": 1798.15363,
+          "p_const_diff_from_center_l2_norm": 1347.591862,
+          "loss_self_weighted_plus_eos": 0.563436,
+          "loss_self_unweighted_plus_eos": 0.332874
+        },
+        "step_1000": {
+          "step": 1000,
+          "loss_box_plus_eos": 0.38954,
+          "grad_norm_pre_clip": 0.005711,
+          "p_const_l2_norm": 1794.674345,
+          "p_const_diff_from_center_l2_norm": 1348.354126,
+          "loss_self_weighted_plus_eos": 0.38954,
+          "loss_self_unweighted_plus_eos": 0.295367
+        },
+        "step_1499": {
+          "step": 1499,
+          "loss_box_plus_eos": 0.224108,
+          "grad_norm_pre_clip": 0.002776,
+          "p_const_l2_norm": 1791.76726,
+          "p_const_diff_from_center_l2_norm": 1349.3126,
+          "loss_self_weighted_plus_eos": 0.224108,
+          "loss_self_unweighted_plus_eos": 0.186811
+        },
+        "mean_steps_0_to_99": {
+          "loss_self_weighted_plus_eos": 0.588015,
+          "loss_self_unweighted_plus_eos": 0.359311,
+          "grad_norm_pre_clip": 0.005776
+        },
+        "mean_steps_1400_to_1499": {
+          "loss_self_weighted_plus_eos": 0.329668,
+          "loss_self_unweighted_plus_eos": 0.259022,
+          "grad_norm_pre_clip": 0.003876
+        }
+      }
+    }
+  }
+}

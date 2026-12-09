@@ -1,0 +1,161 @@
+--- INBOX/20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP/step3t_rgate_gradckpt_eval_memfix_exe55_v1.py
++++ INBOX/20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN/step3t_rgate_gradckpt_eval_memfix_exe55_v2.py
+@@ -66,6 +66,7 @@
+ EXPECTED_TRAIN992_ELIGIBLE_IDS_SHA256 = "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91"
+ EXPECTED_TRAIN992_EXCLUDED_LENGTH_SHA256 = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ EXPECTED_TRAIN992_SKIPPED_ALL_SHA256 = "6c0a214658d21b607703095b4506a227b6abbcde55913eb07701d9e0fa1dc12a"
++EXPECTED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256 = "36bbf399aa73930b66d1d49f1f70f9aea031a7c8f9fd0e68c1457f174c3926a7"
+ EXPECTED_STEP3S_DECODE_CONTRACT = {"do_sample": False, "max_new_tokens": 512, "eos_stop_ids": [1, 106]}
+ 
+ STEP3_SEEDS = (2047, 2049, 2050)
+@@ -482,7 +483,7 @@
+     cand = pkg_dir / filename
+     if cand.exists():
+         return cand
+-    for sub in ("20261030-AG-exe52-local", "20261031-AG-step3s-prep4"):
++    for sub in ("20261030-AG-exe52-local", "20261031-AG-step3s-prep4", "20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP"):
+         fallback = pkg_dir.parents[1] / "INBOX" / sub / filename
+         if fallback.exists():
+             return fallback
+@@ -1264,9 +1265,25 @@
+     assert d7_check["n_items"] == 600 and d7_check["n_seeds_averaged_per_item"] == 3
+ 
+     # Check (g): Step 3T `self_v1` weighted CE loss & contract check (`EXE-261109-55` §3 & §6.1)
+-    self1_path = pkg_dir / "self_v1.py"
++    self1_path = resolve_helper_script(pkg_dir, "self_v1.py")
+     self1 = load_module_from_path("self_v1", self1_path)
+-    self1_manifest_path = pkg_dir / "self_v1_stage0_cpu_manifest.json"
++    self1_manifest_path = resolve_helper_script(pkg_dir, "self_v1_stage0_cpu_manifest.json")
++    tok_g = self1.FastRustTokenizerAdapter(Path("D:/AI/cts/gemma-4-E4B-it"))
++    rec_all_993 = self1.load_authorized_records(Path("D:/AI/cts/data/stage2/math_train_prompts_5000.jsonl"), train_ids_993)
++    p_shas_993 = {}
++    for q_test in train_ids_993:
++        p_ids_q = self1.build_prompt_ids(tok_g, rec_all_993[q_test]["prompt"], prompt_mode="full")
++        p_shas_993[str(q_test)] = self1.token_hash(p_ids_q)
++    contract_993_sha = sha256_bytes(json.dumps(p_shas_993, sort_keys=True, separators=(",", ":")).encode("utf-8"))
++    assert contract_993_sha == EXPECTED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256
++    q_sample = train_eligible_992[0]
++    bf_sample = self1.build_self_v1_item(
++        tok_g, q_sample, rec_all_993[q_sample]["prompt"], rec_all_993[q_sample]["solution"],
++        "Step 1. Therefore \boxed{0}.", finished=True, prompt_mode="full"
++    )
++    assert bf_sample["eligible"] and "target_weights" in bf_sample and "final_boxed_positions_in_solution" in bf_sample
++    sum_sample = summarize_self_v1_items({q_sample: bf_sample}, [{"id": 1011, "exclusion_category": "no_gold_box"}])
++    assert sum_sample["n_eligible"] == 1 and sum_sample["n_skipped_total"] == 1
+     if not self1_manifest_path.exists():
+         self1.main()
+     self1_manifest = json.loads(self1_manifest_path.read_text(encoding="utf-8"))
+@@ -1480,6 +1497,30 @@
+     return {k: ao2_item[k] for k in keys if k in ao2_item}
+ 
+ 
++def summarize_self_v1_items(built_full: dict[int, dict], skipped_items: list[dict]) -> dict:
++    items = list(built_full.values())
++    t_lens = sorted(int(r["target_tokens_len"]) for r in items) if items else [0]
++    s_lens = sorted(int(r["sequence_tokens"]) for r in items) if items else [0]
++    return {
++        "n_eligible": len(items),
++        "n_skipped_total": len(skipped_items),
++        "n_replaced_initial": sum(1 for r in items if r.get("initial_mode") == "replaced"),
++        "n_appended_initial": sum(1 for r in items if r.get("initial_mode") == "appended"),
++        "n_replaced_final": sum(1 for r in items if r.get("mode") == "replaced"),
++        "n_appended_final": sum(1 for r in items if r.get("mode") == "appended"),
++        "n_budget_truncated": sum(1 for r in items if r.get("budget_truncated")),
++        "n_replaced_converted_to_appended_by_budget": sum(
++            1 for r in items if r.get("mode_converted_replaced_to_appended")
++        ),
++        "n_pure_reached_512": sum(1 for r in items if r.get("pure_reached_512")),
++        "target_tokens_len_min": t_lens[0],
++        "target_tokens_len_median": t_lens[len(t_lens) // 2],
++        "target_tokens_len_mean": round(sum(t_lens) / len(t_lens), 2) if items else 0.0,
++        "target_tokens_len_max": t_lens[-1],
++        "sequence_tokens_max": s_lens[-1],
++    }
++
++
+ def build_train_items_for_policy(
+     tok,
+     records: dict[int, dict],
+@@ -1852,7 +1893,10 @@
+     except FileNotFoundError:
+         sol1_path = pkg_dir / "solution_v1.py"
+     sol1 = load_module_from_path("solution_v1", sol1_path) if sol1_path.exists() else None
+-    self1_path = pkg_dir / "self_v1.py"
++    try:
++        self1_path = resolve_helper_script(pkg_dir, "self_v1.py")
++    except FileNotFoundError:
++        self1_path = pkg_dir / "self_v1.py"
+     self1 = load_module_from_path("self_v1", self1_path) if self1_path.exists() else None
+     if args.target_policy == "self_v1" and self1 is None:
+         raise FileNotFoundError(f"self_v1.py is required in {pkg_dir} when --target_policy=self_v1")
+@@ -2036,7 +2080,7 @@
+         excluded_train_ids_sha256 = excluded_length_sha256
+         if args.target_policy == "self_v1":
+             assert self1 is not None
+-            self_v1_summary = self1.summarize_self_v1_items(built_full, skipped_items)
++            self_v1_summary = summarize_self_v1_items(built_full, skipped_items)
+             train_pure_gen_sha256 = sha256_file(Path(args.train_pure_gen_jsonl).resolve())
+         else:
+             self_v1_summary = None
+@@ -2111,7 +2155,7 @@
+                 targets = ids_t.index_select(1, ans_pos)
+                 token_losses = F.cross_entropy(logits.reshape(-1, logits.shape[-1]), targets.reshape(-1), reduction="none")
+                 if args.target_policy == "self_v1":
+-                    w_t = torch.tensor(item_rec["answer_weights"], device=dev, dtype=torch.float32)
++                    w_t = torch.tensor(item_rec["target_weights"], device=dev, dtype=torch.float32)
+                     w_sum = w_t.sum()
+                     if float(w_sum.item()) <= 0.0:
+                         r_skipped_training_samples_count += 1
+@@ -2124,7 +2168,7 @@
+                     step_eos_loss += float(token_losses[-1].detach().item()) / 4.0
+                     first_p = int(item_rec["first_answer_token_pos"])
+                     rel_idx = torch.tensor(
+-                        [int(p) - first_p for p in item_rec["final_boxed_positions_in_self"]],
++                        [int(p) - first_p for p in item_rec["final_boxed_positions_in_solution"]],
+                         device=dev,
+                         dtype=torch.long,
+                     )
+@@ -2267,7 +2311,7 @@
+                 targets = ids_t.index_select(1, ans_pos)
+                 if args.target_policy == "self_v1":
+                     token_losses_p = F.cross_entropy(logits.reshape(-1, logits.shape[-1]), targets.reshape(-1), reduction="none")
+-                    w_t_p = torch.tensor(item_rec["answer_weights"], device=dev, dtype=torch.float32)
++                    w_t_p = torch.tensor(item_rec["target_weights"], device=dev, dtype=torch.float32)
+                     w_sum_p = w_t_p.sum()
+                     if float(w_sum_p.item()) <= 0.0:
+                         p_const_skipped_training_samples_count += 1
+@@ -2459,7 +2503,10 @@
+     except FileNotFoundError:
+         sol1_path = pkg_dir / "solution_v1.py"
+     sol1 = load_module_from_path("solution_v1", sol1_path) if sol1_path.exists() else None
+-    self1_path = pkg_dir / "self_v1.py"
++    try:
++        self1_path = resolve_helper_script(pkg_dir, "self_v1.py")
++    except FileNotFoundError:
++        self1_path = pkg_dir / "self_v1.py"
+     self1 = load_module_from_path("self_v1", self1_path) if self1_path.exists() else None
+     if args.target_policy in ("solution_v1_eos", "self_v1") and sol1 is None:
+         raise FileNotFoundError(f"solution_v1.py is required when --target_policy={args.target_policy}")
+@@ -2646,7 +2693,8 @@
+             assert self1 is not None
+             for q in dev_order:
+                 if not prepared_ao2[q].get("eligible", False):
+-                    p_ids, p_sha = self1.build_prompt_ids(tok, records[q]["prompt"], prompt_mode=args.prompt_mode)
++                    p_ids = self1.build_prompt_ids(tok, records[q]["prompt"], prompt_mode=args.prompt_mode)
++                    p_sha = self1.token_hash(p_ids)
+                     prepared_ao2[q]["prefix_ids"] = p_ids
+                     prepared_ao2[q]["prefix_ids_sha256"] = p_sha
+                     prepared_ao2[q]["input_ids"] = list(p_ids)
+@@ -2675,10 +2723,9 @@
+         )
+         if not args.cpu_smoke_test and args.prompt_mode == "full":
+             if is_train993_pure_gen:
+-                assert self1 is not None
+-                if prompt_ids_contract_sha256 != self1.LOCKED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256:
++                if prompt_ids_contract_sha256 != EXPECTED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256:
+                     raise RuntimeError(
+-                        f"train993 prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {self1.LOCKED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256}"
++                        f"train993 prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {EXPECTED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256}"
+                     )
+             else:
+                 if ao2_target_contract_sha256 != EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256:

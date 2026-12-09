@@ -1,0 +1,70 @@
+{
+  "row1_pure_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row1_pure_seed2047_full.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row2_R_E_matched_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row2_R_E_matched_seed2047_full_stage3_self_v1.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row3_R_E_shuffled_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row3_R_E_shuffled_seed2047_full_stage3_self_v1.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row4_R_Z_matched_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row4_R_Z_matched_seed2047_full_stage3_self_v1.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row5_R_Z_shuffled_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row5_R_Z_shuffled_seed2047_full_stage3_self_v1.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row6_R_P_const_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row7_R_none_seed2047": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row2_R_E_matched_seed2049": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row2_R_E_matched_seed2049_full_stage3_self_v1_r3.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row3_R_E_shuffled_seed2049": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row3_R_E_shuffled_seed2049_full_stage3_self_v1_r3.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row4_R_Z_matched_seed2049": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row4_R_Z_matched_seed2049_full_stage3_self_v1_r3.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row5_R_Z_shuffled_seed2049": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row5_R_Z_shuffled_seed2049_full_stage3_self_v1_r3.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row6_R_P_const_seed2049": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row6_R_P_const_seed2049_full_stage3_self_v1_r3.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row2_R_E_matched_seed2050": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row3_R_E_shuffled_seed2050": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row4_R_Z_matched_seed2050": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row5_R_Z_shuffled_seed2050": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ],
+  "row6_R_P_const_seed2050": [
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/gen_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/p6_item_order.json"
+  ]
+}

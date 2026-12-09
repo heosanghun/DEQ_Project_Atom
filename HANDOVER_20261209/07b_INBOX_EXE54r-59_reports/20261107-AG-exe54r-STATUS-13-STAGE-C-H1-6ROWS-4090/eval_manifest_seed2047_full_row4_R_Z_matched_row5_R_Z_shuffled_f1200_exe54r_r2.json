@@ -1,0 +1,557 @@
+{
+  "provenance": {
+    "collected_at_utc": "2026-11-07T11:20:08.823277+00:00",
+    "cts_file_script_path": "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\step3_rgate_gradckpt_eval_memfix_exe54r_v4_r1.py",
+    "cts_file_script_sha256": "58186bdb52dfae32e97ea6c9b65b690d8e487aaa15dfc53d9686c7792ba93138",
+    "answer_only_v2_sha256": null,
+    "git_commit": "9f9d95ec7af373bc3e70e603b9753500b8f16b26",
+    "cts_file_git_commit": "9f9d95ec7af373bc3e70e603b9753500b8f16b26"
+  },
+  "sitecustomize_loaded": false,
+  "usercustomize_loaded": false,
+  "sys_flags": {
+    "debug": 0,
+    "inspect": 0,
+    "interactive": 0,
+    "optimize": 0,
+    "dont_write_bytecode": 1,
+    "no_user_site": 0,
+    "no_site": 0,
+    "ignore_environment": 0,
+    "verbose": 0,
+    "bytes_warning": 0,
+    "quiet": 0,
+    "hash_randomization": 1,
+    "isolated": 0,
+    "utf8_mode": 1,
+    "safe_path": 0,
+    "int_max_str_digits": 4300
+  },
+  "site_status": {
+    "sitecustomize_loaded": false,
+    "usercustomize_loaded": false,
+    "enable_user_site": true,
+    "user_site": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages",
+    "pythonpath_env": ""
+  },
+  "p_core_pin_info": {
+    "pinned": true,
+    "affinity_mask": "0xFFFF",
+    "priority_class": "HIGH_PRIORITY_CLASS",
+    "set_priority_rc": 1,
+    "set_affinity_rc": 1
+  },
+  "oom_and_memory_config": {
+    "gradient_checkpointing_enabled": false,
+    "gradient_checkpointing_detail": null,
+    "cuda_per_process_memory_fraction": null,
+    "pytorch_cuda_alloc_conf": "expandable_segments:True",
+    "module_params_sha256_mode": "chunked_cpu_16777216_elems_zero_gpu_copy_if_contiguous",
+    "explicit_microbatch_and_post_loop_cleanup": true
+  },
+  "runtime_loaded_modules_at_start": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261101-AG-step3s-STATUS-2-SEED2047-ARMB-EVAL\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  },
+  "runtime_loaded_modules": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261101-AG-step3s-STATUS-2-SEED2047-ARMB-EVAL\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  },
+  "runtime_loaded_modules_unchanged": true,
+  "git_commit": "9f9d95ec7af373bc3e70e603b9753500b8f16b26",
+  "script_sha256": "58186bdb52dfae32e97ea6c9b65b690d8e487aaa15dfc53d9686c7792ba93138",
+  "seed": 2047,
+  "prompt_mode": "full",
+  "eval_phase": "generation_only",
+  "target_policy": "solution_v1_eos",
+  "rows_evaluated": [
+    "row4_R_Z_matched",
+    "row5_R_Z_shuffled"
+  ],
+  "unmeasured_rows": [],
+  "omitted_rows": [],
+  "run_id": "f1200_exe54r_r2",
+  "r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+  "p_ckpt_sha256": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+  "train_manifest_path": "D:\\AI\\cts_step3_local\\out_step3s\\arm_b_sol1\\work\\train_manifest_seed2047.json",
+  "train_manifest_sha256": "fde9709adc14278b1c9e9769e6e72264bc0fc78e243d8092e73d047b6d744f6b",
+  "gemma_params_sha256": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+  "lm_head_tied": true,
+  "lm_head_params_sha256": null,
+  "decode_contract": {
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "eos_stop_ids": [
+      1,
+      106
+    ]
+  },
+  "ao2_target_contract_sha256": "bdb32213dacaf4ee8faaa037db0d6cce3b25a1ae26a18e724af1afed4b0e8f02",
+  "prompt_ids_contract_sha256": "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b",
+  "donor_map_sha256": "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d",
+  "nll_to_generation_phase_binding": null,
+  "custom_eval_pre_binding": {
+    "verified": true,
+    "is_cpu_order_check_only": false,
+    "eval_ids_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+    "expected_eval_ids_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+    "eval_order_json_sha256": "96246770f0aad1f608fc337dccd228c9d340e78e129a0047e23410e85759a898",
+    "donor_map_sha256": "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d",
+    "donor_self_matches": 0,
+    "prompt_ids_contract_sha256": "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b",
+    "ordered_prefix_list_sha256": "9233a76830bb9a5da19785dae0f46dae8990f34b044276e2e168b57feb2e7632",
+    "enc_latents_sha256": "e7775b8a7c69b6878ef77b446005e2d087dd1019a6940b60d1ee32a1d5bfcd79",
+    "zstar_latents_sha256": "9ee9bc5c7575a2a1af9bc1288135a08b8720674ae4dc3d30bb770f89f5f7d786",
+    "zstar_z_src_matches_enc_latents_all_1200": true
+  },
+  "custom_eval_post_gen_binding": {
+    "verified": true,
+    "n_rows_verified": 2,
+    "n_items_per_row": 1200,
+    "rows": {
+      "row4_R_Z_matched": {
+        "n_items": 1200,
+        "gen_sha256": "8c2498b49e9717606cc5a1914040dc41be61478e142acb610ed42d7dea985cb2",
+        "summary_gen_sha256_matched": true,
+        "eval_phase_verified": "generation_only",
+        "prefix_length_and_removal_verified": true,
+        "order_and_donor_and_prefix_matched": true
+      },
+      "row5_R_Z_shuffled": {
+        "n_items": 1200,
+        "gen_sha256": "15a75179fe375e7e42627c675dd4d910cc29f38df5a2c03a6e32cafdace3547a",
+        "summary_gen_sha256_matched": true,
+        "eval_phase_verified": "generation_only",
+        "prefix_length_and_removal_verified": true,
+        "order_and_donor_and_prefix_matched": true
+      }
+    }
+  },
+  "reused_pure_binding_verification": null,
+  "c2_checkpoint_binding": {
+    "verified": true,
+    "seed": 2047,
+    "r_ckpt_seed": 2047,
+    "p_ckpt_seed": 2047,
+    "r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+    "p_ckpt_sha256": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+    "p_ckpt_bound_r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+    "schedule_sha256": "444077038b39f65bbf5a05efaa6c5a233d5ed4992be70b1e2932d26324e5de5b",
+    "target_policy": "solution_v1_eos",
+    "train_subset_policy": "step3s_shared_878",
+    "eligible_train_ids_sha256": "cc1e35fb577a081db3384238cc6b837f7816b03d50e945be963049682cc8f72d",
+    "enc31_sha256": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+    "zstar31_sha256": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d"
+  },
+  "tokenizer_verification": {
+    "eos_token_id": 1,
+    "resolved_tokenizer_dir": "D:\\AI\\cts\\gemma-4-E4B",
+    "tokenizer_json_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+    "tokenizer_config_sha256": "6a9383197f000d2723684efd2210f5bf217bc29fa2cf360ae1574201b47af060",
+    "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+  },
+  "final_logit_softcapping": 30.0,
+  "cpu_smoke_test": false,
+  "input_sha256": {
+    "r_ckpt": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+    "p_ckpt": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+    "enc31.pt": "e7775b8a7c69b6878ef77b446005e2d087dd1019a6940b60d1ee32a1d5bfcd79",
+    "zstar31.pt": "9ee9bc5c7575a2a1af9bc1288135a08b8720674ae4dc3d30bb770f89f5f7d786",
+    "p6_item_order.json": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+    "math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+    "g2v9_xattn.py": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d",
+    "answer_only_v2.py": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458",
+    "solution_v1.py": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1",
+    "snapshot_config.json": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+  },
+  "row7_none_vs_row1_pure_q0_logit_exact_match": true,
+  "gpu": {
+    "mode": "cuda_local4090_uuid_verified",
+    "host_profile": "local4090",
+    "job_name": "EXE-STEP3-EVAL-solution_v1_eos-seed2047-full-row4_R_Z_matched_row5_R_Z_shuffled",
+    "run_id": "eval_solution_v1_eos_seed2047_full_row4_R_Z_matched_row5_R_Z_shuffled_f1200_exe54r_r2_86640",
+    "cuda_visible_devices": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+    "selected_gpu": {
+      "nvidia_smi_index": 0,
+      "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "pci_bus_id": "00000000:01:00.0",
+      "name": "NVIDIA GeForce RTX 4090",
+      "memory_used_mib": 732,
+      "memory_total_mib": 24564,
+      "driver_version": "591.86"
+    },
+    "all_gpus": [
+      {
+        "nvidia_smi_index": 0,
+        "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+        "pci_bus_id": "00000000:01:00.0",
+        "name": "NVIDIA GeForce RTX 4090",
+        "memory_used_mib": 732,
+        "memory_total_mib": 24564,
+        "driver_version": "591.86"
+      }
+    ],
+    "other_compute_apps": [
+      {
+        "pid": "1880",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "18080",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\CrossDeviceResume.exe"
+      },
+      {
+        "pid": "20488",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA Overlay.exe"
+      },
+      {
+        "pid": "21720",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA Overlay.exe"
+      },
+      {
+        "pid": "11784",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\explorer.exe"
+      },
+      {
+        "pid": "23760",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe"
+      },
+      {
+        "pid": "23716",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"
+      },
+      {
+        "pid": "3496",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\156.0.4314.50\\msedgewebview2.exe"
+      },
+      {
+        "pid": "20364",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe"
+      },
+      {
+        "pid": "29404",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.26082.121.0_x64__8wekyb3d8bbwe\\PhoneExperienceHost.exe"
+      },
+      {
+        "pid": "14600",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1013.4894.0_x64__2p2nqsd0c76g0\\app\\ChatGPT.exe"
+      },
+      {
+        "pid": "39516",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\78fb63cda1a9e2b2\\bin\\node_modules\\@oai\\sky\\bin\\windows\\swift\\x64\\codex-computer-use-swift.exe"
+      },
+      {
+        "pid": "45612",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\LogiOptionsPlus\\logioptionsplus_agent.exe"
+      },
+      {
+        "pid": "24052",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\wememo\\wememo.exe"
+      },
+      {
+        "pid": "19308",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\AcrobatNotificationClient_1.0.4.0_x86__e1rzdqpraam7r\\AcrobatNotificationClient.exe"
+      },
+      {
+        "pid": "40224",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Kakao Enterprise\\KakaoWork\\cef\\Kakaowork.CefSharp.BrowserSubprocess.exe"
+      },
+      {
+        "pid": "50704",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Common Files\\Adobe\\Adobe OS Extension\\AdobeNotificationClient.exe"
+      },
+      {
+        "pid": "50844",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe"
+      },
+      {
+        "pid": "44040",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Adobe\\Adobe Creative Cloud\\ACC\\Creative Cloud UI Helper.exe"
+      },
+      {
+        "pid": "17008",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\9426MICRO-STARINTERNATION.MSICenter_2.0.74.0_x64__kzh8wxbdkxb8p\\DCv2\\DCv2.exe"
+      },
+      {
+        "pid": "2740",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Kakao Enterprise\\KakaoWork\\KakaoWork.exe"
+      },
+      {
+        "pid": "59124",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe"
+      },
+      {
+        "pid": "95044",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe"
+      },
+      {
+        "pid": "101640",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "98596",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Claude_4.23118.0.0_x64__pzs8sxrjxfjjc\\app\\claude.exe"
+      },
+      {
+        "pid": "90776",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Claude_4.23118.0.0_x64__pzs8sxrjxfjjc\\app\\claude.exe"
+      },
+      {
+        "pid": "63296",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      },
+      {
+        "pid": "37708",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "57044",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\System32\\ApplicationFrameHost.exe"
+      },
+      {
+        "pid": "99900",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe"
+      },
+      {
+        "pid": "92696",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      {
+        "pid": "32076",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      {
+        "pid": "99560",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\Windows.PrintDialog_cw5n1h2txyewy\\PrintDialog.exe"
+      },
+      {
+        "pid": "93224",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.ScreenSketch_11.2608.41.0_x64__8wekyb3d8bbwe\\SnippingTool\\SnippingTool.exe"
+      },
+      {
+        "pid": "95536",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\System32\\ShellHost.exe"
+      },
+      {
+        "pid": "20112",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Microsoft Office\\Office16\\POWERPNT.EXE"
+      }
+    ],
+    "torch_version": "2.7.1+cu118",
+    "cuda_version": "11.8",
+    "post_init_bus_verification": {
+      "verified": true,
+      "pid": 86640,
+      "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "verified_pci_bus_id": "00000000:01:00.0",
+      "expected_pci_bus_id": "00000000:01:00.0"
+    }
+  },
+  "start_time": "2026-11-07T11:20:08.557128+00:00",
+  "end_time": "2026-11-07T18:05:56.113170+00:00",
+  "elapsed_seconds": 24347.56,
+  "rows": {
+    "row4_R_Z_matched": {
+      "eval_phase": "generation_only",
+      "gen_jsonl": "gen_row4_R_Z_matched_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_path": "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row4_R_Z_matched_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_sha256": "8c2498b49e9717606cc5a1914040dc41be61478e142acb610ed42d7dea985cb2",
+      "nll_jsonl": null,
+      "nll_path": null,
+      "nll_sha256": null,
+      "r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+      "p_ckpt_sha256": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+      "n_items": 1200,
+      "prefix_tokens_len_min": 27,
+      "prefix_tokens_len_median": 68,
+      "prefix_tokens_len_max": 1692,
+      "removed_problem_tokens_len_min": 0,
+      "removed_problem_tokens_len_median": 0,
+      "removed_problem_tokens_len_max": 0,
+      "all_items_problem_tokens_physically_removed": false,
+      "prefix_ids_sha256_unique_count": 1200,
+      "empty_prefix_ids_sha256": null,
+      "prompt_ids_contract_sha256": "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b",
+      "donor_map_sha256": "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d",
+      "dev_order_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "tokens_mean": 191.33,
+      "tokens_median": 130,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.8542
+    },
+    "row5_R_Z_shuffled": {
+      "eval_phase": "generation_only",
+      "gen_jsonl": "gen_row5_R_Z_shuffled_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_path": "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row5_R_Z_shuffled_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_sha256": "15a75179fe375e7e42627c675dd4d910cc29f38df5a2c03a6e32cafdace3547a",
+      "nll_jsonl": null,
+      "nll_path": null,
+      "nll_sha256": null,
+      "r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+      "p_ckpt_sha256": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+      "n_items": 1200,
+      "prefix_tokens_len_min": 27,
+      "prefix_tokens_len_median": 68,
+      "prefix_tokens_len_max": 1692,
+      "removed_problem_tokens_len_min": 0,
+      "removed_problem_tokens_len_median": 0,
+      "removed_problem_tokens_len_max": 0,
+      "all_items_problem_tokens_physically_removed": false,
+      "prefix_ids_sha256_unique_count": 1200,
+      "empty_prefix_ids_sha256": null,
+      "prompt_ids_contract_sha256": "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b",
+      "donor_map_sha256": "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d",
+      "dev_order_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "tokens_mean": 196.0,
+      "tokens_median": 128,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.8433
+    }
+  },
+  "rows_summary": {
+    "row4_R_Z_matched": {
+      "eval_phase": "generation_only",
+      "gen_jsonl": "gen_row4_R_Z_matched_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_path": "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row4_R_Z_matched_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_sha256": "8c2498b49e9717606cc5a1914040dc41be61478e142acb610ed42d7dea985cb2",
+      "nll_jsonl": null,
+      "nll_path": null,
+      "nll_sha256": null,
+      "r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+      "p_ckpt_sha256": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+      "n_items": 1200,
+      "prefix_tokens_len_min": 27,
+      "prefix_tokens_len_median": 68,
+      "prefix_tokens_len_max": 1692,
+      "removed_problem_tokens_len_min": 0,
+      "removed_problem_tokens_len_median": 0,
+      "removed_problem_tokens_len_max": 0,
+      "all_items_problem_tokens_physically_removed": false,
+      "prefix_ids_sha256_unique_count": 1200,
+      "empty_prefix_ids_sha256": null,
+      "prompt_ids_contract_sha256": "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b",
+      "donor_map_sha256": "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d",
+      "dev_order_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "tokens_mean": 191.33,
+      "tokens_median": 130,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.8542
+    },
+    "row5_R_Z_shuffled": {
+      "eval_phase": "generation_only",
+      "gen_jsonl": "gen_row5_R_Z_shuffled_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_path": "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row5_R_Z_shuffled_seed2047_full_f1200_exe54r_r2.jsonl",
+      "gen_sha256": "15a75179fe375e7e42627c675dd4d910cc29f38df5a2c03a6e32cafdace3547a",
+      "nll_jsonl": null,
+      "nll_path": null,
+      "nll_sha256": null,
+      "r_ckpt_sha256": "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
+      "p_ckpt_sha256": "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
+      "n_items": 1200,
+      "prefix_tokens_len_min": 27,
+      "prefix_tokens_len_median": 68,
+      "prefix_tokens_len_max": 1692,
+      "removed_problem_tokens_len_min": 0,
+      "removed_problem_tokens_len_median": 0,
+      "removed_problem_tokens_len_max": 0,
+      "all_items_problem_tokens_physically_removed": false,
+      "prefix_ids_sha256_unique_count": 1200,
+      "empty_prefix_ids_sha256": null,
+      "prompt_ids_contract_sha256": "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b",
+      "donor_map_sha256": "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d",
+      "dev_order_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "tokens_mean": 196.0,
+      "tokens_median": 128,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.8433
+    }
+  }
+}

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    m_full = {x['id']: x for x in json.load(open(enc_paths[0] + '.meta.json'))['items']}
+                                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\AI\\cts_step3_local\\source_root\\results_s7\\cc_archive_20261027\\enc21\\enc31.pt.meta.json'
+enc_paths: ['D:\\AI\\cts_step3_local\\source_root\\results_s7\\cc_archive_20261027\\enc21\\enc31.pt'] z_paths: ['D:\\AI\\cts_step3_local\\source_root\\results_s7\\cc_archive_20261027\\enc21b\\zstar31.pt']
+[RESUME] parts already saved: 0 items (unreadable parts ignored: 0)
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Traceback (most recent call last):
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\g2v13_enc_zstar_run_r3_exe54r.py", line 101, in <module>
+    main()
+    ~~~~^^
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\g2v13_enc_zstar_run_r3_exe54r.py", line 51, in main
+    bb = get_model(str(dev))
+  File "D:\AI\cts_step3_local\exe54r_inputs\harness_A_v1.py", line 33, in get_model
+    m, tok = load_gemma4_e4b(model_id=BASE_SNAPSHOT, device_map=device_str, torch_dtype=torch.float32)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\cts\cts\model\gemma_loader.py", line 94, in load_gemma4_e4b
+    model = Gemma4ForConditionalGeneration.from_pretrained(
+        model_id,
+    ...<4 lines>...
+        trust_remote_code=True,
+    )
+  File "C:\Users\Sims\AppData\Roaming\Python\Python313\site-packages\transformers\modeling_utils.py", line 4135, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sims\AppData\Roaming\Python\Python313\site-packages\transformers\modeling_utils.py", line 4243, in _load_pretrained_model
+    file_pointer = safe_open(file, framework="pt", device="cpu")
+OSError: � �۾� �Ϸ�ϱ� � �¡ � �ʹ� �۽�ϴ�. (os error 1455)

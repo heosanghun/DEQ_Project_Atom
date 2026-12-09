@@ -1,0 +1,56 @@
+--- g2v13_enc_zstar_run_r3.py
++++ g2v13_enc_zstar_run_r3_exe54r_v2.py
+@@ -9,7 +9,9 @@
+ r_lowest, k_star, final_rho, checkpoints_100}} for the listed items.
+ r3 (10/28 07:2x): unreadable (e.g. 0-byte, cut by a reboot) part files are ignored, never deleted or overwritten.
+ r2 (10/28, after the server reboot at 02:28 killed the first full run): results are saved every --chunk items to <out>.partNNNN.pt
+-(new files only) and a rerun skips items already saved; the computation per item is unchanged."""
++(new files only) and a rerun skips items already saved; the computation per item is unchanged.
++exe54r_v2 (11/06, CC DECISION b84c0b12 §2.2-2.3): records self PID and CTS_STAGE_B_RUN_ID to <out_dir>/pids/<shard>.pid at startup,
++and immediately after saving each 25-item chunk (.partNNNN.pt) exits with rc 3 if <out_dir>/STOP exists."""
+ import argparse, json, os, sys, time, importlib.util
+ import torch
+ 
+@@ -32,9 +34,22 @@
+     ap.add_argument('--items', required=True); ap.add_argument('--enc', required=True); ap.add_argument('--helper', required=True)
+     ap.add_argument('--out', required=True); ap.add_argument('--max_nfe', type=int, default=1000); ap.add_argument('--device', default='cuda:0')
+     ap.add_argument('--chunk', type=int, default=25, help='r2: save every N items to <out>.partNNNN.pt (never overwritten); resume skips saved items')
++    ap.add_argument('--shard_id', default='')
+     a = ap.parse_args()
+     if os.path.exists(a.out):
+         raise FileExistsError(a.out)
++    out_dir = os.path.dirname(os.path.abspath(a.out))
++    stop_path = os.path.join(out_dir, 'STOP')
++    pids_dir = os.path.join(out_dir, 'pids')
++    os.makedirs(pids_dir, exist_ok=True)
++    shard_tag = a.shard_id if a.shard_id else os.path.splitext(os.path.basename(a.out))[0]
++    run_id = os.environ.get('CTS_STAGE_B_RUN_ID', '')
++    pid_file = os.path.join(pids_dir, f'{shard_tag}.pid')
++    if os.path.exists(pid_file):
++        pid_file = os.path.join(pids_dir, f'{shard_tag}_{run_id or os.getpid()}.pid')
++    with open(pid_file, 'x', encoding='utf-8') as pf_h:
++        json.dump({'pid': os.getpid(), 'run_id': run_id, 'shard': shard_tag, 'out': a.out}, pf_h)
++        pf_h.write('\n')
+     import glob
+     done = set()
+     bad_parts = set()
+@@ -72,6 +87,9 @@
+                 torch.save(buf, fh)
+             print(f'[PART] {pf} items {len(buf)}', flush=True)
+             part_i += 1; buf = {}
++            if os.path.exists(stop_path):
++                print(f'[STOP] {stop_path} detected after saving {pf}; exiting with rc=3', flush=True)
++                sys.exit(3)
+     for n, q in enumerate(items, 1):
+         if f'q{q:04d}' in done:
+             continue
+@@ -88,6 +106,9 @@
+             flush()
+         print(f"[{n:04d}/{len(items):04d}] q{q:04d} r_1000 {log['r_1000']:.3e} r_lowest {log['r_lowest']:.3e} k* {log['k_star']} ({time.time()-t0:.1f}s)", flush=True)
+     flush()
++    if os.path.exists(stop_path):
++        print(f'[STOP] {stop_path} detected before final merge; exiting with rc=3', flush=True)
++        sys.exit(3)
+     for f in sorted(glob.glob(a.out + '.part*.pt')):
+         if f in bad_parts:
+             continue

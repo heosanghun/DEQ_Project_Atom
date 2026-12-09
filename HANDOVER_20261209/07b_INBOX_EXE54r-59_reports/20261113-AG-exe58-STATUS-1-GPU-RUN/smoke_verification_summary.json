@@ -1,0 +1,41 @@
+{
+  "conditions": {
+    "L1": {
+      "n_items_trained": 8,
+      "steps": 5,
+      "last_loss": 0.88130983710289,
+      "last_aux": 0.8808874487876892,
+      "last_l_fp": 0.004223686526529491,
+      "last_res": 0.06804675608873367,
+      "latents_n_items": 5,
+      "latents_n_nonfinite": 0,
+      "latents_r_last_median": 0.0625896155834198,
+      "latents_r_last_max": 0.06458404660224915
+    },
+    "L0": {
+      "n_items_trained": 8,
+      "steps": 5,
+      "last_loss": 0.00041652733489172533,
+      "last_aux": 0.0,
+      "last_l_fp": 0.004165273276157677,
+      "last_res": 0.0666213408112526,
+      "latents_n_items": 5,
+      "latents_n_nonfinite": 0,
+      "latents_r_last_median": 0.062257468700408936,
+      "latents_r_last_max": 0.06480797380208969
+    },
+    "L2": {
+      "n_items_trained": 8,
+      "steps": 5,
+      "last_loss": 0.8939603194594383,
+      "last_aux": 0.8930654525756836,
+      "last_l_fp": 0.008948795031756163,
+      "last_res": 0.09776803851127625,
+      "latents_n_items": 5,
+      "latents_n_nonfinite": 0,
+      "latents_r_last_median": 0.09058138728141785,
+      "latents_r_last_max": 0.09372785687446594
+    }
+  },
+  "all_ok": true
+}

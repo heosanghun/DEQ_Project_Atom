@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-06T02:17:04.817890+00:00",
+  "generator_script": "cite_exe54r_status1_stage_a.py",
+  "generator_sha256": "7d8455d8044992ff1087c150d4f86b3391e3512cd6cce4d43d45571feded3104",
+  "status_markdown": "STATUS-EXE54R-1-STAGE-A-F-EXTRACT.md",
+  "status_sha256": "2babf5067b090f42a37400b9b02c7432cd6ad94136c530e007e91ec31388111a",
+  "referenced_files": {
+    "F_ids.json": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+    "stage_a_extract_f.py": "4bcba0673105f9fec5bd79d4f869edc3beed3b7695f535c653c7551f6eeb891f",
+    "stage_a_f_extraction_manifest.json": "0fd872d987d479a7d068e1ff469f41ece93a120fbb003e6f4568663a80855ce1",
+    "D:/AI/cts/AGENTS.md": "2c400faf464ba16a376c2de94e7c3e4198aeadb91b2014dbf101d6d3952b4586",
+    "INBOX/20261025-0210-CC-x8a-rootcause/EXE-261106-54R-FRESH-SPLIT-Z-CONFIRM.md": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+    "D:/AI/cts/data/stage2/math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+    "D:/AI/cts/scripts/s5_eval_grader_v2.py": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+  },
+  "metrics_cited": {
+    "total_source_items": 5000,
+    "total_json_files_scanned": 41,
+    "json_files_with_item_ids_count": 28,
+    "total_unique_excluded_ids": 3242,
+    "remaining_after_id_exclusion": 1758,
+    "total_ineligible_in_candidate_pool": 0,
+    "eligible_pool_size": 1758,
+    "selected_f_count": 1200,
+    "f_ids_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+  }
+}

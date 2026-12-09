@@ -1,0 +1,49 @@
+{
+  "grader_wrapper": "codex_grade_local_exe54r_v3_r1.py",
+  "grader_wrapper_sha256": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "argv": [
+    "C:\\Python313\\python.exe",
+    "-B",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-9-SEED2049-PCONST-F1200\\codex_grade_local_exe54r_v3_r1.py",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-9-SEED2049-PCONST-F1200\\grade_spec_row6_R_P_const_seed2049_f1200_exe54r_r1_v3_r1.json",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-9-SEED2049-PCONST-F1200\\grade_out_row6_R_P_const_seed2049_f1200_exe54r_r1_v3_r1.json"
+  ],
+  "start_time_utc": "2026-11-06T13:55:22.652787+00:00",
+  "end_time_utc": "2026-11-06T13:55:37.445847+00:00",
+  "elapsed_seconds": 14.79,
+  "returncode": 0,
+  "grade_spec_file": "grade_spec_row6_R_P_const_seed2049_f1200_exe54r_r1_v3_r1.json",
+  "grade_spec_sha256": "38ea9980b1f7081e99455a6c6fd1ffa03e24ca6146f7e2d2f06468179c9d6a8b",
+  "grade_out_file": "grade_out_row6_R_P_const_seed2049_f1200_exe54r_r1_v3_r1.json",
+  "grade_out_sha256": "c402c4cecfef0fe7b5fe9715ca58654203d32b6b633e21fa7aca9f436fc7ed48",
+  "grade_timeouts_sidecar_file": "grade_out_row6_R_P_const_seed2049_f1200_exe54r_r1_v3_r1.json.timeouts.json",
+  "grade_timeouts_sidecar_sha256": "08200e93a7517b0d6ca3a5847db82e23e6e98c5d02fd47bbc5d75421b9c4785d",
+  "grade_log_file": "grade_seed2049_row6_R_P_const_f1200_exe54r_r1_v3_r1.log",
+  "grade_log_sha256": "d9d64f9c533652d727122c79eceb4ae48e1cd7755abb8c3be0678ec07417c59d",
+  "timeout_item_count": 1,
+  "timeout_item_ids_in_order": [
+    3544
+  ],
+  "abnormal_timeout_event_count": 0,
+  "recheck_required": 0,
+  "recheck_status": "정상(async_exc_rc=1, alive_after_post_join_1s=false)",
+  "full_1200_summary": {
+    "n": 1200,
+    "strict_correct": 181,
+    "strict_pct": 15.08,
+    "lenient_correct": 196,
+    "lenient_pct": 16.33,
+    "boxed_extracted": 864,
+    "boxed_pct": 72.0
+  },
+  "excluding_row_timeouts_summary": {
+    "n_non_timeout": 1199,
+    "strict_correct": 181,
+    "strict_pct": 15.1,
+    "lenient_correct": 196,
+    "lenient_pct": 16.35,
+    "boxed_extracted": 864,
+    "boxed_pct": 72.06
+  }
+}

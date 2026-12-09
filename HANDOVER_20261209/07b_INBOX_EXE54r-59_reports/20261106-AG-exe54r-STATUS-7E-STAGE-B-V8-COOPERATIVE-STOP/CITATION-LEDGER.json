@@ -1,0 +1,1506 @@
+{
+  "report_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/STATUS-EXE54R-7E-STAGE-B-V8-COOPERATIVE-STOP.md",
+  "report_sha256": "c4b4c17bb094747127acd9aa9429a47c01389e9a39a347e1d719d562b37699b7",
+  "manifest_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+  "manifest_sha256": "2bfd05663f7a3750d99b4486f4aa76b9e7281481e36493f9b6e81326e9cf1f23",
+  "citation_count": 213,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.wait_max_sec_default",
+      "value": 1800,
+      "rendered": "1800"
+    },
+    {
+      "index": 2,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.file_stats.v8_sh_lines",
+      "value": 652,
+      "rendered": "652"
+    },
+    {
+      "index": 3,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.file_stats.v8_sh_bytes",
+      "value": 30893,
+      "rendered": "30893"
+    },
+    {
+      "index": 4,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 5,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_or_pkill_token_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 6,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T16:35:51+09:00",
+      "rendered": "2026-11-06T16:35:51+09:00"
+    },
+    {
+      "index": 7,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 8,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 9,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 10,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.file_stats.enc_v2_lines",
+      "value": 159,
+      "rendered": "159"
+    },
+    {
+      "index": 11,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.file_stats.enc_v2_bytes",
+      "value": 7763,
+      "rendered": "7763"
+    },
+    {
+      "index": 12,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.file_stats.g2v13_v2_lines",
+      "value": 126,
+      "rendered": "126"
+    },
+    {
+      "index": 13,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.file_stats.g2v13_v2_bytes",
+      "value": 7351,
+      "rendered": "7351"
+    },
+    {
+      "index": 14,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_wrapper_function_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 15,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_direct_nohup_python_launch_count",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 16,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_or_pkill_token_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 17,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_substring_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 18,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.wait_max_sec_default",
+      "value": 1800,
+      "rendered": "1800"
+    },
+    {
+      "index": 19,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.bash_syntax_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 20,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 21,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.enc31_v2_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 22,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.g2v13_v2_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 23,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_or_pkill_token_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 24,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_substring_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 25,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_terminate_owned_children_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 26,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_wrapper_function_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 27,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.event_sequence",
+      "value": [
+        "pid_recorded",
+        "stop_file_created",
+        "chunk_25_saved",
+        "rc3_exit_on_stop",
+        "claim_released"
+      ],
+      "rendered": "['pid_recorded', 'stop_file_created', 'chunk_25_saved', 'rc3_exit_on_stop', 'claim_released']"
+    },
+    {
+      "index": 28,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.chronological_order_verified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 29,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.saved_part_items_count",
+      "value": 25,
+      "rendered": "25"
+    },
+    {
+      "index": 30,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.shard_exit_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 31,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.final_pt_exists",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 32,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.claims_released_at_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 33,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.cleanup_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 34,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.alive_pid",
+      "value": 54321,
+      "rendered": "54321"
+    },
+    {
+      "index": 35,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.cleanup_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 36,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.still_alive_flag_written",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 37,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.claims_released_at_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 38,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.claims_file_unmodified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 39,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test4_fresh_pretrap_rejection.fresh_existing_dir_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 40,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test4_fresh_pretrap_rejection.cleanup_called",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 41,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test4_fresh_pretrap_rejection.claims_file_unmodified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 42,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test5_watcher_stop_creation.owned_pid_11111_accepted",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 43,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test5_watcher_stop_creation.signals_sent_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 44,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test5_watcher_stop_creation.stop_file_created_on_foreign_pid",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 45,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_part0_items",
+      "value": 25,
+      "rendered": "25"
+    },
+    {
+      "index": 46,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_stop_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 47,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_stop_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 48,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_final_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 49,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_final_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 50,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 51,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 52,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T16:35:51+09:00",
+      "rendered": "2026-11-06T16:35:51+09:00"
+    },
+    {
+      "index": 53,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.exec_meta.sftp_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 54,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.exec_meta.ssh_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 55,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.remote_v8_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 56,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.remote_v8_kill_token_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 57,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 58,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 59,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 60,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 61,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 62,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 63,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.autostart_triggered",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 64,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.bash_syntax_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 65,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 66,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.enc31_v2_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 67,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.g2v13_v2_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 68,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_or_pkill_token_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 69,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_kill_substring_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 70,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_terminate_owned_children_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 71,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_wrapper_function_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 72,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.v8_sh_direct_nohup_python_launch_count",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 73,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test1_static_audit.wait_max_sec_default",
+      "value": 1800,
+      "rendered": "1800"
+    },
+    {
+      "index": 74,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.saved_part_items_count",
+      "value": 25,
+      "rendered": "25"
+    },
+    {
+      "index": 75,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.shard_exit_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 76,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.final_pt_exists",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 77,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test2_cooperative_stop_sequence.claims_released_at_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 78,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.alive_pid",
+      "value": 54321,
+      "rendered": "54321"
+    },
+    {
+      "index": 79,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.cleanup_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 80,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.still_alive_flag_written",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 81,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test3_alive_pid_blocks_release.claims_released_at_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 82,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test4_fresh_pretrap_rejection.fresh_existing_dir_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 83,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test4_fresh_pretrap_rejection.cleanup_called",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 84,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test4_fresh_pretrap_rejection.claims_file_unmodified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 85,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test5_watcher_stop_creation.owned_pid_11111_accepted",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 86,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test5_watcher_stop_creation.stop_file_created_on_foreign_pid",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 87,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test5_watcher_stop_creation.signals_sent_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 88,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_stop_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 89,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_part0_items",
+      "value": 25,
+      "rendered": "25"
+    },
+    {
+      "index": 90,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 91,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.enc_v2_final_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 92,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_stop_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 93,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_part0_items",
+      "value": 25,
+      "rendered": "25"
+    },
+    {
+      "index": 94,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 95,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.selftest.test6_actual_scripts_stop_and_resume.g2v13_v2_final_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 96,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T16:35:51+09:00",
+      "rendered": "2026-11-06T16:35:51+09:00"
+    },
+    {
+      "index": 97,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].index",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 98,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 99,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].mem_used_mib",
+      "value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 100,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 101,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 102,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 103,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 104,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 105,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 106,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 107,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[0].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 108,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].index",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 109,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 110,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 111,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 112,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 113,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 114,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 115,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 116,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 117,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 118,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 119,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].index",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 120,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 121,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 122,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 123,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 124,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 125,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 126,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 127,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 128,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 129,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[2].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 130,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].index",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 131,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 132,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 133,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 134,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 135,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 136,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 137,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 138,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 139,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 140,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[3].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 141,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].index",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 142,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 143,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 144,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 145,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 146,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 147,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 148,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 149,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 150,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 151,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[4].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 152,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].index",
+      "value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 153,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 154,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 155,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 156,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 157,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 158,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 159,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 160,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 161,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 162,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[5].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 163,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].index",
+      "value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 164,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 165,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 166,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 167,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 168,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 169,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 170,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 171,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 172,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 173,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[6].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 174,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].index",
+      "value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 175,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 176,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 177,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 178,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 179,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 180,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 181,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 182,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 183,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 184,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[7].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 185,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T16:35:51+09:00",
+      "rendered": "2026-11-06T16:35:51+09:00"
+    },
+    {
+      "index": 186,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 187,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 188,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 189,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 190,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 191,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.agents_md_sha256",
+      "value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "index": 192,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.exe54r_md_sha256",
+      "value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "index": 193,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.cc_decision_no_server_reorder_sha256",
+      "value": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda",
+      "rendered": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda"
+    },
+    {
+      "index": 194,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.cc_note_watcher_ownership_sha256",
+      "value": "3a18265aaf5547c4112e34333174c5e076340f5ea88f459d3e15242c1ab8ce3f",
+      "rendered": "3a18265aaf5547c4112e34333174c5e076340f5ea88f459d3e15242c1ab8ce3f"
+    },
+    {
+      "index": 195,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.cc_decision_cooperative_stop_sha256",
+      "value": "0ae362b3f22e805e2516bc463ba21dcfef926d614bc794d1b77bb230695ef9c6",
+      "rendered": "0ae362b3f22e805e2516bc463ba21dcfef926d614bc794d1b77bb230695ef9c6"
+    },
+    {
+      "index": 196,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.codex_audit_7d_sha256",
+      "value": "64a59c20d29f6fbc14041ccd036de2a697aa223bfaca4da39ca6ededfd488fa3",
+      "rendered": "64a59c20d29f6fbc14041ccd036de2a697aa223bfaca4da39ca6ededfd488fa3"
+    },
+    {
+      "index": 197,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.codex_audit_cc_v8_sha256",
+      "value": "10bb186722d06f9d0fde14615f7c22efb96cad60e17ee283ca000ba53fa2fd2c",
+      "rendered": "10bb186722d06f9d0fde14615f7c22efb96cad60e17ee283ca000ba53fa2fd2c"
+    },
+    {
+      "index": 198,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.enc31_v2_sha256",
+      "value": "5971e5fce4a0be2aa70397acc022848b87db466f68a107f85dcc315cd7522c10",
+      "rendered": "5971e5fce4a0be2aa70397acc022848b87db466f68a107f85dcc315cd7522c10"
+    },
+    {
+      "index": 199,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.diff_enc31_v1_to_v2_sha256",
+      "value": "316df6718f4deee055c5b41c0536e5f5b7a2d93d96581311a41c91e586289e18",
+      "rendered": "316df6718f4deee055c5b41c0536e5f5b7a2d93d96581311a41c91e586289e18"
+    },
+    {
+      "index": 200,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.g2v13_v2_sha256",
+      "value": "2ec1f83f56ac42662678510f4f29c7d2b191f75135e1d3d0594d87980181b7fb",
+      "rendered": "2ec1f83f56ac42662678510f4f29c7d2b191f75135e1d3d0594d87980181b7fb"
+    },
+    {
+      "index": 201,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.diff_g2v13_r3_to_v2_sha256",
+      "value": "0dee4ae2bf8cf2f50d020d6475e45fe40f492376ce198009b492bb1366ec66c6",
+      "rendered": "0dee4ae2bf8cf2f50d020d6475e45fe40f492376ce198009b492bb1366ec66c6"
+    },
+    {
+      "index": 202,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.launcher_v8_auto_sha256",
+      "value": "60d83bec9829dadd427eecf668a29965670dffa7a54c19be7601bb7d27a39d54",
+      "rendered": "60d83bec9829dadd427eecf668a29965670dffa7a54c19be7601bb7d27a39d54"
+    },
+    {
+      "index": 203,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.diff_v7_r3_to_v8_sha256",
+      "value": "4b3ecb805f4f21cc50c576739d9724d7ad33a72ebfd4d35067fa3495edf1a15f",
+      "rendered": "4b3ecb805f4f21cc50c576739d9724d7ad33a72ebfd4d35067fa3495edf1a15f"
+    },
+    {
+      "index": 204,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.diff_v6_to_v8_sha256",
+      "value": "7abcecbc7de794868ed36df2379732c53d02c97e728e0ebb56c3c5d65130dc56",
+      "rendered": "7abcecbc7de794868ed36df2379732c53d02c97e728e0ebb56c3c5d65130dc56"
+    },
+    {
+      "index": 205,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.stage_sums_v8_sha256",
+      "value": "010ffeca3c7f552e9ec27b5e4c31beb0a4ecfcaa1a478be1d90cb6ee7514b5cf",
+      "rendered": "010ffeca3c7f552e9ec27b5e4c31beb0a4ecfcaa1a478be1d90cb6ee7514b5cf"
+    },
+    {
+      "index": 206,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.prepare_script_v8_sha256",
+      "value": "6ed8270e740cfebe47f143b0c20bc94366414b38fd5279daac9d13e2ecf7e228",
+      "rendered": "6ed8270e740cfebe47f143b0c20bc94366414b38fd5279daac9d13e2ecf7e228"
+    },
+    {
+      "index": 207,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.selftest_v8_json_sha256",
+      "value": "292b9641b1d13cf9ab311a6ac9a754ff995c025379a0f1d1a8fdb568db5c39a7",
+      "rendered": "292b9641b1d13cf9ab311a6ac9a754ff995c025379a0f1d1a8fdb568db5c39a7"
+    },
+    {
+      "index": 208,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.selftest_v8_log_sha256",
+      "value": "fe1be9c6dbdcda86a2603369a054434fc5ecc1a9fd656475310c64960414bed1",
+      "rendered": "fe1be9c6dbdcda86a2603369a054434fc5ecc1a9fd656475310c64960414bed1"
+    },
+    {
+      "index": 209,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.upload_script_v8_sha256",
+      "value": "4d34ae2aed62da6c3414a58d91db7902716d04f80444be2e69e3e48d54af6c05",
+      "rendered": "4d34ae2aed62da6c3414a58d91db7902716d04f80444be2e69e3e48d54af6c05"
+    },
+    {
+      "index": 210,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.sftp_batch_v8_sha256",
+      "value": "3a7cf99dc868bb24c3330247ccc9301e1e4ccde86ea38f1f62a636cf5b1fe432",
+      "rendered": "3a7cf99dc868bb24c3330247ccc9301e1e4ccde86ea38f1f62a636cf5b1fe432"
+    },
+    {
+      "index": 211,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.exec_meta_json_sha256",
+      "value": "e58a6cc0cf8b89340a531bc58aaba8c10d9c8dfa3d3793c4bc79d753fc097f10",
+      "rendered": "e58a6cc0cf8b89340a531bc58aaba8c10d9c8dfa3d3793c4bc79d753fc097f10"
+    },
+    {
+      "index": 212,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.poll_json_sha256",
+      "value": "74125185d27263d76bece9292789227fc8f5f5069068a7b3494a2f47966e742f",
+      "rendered": "74125185d27263d76bece9292789227fc8f5f5069068a7b3494a2f47966e742f"
+    },
+    {
+      "index": 213,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7E-STAGE-B-V8-COOPERATIVE-STOP/status7e_stage_b_v8_cooperative_stop_manifest.json",
+      "json_path": "$.hashes.poll_log_sha256",
+      "value": "a4848e3dee9bd1c47f9122f228686de3849e90ebd16726095ff8a3d3eea09705",
+      "rendered": "a4848e3dee9bd1c47f9122f228686de3849e90ebd16726095ff8a3d3eea09705"
+    }
+  ]
+}

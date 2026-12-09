@@ -1,0 +1,142 @@
+{
+ "layer": 31,
+ "stretch": "slot i <- token floor(i*n/64), n=min(64,S)",
+ "scale_s": 2.513243087120274,
+ "n_items": 25,
+ "n_stretched_lt64": 19,
+ "input_sha256": {
+  "helper": "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e",
+  "ids_json": "7de09940d1e4f33285b85af507dad95065115af54a3b509e72b8644df026a3e1",
+  "data": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+  "self": "9bd41aec8c412f16927dfd9ede46c900191a25a1c1236eedce678d24ccb7cce4"
+ },
+ "out_sha256": "fe08ecfba579c6262d62a3e3ba77c12d211629c1dbc0dc785b0a0bfa8be2b588",
+ "torch_version": "2.7.1+cu118",
+ "per_item": {
+  "6": {
+   "prompt_len": 64,
+   "n_tokens_used": 64,
+   "token_ids_sha256": "0267b9ef362c26b80bc64c8cad25baaea5f97f299a81ec3be91ff0c1f8b35a08"
+  },
+  "35": {
+   "prompt_len": 35,
+   "n_tokens_used": 35,
+   "token_ids_sha256": "89f33058e54859584fd496bb38ff984ed60dc00856938da95064637d4e7ed083"
+  },
+  "38": {
+   "prompt_len": 55,
+   "n_tokens_used": 55,
+   "token_ids_sha256": "098afea07bbc3df9d7f5e9cada8d16ffd73ecb61550f4f24609b4df0f7dfd1dc"
+  },
+  "43": {
+   "prompt_len": 26,
+   "n_tokens_used": 26,
+   "token_ids_sha256": "936184b248a7526d1bb098014b26a02a05234bfaedbde31cb43f22ed34b04b6f"
+  },
+  "45": {
+   "prompt_len": 47,
+   "n_tokens_used": 47,
+   "token_ids_sha256": "ed91d9c5a12813b4ff648d8df3a4e95ced1db92ee18a408b9af1677f8dc01ab7"
+  },
+  "67": {
+   "prompt_len": 54,
+   "n_tokens_used": 54,
+   "token_ids_sha256": "e13f8ab91a8fa37e11b244ba27aae840a8ed5dee10a9840dfda8cae4f39097df"
+  },
+  "71": {
+   "prompt_len": 27,
+   "n_tokens_used": 27,
+   "token_ids_sha256": "7de1de645b37af051078db56b6a31691000bae057162cdfa7a07aa757ba0b699"
+  },
+  "88": {
+   "prompt_len": 115,
+   "n_tokens_used": 64,
+   "token_ids_sha256": "b98b0dfa468ad49d4e3bd346a12833c4317e58e43b77b577a5918039ee73e0a6"
+  },
+  "90": {
+   "prompt_len": 116,
+   "n_tokens_used": 64,
+   "token_ids_sha256": "5d3714533e2db716177c40f79bc7552d6d3c092ce4b9a2b35d9d456f364328dd"
+  },
+  "93": {
+   "prompt_len": 43,
+   "n_tokens_used": 43,
+   "token_ids_sha256": "8f2b4dc8375e8b0ac15f9093277408f04d02afadfdd2407ce46358320ca7c122"
+  },
+  "97": {
+   "prompt_len": 59,
+   "n_tokens_used": 59,
+   "token_ids_sha256": "c20b33a9acdb2625bbbfa117edc8124443f55ea52fd0336cfdb295a10fcbca34"
+  },
+  "102": {
+   "prompt_len": 54,
+   "n_tokens_used": 54,
+   "token_ids_sha256": "74c2f0077a19051979a5fb6ec7caa25b1c5449593d419d2dd7b6485c38d79e09"
+  },
+  "111": {
+   "prompt_len": 67,
+   "n_tokens_used": 64,
+   "token_ids_sha256": "860229e17cd48593e328066a0dfcbf61b308892437b024c85a197ccdefe3cdf5"
+  },
+  "116": {
+   "prompt_len": 65,
+   "n_tokens_used": 64,
+   "token_ids_sha256": "5c3a0191b4f7c8c77b74df9761e2ab67093f3fd5861d67d4b1f62205c4b633b8"
+  },
+  "121": {
+   "prompt_len": 63,
+   "n_tokens_used": 63,
+   "token_ids_sha256": "c05e3a56362341ed9a6c57edeb348bb5bf5ad0428b618810cdea426fa72a5e9d"
+  },
+  "127": {
+   "prompt_len": 23,
+   "n_tokens_used": 23,
+   "token_ids_sha256": "5d7c7e5a6527d84eff533345d2ebf981df50b7ad10c3690a47ab49db14771351"
+  },
+  "147": {
+   "prompt_len": 46,
+   "n_tokens_used": 46,
+   "token_ids_sha256": "fa76f14a89c33487f3a287107b51862b3c73e7aa24117f5a0f98b7eb281686a8"
+  },
+  "173": {
+   "prompt_len": 48,
+   "n_tokens_used": 48,
+   "token_ids_sha256": "56252e3c35c633077744cf3fada9f7db0a0f69992aac4dea32b39fcddfe0585b"
+  },
+  "178": {
+   "prompt_len": 15,
+   "n_tokens_used": 15,
+   "token_ids_sha256": "c51822cb32e76431a3aaca1097e9d0b3a799830f59fd3097b79a25a3fc3a2bd3"
+  },
+  "182": {
+   "prompt_len": 38,
+   "n_tokens_used": 38,
+   "token_ids_sha256": "9b711bfb3351d9967c9c6ee8c2fc185c119f0621f75614d8afde92e0d65d9288"
+  },
+  "185": {
+   "prompt_len": 37,
+   "n_tokens_used": 37,
+   "token_ids_sha256": "3c1c1cbbb822430e11f5a68289453c7d929cb861f89ca289ea681a4fa9530dad"
+  },
+  "187": {
+   "prompt_len": 37,
+   "n_tokens_used": 37,
+   "token_ids_sha256": "68784d09b4af42a2e62bc8e41ea8ceca4e537e8d8e3da61a907ade32a4aca4e3"
+  },
+  "193": {
+   "prompt_len": 64,
+   "n_tokens_used": 64,
+   "token_ids_sha256": "bcb95a55f60df97277d382625e1554680072154bc5245801c87aa71029314c89"
+  },
+  "215": {
+   "prompt_len": 39,
+   "n_tokens_used": 39,
+   "token_ids_sha256": "4305dd7d936316c658caac2f7e5dbac99b91dfd5119cb1120b9576d8f2510002"
+  },
+  "226": {
+   "prompt_len": 20,
+   "n_tokens_used": 20,
+   "token_ids_sha256": "67c5c4c816f7b7f5d9f7ef07fe22f60dda1b3f37509c74860994f58b4d03cf33"
+  }
+ }
+}

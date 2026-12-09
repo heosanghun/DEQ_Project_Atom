@@ -1,0 +1,47 @@
+[RESUME] parts already saved: 0 items (unreadable parts ignored: 0)
+[FP32-V2-CKPT] safetensors all_dtypes={'BF16': 2130} layer31_tensor_count=17
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[FP32-V2-AUDIT] module=lm.layers.31 dtype=torch.float32 param_count=90526464 buffer_count=4625
+[FP32-V2-AUDIT] module=lm.layers.31.self_attn.q_norm dtype=torch.float32 param_count=256 buffer_count=0
+[FP32-V2-AUDIT] module=lm.layers.31.input_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-V2-AUDIT] module=lm.layers.31.post_attention_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-V2-AUDIT] module=lm.layers.31.pre_feedforward_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-V2-AUDIT] module=lm.layers.31.post_feedforward_layernorm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-V2-AUDIT] module=lm.layers.31.post_per_layer_input_norm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-V2-AUDIT] module=lm.layers (all 0..41) dtype=torch.float32 param_count=3949756672 buffer_count=270218
+[FP32-V2-AUDIT] module=lm.rotary_emb dtype=torch.float32 param_count=0 buffer_count=768
+[FP32-V2-AUDIT] module=lm.norm dtype=torch.float32 param_count=2560 buffer_count=0
+[FP32-V2-AUDIT] module=lm.per_layer_model_projection dtype=torch.float32 param_count=27525120 buffer_count=0
+[FP32-V2-AUDIT] module=lm.per_layer_projection_norm dtype=torch.float32 param_count=256 buffer_count=0
+[FP32-V2-AUDIT] module=bb.routing_proj dtype=torch.float32 param_count=48640 buffer_count=2579
+[FP32-V2-AUDIT] module=bb._blend dtype=torch.float32 param_count=6556160 buffer_count=0
+[FP32-V2-AUDIT] module=bb.w_proj dtype=torch.float32 param_count=6553600 buffer_count=5120
+[FP32-V2-AUDIT] module=bb.gamma_param dtype=torch.float32 param_count=1 buffer_count=0
+[0001/0025] q0006 r_1000 6.998e-04 r_lowest 6.998e-04 k* 1000 (36.8s)
+[0002/0025] q0035 r_1000 8.604e-05 r_lowest 8.604e-05 k* 1000 (37.8s)
+[0003/0025] q0038 r_1000 1.106e-03 r_lowest 7.217e-04 k* 619 (35.1s)
+[0004/0025] q0043 r_1000 1.887e-04 r_lowest 1.887e-04 k* 1000 (35.4s)
+[0005/0025] q0045 r_1000 3.268e-05 r_lowest 3.268e-05 k* 1000 (34.8s)
+[0006/0025] q0067 r_1000 2.723e-03 r_lowest 2.723e-03 k* 1000 (35.5s)
+[0007/0025] q0071 r_1000 2.878e-05 r_lowest 2.878e-05 k* 1000 (34.7s)
+[0008/0025] q0088 r_1000 7.995e-04 r_lowest 7.984e-04 k* 993 (33.0s)
+[0009/0025] q0090 r_1000 2.515e-03 r_lowest 2.515e-03 k* 1000 (35.4s)
+[0010/0025] q0093 r_1000 4.097e-04 r_lowest 4.097e-04 k* 1000 (35.3s)
+[0011/0025] q0097 r_1000 5.861e-04 r_lowest 5.861e-04 k* 1000 (35.6s)
+[0012/0025] q0102 r_1000 2.044e-04 r_lowest 2.044e-04 k* 1000 (35.6s)
+[0013/0025] q0111 r_1000 1.838e-03 r_lowest 1.838e-03 k* 1000 (35.5s)
+[0014/0025] q0116 r_1000 3.508e-03 r_lowest 3.508e-03 k* 1000 (35.1s)
+[0015/0025] q0121 r_1000 1.619e-03 r_lowest 1.619e-03 k* 1000 (35.6s)
+[0016/0025] q0127 r_1000 3.525e-04 r_lowest 3.310e-04 k* 924 (36.4s)
+[0017/0025] q0147 r_1000 4.959e-05 r_lowest 4.959e-05 k* 1000 (35.4s)
+[0018/0025] q0173 r_1000 2.033e-03 r_lowest 7.091e-04 k* 643 (34.6s)
+[0019/0025] q0178 r_1000 6.552e-04 r_lowest 5.823e-04 k* 925 (35.5s)
+[0020/0025] q0182 r_1000 1.952e-03 r_lowest 1.952e-03 k* 1000 (35.5s)
+[0021/0025] q0185 r_1000 2.558e-04 r_lowest 2.558e-04 k* 1000 (35.6s)
+[0022/0025] q0187 r_1000 6.776e-05 r_lowest 6.776e-05 k* 1000 (35.6s)
+[0023/0025] q0193 r_1000 3.310e-03 r_lowest 2.510e-03 k* 939 (35.6s)
+[0024/0025] q0215 r_1000 3.622e-03 r_lowest 3.622e-03 k* 1000 (35.1s)
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\dev25_v2_fp32\zstar_dev25_4090_v2_fp32_diag_ref_enc31.pt.part0000.pt items 25
+[0025/0025] q0226 r_1000 1.323e-05 r_lowest 1.323e-05 k* 1000 (35.8s)
+[SAVE] D:\AI\cts_step3_local\exe54r_stage_b_4090\dev25_v2_fp32\zstar_dev25_4090_v2_fp32_diag_ref_enc31.pt items 25 r_1000<1e-2 25/25 median 6.552e-04 total 886s

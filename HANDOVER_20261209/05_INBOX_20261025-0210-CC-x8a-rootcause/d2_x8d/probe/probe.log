@@ -1,0 +1,5 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 617/2076 [00:00<00:00, 6165.83it/s]Loading weights:  59%|█████▉    | 1234/2076 [00:02<00:01, 513.67it/s]Loading weights:  73%|███████▎  | 1507/2076 [00:02<00:01, 547.17it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 812.56it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[PROBE] initial 14
+[PROBE] trained 14

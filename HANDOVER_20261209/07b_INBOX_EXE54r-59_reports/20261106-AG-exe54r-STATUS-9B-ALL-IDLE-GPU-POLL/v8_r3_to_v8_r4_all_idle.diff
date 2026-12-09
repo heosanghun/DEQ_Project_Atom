@@ -1,0 +1,52 @@
+--- exe54r_stage_b_server_v8_r3_auto.sh
++++ exe54r_stage_b_server_v8_r4_all_idle.sh
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env bash
+ # EXE-261106-54R Stage B Auto-Start Launcher v8_r3 (CC 6d0d840 / b84c0b12 / 598f3d9 / 122f783 / d6db558 / a1724e38 / 8174d4b, Codex 53fbdcf / 2ec2006 / 3c8375f / 944bf4b).
+-# Supports 1 to 3 allowed GPUs (nvidia-smi indices 1,3,4,5,6,7 by UUID; NEVER 0 or 2).
++# Supports 1 to 6 allowed GPUs (all eligible idle GPUs per CC 4959606) (nvidia-smi indices 1,3,4,5,6,7 by UUID; NEVER 0 or 2).
+ # Cooperative STOP design (CC b84c0b12) + Codex 2ec2006 §3.1-3.3 hardening:
+ # 1. Zero 0x00 NUL bytes and zero signal calls in launcher.
+ # 2. Watcher creates $O/STOP on foreign GPU process, watcher query error, or unexpected watcher exit;
+@@ -34,7 +34,8 @@
+ OLD_V5_O=$B_ROOT/exe54r_stage_b_out_v5
+ OLD_V6_O=$B_ROOT/exe54r_stage_b_out_v6
+ OLD_V7_O=$B_ROOT/exe54r_stage_b_out_v7_r2
+-O=${3:-$B_ROOT/exe54r_stage_b_out_v8_r3}
++OLD_V8R3_O=$B_ROOT/exe54r_stage_b_out_v8_r3
++O=${3:-$B_ROOT/exe54r_stage_b_out_v8_r4}
+ CLAIMS_FILE=/home/shoon/GPU_CLAIMS.md
+ PROC_ROOT=${CTS_STAGE_B_PROC_ROOT:-/proc}
+ WAIT_MAX_SEC=${CTS_STAGE_B_WAIT_MAX_SEC:-1800}
+@@ -441,11 +442,11 @@
+ echo "=== EXE54R STAGE B V8_R3 AUTO $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) gpus=$GPU_UUID_CSV out=$O run_id=$RUN_INSTANCE_ID ==="
+ 
+ # Validate $O and mode BEFORE installing EXIT trap so fresh rejection NEVER calls cleanup_and_release_claim (CC 598f3d9 L6)
+-[ "$O" != "$OLD_FAILED_O" ] && [ "$O" != "$OLD_V5_O" ] && [ "$O" != "$OLD_V6_O" ] && [ "$O" != "$OLD_V7_O" ] || fail "Refusing to reuse previous output dir $O"
++[ "$O" != "$OLD_FAILED_O" ] && [ "$O" != "$OLD_V5_O" ] && [ "$O" != "$OLD_V6_O" ] && [ "$O" != "$OLD_V7_O" ] && [ "$O" != "$OLD_V8R3_O" ] || fail "Refusing to reuse previous output dir $O"
+ 
+ IFS=',' read -r -a TARGET_UUIDS <<< "$GPU_UUID_CSV"
+ NUM_SHARDS=${#TARGET_UUIDS[@]}
+-[ "$NUM_SHARDS" -ge 1 ] && [ "$NUM_SHARDS" -le 3 ] || fail "NUM_SHARDS must be 1..3, got $NUM_SHARDS"
++[ "$NUM_SHARDS" -ge 1 ] && [ "$NUM_SHARDS" -le 6 ] || fail "NUM_SHARDS must be 1..6, got $NUM_SHARDS"
+ 
+ SEEN_UUIDS=" "
+ for u in "${TARGET_UUIDS[@]}"; do
+@@ -483,7 +484,7 @@
+ echo "$RUN_INSTANCE_ID" >> "$O/run_instance_ids.list"
+ touch "$O/launched_compute_pids.list"
+ 
+-(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v8_r3_auto.txt) || fail "stage_b_v8_r3_auto SHA mismatch"
++(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v8_r4_all_idle.txt) || fail "stage_b_v8_r3_auto SHA mismatch"
+ (cd $ST21 && sha256sum -c SHA256SUMS.txt && sha256sum -c SHA256SUMS_r3.txt) || fail "enc21_stage SHA mismatch"
+ sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $STAGE/enc31_latents_exe54r_v3_r2.py $STAGE/g2v13_enc_zstar_run_r3_exe54r_v3.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
+ 
+@@ -908,7 +909,7 @@
+ done
+ check_watcher_ok
+ 
+-$PY -B "$STAGE/merge_and_manifest_f1200_server_v4.py"   --out_dir "$O"   --stage_dir "$STAGE"   --f_ids "$STAGE/F_ids.json"   --enc_f "$O/encF.pt"   --zstar_f "$O/zstarF.pt"   --num_shards "$NUM_SHARDS"   --gpus_used_csv "$GPU_UUID_CSV" > "$O/merge_f1200.log" 2>&1
++$PY -B "$STAGE/merge_and_manifest_f1200_server_v4_r1.py"   --out_dir "$O"   --stage_dir "$STAGE"   --f_ids "$STAGE/F_ids.json"   --enc_f "$O/encF.pt"   --zstar_f "$O/zstarF.pt"   --num_shards "$NUM_SHARDS"   --gpus_used_csv "$GPU_UUID_CSV" > "$O/merge_f1200.log" 2>&1
+ rc_m=$?
+ cat "$O/merge_f1200.log"
+ check_watcher_ok

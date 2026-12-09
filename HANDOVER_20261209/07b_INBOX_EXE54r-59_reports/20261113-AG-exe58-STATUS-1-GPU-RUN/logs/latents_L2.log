@@ -1,0 +1,20 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 556/2076 [00:00<00:00, 5545.09it/s]Loading weights:  54%|█████▎    | 1111/2076 [00:01<00:01, 552.12it/s]Loading weights:  66%|██████▌   | 1360/2076 [00:02<00:01, 549.99it/s]Loading weights:  73%|███████▎  | 1520/2076 [00:02<00:00, 621.23it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 865.93it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[LAT] 0/1593 r_last 0.1044 (0s)
+[LAT] 100/1593 r_last 0.1115 (2s)
+[LAT] 200/1593 r_last 0.0910 (3s)
+[LAT] 300/1593 r_last 0.0917 (5s)
+[LAT] 400/1593 r_last 0.0916 (7s)
+[LAT] 500/1593 r_last 0.1069 (8s)
+[LAT] 600/1593 r_last 0.0948 (10s)
+[LAT] 700/1593 r_last 0.1056 (12s)
+[LAT] 800/1593 r_last 0.0914 (13s)
+[LAT] 900/1593 r_last 0.1150 (15s)
+[LAT] 1000/1593 r_last 0.1013 (17s)
+[LAT] 1100/1593 r_last 0.0884 (18s)
+[LAT] 1200/1593 r_last 0.0890 (20s)
+[LAT] 1300/1593 r_last 0.0928 (21s)
+[LAT] 1400/1593 r_last 0.0943 (23s)
+[LAT] 1500/1593 r_last 0.1028 (25s)
+[SAVE] /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L2.pt items 1593 nonfinite 0 r_last median 0.0951 max 0.1193

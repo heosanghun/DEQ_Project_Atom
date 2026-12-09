@@ -1,0 +1,1374 @@
+{
+  "report_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/STATUS-EXE54R-7F-V8R3-PID-WATCH-EPART-FIX.md",
+  "report_sha256": "f23d28aca0bf7de702cfcb674b71739a1650aeb4f28f2989d16c81aedd55b8e9",
+  "manifest_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+  "manifest_sha256": "7dc59ca79149cbdb566b63fde1cd0b019d99663529cdb2bba2b893e60f44f2cf",
+  "citation_count": 195,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.file_stats.v8_r3_sh_lines",
+      "value": 920,
+      "rendered": "920"
+    },
+    {
+      "index": 2,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.file_stats.v8_r3_sh_bytes",
+      "value": 40521,
+      "rendered": "40521"
+    },
+    {
+      "index": 3,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.remote_v8_r3_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 4,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.static_checks.kill_command_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 5,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2c_resume_refuses_existing_stop.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 6,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T17:20:51+09:00",
+      "rendered": "2026-11-06T17:20:51+09:00"
+    },
+    {
+      "index": 7,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 8,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1a_alive_launcher_pid_only.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 9,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1a_alive_launcher_pid_only.released_entries",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 10,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1b_corrupt_pid_file.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 11,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1b_corrupt_pid_file.released_entries",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 12,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1c_both_clean_exited.rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 13,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1c_both_clean_exited.released_entries",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 14,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2a_watcher_death_during_wait.stop_created",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 15,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2a_watcher_death_during_wait.wait_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 16,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2b_run_scoped_watcher_exit_flag.prior_flags_ignored",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 17,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2c_resume_refuses_existing_stop.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 18,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2c_resume_refuses_existing_stop.stop_preserved",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 19,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.file_stats.enc_v3_r2_lines",
+      "value": 252,
+      "rendered": "252"
+    },
+    {
+      "index": 20,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.file_stats.g2v13_v3_lines",
+      "value": 239,
+      "rendered": "239"
+    },
+    {
+      "index": 21,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.part0_items",
+      "value": 25,
+      "rendered": "25"
+    },
+    {
+      "index": 22,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.stop_chunk0_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 23,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.stop_chunk0_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 24,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.positive_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 25,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.positive_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 26,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.positive_resume_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 27,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.positive_resume_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 28,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.positive_resume_max_abs_diff",
+      "value": 0.0,
+      "rendered": "0.0"
+    },
+    {
+      "index": 29,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.positive_resume_max_abs_diff",
+      "value": 0.0,
+      "rendered": "0.0"
+    },
+    {
+      "index": 30,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.f_ids_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 31,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T17:20:51+09:00",
+      "rendered": "2026-11-06T17:20:51+09:00"
+    },
+    {
+      "index": 32,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.exec_meta.sftp_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 33,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.exec_meta.ssh_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 34,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.remote_v8_r3_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 35,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.remote_v8_r3_kill_token_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 36,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 37,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 38,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 39,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 40,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 41,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.autostart_triggered",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 42,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.static_checks.kill_command_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 43,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.static_checks.signal_flag_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 44,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.static_checks.nohup_direct_launch_count",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 45,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1a_alive_launcher_pid_only.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 46,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1a_alive_launcher_pid_only.launcher_pid_file_exists",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 47,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1a_alive_launcher_pid_only.released_entries",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 48,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1b_corrupt_pid_file.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 49,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1b_corrupt_pid_file.released_entries",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 50,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1c_both_clean_exited.rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 51,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test1_pid_registration_and_release_gate.case_1c_both_clean_exited.released_entries",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 52,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2a_watcher_death_during_wait.wait_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 53,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2a_watcher_death_during_wait.stop_created",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 54,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2b_run_scoped_watcher_exit_flag.prior_flags_ignored",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 55,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2c_resume_refuses_existing_stop.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 56,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test2_watcher_lifecycle_and_stop_guard.case_2c_resume_refuses_existing_stop.stop_preserved",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 57,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.stop_chunk0_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 58,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.positive_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 59,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.positive_resume_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 60,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.positive_resume_max_abs_diff",
+      "value": 0.0,
+      "rendered": "0.0"
+    },
+    {
+      "index": 61,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.f_ids_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 62,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.script_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 63,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.model_snapshot_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 64,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.scale_s.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 65,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.shard_ids_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 66,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test3_enc_provenance_positive_and_5_negative.negative_rejection_cases.f_ids_sha256.rejected",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 67,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.stop_chunk0_rc",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 68,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.positive_resume_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 69,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.positive_resume_items",
+      "value": 50,
+      "rendered": "50"
+    },
+    {
+      "index": 70,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.positive_resume_max_abs_diff",
+      "value": 0.0,
+      "rendered": "0.0"
+    },
+    {
+      "index": 71,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.negative_rejection_cases.f_ids_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 72,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.negative_rejection_cases.script_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 73,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.negative_rejection_cases.model_snapshot_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 74,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.negative_rejection_cases.scale_s.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 75,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.negative_rejection_cases.shard_ids_sha256.rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 76,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.selftest.tests.test4_zstar_provenance_positive_and_5_negative.negative_rejection_cases.f_ids_sha256.rejected",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 77,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T17:20:51+09:00",
+      "rendered": "2026-11-06T17:20:51+09:00"
+    },
+    {
+      "index": 78,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].index",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 79,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 80,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].mem_used_mib",
+      "value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 81,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 82,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 83,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 84,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 85,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 86,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 87,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 88,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[0].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 89,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].index",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 90,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 91,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 92,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 93,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 94,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 95,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 96,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 97,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 98,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 99,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 100,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].index",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 101,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 102,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 103,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 104,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 105,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 106,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 107,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 108,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 109,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 110,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[2].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 111,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].index",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 112,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 113,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 114,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 115,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].na_rows_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 116,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 117,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_unique_pids",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 118,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_probe_executed",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 119,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 120,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 121,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[3].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 122,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].index",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 123,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 124,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 125,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 126,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 127,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 128,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 129,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 130,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 131,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 132,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[4].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 133,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].index",
+      "value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 134,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 135,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 136,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 137,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 138,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 139,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 140,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 141,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 142,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 143,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[5].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 144,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].index",
+      "value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 145,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 146,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 147,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 148,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 149,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 150,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 151,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 152,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 153,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 154,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[6].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 155,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].index",
+      "value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 156,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 157,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 158,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].numeric_compute_pids_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 159,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].na_rows_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 160,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 161,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_unique_pids",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 162,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_probe_executed",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 163,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_probe_rc",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 164,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].cuda_is_available",
+      "value": null,
+      "rendered": "None"
+    },
+    {
+      "index": 165,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[7].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 166,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T17:20:51+09:00",
+      "rendered": "2026-11-06T17:20:51+09:00"
+    },
+    {
+      "index": 167,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 168,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].numeric_compute_pids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 169,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_probe_rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 170,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.gpus[1].cuda_is_available",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 171,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 172,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.agents_md_sha256",
+      "value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "index": 173,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.exe54r_md_sha256",
+      "value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "index": 174,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.cc_decision_no_server_reorder_sha256",
+      "value": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda",
+      "rendered": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda"
+    },
+    {
+      "index": 175,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.cc_decision_cooperative_stop_sha256",
+      "value": "0ae362b3f22e805e2516bc463ba21dcfef926d614bc794d1b77bb230695ef9c6",
+      "rendered": "0ae362b3f22e805e2516bc463ba21dcfef926d614bc794d1b77bb230695ef9c6"
+    },
+    {
+      "index": 176,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.cc_note_v8_lifecycle_sha256",
+      "value": "083a606ee70a4bdecd926f97c22afe6536f7cd4cfe76894984089994bf6b810d",
+      "rendered": "083a606ee70a4bdecd926f97c22afe6536f7cd4cfe76894984089994bf6b810d"
+    },
+    {
+      "index": 177,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.codex_audit_7e_sha256",
+      "value": "b008f397f4d8f364d119763bb5b2c433546c2b3ff3a3d6f8be66711b4f2dee3f",
+      "rendered": "b008f397f4d8f364d119763bb5b2c433546c2b3ff3a3d6f8be66711b4f2dee3f"
+    },
+    {
+      "index": 178,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.codex_audit_cc_v8_lifecycle_sha256",
+      "value": "8e57180990784dc3c21a7e3636e87a6546271c3987ea5bb1828f8f75a048fc9d",
+      "rendered": "8e57180990784dc3c21a7e3636e87a6546271c3987ea5bb1828f8f75a048fc9d"
+    },
+    {
+      "index": 179,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.enc31_v3_r2_sha256",
+      "value": "76bd560a1866a1700399a039e923fd513ae23dbc42e250815294e7d2c1fe8cc0",
+      "rendered": "76bd560a1866a1700399a039e923fd513ae23dbc42e250815294e7d2c1fe8cc0"
+    },
+    {
+      "index": 180,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.diff_enc31_v1_to_v3_r2_sha256",
+      "value": "c382a2ac0a3e737d09b5979db93a7bfd8e15f6e1eef6e08748d12898a0d324a5",
+      "rendered": "c382a2ac0a3e737d09b5979db93a7bfd8e15f6e1eef6e08748d12898a0d324a5"
+    },
+    {
+      "index": 181,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.diff_enc31_v2_to_v3_r2_sha256",
+      "value": "245d587e9edef7c155b7eb527f17eefeb5d67c8c695f12543516ac6f09a6f781",
+      "rendered": "245d587e9edef7c155b7eb527f17eefeb5d67c8c695f12543516ac6f09a6f781"
+    },
+    {
+      "index": 182,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.g2v13_v3_sha256",
+      "value": "629c6b728abf60dc88c001afb778806f0faec48b4e3410048e38b6c939c088ae",
+      "rendered": "629c6b728abf60dc88c001afb778806f0faec48b4e3410048e38b6c939c088ae"
+    },
+    {
+      "index": 183,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.diff_g2v13_r3_to_v3_sha256",
+      "value": "c6603c86352ba5fdd8782a8c5f6c92aad7ac6c1ed602d899186c76daabdb2039",
+      "rendered": "c6603c86352ba5fdd8782a8c5f6c92aad7ac6c1ed602d899186c76daabdb2039"
+    },
+    {
+      "index": 184,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.diff_g2v13_v2_to_v3_sha256",
+      "value": "ce11744abd88e5e40748c44e51b8a58bae08cf079caf0f6370df83dfeb941a5f",
+      "rendered": "ce11744abd88e5e40748c44e51b8a58bae08cf079caf0f6370df83dfeb941a5f"
+    },
+    {
+      "index": 185,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.launcher_v8_r3_auto_sha256",
+      "value": "faafae7f09b74c43b0243ff2a8d45a57ef5d02ec36ef630a3e7124a8b970e7dd",
+      "rendered": "faafae7f09b74c43b0243ff2a8d45a57ef5d02ec36ef630a3e7124a8b970e7dd"
+    },
+    {
+      "index": 186,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.diff_v8_to_v8_r3_sha256",
+      "value": "b9f909219e655963f6c2ab75912ac7b34655606feb3de015f3ef35ba3dff7ea7",
+      "rendered": "b9f909219e655963f6c2ab75912ac7b34655606feb3de015f3ef35ba3dff7ea7"
+    },
+    {
+      "index": 187,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.stage_sums_v8_r3_sha256",
+      "value": "74582264b9e42368e77f40649a93b0b55e25de5fc7b168d4b6ba6e4bd6d12113",
+      "rendered": "74582264b9e42368e77f40649a93b0b55e25de5fc7b168d4b6ba6e4bd6d12113"
+    },
+    {
+      "index": 188,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.prepare_script_v8_r3_sha256",
+      "value": "48f5fdfce61ec7e83d0cd1b5eb285d996901515df43ae26c052ea88864fe91a9",
+      "rendered": "48f5fdfce61ec7e83d0cd1b5eb285d996901515df43ae26c052ea88864fe91a9"
+    },
+    {
+      "index": 189,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.selftest_v8_r3_json_sha256",
+      "value": "3c47069c4eb7190c44487c5ab896f5d97f24bfc4f1ef5f9c0877d79d81dbf895",
+      "rendered": "3c47069c4eb7190c44487c5ab896f5d97f24bfc4f1ef5f9c0877d79d81dbf895"
+    },
+    {
+      "index": 190,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.selftest_v8_r3_log_sha256",
+      "value": "3db167ece5fd66ce0516272c5cd6da9bc7b86edf17cb0cb9b0a8545fc1940e70",
+      "rendered": "3db167ece5fd66ce0516272c5cd6da9bc7b86edf17cb0cb9b0a8545fc1940e70"
+    },
+    {
+      "index": 191,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.upload_script_v8_r3_sha256",
+      "value": "60e932b1dfe3eeaabcf429108e1aea9e35d46914330bda59776c1439c330e366",
+      "rendered": "60e932b1dfe3eeaabcf429108e1aea9e35d46914330bda59776c1439c330e366"
+    },
+    {
+      "index": 192,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.sftp_batch_v8_r3_sha256",
+      "value": "c731b25467de928f0e6688ccc3b51e63dce6b20894733df53bd738380042413a",
+      "rendered": "c731b25467de928f0e6688ccc3b51e63dce6b20894733df53bd738380042413a"
+    },
+    {
+      "index": 193,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.exec_meta_json_sha256",
+      "value": "4f4886adec0e4c03512262a9aa725faabb9a1c4681569bddd7100e4763fc9114",
+      "rendered": "4f4886adec0e4c03512262a9aa725faabb9a1c4681569bddd7100e4763fc9114"
+    },
+    {
+      "index": 194,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.poll_json_sha256",
+      "value": "9af77ab5e58d6e92e5c2b2bb6212d93df4a12a4f9eb27b10e6b591b3d19efadf",
+      "rendered": "9af77ab5e58d6e92e5c2b2bb6212d93df4a12a4f9eb27b10e6b591b3d19efadf"
+    },
+    {
+      "index": 195,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7F-V8R2-PID-WATCH-EPART-FIX/status7f_stage_b_v8_r3_lifecycle_manifest.json",
+      "json_path": "$.hashes.poll_log_sha256",
+      "value": "118b0c2dcab9cacee0c0e094eab7fff8173c95fec756e4e2a05ff29aaa02ea80",
+      "rendered": "118b0c2dcab9cacee0c0e094eab7fff8173c95fec756e4e2a05ff29aaa02ea80"
+    }
+  ]
+}

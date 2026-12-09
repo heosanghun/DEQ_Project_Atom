@@ -1,0 +1,12 @@
+﻿python : Windows fatal exception: access violation
+At line:1 char:731
++ ... ocation $E; python -X faulthandler cc_m3alite_embed_equiv_check.py *> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Windows fatal e...ccess violation:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Current thread 0x000182a0 (most recent call first):
+  File "C:\Users\Sims\AppData\Roaming\Python\Python313\site-packages\torch\storage.py", line 466 in __getitem__
+  File "D:\AI\CTS_file\INBOX\20261025-0210-CC-x8a-rootcause\exe58_m3alite\cc_m3alite_embed_equiv_check.py", line 45 in 
+<module>

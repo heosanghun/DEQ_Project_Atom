@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "report_id": "STATUS-EXE54R-14B",
+    "cc_judgment_commit": "b69222bca7699cd409e8fd6a0bf995a648546778",
+    "status14_commit": "0952483d3acb5337f2fbb1d99925117bf7d40218",
+    "agents_md_sha256": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+  },
+  "sha256_errata_s3": {
+    "file_name": "EXE-261106-54R-FRESH-SPLIT-Z-CONFIRM.md",
+    "status14_transcribed_sha256": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11",
+    "computed_from_disk_sha256": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+    "matches_cc_measured_int": 1,
+    "decision_stage_b_4090_md_sha256": "454f099d2188c5f0ef32357811f0a43b1233c13bc7dc26614a036fa879188fd0",
+    "decision_canonical_grading_md_sha256": "d57db83cbb937dac03b31e7f4c617dbe377bfbdf9299534593634a8a863e9854",
+    "decision_dev25_reconcile_md_sha256": "e45fd6debabaeea0e06cf4133062a1490aa4a75e9e899381eddd550a97bea229",
+    "decision_e_fp32_after_diag_md_sha256": "c9eae766f5c03d01369376bb633736499dac447700bbbc1e48122e46e9a2ed46",
+    "decision_h1_relaunch_md_sha256": "4343e770ebde47661779c2db4fd3808785cc211dc69d850f9573d4bd42f24631",
+    "decision_h1_canonical_judgment_md_sha256": "93898b700d22b4cb3291b7fa8dc07aa55562bad5754d45824603795d6cc60f6e",
+    "cc_recompute_py_sha256": "b56ff22d611b9e14a687016e54ffb448a8ef4ae907227119bb29a822882bc035",
+    "cc_recompute_out_sha256": "d5856fe2c453def41de0a82b9d70dd83d57770128faf61977352a58591ca40dd",
+    "status14_grade_out_sha256": "35c2cb8e0e03fa0435be7bec2064bd4b034280301f429e226b106d4916adb72c",
+    "f_ids_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+  },
+  "item_3304_diag": {
+    "item_id": 3304,
+    "in_f_ids_int": 1,
+    "row_label": "row5_R_Z_shuffled_seed2047",
+    "order_index": 232,
+    "server_flags": [
+      1,
+      1,
+      1
+    ],
+    "local_flags": [
+      0,
+      0,
+      1
+    ],
+    "gold_answer": "125\\%",
+    "extracted_last_boxed": "\\frac{5}{4}",
+    "gen_tokens": 155,
+    "server_platform": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35",
+    "server_python_version": "3.12.13",
+    "server_sympy_version": "1.14.0",
+    "local_platform": "Windows-11-10.0.26200-SP0",
+    "local_python_version": "3.13.3",
+    "local_math_verify_version": "0.9.0",
+    "local_sympy_version": "1.14.0",
+    "local_antlr4_version": "4.9.3"
+  },
+  "gpu_4090_standby_s4_3": {
+    "active_gpu_jobs_count": 0,
+    "new_gpu_work_started_int": 0
+  }
+}

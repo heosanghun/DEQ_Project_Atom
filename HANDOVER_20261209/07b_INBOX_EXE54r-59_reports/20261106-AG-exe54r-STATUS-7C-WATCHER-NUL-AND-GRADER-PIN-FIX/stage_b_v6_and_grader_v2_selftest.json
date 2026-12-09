@@ -1,0 +1,74 @@
+{
+  "status": "OK",
+  "elapsed_seconds": 9.393,
+  "launcher_v6_sha256": "ca6eb1792662496fde2de553fa287163c1e54ab33857ce979cfb8a66b386e9dc",
+  "launcher_v6_bytes": 28703,
+  "launcher_v6_lines": 658,
+  "launcher_v6_nul_byte_count": 0,
+  "launcher_v6_tr_octal_escape_count": 1,
+  "launcher_v6_py_hex_escape_count": 1,
+  "diff_v5_to_v6_sha256": "12bf117368f8e6dddec0a68c9f41c617bde6e1f9b95c06753de1c7f45e9f919d",
+  "stage_sums_v6_sha256": "83862af92ff08174a490a70138f3acf50608bfd736b1faa978a0b75d1f0e0cba",
+  "grader_v2_sha256": "30c8dac0f3f02da869b177473ef4a3764fc63eb1a8d2299d4644d9d71d33c5ca",
+  "grader_v2_bytes": 4506,
+  "grader_v2_lines": 100,
+  "diff_grader_v1_to_v2_sha256": "4c1fe75b9747b8919c232b1aa7dc04a1306eb2a48490d933a5f64c0224361609",
+  "f_ids_file_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+  "grader_pin_case_count": 2,
+  "grader_pin_accepted_count": 1,
+  "grader_pin_rejected_count": 1,
+  "grader_pin_cases": [
+    {
+      "case": "registered_F_ids_json_5ef0cb9f",
+      "order_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "accepted": true,
+      "authorized_ids_count": 1200,
+      "error": null
+    },
+    {
+      "case": "wrong_sha_order_file",
+      "order_sha256": "b08078ed25457350cc52943b62a85a4993a9e8d91603927c224efc7695dd2537",
+      "accepted": false,
+      "authorized_ids_count": 0,
+      "error": "Order file SHA256 mismatch for test_row: b08078ed25457350cc52943b62a85a4993a9e8d91603927c224efc7695dd2537 != 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    }
+  ],
+  "environ_script_bytes_case_count": 3,
+  "environ_script_bytes_cases": [
+    {
+      "case": "idle_gpu1_no_conflict",
+      "rc": 0,
+      "output": "[ENV_CHECK_OK] uuid=GPU-9410691f-6857-1642-ec7c-7596970e2f48 idx=1 no_other_job_environ=True"
+    },
+    {
+      "case": "busy_gpu4_uuid_conflict",
+      "rc": 1,
+      "output": "[ENV_CONFLICT] pid=300 uuid=GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5 idx=4 cvd=GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5 cmd=python hrm.py"
+    },
+    {
+      "case": "busy_gpu5_int_index_conflict",
+      "rc": 1,
+      "output": "[ENV_CONFLICT] pid=301 uuid=GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a idx=5 cvd=4,5 cmd=python other.py"
+    }
+  ],
+  "bash_watcher_case_count": 5,
+  "bash_watcher_accepted_count": 2,
+  "bash_watcher_rejected_count": 3,
+  "bash_watcher_cases": [
+    "WATCH_CASE pid=1020 rc=0 exp=0 cmd=/home/shoon/system1_5/.venv/bin/python -B /stage/enc31_latents_exe54r.py --out C:/Users/Sims/AppData/Local/Temp/cts_v6_bash_bytes_pymlc3ij/out_v6/encF.pt",
+    "WATCH_CASE pid=1021 rc=0 exp=0 cmd=/home/shoon/system1_5/.venv/bin/python -B /st21/g2v13_enc_zstar_run_r3.py --out C:/Users/Sims/AppData/Local/Temp/cts_v6_bash_bytes_pymlc3ij/out_v6/zstarF_s0.pt",
+    "WATCH_CASE pid=2010 rc=1 exp=1 cmd=/home/shoon/system1_5/.venv/bin/python unrelated_job.py",
+    "WATCH_CASE pid=2011 rc=1 exp=1 cmd=python /other/run/g2v13_enc_zstar_run_r3.py --out /other/out.pt",
+    "WATCH_CASE pid=2012 rc=1 exp=1 cmd=/home/shoon/system1_5/.venv/bin/python -B /stage/enc31_latents_exe54r.py --out C:/Users/Sims/AppData/Local/Temp/cts_v6_bash_bytes_pymlc3ij/out_v6/encF.pt"
+  ],
+  "termination_order_cases": [
+    "[TERMINATE_OWNED] caller=1099 py_count=2 wrap_count=1 waited_s=0 remaining_alive=0",
+    "TERM_ORDER_CLEAN rc=0 order=1020 1021 1010",
+    "[TERMINATE_OWNED] caller=1099 py_count=2 wrap_count=1 waited_s=2 remaining_alive=1",
+    "[ORPHAN_OWNED_CHILD] remaining_pids=1020 after 2s",
+    "TERM_ORDER_ORPHAN rc=1 flag_exists=1"
+  ],
+  "python_first_then_wrapper_verified": true,
+  "orphan_blocks_claim_release_verified": true,
+  "new_fresh_output_dir": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v6"
+}

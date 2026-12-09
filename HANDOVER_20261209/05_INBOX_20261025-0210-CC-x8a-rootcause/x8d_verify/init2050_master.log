@@ -1,0 +1,8 @@
+=== init2050 start 2026-10-25 16:17:25 launcher_sha d9905ceebca7325b8696691c4457a8e25d543725a7259fa3195a2af0693398b4 ===
+[CHECK] GPU6 mem=13 apps=0
+[INIT-2050] rc=0 [INITIAL-ONLY] /tmp/cts_x8d0_extra/deq_initial2050.pt sha256 a59034f416925f9f78cc67a910880cc1f3c4219a6348cd8a8d6bb1bd2528caa3; zero optimizer updates
+[INIT3-VERIFY] rc=0   "status": "PASS",
+a59034f416925f9f78cc67a910880cc1f3c4219a6348cd8a8d6bb1bd2528caa3  /tmp/cts_x8d0_extra/deq_initial2050.pt
+02a70021166b1059b907f1b90b103289b93246b79f20d9552f8618cb28c29aa9  /tmp/cts_x8d0/deq_initial2047.pt
+fa206b0335051b0d673e11dba503cb8581167e18b85d7ddec89c3fb0d6758f1a  /tmp/cts_x8d0/deq_initial2049.pt
+=== init2050 end 2026-10-25 16:18:23 ===

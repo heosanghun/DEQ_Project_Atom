@@ -1,0 +1,619 @@
+{
+  "report_file": "STATUS-EXE54R-4-CODEX-02E79AF-FIX.md",
+  "report_sha256": "c29feb5684f3cbfe7965293cd79e33d73e000d78d0677b662ec8f529276203fb",
+  "citations_count": 102,
+  "citations": [
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "codex_stage_b_audit_commit",
+      "raw_value": "79298a306379e386b7e241ff5dd9c296d63d9bec",
+      "rendered": "79298a306379e386b7e241ff5dd9c296d63d9bec"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "codex_stage_b_reply_sha256",
+      "raw_value": "152773636654ca59b33914fca813bb788efe23fb3c30d6e453a1673e8587ee5d",
+      "rendered": "152773636654ca59b33914fca813bb788efe23fb3c30d6e453a1673e8587ee5d"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "codex_status3_delta_commit",
+      "raw_value": "02e79af5d3721f5b1080c2ffbc27ae33b04c0d9b",
+      "rendered": "02e79af5d3721f5b1080c2ffbc27ae33b04c0d9b"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "codex_status3_delta_sha256",
+      "raw_value": "57e54afbe3fc40c5f3932477c31fbd0bb1df7d490166648822cdbd85eec11143",
+      "rendered": "57e54afbe3fc40c5f3932477c31fbd0bb1df7d490166648822cdbd85eec11143"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_compound_subcommand_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.runner_v2_meta.exe54r_v2_sha256",
+      "raw_value": "e04fd92fd35d0c00e8607558ea03ef2c79c0511e2544ad8f10d99220b905da92",
+      "rendered": "e04fd92fd35d0c00e8607558ea03ef2c79c0511e2544ad8f10d99220b905da92"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.total_jsonl_files_under_inbox",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.inventory_file",
+      "raw_value": "inbox_jsonl_scan_inventory.json",
+      "rendered": "inbox_jsonl_scan_inventory.json"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_ast_argparse_ok",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_ast_argparse_ok",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.all_7_guard_conditions_passed",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check1_dev600_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check2_f1200_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_transcript_step_index",
+      "raw_value": 120314,
+      "rendered": "120314"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_task_id",
+      "raw_value": "task-120315",
+      "rendered": "task-120315"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_transcript_created_at",
+      "raw_value": "2026-11-06T02:28:17Z",
+      "rendered": "2026-11-06T02:28:17Z"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_transcript_step_index",
+      "raw_value": 120340,
+      "rendered": "120340"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_task_id",
+      "raw_value": "task-120341",
+      "rendered": "task-120341"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_transcript_created_at",
+      "raw_value": "2026-11-06T02:31:43Z",
+      "rendered": "2026-11-06T02:31:43Z"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_child_only_log_lines",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_child_only_log_file",
+      "raw_value": "stage_b_dev25_zstar_child_only.log",
+      "rendered": "stage_b_dev25_zstar_child_only.log"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_child_only_log_sha256",
+      "raw_value": "3bed7f0b0e8b489af8862c333b924805526307e6a9672f75228f72ad93c052a1",
+      "rendered": "3bed7f0b0e8b489af8862c333b924805526307e6a9672f75228f72ad93c052a1"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.total_jsonl_files_under_inbox",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.scanned_eval_jsonl_files_count",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.skipped_jsonl_files_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.inventory_file",
+      "raw_value": "inbox_jsonl_scan_inventory.json",
+      "rendered": "inbox_jsonl_scan_inventory.json"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.inventory_sha256",
+      "raw_value": "801b9fc906a90519fe26b4173660174a98f09e5a8f16bdb0a4be5373dffde2ae",
+      "rendered": "801b9fc906a90519fe26b4173660174a98f09e5a8f16bdb0a4be5373dffde2ae"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_has_outer_latents_wrapper",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_top_level_q_key_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.source_record_explicit_id_field_present_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_zsrc_shape_and_token_sha_match_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.agents_md_sha256",
+      "raw_value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_stage_b_server_decision_commit",
+      "raw_value": "3e30638",
+      "rendered": "3e30638"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_stage_b_server_decision_sha256",
+      "raw_value": "876ffd7a5ea79310840c1bbd25ffa2b00b4e3f2aab2f22e4d065bd4203b30788",
+      "rendered": "876ffd7a5ea79310840c1bbd25ffa2b00b4e3f2aab2f22e4d065bd4203b30788"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_option_a_resume_c_commit",
+      "raw_value": "3a53787",
+      "rendered": "3a53787"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_option_a_resume_c_sha256",
+      "raw_value": "8d5d15b7d6bbee28d60a1c3a44f15e01bb0bbbe275eeb7e1d09ffccf27212182",
+      "rendered": "8d5d15b7d6bbee28d60a1c3a44f15e01bb0bbbe275eeb7e1d09ffccf27212182"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_principal_full_delegation_commit",
+      "raw_value": "ba37a8e",
+      "rendered": "ba37a8e"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_principal_full_delegation_sha256",
+      "raw_value": "5d6bf08e2bda7796c8e77cfad5b3f4b036480cd168c24acda1e45d6704af9e8d",
+      "rendered": "5d6bf08e2bda7796c8e77cfad5b3f4b036480cd168c24acda1e45d6704af9e8d"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_sealed80_scope_decision_commit",
+      "raw_value": "34068ca",
+      "rendered": "34068ca"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_sealed80_scope_decision_sha256",
+      "raw_value": "0ea83baaab38c733c1a60de2ae69368a8a5eb24f55ea50c0f68a42058c246ed1",
+      "rendered": "0ea83baaab38c733c1a60de2ae69368a8a5eb24f55ea50c0f68a42058c246ed1"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_task_id",
+      "raw_value": "task-120315",
+      "rendered": "task-120315"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_transcript_step_index",
+      "raw_value": 120314,
+      "rendered": "120314"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_transcript_created_at",
+      "raw_value": "2026-11-06T02:28:17Z",
+      "rendered": "2026-11-06T02:28:17Z"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_compound_subcommand_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_subcommand2_child_cmd",
+      "raw_value": "python -B D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\enc31_latents_exe54r.py --helper D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\enc_r2\\enc_helpers.py --ids_json D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\dev25_ids.json --out D:\\AI\\cts_step3_local\\exe54r_inputs\\enc_dev25.pt --scale_s 2.513243087120274 --device cuda:0",
+      "rendered": "python -B D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\enc31_latents_exe54r.py --helper D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\enc_r2\\enc_helpers.py --ids_json D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\dev25_ids.json --out D:\\AI\\cts_step3_local\\exe54r_inputs\\enc_dev25.pt --scale_s 2.513243087120274 --device cuda:0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_ast_argparse_ok",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_process_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_task_id",
+      "raw_value": "task-120341",
+      "rendered": "task-120341"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_transcript_step_index",
+      "raw_value": 120340,
+      "rendered": "120340"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_transcript_created_at",
+      "raw_value": "2026-11-06T02:31:43Z",
+      "rendered": "2026-11-06T02:31:43Z"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_compound_subcommand_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_child_only_log_file",
+      "raw_value": "stage_b_dev25_zstar_child_only.log",
+      "rendered": "stage_b_dev25_zstar_child_only.log"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_child_only_log_lines",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_subcommand2_child_cmd",
+      "raw_value": "python -B D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\g2v13_enc_zstar_run_r3_exe54r.py --helper D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\enc_r2\\enc_helpers.py --items D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\dev25_ids.json --enc D:\\AI\\cts_step3_local\\exe54r_inputs\\enc_dev25.pt --out D:\\AI\\cts_step3_local\\exe54r_inputs\\zstar_dev25.pt --device cuda:0 --harness_dir D:\\AI\\cts_step3_local\\exe54r_inputs --base_s5_dir D:\\home\\shoon\\cts_e1_s5 --sys_dir D:\\AI\\cts --cfg D:\\AI\\cts\\configs\\zstar_canonical.yaml",
+      "rendered": "python -B D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\g2v13_enc_zstar_run_r3_exe54r.py --helper D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\enc_r2\\enc_helpers.py --items D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25\\dev25_ids.json --enc D:\\AI\\cts_step3_local\\exe54r_inputs\\enc_dev25.pt --out D:\\AI\\cts_step3_local\\exe54r_inputs\\zstar_dev25.pt --device cuda:0 --harness_dir D:\\AI\\cts_step3_local\\exe54r_inputs --base_s5_dir D:\\home\\shoon\\cts_e1_s5 --sys_dir D:\\AI\\cts --cfg D:\\AI\\cts\\configs\\zstar_canonical.yaml"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_ast_argparse_ok",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_process_exit_code",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.runner_v2_meta.exe54r_v2_sha256",
+      "raw_value": "e04fd92fd35d0c00e8607558ea03ef2c79c0511e2544ad8f10d99220b905da92",
+      "rendered": "e04fd92fd35d0c00e8607558ea03ef2c79c0511e2544ad8f10d99220b905da92"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.runner_v2_meta.exe53_v2_to_exe54r_v2_diff_sha256",
+      "raw_value": "05154994a331092deaa60681b948496be01ae2103b50814a507505c066339583",
+      "rendered": "05154994a331092deaa60681b948496be01ae2103b50814a507505c066339583"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.runner_v2_meta.exe54r_v1_to_exe54r_v2_diff_sha256",
+      "raw_value": "6dc3973f9e7dca266b90c32442207f498ec4322b20ce89a76ac570b06f7f22d0",
+      "rendered": "6dc3973f9e7dca266b90c32442207f498ec4322b20ce89a76ac570b06f7f22d0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.pos_pre_load_valid_z_accepted",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.neg_pre_load_wrong_eval_ids_sha_rejected",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.neg_pre_load_synthetic_flag_rejected",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.neg_pre_load_all_zero_tensor_rejected",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.neg_pre_load_wrong_zstar_sha_rejected",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.pos_post_gen_valid_shuffled_contract_accepted",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.guard_selftest.neg_post_gen_bad_donor_self_match_rejected",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check1_dev600_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check1_dev600_json_sha256",
+      "raw_value": "97a4662588dde917a6b4f4ef5bf95526256b2a9b8bfb2d209ac9c66e7b65fd6a",
+      "rendered": "97a4662588dde917a6b4f4ef5bf95526256b2a9b8bfb2d209ac9c66e7b65fd6a"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check1_dev600_log_sha256",
+      "raw_value": "a9f4b9e8e5b90769050d16b89b36487d4a2c2ef87a96b9d874992c50961ad994",
+      "rendered": "a9f4b9e8e5b90769050d16b89b36487d4a2c2ef87a96b9d874992c50961ad994"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check2_f1200_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check2_f1200_json_sha256",
+      "raw_value": "643edca0cedc847fe210b881fafb5b332ffab0f8e409b5d4f4525b0782d567f6",
+      "rendered": "643edca0cedc847fe210b881fafb5b332ffab0f8e409b5d4f4525b0782d567f6"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix2_runner_v2_custom_eval_guards_and_cpu_logs.cpu_check2_f1200_log_sha256",
+      "raw_value": "6bde4c5d118b027fd3b3b3799eba283ec18b23c2c3bb4e0897f8f1aa618a3c07",
+      "rendered": "6bde4c5d118b027fd3b3b3799eba283ec18b23c2c3bb4e0897f8f1aa618a3c07"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.scanned_eval_jsonl_files_count",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.skipped_jsonl_files_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.total_jsonl_files_under_inbox",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.inventory_file",
+      "raw_value": "inbox_jsonl_scan_inventory.json",
+      "rendered": "inbox_jsonl_scan_inventory.json"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.inventory_sha256",
+      "raw_value": "801b9fc906a90519fe26b4173660174a98f09e5a8f16bdb0a4be5373dffde2ae",
+      "rendered": "801b9fc906a90519fe26b4173660174a98f09e5a8f16bdb0a4be5373dffde2ae"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.scanned_eval_jsonl_files_count",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.unique_item_ids_across_scanned_eval_jsonls",
+      "raw_value": 799,
+      "rendered": "799"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.total_overlap_with_pool_1758",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.total_overlap_with_F_1200",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.inventory_file",
+      "raw_value": "inbox_jsonl_scan_inventory.json",
+      "rendered": "inbox_jsonl_scan_inventory.json"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_has_outer_latents_wrapper",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_top_level_q_key_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_inner_tensor_key",
+      "raw_value": "z_src",
+      "rendered": "z_src"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.source_record_explicit_id_field_present_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix3_inbox_jsonl_inventory_and_enc_dev25_schema.enc_dev25_zsrc_shape_and_token_sha_match_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.agents_md_sha256",
+      "raw_value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_stage_b_server_decision_sha256",
+      "raw_value": "876ffd7a5ea79310840c1bbd25ffa2b00b4e3f2aab2f22e4d065bd4203b30788",
+      "rendered": "876ffd7a5ea79310840c1bbd25ffa2b00b4e3f2aab2f22e4d065bd4203b30788"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_option_a_resume_c_sha256",
+      "raw_value": "8d5d15b7d6bbee28d60a1c3a44f15e01bb0bbbe275eeb7e1d09ffccf27212182",
+      "rendered": "8d5d15b7d6bbee28d60a1c3a44f15e01bb0bbbe275eeb7e1d09ffccf27212182"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_principal_full_delegation_sha256",
+      "raw_value": "5d6bf08e2bda7796c8e77cfad5b3f4b036480cd168c24acda1e45d6704af9e8d",
+      "rendered": "5d6bf08e2bda7796c8e77cfad5b3f4b036480cd168c24acda1e45d6704af9e8d"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "cc_decisions_and_agents_md_sync.cc_sealed80_scope_decision_sha256",
+      "raw_value": "0ea83baaab38c733c1a60de2ae69368a8a5eb24f55ea50c0f68a42058c246ed1",
+      "rendered": "0ea83baaab38c733c1a60de2ae69368a8a5eb24f55ea50c0f68a42058c246ed1"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_transcript_step_index",
+      "raw_value": 120314,
+      "rendered": "120314"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_transcript_step_index",
+      "raw_value": 120340,
+      "rendered": "120340"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.e_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status4_codex_02e79af_fix_manifest.json",
+      "json_path": "fix1_verbatim_transcript_argv_and_log_separation.z_ast_argparse_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"torch": "2.11.0+cu128", "exp_avg_dtype": "torch.bfloat16", "exp_avg_sq_dtype": "torch.bfloat16", "after_1_step": [0.14453125, 0.010009765625, -3.0159950256347656e-05]}

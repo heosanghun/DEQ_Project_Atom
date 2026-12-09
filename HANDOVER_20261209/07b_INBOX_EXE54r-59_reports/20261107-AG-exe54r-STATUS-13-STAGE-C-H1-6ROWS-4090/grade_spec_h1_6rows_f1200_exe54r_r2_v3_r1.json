@@ -1,0 +1,26 @@
+{
+  "row4_R_Z_matched_seed2047": [
+    "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row4_R_Z_matched_seed2047_full_f1200_exe54r_r2.jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json"
+  ],
+  "row5_R_Z_shuffled_seed2047": [
+    "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row5_R_Z_shuffled_seed2047_full_f1200_exe54r_r2.jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json"
+  ],
+  "row4_R_Z_matched_seed2049": [
+    "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row4_R_Z_matched_seed2049_full_f1200_exe54r_r2.jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json"
+  ],
+  "row5_R_Z_shuffled_seed2049": [
+    "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row5_R_Z_shuffled_seed2049_full_f1200_exe54r_r2.jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json"
+  ],
+  "row4_R_Z_matched_seed2050": [
+    "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row4_R_Z_matched_seed2050_full_f1200_exe54r_r2.jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json"
+  ],
+  "row5_R_Z_shuffled_seed2050": [
+    "D:\\AI\\CTS_file\\INBOX\\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\\gen_row5_R_Z_shuffled_seed2050_full_f1200_exe54r_r2.jsonl",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json"
+  ]
+}

@@ -1,0 +1,1 @@
+{"status": "OK", "launcher_v7_sha256": "350646dfd7e59fe3f05704bd8a47d7989d6b7f592295ddea43e508da05d9ab97", "nul_bytes": 0, "watcher_cases": "2 accept / 3 reject (including stale/recycled PIDs)", "cleanup_clean_order": "1020 1021 1010", "fresh_existing_dir_untouched": true}

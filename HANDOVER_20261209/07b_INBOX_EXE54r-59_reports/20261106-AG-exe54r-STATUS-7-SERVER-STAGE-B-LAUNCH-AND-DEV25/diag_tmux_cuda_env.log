@@ -1,0 +1,36 @@
+===ENC21_STAGE_SH===
+===TMUX_PANE_ENV===
+pane_pid=2002211
+Max stack size            8388608              unlimited            bytes     
+Max processes             1029964              1029964              processes 
+Max locked memory         33760952320          33760952320          bytes     
+Max address space         unlimited            unlimited            bytes     
+===TMUX_CAPTURE===
+shoon@Quadro-Ampere-05:~$ /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/e
+xe54r_stage_b_stage/exe54r_stage_b_server_v4_gpu13.sh fresh > /home/shoon/cts_e1
+_s5/results_s7/cc_archive_20261106/stage_b_v4_master.log 2>&1
+shoon@Quadro-Ampere-05:~$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===TEST_UUID_FRESH_SHELL===
+UUID: GPU-9410691f-6857-1642-ec7c-7596970e2f48 False 1
+===TEST_IDX_FRESH_SHELL===
+IDX1: 1 True 1

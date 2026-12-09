@@ -1,0 +1,21 @@
+sftp> cd /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+sftp> put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-6-GPU-CLAIMS-AND-GPU13-READY/merge_and_manifest_f1200_server_v2.py merge_and_manifest_f1200_server_v2.py
+sftp> put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-6-GPU-CLAIMS-AND-GPU13-READY/exe54r_stage_b_server_v3_gpu13.sh exe54r_stage_b_server_v3_gpu13.sh
+sftp> put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-6-GPU-CLAIMS-AND-GPU13-READY/SHA256SUMS_stage_b_v3_gpu13.txt SHA256SUMS_stage_b_v3_gpu13.txt
+sftp> ls -la
+drwxrwxr-x    2 shoon    shoon        4096 Nov  6 13:32 .
+drwxrwxr-x    4 shoon    shoon        4096 Nov  6 13:04 ..
+-rw-rw-r--    1 shoon    shoon        9424 Nov  6 12:55 F_ids.json
+-rw-rw-r--    1 shoon    shoon         530 Nov  6 12:55 SHA256SUMS_stage_b.txt
+-rw-rw-r--    1 shoon    shoon         533 Nov  6 13:01 SHA256SUMS_stage_b_v2.txt
+-rw-rw-r--    1 shoon    shoon         542 Nov  6 13:32 SHA256SUMS_stage_b_v3_gpu13.txt
+-rw-rw-r--    1 shoon    shoon        7347 Nov  6 12:55 compare_dev25_server.py
+-rw-rw-r--    1 shoon    shoon         191 Nov  6 12:55 dev25_ids.json
+-rw-rw-r--    1 shoon    shoon        4949 Nov  6 12:55 enc31_latents_exe54r.py
+-rw-rw-r--    1 shoon    shoon        1597 Nov  6 12:59 exe54r_stage_b_master.log
+-rw-rw-r--    1 shoon    shoon        1899 Nov  6 13:04 exe54r_stage_b_master_v2.log
+-rwxrwxr-x    1 shoon    shoon        8831 Nov  6 12:55 exe54r_stage_b_server.sh
+-rwxrwxr-x    1 shoon    shoon        8945 Nov  6 13:01 exe54r_stage_b_server_v2.sh
+-rw-rw-r--    1 shoon    shoon        9556 Nov  6 13:32 exe54r_stage_b_server_v3_gpu13.sh
+-rw-rw-r--    1 shoon    shoon        6277 Nov  6 12:55 merge_and_manifest_f1200_server.py
+-rw-rw-r--    1 shoon    shoon        6608 Nov  6 13:32 merge_and_manifest_f1200_server_v2.py

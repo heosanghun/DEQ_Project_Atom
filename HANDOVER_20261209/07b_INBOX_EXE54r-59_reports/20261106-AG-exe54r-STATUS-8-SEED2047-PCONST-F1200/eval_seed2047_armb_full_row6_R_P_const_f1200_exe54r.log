@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\step3_rgate_gradckpt_eval_memfix_exe54r_v4.py", line 3871, in <module>
+    main()
+    ~~~~^^
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\step3_rgate_gradckpt_eval_memfix_exe54r_v4.py", line 3867, in main
+    run_server_eval_rows(args)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\step3_rgate_gradckpt_eval_memfix_exe54r_v4.py", line 2835, in run_server_eval_rows
+    gpu_info = diag_mod.verify_and_describe_gpu_uuid(
+        args.device,
+    ...<5 lines>...
+        host_profile=args.host_profile,
+    )
+  File "D:\AI\CTS_file\INBOX\20261030-AG-exe52-local\p0_x8d47_unmeasured_diag.py", line 215, in verify_and_describe_gpu_uuid
+    raise RuntimeError(
+        f"CC Addendum 1 violation: CUDA_VISIBLE_DEVICES must be set to a single GPU UUID ('GPU-...'), got {cvd!r}"
+    )
+RuntimeError: CC Addendum 1 violation: CUDA_VISIBLE_DEVICES must be set to a single GPU UUID ('GPU-...'), got ''

@@ -1,0 +1,132 @@
+--- step3_rgate_gradckpt_eval_memfix_exe54r_v2.py
++++ step3_rgate_gradckpt_eval_memfix_exe54r_v3.py
+@@ -136,31 +136,37 @@
+     if not is_custom_eval_ids or cpu_smoke_test:
+         return None
+ 
+-    exp_ids_sha = (expected_eval_ids_sha256 or "").strip() or EXPECTED_EXE54R_F_IDS_SHA256
+-    if dev_order_sha != exp_ids_sha:
+-        raise ValueError(f"Custom eval_ids_json SHA256 mismatch: got {dev_order_sha} != expected {exp_ids_sha}")
+-    if len(dev_order) == 0 or len(set(dev_order)) != len(dev_order):
+-        raise ValueError("Custom eval_order must be non-empty with unique item IDs")
++    raw_exp_ids_sha = (expected_eval_ids_sha256 or "").strip()
++    if raw_exp_ids_sha and raw_exp_ids_sha != EXPECTED_EXE54R_F_IDS_SHA256:
++        raise ValueError(
++            f"EXE-54R registered F mode forbids overriding expected_eval_ids_sha256 with non-F SHA256: "
++            f"got {raw_exp_ids_sha} != {EXPECTED_EXE54R_F_IDS_SHA256}"
++        )
++    exp_ids_sha = EXPECTED_EXE54R_F_IDS_SHA256
++    if dev_order_sha != EXPECTED_EXE54R_F_IDS_SHA256:
++        raise ValueError(f"Custom eval_ids_json SHA256 mismatch against fixed F: got {dev_order_sha} != expected {EXPECTED_EXE54R_F_IDS_SHA256}")
++    if len(dev_order) != 1200 or len(set(dev_order)) != 1200:
++        raise ValueError(f"EXE-54R F eval_order must contain 1200 unique item IDs, got len={len(dev_order)} unique={len(set(dev_order))}")
+ 
+     eval_order_json_sha = sha256_bytes(json.dumps(dev_order, separators=(",", ":")).encode("utf-8"))
++    if eval_order_json_sha != EXPECTED_EXE54R_F_ORDER_JSON_SHA256:
++        raise ValueError(f"F_ids eval_order_json_sha256 mismatch: {eval_order_json_sha} != {EXPECTED_EXE54R_F_ORDER_JSON_SHA256}")
++
+     self_matches = sum(1 for q in dev_order if donors.get(q) == q)
+     if self_matches != 0 or set(donors.keys()) != set(dev_order) or set(donors.values()) != set(dev_order):
+         raise ValueError(f"Invalid shift-1 donor bijection on custom eval_order: self_matches={self_matches}")
+-
+-    if exp_ids_sha == EXPECTED_EXE54R_F_IDS_SHA256:
+-        if eval_order_json_sha != EXPECTED_EXE54R_F_ORDER_JSON_SHA256:
+-            raise ValueError(f"F_ids eval_order_json_sha256 mismatch: {eval_order_json_sha} != {EXPECTED_EXE54R_F_ORDER_JSON_SHA256}")
+-        if donor_map_sha256 != EXPECTED_EXE54R_F_DONOR_MAP_SHA256:
+-            raise ValueError(f"F_ids donor_map_sha256 mismatch: {donor_map_sha256} != {EXPECTED_EXE54R_F_DONOR_MAP_SHA256}")
+-        if prompt_mode == "full":
+-            if prompt_ids_contract_sha256 != EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256:
+-                raise ValueError(
+-                    f"F_ids prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256}"
+-                )
+-            if ordered_prefix_list_sha256 != EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256:
+-                raise ValueError(
+-                    f"F_ids ordered_prefix_list_sha256 mismatch: {ordered_prefix_list_sha256} != {EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256}"
+-                )
++    if donor_map_sha256 != EXPECTED_EXE54R_F_DONOR_MAP_SHA256:
++        raise ValueError(f"F_ids donor_map_sha256 mismatch: {donor_map_sha256} != {EXPECTED_EXE54R_F_DONOR_MAP_SHA256}")
++    if prompt_mode != "full":
++        raise ValueError(f"EXE-54R registered F evaluation requires prompt_mode='full', got {prompt_mode!r}")
++    if prompt_ids_contract_sha256 != EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256:
++        raise ValueError(
++            f"F_ids prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256}"
++        )
++    if ordered_prefix_list_sha256 != EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256:
++        raise ValueError(
++            f"F_ids ordered_prefix_list_sha256 mismatch: {ordered_prefix_list_sha256} != {EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256}"
++        )
+ 
+     if needs_e_latents:
+         if e_dev_dict is None or e_raw_q_ids is None:
+@@ -231,10 +237,21 @@
+     for row_name, attach_bridge, latent_mode in selected_rows:
+         if row_name not in row_outputs_summary:
+             raise ValueError(f"Missing row output summary for {row_name}")
+-        gen_p_str = row_outputs_summary[row_name].get("gen_path")
++        row_summary = row_outputs_summary[row_name]
++        gen_p_str = row_summary.get("gen_path")
+         if not gen_p_str or not Path(gen_p_str).exists():
+             raise FileNotFoundError(f"Missing generated JSONL for {row_name}: {gen_p_str}")
+-        recs = [json.loads(line) for line in Path(gen_p_str).read_text(encoding="utf-8").splitlines() if line.strip()]
++        gen_path_obj = Path(gen_p_str)
++        actual_gen_sha256 = sha256_bytes(gen_path_obj.read_bytes())
++        summary_gen_sha256 = str(row_summary.get("gen_sha256") or "")
++        if not summary_gen_sha256 or actual_gen_sha256 != summary_gen_sha256:
++            raise ValueError(
++                f"Row {row_name} generated JSONL SHA256 mismatch against row_outputs_summary: "
++                f"disk {actual_gen_sha256} != summary {summary_gen_sha256}"
++            )
++        if "eval_phase" in row_summary and str(row_summary["eval_phase"]) != "generation_only":
++            raise ValueError(f"Row {row_name} summary eval_phase must be 'generation_only', got {row_summary.get('eval_phase')!r}")
++        recs = [json.loads(line) for line in gen_path_obj.read_text(encoding="utf-8").splitlines() if line.strip()]
+         if len(recs) != len(dev_order):
+             raise ValueError(f"Row {row_name} item count mismatch: {len(recs)} != {len(dev_order)}")
+         rec_ids = [int(r["id"]) for r in recs]
+@@ -248,6 +265,35 @@
+                 raise ValueError(f"Row {row_name} seed/row metadata mismatch on item {q}")
+             if str(r["target_policy"]) != target_policy or str(r["prompt_mode"]) != prompt_mode:
+                 raise ValueError(f"Row {row_name} policy/prompt_mode metadata mismatch on item {q}")
++            if str(r.get("eval_phase")) != "generation_only":
++                raise ValueError(f"Row {row_name} record eval_phase must be 'generation_only' on item {q}, got {r.get('eval_phase')!r}")
++            expected_first_ans_pos = int(prepared[q]["first_answer_token_pos"])
++            rec_pref_len = int(r.get("prefix_tokens_len", -1))
++            rec_full_pref_len = int(r.get("full_prefix_tokens_len", -1))
++            rec_rem_len = int(r.get("removed_problem_tokens_len", -1))
++            rec_phys_rem = r.get("problem_tokens_physically_removed")
++            if prompt_mode == "full":
++                if rec_pref_len != expected_first_ans_pos or rec_full_pref_len != expected_first_ans_pos:
++                    raise ValueError(
++                        f"Row {row_name} prefix_tokens_len/full_prefix_tokens_len mismatch on item {q}: "
++                        f"({rec_pref_len}, {rec_full_pref_len}) != {expected_first_ans_pos}"
++                    )
++                if rec_rem_len != 0 or rec_phys_rem is not False:
++                    raise ValueError(
++                        f"Row {row_name} full-mode problem removal metadata mismatch on item {q}: "
++                        f"removed_problem_tokens_len={rec_rem_len}, problem_tokens_physically_removed={rec_phys_rem!r}"
++                    )
++            else:
++                if (
++                    rec_pref_len != expected_first_ans_pos
++                    or rec_rem_len <= 0
++                    or (rec_pref_len + rec_rem_len) != rec_full_pref_len
++                    or rec_phys_rem is not True
++                ):
++                    raise ValueError(
++                        f"Row {row_name} empty-mode problem removal metadata mismatch on item {q}: "
++                        f"pref={rec_pref_len}, full={rec_full_pref_len}, rem={rec_rem_len}, phys={rec_phys_rem!r}"
++                    )
+             lid = r["latent_id"]
+             if not attach_bridge or latent_mode == "none":
+                 if lid is not None:
+@@ -264,7 +310,10 @@
+                     raise ValueError(f"Expected shuffled donor latent_id={dq} (!= {q}) on {row_name} item {q}, got {lid!r}")
+         verified_rows[row_name] = {
+             "n_items": len(recs),
+-            "gen_sha256": row_outputs_summary[row_name]["gen_sha256"],
++            "gen_sha256": actual_gen_sha256,
++            "summary_gen_sha256_matched": True,
++            "eval_phase_verified": "generation_only",
++            "prefix_length_and_removal_verified": True,
+             "order_and_donor_and_prefix_matched": True,
+         }
+     return {

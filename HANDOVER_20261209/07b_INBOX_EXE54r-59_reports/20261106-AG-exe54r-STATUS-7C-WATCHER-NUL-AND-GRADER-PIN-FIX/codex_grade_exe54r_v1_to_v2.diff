@@ -1,0 +1,24 @@
+--- codex_grade_local_exe54r.py
++++ codex_grade_local_exe54r_v2.py
+@@ -1,9 +1,9 @@
+ #!/usr/bin/env python3
+-"""codex_grade_local_exe54r.py - per-item strict/lenient/boxed flags with the LOCKED grader (s5_eval_grader_v2.py, SHA 90cc93e4...).
++"""codex_grade_local_exe54r_v2.py - per-item strict/lenient/boxed flags with the LOCKED grader (s5_eval_grader_v2.py, SHA 90cc93e4...).
+ Copy of handoff/codex/scripts/codex_grade_local.py adapted ONLY for EXE-261106-54R F_ids.json (1,200 items from data/stage2/math_train_prompts_5000.jsonl).
+-Verifies s5_eval_grader_v2.py SHA256 (90cc93e4...), math_train_prompts_5000.jsonl SHA256 (f2cf899a...), and F_ids.json SHA256 (ce0fc9fe...).
++Verifies s5_eval_grader_v2.py SHA256 (90cc93e4...), math_train_prompts_5000.jsonl SHA256 (f2cf899a...), and F_ids.json SHA256 (5ef0cb9f...).
+ Loads gold solutions ONLY for the 1,200 authorized item IDs in F_ids.json.
+-Usage: python codex_grade_local_exe54r.py <spec.json> <out.json>   spec = {label: [gen_jsonl_path, order_json_path]}
++Usage: python codex_grade_local_exe54r_v2.py <spec.json> <out.json>   spec = {label: [gen_jsonl_path, order_json_path]}
+ """
+ import json, os, sys, hashlib
+ 
+@@ -13,7 +13,7 @@
+ 
+ EXPECTED_GRADER_SHA256 = "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+ EXPECTED_PROMPTS_5000_SHA256 = "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df"
+-EXPECTED_F_IDS_SHA256 = "ce0fc9fe7b128b06abdc4a83bb8993ce6f3f6ca5fefba3ae49f83ce77fb53e46"
++EXPECTED_F_IDS_SHA256 = "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+ 
+ 
+ def _sha256_path(p: str) -> str:

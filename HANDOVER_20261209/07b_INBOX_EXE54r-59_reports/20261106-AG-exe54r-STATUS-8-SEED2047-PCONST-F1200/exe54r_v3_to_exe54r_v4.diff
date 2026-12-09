@@ -1,0 +1,22 @@
+--- step3_rgate_gradckpt_eval_memfix_exe54r_v3.py
++++ step3_rgate_gradckpt_eval_memfix_exe54r_v4.py
+@@ -2891,8 +2891,8 @@
+         if needs_bridge:
+             enc_arg = getattr(args, "enc_latents", "").strip() or args.enc31_latents
+             zstar_arg = getattr(args, "zstar_latents", "").strip() or args.zstar31_latents
+-            enc31_path = Path(enc_arg).resolve() if (needs_e_latents or Path(enc_arg).exists()) else None
+-            zstar31_path = Path(zstar_arg).resolve() if (needs_z_latents or Path(zstar_arg).exists()) else None
++            enc31_path = Path(enc_arg).resolve() if (needs_e_latents or (Path(enc_arg).exists() and not is_custom_eval_ids)) else None
++            zstar31_path = Path(zstar_arg).resolve() if (needs_z_latents or (Path(zstar_arg).exists() and not is_custom_eval_ids)) else None
+             enc31_sha = sha256_file(enc31_path) if (enc31_path is not None and enc31_path.exists()) else None
+             zstar31_sha = sha256_file(zstar31_path) if (zstar31_path is not None and zstar31_path.exists()) else None
+             if not args.cpu_smoke_test and not is_custom_eval_ids:
+@@ -2962,7 +2962,7 @@
+             else:
+                 e_raw_q_ids, e_has_synthetic_flag = None, False
+                 e_dev_dict = None
+-            if needs_z_latents or (zstar31_path is not None and zstar31_path.exists()):
++            if needs_z_latents or (zstar31_path is not None and zstar31_path.exists() and not is_custom_eval_ids):
+                 assert zstar31_path is not None
+                 zd_raw = torch.load(zstar31_path, map_location="cpu", weights_only=False)
+                 z_raw_q_ids, z_has_synthetic_flag = extract_raw_q_keys_and_synthetic_flag(zd_raw)

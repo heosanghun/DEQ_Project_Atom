@@ -1,0 +1,33 @@
+{
+  "recorded_at_stage": "post_completion_outer_runner",
+  "runner_file": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/run_grade_exe55_dev600_v1.py",
+  "runner_sha256": "5356d7eb79b66f97b0353e6175f6a874e548872396a9ca755b7864e1f2ab03f4",
+  "runner_raw_argv": [
+    "run_grade_exe55_dev600_v1.py",
+    "grade_spec_17rows_dev600_exe55_server_linux_v1.json",
+    "grade_out_17rows_dev600_exe55_server_linux_v1.json"
+  ],
+  "child_raw_argv": [
+    "/home/shoon/venv_eval/bin/python",
+    "-B",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/codex_grade_exe55_dev600_v1.py",
+    "grade_spec_17rows_dev600_exe55_server_linux_v1.json",
+    "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json"
+  ],
+  "os_name": "posix",
+  "platform": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35",
+  "started_at_utc": "2026-11-12T14:52:13.738354+00:00",
+  "finished_at_utc": "2026-11-12T14:53:10.611374+00:00",
+  "elapsed_seconds": 56.873,
+  "exit_code": 0,
+  "outputs": {
+    "out_json": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json",
+    "out_json_sha256": "c73ee9501ca2b367ad454e8774d94f2d690ee5d6b487f0db8f2dfed40cbb9689",
+    "startup_json": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.startup.json",
+    "startup_json_sha256": "68303a442136cd844f0b925e064c05ee3b9d030d05f89c03abc9b6aeb12c4d5c",
+    "timeouts_json": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.timeouts.json",
+    "timeouts_json_sha256": "0f6a5650231f848ebddcc53f8d32d7a13be10b24e78fcd05d2bf96d35204628a",
+    "mem_log": "/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.mem.log",
+    "mem_log_sha256": "b4b3034f6bb15bf3911a89f9491c89f19a732cc0dc42101ed4c84065d61922b7"
+  }
+}

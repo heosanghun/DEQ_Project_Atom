@@ -1,0 +1,164 @@
+--- enc31_latents_exe54r_v3_r2.py
++++ enc31_latents_exe54r_v3_r3.py
+@@ -1,5 +1,5 @@
+-"""enc31_latents_exe54r_v3_r2.py - stage 2-1 / EXE-261106-54R Stage B v8_r3 copy of enc31_latents_exe54r.py.
+-Permitted changes per EXE-261106-54R §3, CC DECISION b84c0b12, CC NOTE 6d0d840, and Codex 2ec2006 / 53fbdcf:
++"""enc31_latents_exe54r_v3_r3.py - stage 2-1 / EXE-261106-54R Stage B v3_r3 (float32 E path) copy of enc31_latents_exe54r_v3_r2.py.
++Permitted changes per EXE-261106-54R §3, CC DECISION b84c0b12, CC NOTE 6d0d840, and CC DECISION 357810d §2.2:
+   (1) Accepts --ids_json for item list (e.g. dev25 or F_ids.json) and --f_ids_json for canonical F item list provenance.
+   (2) Does not recompute scale s; accepts --scale_s (default 2.513243087120274 from enc21/result/enc31.pt.meta.json) and multiplies directly.
+   (3) Preserves output key format q{idx:04d} and {'z_src': z, 'z_star': z} (float32) + meta JSON.
+@@ -7,10 +7,15 @@
+       saves 25-item chunks (<out>.partNNNN.pt + <out>.partNNNN.pt.meta.json), and immediately after saving each 25-item chunk exits with rc 3 if <out_dir>/STOP exists.
+   (5) v8_r3 5-field part provenance binding (CC 6d0d840 §3.3): records f_ids_sha256, script_sha256, model_snapshot_sha256, scale_s,
+       and shard_ids_sha256 (plus input_sha256 and layer) in each .partNNNN.pt and .partNNNN.pt.meta.json, and strictly verifies all
+-      fields against current inputs before reusing any existing part on resume."""
+-import argparse, hashlib, importlib.util, json, os, sys
++      fields against current inputs before reusing any existing part on resume.
++  (6) v3_r3 float32 E path (CC 357810d §2.2): after loading in bfloat16, moves embed_tokens_per_layer to CPU and wraps embed_tokens
++      and embed_tokens_per_layer to return float32 on device, converts all language_model layers (0..41 including layer 31 and internal norms),
++      rotary_emb, norm, per_layer_model_projection, and per_layer_projection_norm to torch.float32, verifies dtypes at runtime, and logs
++      e_fp32_module_audit to stdout and <out>.meta.json."""
++import argparse, gc, hashlib, importlib.util, json, os, sys
+ from pathlib import Path
+ import torch
++import torch.nn.functional as F
+ 
+ LAYER = 31
+ PROVENANCE_KEYS = ('f_ids_sha256', 'script_sha256', 'model_snapshot_sha256', 'scale_s', 'shard_ids_sha256')
+@@ -47,6 +52,96 @@
+     if len(set(ids)) != len(ids):
+         raise ValueError(f'duplicate ids in {path}')
+     return ids
++
++
++def _wrap_fp32_scaled_embedding(emb_mod: torch.nn.Module) -> None:
++    def _fwd(input_ids: torch.Tensor) -> torch.Tensor:
++        orig_dev = input_ids.device
++        w_dev = emb_mod.weight.device
++        ids_lookup = input_ids if orig_dev == w_dev else input_ids.to(device=w_dev)
++        looked_up = F.embedding(
++            ids_lookup,
++            emb_mod.weight,
++            emb_mod.padding_idx,
++            emb_mod.max_norm,
++            emb_mod.norm_type,
++            emb_mod.scale_grad_by_freq,
++            emb_mod.sparse,
++        ).to(device=orig_dev, dtype=torch.float32)
++        return looked_up * emb_mod.embed_scale.to(device=orig_dev, dtype=torch.float32)
++
++    emb_mod.forward = _fwd
++
++
++def _convert_and_audit_e_fp32(gem: torch.nn.Module, device_str: str) -> list[dict]:
++    lm = gem.model.language_model
++    if hasattr(lm, 'embed_tokens_per_layer'):
++        lm.embed_tokens_per_layer.to(device='cpu')
++        gc.collect()
++        torch.cuda.empty_cache()
++
++    for li in range(len(lm.layers)):
++        lm.layers[li].to(device=device_str, dtype=torch.float32)
++    lm.rotary_emb.to(device=device_str, dtype=torch.float32)
++    lm.norm.to(device=device_str, dtype=torch.float32)
++    lm.per_layer_model_projection.to(device=device_str, dtype=torch.float32)
++    lm.per_layer_projection_norm.to(device=device_str, dtype=torch.float32)
++
++    if 'embed_tokens' in lm._modules:
++        lm._modules['embed_tokens'] = lm._modules.pop('embed_tokens')
++    if 'embed_tokens_per_layer' in lm._modules:
++        lm._modules['embed_tokens_per_layer'] = lm._modules.pop('embed_tokens_per_layer')
++    _wrap_fp32_scaled_embedding(lm.embed_tokens)
++    if hasattr(lm, 'embed_tokens_per_layer'):
++        _wrap_fp32_scaled_embedding(lm.embed_tokens_per_layer)
++
++    if hasattr(gem, 'lm_head'):
++        lm_head_mod = gem.lm_head
++        lm_head_mod.forward = lambda x: F.linear(
++            x.to(dtype=lm_head_mod.weight.dtype), lm_head_mod.weight, lm_head_mod.bias
++        ).to(dtype=torch.float32)
++
++    if next(lm.parameters()).dtype != torch.float32:
++        raise RuntimeError(f'Expected next(lm.parameters()).dtype == torch.float32, got {next(lm.parameters()).dtype}')
++
++    l31_norm_targets = [
++        (f'lm.layers.31.{n}', sub)
++        for n, sub in lm.layers[31].named_modules()
++        if 'norm' in n
++    ]
++    audit_targets = [
++        ('lm.layers.31', lm.layers[31]),
++        *l31_norm_targets,
++        ('lm.layers (all 0..41)', lm.layers),
++        ('lm.rotary_emb', lm.rotary_emb),
++        ('lm.norm', lm.norm),
++        ('lm.per_layer_model_projection', lm.per_layer_model_projection),
++        ('lm.per_layer_projection_norm', lm.per_layer_projection_norm),
++    ]
++    module_audit_records = []
++    for mod_name, mod_obj in audit_targets:
++        params = list(mod_obj.parameters())
++        buffers = list(mod_obj.buffers())
++        bad_p = [(p.dtype, p.shape) for p in params if p.dtype != torch.float32]
++        bad_b = [(b.dtype, b.shape) for b in buffers if b.dtype.is_floating_point and b.dtype != torch.float32]
++        if bad_p or bad_b:
++            raise RuntimeError(f'Non-float32 tensor in {mod_name}: params={bad_p}, buffers={bad_b}')
++        p_count = int(sum(p.numel() for p in params))
++        b_count = int(sum(b.numel() for b in buffers))
++        rec = {
++            'module_name': mod_name,
++            'dtype': 'torch.float32',
++            'param_count': p_count,
++            'buffer_count': b_count,
++        }
++        module_audit_records.append(rec)
++        print(
++            f'[FP32-E-V3R3-AUDIT] module={mod_name} dtype=torch.float32 '
++            f'param_count={p_count} buffer_count={b_count}',
++            flush=True,
++        )
++    torch.cuda.empty_cache()
++    return module_audit_records
+ 
+ 
+ def main():
+@@ -148,8 +243,9 @@
+         print(f'[RESUME] parts already saved: {len(raw_lat)} items (unreadable parts ignored: {len(bad_parts)})', flush=True)
+     recs = e.load_selected_records(e.DATA, items)
+     gem, tok = e.load_gemma4_e4b(model_id=e.DEFAULT_PURE_GEMMA_SNAPSHOT, device_map=a.device, torch_dtype=torch.bfloat16, offload_vision_audio=True)
++    e_fp32_module_audit = _convert_and_audit_e_fp32(gem, str(a.device))
+     gem.eval()
+-    dev = gem.get_input_embeddings().weight.device
++    dev = torch.device(a.device)
+ 
+     def render(text):
+         """Verbatim copy of enc_extract_r2.render = GemmaCTSBackbone.prompt_input_ids (chat template if the tokenizer has one, else
+@@ -188,6 +284,7 @@
+                 'part_sha256': sha(pf),
+                 'n_items': len(buf_raw),
+                 'item_ids': [int(k) for k in buf_raw.keys()],
++                'e_fp32_module_audit': e_fp32_module_audit,
+             }
+             with mf.open('x', encoding='utf-8') as mfh:
+                 json.dump(part_meta_doc, mfh, indent=1)
+@@ -204,7 +301,10 @@
+                 continue
+             ids, attn = render(recs[q]['prompt'])
+             out = gem(input_ids=ids, attention_mask=attn, output_hidden_states=True, return_dict=True, use_cache=False, logits_to_keep=1)
+-            h = out.hidden_states[LAYER][0].float()
++            h_raw = out.hidden_states[LAYER]
++            if h_raw.dtype != torch.float32:
++                raise RuntimeError(f'Expected hidden_states[{LAYER}] dtype torch.float32, got {h_raw.dtype}')
++            h = h_raw[0].float()
+             S = h.shape[0]; n = min(64, S)
+             part = h[-n:]
+             idx = torch.tensor([i * n // 64 for i in range(64)], device=part.device)
+@@ -242,6 +342,7 @@
+     meta = {'layer': LAYER, 'stretch': 'slot i <- token floor(i*n/64), n=min(64,S)', 'scale_s': s,
+             'n_items': len(out), 'n_stretched_lt64': sum(x < 64 for x in lens),
+             **expected_provenance,
++            'e_fp32_module_audit': e_fp32_module_audit,
+             'input_sha256': in_sha, 'out_sha256': sha(a.out), 'torch_version': torch.__version__, 'per_item': per_item_ordered}
+     with meta_out.open('x', encoding='utf-8') as f:
+         json.dump(meta, f, indent=1)

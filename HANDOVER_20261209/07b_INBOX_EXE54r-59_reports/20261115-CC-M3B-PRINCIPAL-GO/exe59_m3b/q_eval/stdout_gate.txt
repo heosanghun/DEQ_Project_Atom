@@ -1,0 +1,2 @@
+{"C1": {"top1_count": 12, "null_p95_idx189": 0.008333333333333333, "q1": true, "C1 - BoW_cut": [-0.006667, -0.021667, 0.008333], "q2": false, "C1 - E_cut": [0.001667, -0.01, 0.015], "q3": false, "pass": false}, "C2": {"top1_count": 8, "null_p95_idx189": 0.006666666666666667, "q1": true, "C2 - BoW_cut": [-0.013333, -0.028333, 0.001667], "q2": false, "C2 - E_cut": [-0.005, -0.013333, 0.003333], "q3": false, "pass": false}}
+{"C1": 12, "C2": 8, "E_cut": 11, "E_full": 9, "BoW_cut": 16, "BoW_full": 10, "D1v2_E_prompt": 9, "D1v2_BoW_prompt": 12}

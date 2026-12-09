@@ -1,0 +1,151 @@
+{
+ "scope": "linear read-out of latent content; diagnostic only, not accuracy of the CTS system",
+ "seed": 2026,
+ "features": "mean+std over 64 slots -> standardize -> PCA128",
+ "readout": "multinomial logistic, L2 1e-2",
+ "tasks": {
+  "subject": [
+   "algebra",
+   "counting_and_probability",
+   "geometry",
+   "intermediate_algebra",
+   "number_theory"
+  ],
+  "level": [
+   "Level 1",
+   "Level 2",
+   "Level 3",
+   "Level 4",
+   "Level 5"
+  ],
+  "answer_integer": [
+   "int",
+   "other"
+  ]
+ },
+ "label_counts_dev": {
+  "subject": {
+   "algebra": 196,
+   "counting_and_probability": 73,
+   "geometry": 116,
+   "intermediate_algebra": 180,
+   "number_theory": 35
+  },
+  "level": {
+   "Level 1": 27,
+   "Level 2": 91,
+   "Level 3": 126,
+   "Level 4": 155,
+   "Level 5": 201
+  },
+  "answer_integer": {
+   "int": 393,
+   "other": 207
+  }
+ },
+ "input_sha256": {
+  "evaluator": "cd5a8e093f2a3c0e76e4bbd2a3d096184ce0c01c4aef1d3fd24e95efd78c344c",
+  "train_order": "3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c",
+  "dev_order": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+  "dev:zsrc": "0da3748af2a3776c7fa91da50268a7829233939f56218d73f4b4511a6a8e5cff",
+  "dev:zstar": "d43613d6b640b965c9c8a3d6ad422d7a8492fe0b0c2eed9a379064495c200433",
+  "dev:X8D0": "4699ad695aacca5d872c7285924835e8cd37647c9e7e55fc736098bce745143e",
+  "dev:X8D47": "bec3347870f9e5d1407374ffdabec3ab8f43e318b5cdaf3568f1e10c15c7f871",
+  "train:zsrc": "340ef5c2bfb718fc371c932746476555d8d5a2bcd54c7413acc40e35840e45a7",
+  "train:zstar": "005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a"
+ },
+ "own_sha256": "8acdcc328fa2d06c712a930951995b370c61d410b5909de3a3339a37042edb75",
+ "protocol_A_dev_cv5": {
+  "zsrc": {
+   "subject": {
+    "acc": 0.5900000000000001,
+    "acc_permuted_labels": 0.29
+   },
+   "level": {
+    "acc": 0.3516666666666667,
+    "acc_permuted_labels": 0.2816666666666666
+   },
+   "answer_integer": {
+    "acc": 0.6716666666666666,
+    "acc_permuted_labels": 0.6083333333333333
+   }
+  },
+  "zstar": {
+   "subject": {
+    "acc": 0.6100000000000001,
+    "acc_permuted_labels": 0.29333333333333333
+   },
+   "level": {
+    "acc": 0.33999999999999997,
+    "acc_permuted_labels": 0.24666666666666667
+   },
+   "answer_integer": {
+    "acc": 0.6566666666666666,
+    "acc_permuted_labels": 0.6083333333333333
+   }
+  },
+  "X8D0": {
+   "subject": {
+    "acc": 0.6166666666666666,
+    "acc_permuted_labels": 0.2916666666666667
+   },
+   "level": {
+    "acc": 0.3416666666666667,
+    "acc_permuted_labels": 0.27166666666666667
+   },
+   "answer_integer": {
+    "acc": 0.6766666666666666,
+    "acc_permuted_labels": 0.58
+   }
+  },
+  "X8D47": {
+   "subject": {
+    "acc": 0.6133333333333334,
+    "acc_permuted_labels": 0.30333333333333334
+   },
+   "level": {
+    "acc": 0.34500000000000003,
+    "acc_permuted_labels": 0.27166666666666667
+   },
+   "answer_integer": {
+    "acc": 0.6633333333333333,
+    "acc_permuted_labels": 0.5783333333333334
+   }
+  }
+ },
+ "protocol_B_train_to_dev": {
+  "zsrc": {
+   "subject": {
+    "acc": 0.6066666666666667,
+    "acc_permuted_labels": 0.26166666666666666
+   },
+   "level": {
+    "acc": 0.38,
+    "acc_permuted_labels": 0.285
+   },
+   "answer_integer": {
+    "acc": 0.6916666666666667,
+    "acc_permuted_labels": 0.6333333333333333
+   }
+  },
+  "zstar": {
+   "subject": {
+    "acc": 0.6333333333333333,
+    "acc_permuted_labels": 0.28
+   },
+   "level": {
+    "acc": 0.36,
+    "acc_permuted_labels": 0.275
+   },
+   "answer_integer": {
+    "acc": 0.6916666666666667,
+    "acc_permuted_labels": 0.64
+   }
+  }
+ },
+ "majority_dev": {
+  "subject": 0.32666666666666666,
+  "level": 0.335,
+  "answer_integer": 0.655
+ }
+}

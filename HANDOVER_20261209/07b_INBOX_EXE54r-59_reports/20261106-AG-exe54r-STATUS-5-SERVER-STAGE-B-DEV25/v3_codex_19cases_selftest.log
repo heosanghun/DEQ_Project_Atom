@@ -1,0 +1,24 @@
+[V3-CODEX-19CASES-SELFTEST] runner_sha256=c8e70fff3c452362c7aa949ec7d882cb2b9e4d1d3a5cccd635b7db8516de9fb1 total=23 codex19=19 extra4=4 exit_code=0
+case=fixed_F_pure_metadata_accepted codex19_idx=1 v2=accepted v3=accepted error=None
+case=reject_dev_order_sha codex19_idx=2 v2=rejected v3=rejected error=Custom eval_ids_json SHA256 mismatch against fixed F: got 0000000000000000000000000000000000000000000000000000000000000000 != expected 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21
+case=reject_dev_order codex19_idx=3 v2=rejected v3=rejected error=F_ids eval_order_json_sha256 mismatch: c8757c74ebc9b1ecf2b358929cfc171a424cfb89b9594e6d93e5cafb7da31d65 != 96246770f0aad1f608fc337dccd228c9d340e78e129a0047e23410e85759a898
+case=reject_donor_map_sha256 codex19_idx=4 v2=rejected v3=rejected error=F_ids donor_map_sha256 mismatch: 0000000000000000000000000000000000000000000000000000000000000000 != be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d
+case=reject_prompt_ids_contract_sha256 codex19_idx=5 v2=rejected v3=rejected error=F_ids prompt_ids_contract_sha256 mismatch: 0000000000000000000000000000000000000000000000000000000000000000 != 315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b
+case=reject_ordered_prefix_list_sha256 codex19_idx=6 v2=rejected v3=rejected error=F_ids ordered_prefix_list_sha256 mismatch: 0000000000000000000000000000000000000000000000000000000000000000 != 9233a76830bb9a5da19785dae0f46dae8990f34b044276e2e168b57feb2e7632
+case=reject_z_raw_q_ids codex19_idx=7 v2=rejected v3=rejected error=Z latent keys do not match custom eval_order
+case=reject_z_has_synthetic_flag codex19_idx=8 v2=rejected v3=rejected error=Refusing to run real evaluation with synthetic/mock Z latent file (synthetic_cpu_order_check_only)
+case=reject_expected_zstar_latents_sha256 codex19_idx=9 v2=rejected v3=rejected error=--expected_zstar_latents_sha256 is required for real custom evaluation using Z latents
+case=reject_expected_zstar_latents_sha256 codex19_idx=10 v2=rejected v3=rejected error=Custom zstar_latents SHA256 mismatch: got aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa != expected bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+case=no_latent_tensor_work_cpu_metadata_mode codex19_idx=11 v2=accepted v3=accepted error=None
+case=DEFECT_arbitrary_expected_SHA_bypasses_fixed_F_contracts codex19_idx=12 v2=accepted v3=rejected error=EXE-54R registered F mode forbids overriding expected_eval_ids_sha256 with non-F SHA256: got bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb != 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21
+case=post_valid_metadata codex19_idx=13 v2=accepted v3=accepted error=None
+case=post_reject_latent_id codex19_idx=14 v2=rejected v3=rejected error=Expected shuffled donor latent_id=102 (!= 101) on row5_R_Z_shuffled item 101, got 101
+case=post_reject_seed codex19_idx=15 v2=rejected v3=rejected error=Row row5_R_Z_shuffled seed/row metadata mismatch on item 101
+case=post_reject_prompt_ids_sha256 codex19_idx=16 v2=rejected v3=rejected error=Row row5_R_Z_shuffled prompt_ids_sha256 list mismatch against prepared contract
+case=DEFECT_post_accepts_wrong_summary_file_SHA codex19_idx=17 v2=accepted v3=rejected error=Row row5_R_Z_shuffled generated JSONL SHA256 mismatch against row_outputs_summary: disk 26e5a843fe940e0a918f90f474b7206b2c408147cd9f43de8f9f6c68553583bc != summary 0000000000000000000000000000000000000000000000000000000000000000
+case=DEFECT_post_accepts_wrong_phase_and_prefix_length codex19_idx=18 v2=accepted v3=rejected error=Row row5_R_Z_shuffled generated JSONL SHA256 mismatch against row_outputs_summary: disk 139c6506acaf0bdf7a32fc028e377f35bfff5fac02ea5c170b9c42201874fdcb != summary 26e5a843fe940e0a918f90f474b7206b2c408147cd9f43de8f9f6c68553583bc
+case=post_without_generation_returns_none codex19_idx=19 v2=none v3=none error=None
+case=v3_extra_reject_non_F_expected_eval_ids_sha256_with_F_order codex19_idx=None v2=rejected v3=rejected error=EXE-54R registered F mode forbids overriding expected_eval_ids_sha256 with non-F SHA256: got bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb != 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21
+case=v3_extra_reject_empty_prompt_mode_on_registered_F codex19_idx=None v2=accepted v3=rejected error=EXE-54R registered F evaluation requires prompt_mode='full', got 'empty'
+case=v3_extra_post_reject_wrong_eval_phase_with_matching_summary_sha codex19_idx=None v2=accepted v3=rejected error=Row row5_R_Z_shuffled record eval_phase must be 'generation_only' on item 101, got 'nll_only'
+case=v3_extra_post_reject_wrong_prefix_tokens_len_with_matching_summary_sha_and_phase codex19_idx=None v2=accepted v3=rejected error=Row row5_R_Z_shuffled prefix_tokens_len/full_prefix_tokens_len mismatch on item 101: (999, 18) != 18

@@ -1,0 +1,22 @@
+=== X8-D smoke start 2026-10-25 08:53:48 ===
+7540a7fc3dbd47363502d0f63cd40d095e305c289968c40881283b1858df2eb9  /tmp/cts_x8d_stage/g2v14_x8d_train.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_x8d_stage/x8b_runtime.py
+6a703251aacb117a9df48a00e668de94c8445db0cd64e83c80c8987c5d3d015f  /tmp/cts_x8d_stage/x8c_objectives.py
+afbb5fdcfc12a49e0f0df6fd875a755ef27e50e316c32a0965277ed284760e60  /tmp/cts_x5/bridge_X5O47.pt
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[X8D-smoke] rc=0 08:54:45
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+  print(f"[BRIDGE-INIT] {a.bridge_init} sha {bridge_init_sha[:12]} gates {[round(float(torch.tanh(ad.gate)), 3) for ad in br.adapters.values()]} center norm/slot {float(br.center.norm(dim=-1).mean()):.1f}", flush=True)
+[BRIDGE-INIT] /tmp/cts_x5/bridge_X5O47.pt sha afbb5fdcfc12 gates [0.001, -0.008, -0.033, 0.024] center norm/slot 101.1
+[X8D] bridge_init True freeze_bridge True optimizer_groups 1 clip_params 218
+[Step    0] loss 8.2752 ans_ce 8.2752 l_fp 0.00000 res 0.0004 gates [0.001, -0.008, -0.033, 0.024] (2s)
+[Step    4] loss 8.1922 ans_ce 8.1922 l_fp 0.00007 res 0.0090 gates [0.001, -0.008, -0.033, 0.024] (7s)
+[SAVE] /tmp/cts_x8d_smoke/bridge_S.pt /tmp/cts_x8d_smoke/deq_S.pt updates 5 skipped 0
+[X8D] contract answer_span_mean_no_prefix_or_eos | freeze True | bridge_init sha afbb5fdcfc12
+[X8D] step 0 deq changed 687617/3980801 tensors 40/218 read_grad 4.72528 fp_grad 0.00011 | loss 8.27524 ans_ce 8.2752
+[X8D] step 1 deq changed 687615/3980801 tensors 40/218 read_grad 6.53817 fp_grad 0.00630 | loss 8.56604 ans_ce 8.5660
+[X8D] step 2 deq changed 687612/3980801 tensors 40/218 read_grad 4.29033 fp_grad 0.01303 | loss 7.88105 ans_ce 7.8810
+[X8D] step 3 deq changed 687613/3980801 tensors 40/218 read_grad 4.92989 fp_grad 0.01781 | loss 6.68659 ans_ce 6.6866
+[X8D] step 4 deq changed 687614/3980801 tensors 40/218 read_grad 5.41210 fp_grad 0.02376 | loss 8.19222 ans_ce 8.1922
+[X8D] bridge params unchanged vs X5O47: True | keys 21
+=== X8-D smoke end 2026-10-25 08:54:47 ===

@@ -1,0 +1,16 @@
+[DATA] items 16 of 16 | targets rows dup 0 empty 0 | {'replaced': 8, 'appended': 8, 'skip_no_gold': 0, 'skip_no_target': 0, 'budget_truncated': 5, 'skip_answer_truncated': 0, 'finished_own': 11} | answer_weight 5.0 gen_budget 480 k_unroll 2 lambda_fp 0.1
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 565/2076 [00:00<00:00, 5589.83it/s]Loading weights:  54%|█████▍    | 1124/2076 [00:02<00:01, 481.58it/s]Loading weights:  66%|██████▌   | 1372/2076 [00:02<00:01, 460.26it/s]Loading weights:  74%|███████▎  | 1526/2076 [00:02<00:01, 523.28it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 735.72it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 567/2076 [00:00<00:00, 5669.49it/s]Loading weights:  55%|█████▍    | 1134/2076 [00:01<00:01, 509.46it/s]Loading weights:  67%|██████▋   | 1386/2076 [00:02<00:01, 498.50it/s]Loading weights:  78%|███████▊  | 1627/2076 [00:02<00:00, 634.68it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 792.69it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[CACHE] contexts 16
+[BRIDGE] layers [10, 20, 30, 40], params 20,971,524, center norm/slot 321.3
+/tmp/cts_x8c_stage/g2v13_x8c_train.py:188: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  gates = [round(float(torch.tanh(ad.gate)), 3) for ad in br.adapters.values()]
+[Step    0] loss 0.8529 ans_ce 6.9337 l_fp 0.00000 res 0.0004 gates [0.0, -0.0, 0.0, -0.0] (1s)
+[Step    4] loss 0.8506 ans_ce 6.9261 l_fp 0.00001 res 0.0008 gates [0.001, 0.0, 0.0, -0.0] (7s)
+[SAVE] /tmp/cts_x8c_smoke/bridge_CS.pt /tmp/cts_x8c_smoke/deq_CS.pt updates 5 skipped 0

@@ -1,0 +1,31 @@
+===DEV_NVIDIA===
+crw-rw-rw- 1 root root 195,   0 10월 28 20:13 /dev/nvidia0
+crw-rw-rw- 1 root root 195,   1 10월 28 20:13 /dev/nvidia1
+crw-rw-rw- 1 root root 195,   2 10월 28 20:13 /dev/nvidia2
+crw-rw-rw- 1 root root 195,   3 10월 28 20:13 /dev/nvidia3
+crw-rw-rw- 1 root root 195,   4 10월 28 20:13 /dev/nvidia4
+crw-rw-rw- 1 root root 195,   5 10월 28 20:13 /dev/nvidia5
+crw-rw-rw- 1 root root 195,   6 10월 28 20:13 /dev/nvidia6
+crw-rw-rw- 1 root root 195,   7 10월 28 20:13 /dev/nvidia7
+crw-rw-rw- 1 root root 195, 255 10월 28 20:13 /dev/nvidiactl
+crw-rw-rw- 1 root root 195, 254 10월 28 20:13 /dev/nvidia-modeset
+crw-rw-rw- 1 root root 508,   0 10월 28 20:13 /dev/nvidia-uvm
+crw-rw-rw- 1 root root 508,   1 10월 28 20:13 /dev/nvidia-uvm-tools
+
+/dev/nvidia-caps:
+total 0
+drwxr-xr-x  2 root root     80 10월 28 20:13 .
+drwxr-xr-x 22 root root   6180 10월 28 20:13 ..
+cr--------  1 root root 511, 1 10월 28 20:13 nvidia-cap1
+cr--r--r--  1 root root 511, 2 10월 28 20:13 nvidia-cap2
+===HRM_PID_357222_CUDA_ENV===
+CUDA_VISIBLE_DEVICES=GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5,GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a,GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c,GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+===UUID_VISIBILITY_PROBE_0_TO_3===
+nvsmi_idx= 0 CVD= GPU-71be98b0-6b81-9257-c622-97dc97d46480 is_available= False prop_uuid= NONE
+nvsmi_idx= 1 CVD= GPU-9410691f-6857-1642-ec7c-7596970e2f48 is_available= False prop_uuid= NONE
+nvsmi_idx= 2 CVD= GPU-c81311d8-d210-3857-843e-bb38d24771e1 is_available= False prop_uuid= NONE
+nvsmi_idx= 3 CVD= GPU-a9fed959-7113-e747-dac4-a515ac50c160 is_available= False prop_uuid= NONE
+===INT_INDEX_0_TO_2_UUID_MAP===
+CVD_int= 0 is_available= True prop_uuid= e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5
+CVD_int= 1 is_available= True prop_uuid= 84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a
+CVD_int= 2 is_available= True prop_uuid= f99bbac4-fb7d-cc1f-3edd-3495951ff44c

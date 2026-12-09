@@ -1,0 +1,3337 @@
+{
+  "report_file": "STATUS-EXE54R-14-STAGE-C-FINAL-CANONICAL-GRADING.md",
+  "report_sha256": "182a4babb4361f3003ee17c0e9e219f551c7c37e9b960388223ff9645aee9981",
+  "citation_count": 470,
+  "citations": [
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/f_ids_count",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_jsonl_sha256",
+      "raw_value": "a075e1bd8eae4c99e1d8b166fe586e963735bdf75b116b69080de49a1d248b21",
+      "rendered": "a075e1bd8eae4c99e1d8b166fe586e963735bdf75b116b69080de49a1d248b21"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/elapsed_seconds",
+      "raw_value": 25970.86,
+      "rendered": "25970.86"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/decision_8b960d6",
+      "raw_value": "8b960d68fd7fbcc5dfbb14f394ee0add1e990f00",
+      "rendered": "8b960d68fd7fbcc5dfbb14f394ee0add1e990f00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/total_items_graded",
+      "raw_value": 12000,
+      "rendered": "12000"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/f_ids_sha256",
+      "raw_value": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "rendered": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/locked_grader_sha256",
+      "raw_value": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+      "rendered": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_grade_out_sha256",
+      "raw_value": "35c2cb8e0e03fa0435be7bec2064bd4b034280301f429e226b106d4916adb72c",
+      "rendered": "35c2cb8e0e03fa0435be7bec2064bd4b034280301f429e226b106d4916adb72c"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_total_elapsed_seconds",
+      "raw_value": 111.646,
+      "rendered": "111.646"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/n_boot",
+      "raw_value": 10000,
+      "rendered": "10000"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/seed",
+      "raw_value": 2026,
+      "rendered": "2026"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/lo_idx",
+      "raw_value": 250,
+      "rendered": "250"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/hi_idx",
+      "raw_value": 9749,
+      "rendered": "9749"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/matched_3seed_lenient_pct",
+      "raw_value": 15.67,
+      "rendered": "15.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/shuffled_3seed_lenient_pct",
+      "raw_value": 14.08,
+      "rendered": "14.08"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.58,
+      "rendered": "+1.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.25,
+      "rendered": "+0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.94,
+      "rendered": "+2.94"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 1.44,
+      "rendered": "+1.44"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": 0.19,
+      "rendered": "+0.19"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.72,
+      "rendered": "+2.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": -0.17,
+      "rendered": "-0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": -2.03,
+      "rendered": "-2.03"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 1.72,
+      "rendered": "+1.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/pconst_3seed_lenient_pct",
+      "raw_value": 16.64,
+      "rendered": "16.64"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/pure_lenient_pct",
+      "raw_value": 17.92,
+      "rendered": "17.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": -1.28,
+      "rendered": "-1.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": -3.33,
+      "rendered": "-3.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 0.72,
+      "rendered": "+0.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 0.58,
+      "rendered": "+0.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": -1.42,
+      "rendered": "-1.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.56,
+      "rendered": "+2.56"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": 28.11,
+      "rendered": "+28.11"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": 25.0,
+      "rendered": "+25.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 31.17,
+      "rendered": "+31.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/total_items_graded",
+      "raw_value": 12000,
+      "rendered": "12000"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/total_discordant_items_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/item_id",
+      "raw_value": 3304,
+      "rendered": "3304"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/order_index",
+      "raw_value": 232,
+      "rendered": "232"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/server_flags",
+      "raw_value": [
+        1,
+        1,
+        1
+      ],
+      "rendered": "[1, 1, 1]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/local_flags",
+      "raw_value": [
+        0,
+        0,
+        1
+      ],
+      "rendered": "[0, 0, 1]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/total_timeout_events_10rows",
+      "raw_value": 10,
+      "rendered": "10"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/all_timeout_unique_item_ids",
+      "raw_value": [
+        2598,
+        3444,
+        3515,
+        3544,
+        4595,
+        4681
+      ],
+      "rendered": "[2598, 3444, 3515, 3544, 4595, 4681]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/agents_md_sha256",
+      "raw_value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/directive_exe54r_sha256",
+      "raw_value": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11",
+      "rendered": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/decision_350577d",
+      "raw_value": "350577d45145deb32b3f08801b12b8af2bf71012",
+      "rendered": "350577d45145deb32b3f08801b12b8af2bf71012"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/decision_8b960d6",
+      "raw_value": "8b960d68fd7fbcc5dfbb14f394ee0add1e990f00",
+      "rendered": "8b960d68fd7fbcc5dfbb14f394ee0add1e990f00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/decision_49b7e40",
+      "raw_value": "49b7e40da01dd10da6758d57baee1a12d354f492",
+      "rendered": "49b7e40da01dd10da6758d57baee1a12d354f492"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/decision_357810d",
+      "raw_value": "357810d0a7f7fd10ebdea7a4a06090ffbb324df5",
+      "rendered": "357810d0a7f7fd10ebdea7a4a06090ffbb324df5"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/decision_9f9d95e",
+      "raw_value": "9f9d95ec7af373bc3e70e603b9753500b8f16b26",
+      "rendered": "9f9d95ec7af373bc3e70e603b9753500b8f16b26"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/sitecustomize_loaded_int",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/usercustomize_loaded_int",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/pythonpath_env",
+      "raw_value": "",
+      "rendered": ""
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_jsonl_sha256",
+      "raw_value": "a075e1bd8eae4c99e1d8b166fe586e963735bdf75b116b69080de49a1d248b21",
+      "rendered": "a075e1bd8eae4c99e1d8b166fe586e963735bdf75b116b69080de49a1d248b21"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/n_records",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/tok_mean",
+      "raw_value": 416.52,
+      "rendered": "416.52"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/tok_median",
+      "raw_value": 512,
+      "rendered": "512"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/tok_max",
+      "raw_value": 512,
+      "rendered": "512"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/len_eq_512_count",
+      "raw_value": 725,
+      "rendered": "725"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/stopped_on_eos_count",
+      "raw_value": 475,
+      "rendered": "475"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/row1_pure_provenance/gen_stats/stopped_on_eos_rate",
+      "raw_value": 0.3958,
+      "rendered": "0.3958"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_strict_count",
+      "raw_value": 174,
+      "rendered": "174"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_lenient_count",
+      "raw_value": 215,
+      "rendered": "215"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_boxed_count",
+      "raw_value": 480,
+      "rendered": "480"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_timeout_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/local_grader_wrapper_sha256",
+      "raw_value": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+      "rendered": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_grader_wrapper_sha256",
+      "raw_value": "79baf912e3eca45acb8d43e70c79c49a9f464175de719c1a497f267960bf7366",
+      "rendered": "79baf912e3eca45acb8d43e70c79c49a9f464175de719c1a497f267960bf7366"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/diff_local_to_server_wrapper_sha256",
+      "raw_value": "151070610e3f2d4853ed6f8d5df6beb2f14e518642eb45c643616d081e90219c",
+      "rendered": "151070610e3f2d4853ed6f8d5df6beb2f14e518642eb45c643616d081e90219c"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_platform",
+      "raw_value": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35",
+      "rendered": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_python_version",
+      "raw_value": "3.12.13",
+      "rendered": "3.12.13"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_sympy_version",
+      "raw_value": "1.14.0",
+      "rendered": "1.14.0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/server_total_elapsed_seconds",
+      "raw_value": 111.646,
+      "rendered": "111.646"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_strict_count",
+      "raw_value": 160,
+      "rendered": "160"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_strict_pct",
+      "raw_value": 13.33,
+      "rendered": "13.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_lenient_count",
+      "raw_value": 180,
+      "rendered": "180"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_lenient_pct",
+      "raw_value": 15.0,
+      "rendered": "15.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_boxed_count",
+      "raw_value": 918,
+      "rendered": "918"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_boxed_pct",
+      "raw_value": 76.5,
+      "rendered": "76.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/local_strict_count",
+      "raw_value": 160,
+      "rendered": "160"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/local_lenient_count",
+      "raw_value": 180,
+      "rendered": "180"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/local_boxed_count",
+      "raw_value": 918,
+      "rendered": "918"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_timeout_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_timeout_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2047/server_excl_timeout_lenient_pct",
+      "raw_value": 15.0,
+      "rendered": "15.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_strict_count",
+      "raw_value": 139,
+      "rendered": "139"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_strict_pct",
+      "raw_value": 11.58,
+      "rendered": "11.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_lenient_count",
+      "raw_value": 154,
+      "rendered": "154"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_lenient_pct",
+      "raw_value": 12.83,
+      "rendered": "12.83"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_boxed_count",
+      "raw_value": 915,
+      "rendered": "915"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_boxed_pct",
+      "raw_value": 76.25,
+      "rendered": "76.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/local_strict_count",
+      "raw_value": 138,
+      "rendered": "138"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/local_lenient_count",
+      "raw_value": 153,
+      "rendered": "153"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/local_boxed_count",
+      "raw_value": 915,
+      "rendered": "915"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/discordant_item_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/discordant_item_ids",
+      "raw_value": [
+        3304
+      ],
+      "rendered": "[3304]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_timeout_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_timeout_ids",
+      "raw_value": [
+        4595
+      ],
+      "rendered": "[4595]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2047/server_excl_timeout_lenient_pct",
+      "raw_value": 12.84,
+      "rendered": "12.84"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_strict_count",
+      "raw_value": 186,
+      "rendered": "186"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_strict_pct",
+      "raw_value": 15.5,
+      "rendered": "15.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_lenient_count",
+      "raw_value": 194,
+      "rendered": "194"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_lenient_pct",
+      "raw_value": 16.17,
+      "rendered": "16.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_boxed_count",
+      "raw_value": 919,
+      "rendered": "919"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_boxed_pct",
+      "raw_value": 76.58,
+      "rendered": "76.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/local_strict_count",
+      "raw_value": 186,
+      "rendered": "186"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/local_lenient_count",
+      "raw_value": 194,
+      "rendered": "194"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/local_boxed_count",
+      "raw_value": 919,
+      "rendered": "919"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_timeout_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_timeout_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2049/server_excl_timeout_lenient_pct",
+      "raw_value": 16.17,
+      "rendered": "16.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_strict_count",
+      "raw_value": 156,
+      "rendered": "156"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_strict_pct",
+      "raw_value": 13.0,
+      "rendered": "13.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_lenient_count",
+      "raw_value": 165,
+      "rendered": "165"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_lenient_pct",
+      "raw_value": 13.75,
+      "rendered": "13.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_boxed_count",
+      "raw_value": 917,
+      "rendered": "917"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_boxed_pct",
+      "raw_value": 76.42,
+      "rendered": "76.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/local_strict_count",
+      "raw_value": 156,
+      "rendered": "156"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/local_lenient_count",
+      "raw_value": 165,
+      "rendered": "165"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/local_boxed_count",
+      "raw_value": 917,
+      "rendered": "917"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_timeout_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_timeout_ids",
+      "raw_value": [
+        2598,
+        3544
+      ],
+      "rendered": "[2598, 3544]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2049/server_excl_timeout_lenient_pct",
+      "raw_value": 13.77,
+      "rendered": "13.77"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_strict_count",
+      "raw_value": 175,
+      "rendered": "175"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_strict_pct",
+      "raw_value": 14.58,
+      "rendered": "14.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_lenient_count",
+      "raw_value": 190,
+      "rendered": "190"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_lenient_pct",
+      "raw_value": 15.83,
+      "rendered": "15.83"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_boxed_count",
+      "raw_value": 944,
+      "rendered": "944"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_boxed_pct",
+      "raw_value": 78.67,
+      "rendered": "78.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/local_strict_count",
+      "raw_value": 175,
+      "rendered": "175"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/local_lenient_count",
+      "raw_value": 190,
+      "rendered": "190"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/local_boxed_count",
+      "raw_value": 944,
+      "rendered": "944"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_timeout_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_timeout_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row4_R_Z_matched_seed2050/server_excl_timeout_lenient_pct",
+      "raw_value": 15.83,
+      "rendered": "15.83"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_strict_count",
+      "raw_value": 174,
+      "rendered": "174"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_strict_pct",
+      "raw_value": 14.5,
+      "rendered": "14.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_lenient_count",
+      "raw_value": 188,
+      "rendered": "188"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_lenient_pct",
+      "raw_value": 15.67,
+      "rendered": "15.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_boxed_count",
+      "raw_value": 955,
+      "rendered": "955"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_boxed_pct",
+      "raw_value": 79.58,
+      "rendered": "79.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/local_strict_count",
+      "raw_value": 174,
+      "rendered": "174"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/local_lenient_count",
+      "raw_value": 188,
+      "rendered": "188"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/local_boxed_count",
+      "raw_value": 955,
+      "rendered": "955"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_timeout_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_timeout_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row5_R_Z_shuffled_seed2050/server_excl_timeout_lenient_pct",
+      "raw_value": 15.67,
+      "rendered": "15.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_strict_count",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_strict_pct",
+      "raw_value": 14.25,
+      "rendered": "14.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_lenient_count",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_lenient_pct",
+      "raw_value": 16.25,
+      "rendered": "16.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_boxed_count",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_boxed_pct",
+      "raw_value": 64.67,
+      "rendered": "64.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/local_strict_count",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/local_lenient_count",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/local_boxed_count",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_timeout_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_timeout_ids",
+      "raw_value": [
+        4595,
+        3515,
+        3444,
+        4681
+      ],
+      "rendered": "[4595, 3515, 3444, 4681]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2047/server_excl_timeout_lenient_pct",
+      "raw_value": 16.3,
+      "rendered": "16.30"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_strict_count",
+      "raw_value": 181,
+      "rendered": "181"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_strict_pct",
+      "raw_value": 15.08,
+      "rendered": "15.08"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_lenient_count",
+      "raw_value": 196,
+      "rendered": "196"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_lenient_pct",
+      "raw_value": 16.33,
+      "rendered": "16.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_boxed_count",
+      "raw_value": 864,
+      "rendered": "864"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_boxed_pct",
+      "raw_value": 72.0,
+      "rendered": "72.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/local_strict_count",
+      "raw_value": 181,
+      "rendered": "181"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/local_lenient_count",
+      "raw_value": 196,
+      "rendered": "196"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/local_boxed_count",
+      "raw_value": 864,
+      "rendered": "864"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_timeout_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_timeout_ids",
+      "raw_value": [
+        3544
+      ],
+      "rendered": "[3544]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2049/server_excl_timeout_lenient_pct",
+      "raw_value": 16.35,
+      "rendered": "16.35"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_strict_count",
+      "raw_value": 191,
+      "rendered": "191"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_strict_pct",
+      "raw_value": 15.92,
+      "rendered": "15.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_lenient_count",
+      "raw_value": 208,
+      "rendered": "208"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_lenient_pct",
+      "raw_value": 17.33,
+      "rendered": "17.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_boxed_count",
+      "raw_value": 812,
+      "rendered": "812"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_boxed_pct",
+      "raw_value": 67.67,
+      "rendered": "67.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/local_strict_count",
+      "raw_value": 191,
+      "rendered": "191"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/local_lenient_count",
+      "raw_value": 208,
+      "rendered": "208"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/local_boxed_count",
+      "raw_value": 812,
+      "rendered": "812"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_timeout_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_timeout_ids",
+      "raw_value": [
+        4595,
+        3544
+      ],
+      "rendered": "[4595, 3544]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row6_R_P_const_seed2050/server_excl_timeout_lenient_pct",
+      "raw_value": 17.36,
+      "rendered": "17.36"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/n_total",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_strict_count",
+      "raw_value": 174,
+      "rendered": "174"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_strict_pct",
+      "raw_value": 14.5,
+      "rendered": "14.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_lenient_count",
+      "raw_value": 215,
+      "rendered": "215"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_lenient_pct",
+      "raw_value": 17.92,
+      "rendered": "17.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_boxed_count",
+      "raw_value": 480,
+      "rendered": "480"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_boxed_pct",
+      "raw_value": 40.0,
+      "rendered": "40.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_strict_count",
+      "raw_value": 174,
+      "rendered": "174"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_lenient_count",
+      "raw_value": 215,
+      "rendered": "215"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/local_boxed_count",
+      "raw_value": 480,
+      "rendered": "480"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/discordant_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/discordant_item_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_timeout_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_timeout_ids",
+      "raw_value": [],
+      "rendered": "[]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/timeout_ids_match_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/rows/row1_pure_seed2047/server_excl_timeout_lenient_pct",
+      "raw_value": 17.92,
+      "rendered": "17.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/b10_lenient",
+      "raw_value": 103,
+      "rendered": "103"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/c01_lenient",
+      "raw_value": 77,
+      "rendered": "77"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/lenient/mean_diff_pct",
+      "raw_value": 2.17,
+      "rendered": "+2.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/lenient/ci95_lo_pct",
+      "raw_value": 0.0,
+      "rendered": "+0.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/lenient/ci95_hi_pct",
+      "raw_value": 4.33,
+      "rendered": "+4.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/strict/mean_diff_pct",
+      "raw_value": 1.75,
+      "rendered": "+1.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/strict/ci95_lo_pct",
+      "raw_value": -0.33,
+      "rendered": "-0.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/strict/ci95_hi_pct",
+      "raw_value": 3.83,
+      "rendered": "+3.83"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/boxed/mean_diff_pct",
+      "raw_value": 0.25,
+      "rendered": "+0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/boxed/ci95_lo_pct",
+      "raw_value": -2.83,
+      "rendered": "-2.83"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/boxed/ci95_hi_pct",
+      "raw_value": 3.42,
+      "rendered": "+3.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/b10_lenient",
+      "raw_value": 95,
+      "rendered": "95"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/c01_lenient",
+      "raw_value": 66,
+      "rendered": "66"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/lenient/mean_diff_pct",
+      "raw_value": 2.42,
+      "rendered": "+2.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/lenient/ci95_lo_pct",
+      "raw_value": 0.33,
+      "rendered": "+0.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/lenient/ci95_hi_pct",
+      "raw_value": 4.42,
+      "rendered": "+4.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/strict/mean_diff_pct",
+      "raw_value": 2.5,
+      "rendered": "+2.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/strict/ci95_lo_pct",
+      "raw_value": 0.5,
+      "rendered": "+0.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/strict/ci95_hi_pct",
+      "raw_value": 4.5,
+      "rendered": "+4.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/boxed/mean_diff_pct",
+      "raw_value": 0.17,
+      "rendered": "+0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/boxed/ci95_lo_pct",
+      "raw_value": -3.0,
+      "rendered": "-3.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/boxed/ci95_hi_pct",
+      "raw_value": 3.25,
+      "rendered": "+3.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/b10_lenient",
+      "raw_value": 90,
+      "rendered": "90"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/c01_lenient",
+      "raw_value": 88,
+      "rendered": "88"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/lenient/mean_diff_pct",
+      "raw_value": 0.17,
+      "rendered": "+0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/lenient/ci95_lo_pct",
+      "raw_value": -2.0,
+      "rendered": "-2.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/lenient/ci95_hi_pct",
+      "raw_value": 2.33,
+      "rendered": "+2.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/strict/mean_diff_pct",
+      "raw_value": 0.08,
+      "rendered": "+0.08"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/strict/ci95_lo_pct",
+      "raw_value": -2.0,
+      "rendered": "-2.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/strict/ci95_hi_pct",
+      "raw_value": 2.17,
+      "rendered": "+2.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/boxed/mean_diff_pct",
+      "raw_value": -0.92,
+      "rendered": "-0.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/boxed/ci95_lo_pct",
+      "raw_value": -3.75,
+      "rendered": "-3.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/boxed/ci95_hi_pct",
+      "raw_value": 2.0,
+      "rendered": "+2.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.58,
+      "rendered": "+1.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.25,
+      "rendered": "+0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.94,
+      "rendered": "+2.94"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 1.44,
+      "rendered": "+1.44"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": 0.19,
+      "rendered": "+0.19"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.72,
+      "rendered": "+2.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": -0.17,
+      "rendered": "-0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": -2.03,
+      "rendered": "-2.03"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 1.72,
+      "rendered": "+1.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/n",
+      "raw_value": 1197,
+      "rendered": "1197"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.59,
+      "rendered": "+1.59"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.22,
+      "rendered": "+0.22"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.95,
+      "rendered": "+2.95"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 1.45,
+      "rendered": "+1.45"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": 0.19,
+      "rendered": "+0.19"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.76,
+      "rendered": "+2.76"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": -0.17,
+      "rendered": "-0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": -2.03,
+      "rendered": "-2.03"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_h1_timeouts_1197/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 1.67,
+      "rendered": "+1.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/n",
+      "raw_value": 1194,
+      "rendered": "1194"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.59,
+      "rendered": "+1.59"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.25,
+      "rendered": "+0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.9,
+      "rendered": "+2.90"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 1.45,
+      "rendered": "+1.45"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": 0.17,
+      "rendered": "+0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.71,
+      "rendered": "+2.71"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": -0.22,
+      "rendered": "-0.22"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": -2.07,
+      "rendered": "-2.07"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_all_timeouts_1194/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 1.68,
+      "rendered": "+1.68"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/n",
+      "raw_value": 1199,
+      "rendered": "1199"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.56,
+      "rendered": "+1.56"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.22,
+      "rendered": "+0.22"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.92,
+      "rendered": "+2.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 1.42,
+      "rendered": "+1.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": 0.14,
+      "rendered": "+0.14"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.7,
+      "rendered": "+2.70"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": -0.17,
+      "rendered": "-0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": -2.06,
+      "rendered": "-2.06"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_excl_discordant_1199/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 1.67,
+      "rendered": "+1.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.61,
+      "rendered": "+1.61"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.28,
+      "rendered": "+0.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.97,
+      "rendered": "+2.97"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 1.47,
+      "rendered": "+1.47"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": 0.22,
+      "rendered": "+0.22"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.75,
+      "rendered": "+2.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": -0.17,
+      "rendered": "-0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": -2.03,
+      "rendered": "-2.03"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/local_v3r1_full_1200/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 1.72,
+      "rendered": "+1.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/b10_lenient",
+      "raw_value": 87,
+      "rendered": "87"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/c01_lenient",
+      "raw_value": 107,
+      "rendered": "107"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/lenient/mean_diff_pct",
+      "raw_value": -1.67,
+      "rendered": "-1.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/lenient/ci95_lo_pct",
+      "raw_value": -3.92,
+      "rendered": "-3.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/lenient/ci95_hi_pct",
+      "raw_value": 0.58,
+      "rendered": "+0.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/strict/mean_diff_pct",
+      "raw_value": -0.25,
+      "rendered": "-0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/strict/ci95_lo_pct",
+      "raw_value": -2.42,
+      "rendered": "-2.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/strict/ci95_hi_pct",
+      "raw_value": 1.92,
+      "rendered": "+1.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/boxed/mean_diff_pct",
+      "raw_value": 24.67,
+      "rendered": "+24.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/boxed/ci95_lo_pct",
+      "raw_value": 21.08,
+      "rendered": "+21.08"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2047/boxed/ci95_hi_pct",
+      "raw_value": 28.25,
+      "rendered": "+28.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/b10_lenient",
+      "raw_value": 88,
+      "rendered": "88"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/c01_lenient",
+      "raw_value": 107,
+      "rendered": "107"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/lenient/mean_diff_pct",
+      "raw_value": -1.58,
+      "rendered": "-1.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/lenient/ci95_lo_pct",
+      "raw_value": -3.92,
+      "rendered": "-3.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/lenient/ci95_hi_pct",
+      "raw_value": 0.75,
+      "rendered": "+0.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/strict/mean_diff_pct",
+      "raw_value": 0.58,
+      "rendered": "+0.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/strict/ci95_lo_pct",
+      "raw_value": -1.75,
+      "rendered": "-1.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/strict/ci95_hi_pct",
+      "raw_value": 2.92,
+      "rendered": "+2.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/boxed/mean_diff_pct",
+      "raw_value": 32.0,
+      "rendered": "+32.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/boxed/ci95_lo_pct",
+      "raw_value": 28.42,
+      "rendered": "+28.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2049/boxed/ci95_hi_pct",
+      "raw_value": 35.5,
+      "rendered": "+35.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/b10_lenient",
+      "raw_value": 98,
+      "rendered": "98"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/c01_lenient",
+      "raw_value": 105,
+      "rendered": "105"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/lenient/mean_diff_pct",
+      "raw_value": -0.58,
+      "rendered": "-0.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/lenient/ci95_lo_pct",
+      "raw_value": -2.92,
+      "rendered": "-2.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/lenient/ci95_hi_pct",
+      "raw_value": 1.75,
+      "rendered": "+1.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/strict/mean_diff_pct",
+      "raw_value": 1.42,
+      "rendered": "+1.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/strict/ci95_lo_pct",
+      "raw_value": -0.92,
+      "rendered": "-0.92"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/strict/ci95_hi_pct",
+      "raw_value": 3.75,
+      "rendered": "+3.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/boxed/mean_diff_pct",
+      "raw_value": 27.67,
+      "rendered": "+27.67"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/boxed/ci95_lo_pct",
+      "raw_value": 24.17,
+      "rendered": "+24.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/per_seed/2050/boxed/ci95_hi_pct",
+      "raw_value": 31.17,
+      "rendered": "+31.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": -1.28,
+      "rendered": "-1.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": -3.33,
+      "rendered": "-3.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 0.72,
+      "rendered": "+0.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 0.58,
+      "rendered": "+0.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": -1.42,
+      "rendered": "-1.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.56,
+      "rendered": "+2.56"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": 28.11,
+      "rendered": "+28.11"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": 25.0,
+      "rendered": "+25.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 31.17,
+      "rendered": "+31.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/n",
+      "raw_value": 1195,
+      "rendered": "1195"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": -1.28,
+      "rendered": "-1.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": -3.29,
+      "rendered": "-3.29"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 0.73,
+      "rendered": "+0.73"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 0.59,
+      "rendered": "+0.59"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": -1.45,
+      "rendered": "-1.45"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.59,
+      "rendered": "+2.59"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": 28.26,
+      "rendered": "+28.26"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": 25.16,
+      "rendered": "+25.16"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_h2_timeouts_1195/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 31.32,
+      "rendered": "+31.32"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/n",
+      "raw_value": 1194,
+      "rendered": "1194"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": -1.28,
+      "rendered": "-1.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": -3.32,
+      "rendered": "-3.32"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 0.73,
+      "rendered": "+0.73"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 0.59,
+      "rendered": "+0.59"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": -1.42,
+      "rendered": "-1.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.6,
+      "rendered": "+2.60"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": 28.34,
+      "rendered": "+28.34"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": 25.21,
+      "rendered": "+25.21"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_all_timeouts_1194/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 31.43,
+      "rendered": "+31.43"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/n",
+      "raw_value": 1199,
+      "rendered": "1199"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": -1.36,
+      "rendered": "-1.36"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": -3.31,
+      "rendered": "-3.31"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 0.61,
+      "rendered": "+0.61"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/strict/mean_diff_pct",
+      "raw_value": 0.5,
+      "rendered": "+0.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/strict/ci95_lo_pct",
+      "raw_value": -1.47,
+      "rendered": "-1.47"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/strict/ci95_hi_pct",
+      "raw_value": 2.45,
+      "rendered": "+2.45"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": 28.13,
+      "rendered": "+28.13"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": 25.02,
+      "rendered": "+25.02"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_excl_discordant_1199/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 31.22,
+      "rendered": "+31.22"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/lenient/mean_diff_pct",
+      "raw_value": -0.97,
+      "rendered": "-0.97"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/lenient/ci95_lo_pct",
+      "raw_value": -2.42,
+      "rendered": "-2.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/lenient/ci95_hi_pct",
+      "raw_value": 0.5,
+      "rendered": "+0.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/strict/mean_diff_pct",
+      "raw_value": -0.61,
+      "rendered": "-0.61"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/strict/ci95_lo_pct",
+      "raw_value": -2.0,
+      "rendered": "-2.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/strict/ci95_hi_pct",
+      "raw_value": 0.75,
+      "rendered": "+0.75"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/boxed/mean_diff_pct",
+      "raw_value": 9.14,
+      "rendered": "+9.14"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/boxed/ci95_lo_pct",
+      "raw_value": 7.14,
+      "rendered": "+7.14"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/boxed/ci95_hi_pct",
+      "raw_value": 11.17,
+      "rendered": "+11.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/lenient/mean_diff_pct",
+      "raw_value": -2.25,
+      "rendered": "-2.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/lenient/ci95_lo_pct",
+      "raw_value": -4.28,
+      "rendered": "-4.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/lenient/ci95_hi_pct",
+      "raw_value": -0.25,
+      "rendered": "-0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/strict/mean_diff_pct",
+      "raw_value": -0.03,
+      "rendered": "-0.03"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/strict/ci95_lo_pct",
+      "raw_value": -1.97,
+      "rendered": "-1.97"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/strict/ci95_hi_pct",
+      "raw_value": 1.97,
+      "rendered": "+1.97"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/boxed/mean_diff_pct",
+      "raw_value": 37.25,
+      "rendered": "+37.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/boxed/ci95_lo_pct",
+      "raw_value": 34.22,
+      "rendered": "+34.22"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/boxed/ci95_hi_pct",
+      "raw_value": 40.33,
+      "rendered": "+40.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11_bf16_e_bf16_z/e_rel_l2_max",
+      "raw_value": 0.01862362,
+      "rendered": "0.01862362"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11_bf16_e_bf16_z/z_rel_l2_median",
+      "raw_value": 0.03345688,
+      "rendered": "0.03345688"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11_bf16_e_bf16_z/z_rel_l2_max",
+      "raw_value": 0.20224487,
+      "rendered": "0.20224487"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11_bf16_e_bf16_z/z_gt_0p1_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11_bf16_e_bf16_z/converged_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_bf16_e_fp32_z_decision/e_rel_l2_max",
+      "raw_value": 0.01862351,
+      "rendered": "0.01862351"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_bf16_e_fp32_z_decision/z_rel_l2_median",
+      "raw_value": 0.02194529,
+      "rendered": "0.02194529"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_bf16_e_fp32_z_decision/z_rel_l2_max",
+      "raw_value": 0.19964491,
+      "rendered": "0.19964491"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_bf16_e_fp32_z_decision/z_gt_0p1_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_bf16_e_fp32_z_decision/converged_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_server_e_fp32_z_diagnostic/e_rel_l2_max",
+      "raw_value": 0.0,
+      "rendered": "0.00000000"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_server_e_fp32_z_diagnostic/z_rel_l2_median",
+      "raw_value": 8.178e-05,
+      "rendered": "0.00008178"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_server_e_fp32_z_diagnostic/z_rel_l2_max",
+      "raw_value": 0.0057965,
+      "rendered": "0.00579650"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_server_e_fp32_z_diagnostic/z_gt_0p1_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11b_server_e_fp32_z_diagnostic/converged_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11c_fp32_e_fp32_z/e_rel_l2_max",
+      "raw_value": 0.01391562,
+      "rendered": "0.01391562"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11c_fp32_e_fp32_z/z_rel_l2_median",
+      "raw_value": 0.01735614,
+      "rendered": "0.01735614"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11c_fp32_e_fp32_z/z_rel_l2_max",
+      "raw_value": 0.20118917,
+      "rendered": "0.20118917"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11c_fp32_e_fp32_z/z_gt_0p1_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/limitation_dev25/status11c_fp32_e_fp32_z/converged_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/total_items_graded",
+      "raw_value": 12000,
+      "rendered": "12000"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/item_id",
+      "raw_value": 3304,
+      "rendered": "3304"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/order_index",
+      "raw_value": 232,
+      "rendered": "232"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/server_flags",
+      "raw_value": [
+        1,
+        1,
+        1
+      ],
+      "rendered": "[1, 1, 1]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/discordant_items_detail/0/local_flags",
+      "raw_value": [
+        0,
+        0,
+        1
+      ],
+      "rendered": "[0, 0, 1]"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/encF_sha256",
+      "raw_value": "e7775b8a7c69b6878ef77b446005e2d087dd1019a6940b60d1ee32a1d5bfcd79",
+      "rendered": "e7775b8a7c69b6878ef77b446005e2d087dd1019a6940b60d1ee32a1d5bfcd79"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/zstarF_sha256",
+      "raw_value": "9ee9bc5c7575a2a1af9bc1288135a08b8720674ae4dc3d30bb770f89f5f7d786",
+      "rendered": "9ee9bc5c7575a2a1af9bc1288135a08b8720674ae4dc3d30bb770f89f5f7d786"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/zstarF_converged_count",
+      "raw_value": 1147,
+      "rendered": "1147"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/f_ids_count",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/zstarF_converged_pct",
+      "raw_value": 95.58,
+      "rendered": "95.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/meta/zstarF_non_converged_count",
+      "raw_value": 53,
+      "rendered": "53"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": 1.58,
+      "rendered": "+1.58"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": 0.25,
+      "rendered": "+0.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 2.94,
+      "rendered": "+2.94"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/lenient/mean_diff_pct",
+      "raw_value": 2.17,
+      "rendered": "+2.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/lenient/ci95_lo_pct",
+      "raw_value": 0.0,
+      "rendered": "+0.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2047/lenient/ci95_hi_pct",
+      "raw_value": 4.33,
+      "rendered": "+4.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/lenient/mean_diff_pct",
+      "raw_value": 2.42,
+      "rendered": "+2.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/lenient/ci95_lo_pct",
+      "raw_value": 0.33,
+      "rendered": "+0.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2049/lenient/ci95_hi_pct",
+      "raw_value": 4.42,
+      "rendered": "+4.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/lenient/mean_diff_pct",
+      "raw_value": 0.17,
+      "rendered": "+0.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/lenient/ci95_lo_pct",
+      "raw_value": -2.0,
+      "rendered": "-2.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h1/canonical_server_full_1200/per_seed/2050/lenient/ci95_hi_pct",
+      "raw_value": 2.33,
+      "rendered": "+2.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/mean_diff_pct",
+      "raw_value": -1.28,
+      "rendered": "-1.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/ci95_lo_pct",
+      "raw_value": -3.33,
+      "rendered": "-3.33"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/lenient/ci95_hi_pct",
+      "raw_value": 0.72,
+      "rendered": "+0.72"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/mean_diff_pct",
+      "raw_value": 28.11,
+      "rendered": "+28.11"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/ci95_lo_pct",
+      "raw_value": 25.0,
+      "rendered": "+25.00"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/h2/canonical_server_full_1200/three_seed_avg/boxed/ci95_hi_pct",
+      "raw_value": 31.17,
+      "rendered": "+31.17"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/lenient/mean_diff_pct",
+      "raw_value": -0.97,
+      "rendered": "-0.97"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/lenient/ci95_lo_pct",
+      "raw_value": -2.42,
+      "rendered": "-2.42"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_minus_p_const_3seed/lenient/ci95_hi_pct",
+      "raw_value": 0.5,
+      "rendered": "+0.50"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/lenient/mean_diff_pct",
+      "raw_value": -2.25,
+      "rendered": "-2.25"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/lenient/ci95_lo_pct",
+      "raw_value": -4.28,
+      "rendered": "-4.28"
+    },
+    {
+      "source_file": "status14_final_canonical_manifest.json",
+      "source_sha256": "72700bcda0a9cdc66221401a77c6b3d2857f8396b90310f1b4e62ec8d291f534",
+      "json_pointer": "/auxiliary_comparisons_canonical_full_1200/z_matched_3seed_minus_pure/lenient/ci95_hi_pct",
+      "raw_value": -0.25,
+      "rendered": "-0.25"
+    }
+  ]
+}

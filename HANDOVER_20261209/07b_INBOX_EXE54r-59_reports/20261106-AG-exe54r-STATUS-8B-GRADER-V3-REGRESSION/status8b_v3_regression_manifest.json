@@ -1,0 +1,935 @@
+{
+  "cc_note_sha256": "d32124fff9359f094b16062242672a65270cdc20f2ee6ebbe90543e5dd9a901c",
+  "agents_md_sha256": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+  "regression": {
+    "shim_description": "windows: math-verify 5s daemon-thread timeout shim (matches POSIX signal.alarm timeout_seconds=5)",
+    "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+    "v3_wrapper_sha256": "499e6f35ee955126f32f6bf09487b252cb57be2242693d4c6dd70782afd8af25",
+    "v2_to_v3_diff_sha256": "0b511930882873417b2e1441c1edfa24bb3fa3f92f14a5ddb6c06725bcc67448",
+    "dev600_records_sha256": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+    "s0spec_x1_sha256": "52b20a719cbdf667d8b31f9a5927745b137fca94825877be51b1d164fe7a1176",
+    "x1_items_CC_sha256": "afe5764799c8f663c37fdf0aab56b384953bdbcef902b59902e55059dc7de0dc",
+    "x1_items_localcheck2_sha256": "a07804a33fd80bb71040b06c56f29f85de78be0234f70c9393bc2fd1147b2e3f",
+    "rows": {
+      "C_fmt": {
+        "gen_file": "data/gen_C.jsonl",
+        "gen_sha256": "fa8c909db87a6a1df3d347e274cb6cdb061a04da938aa1cde67269ac467b5e01",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 4.45,
+        "v3_strict_correct": 77,
+        "v3_lenient_correct": 93,
+        "v3_boxed_extracted": 213,
+        "server_strict_correct": 77,
+        "server_lenient_correct": 94,
+        "server_boxed_extracted": 213,
+        "local_notimeout_strict_correct": 73,
+        "local_notimeout_lenient_correct": 83,
+        "local_notimeout_boxed_extracted": 213,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 1,
+        "diff_item_ids_vs_server": [
+          1503
+        ],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 1,
+        "lenient_diff_item_ids_vs_server": [
+          1503
+        ],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [
+          {
+            "item_id": 1503,
+            "server_flags": [
+              0,
+              1,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              0,
+              0
+            ],
+            "strict_diff": 0,
+            "lenient_diff": 1,
+            "boxed_diff": 0
+          }
+        ],
+        "diff_count_vs_local_notimeout": 10,
+        "diff_item_ids_vs_local_notimeout": [
+          445,
+          566,
+          906,
+          1062,
+          1387,
+          1875,
+          2280,
+          2845,
+          3831,
+          4032
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 445,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 566,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "item_id": 906,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1062,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "item_id": 1387,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "item_id": 1875,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "item_id": 2280,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "item_id": 2845,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "item_id": 3831,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 4032,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "X1O47": {
+        "gen_file": "data/gen_X1O47.jsonl",
+        "gen_sha256": "df814d4dd0cd97b1299afa0022b980cdcb26152eb58f554e19f104f333eb7de2",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 4.7,
+        "v3_strict_correct": 43,
+        "v3_lenient_correct": 45,
+        "v3_boxed_extracted": 491,
+        "server_strict_correct": 43,
+        "server_lenient_correct": 45,
+        "server_boxed_extracted": 491,
+        "local_notimeout_strict_correct": 39,
+        "local_notimeout_lenient_correct": 40,
+        "local_notimeout_boxed_extracted": 491,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 0,
+        "diff_item_ids_vs_server": [],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 0,
+        "lenient_diff_item_ids_vs_server": [],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [],
+        "diff_count_vs_local_notimeout": 5,
+        "diff_item_ids_vs_local_notimeout": [
+          699,
+          1224,
+          1410,
+          2369,
+          3873
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 699,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1224,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1410,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 2369,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 3873,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "shuf_X1O47": {
+        "gen_file": "data/genB1_X1O47.jsonl",
+        "gen_sha256": "2724c61224e10f0d889c62f0d9bc379ac52be39988d96f754ad8b855722e1fb3",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 4.93,
+        "v3_strict_correct": 36,
+        "v3_lenient_correct": 37,
+        "v3_boxed_extracted": 474,
+        "server_strict_correct": 36,
+        "server_lenient_correct": 37,
+        "server_boxed_extracted": 474,
+        "local_notimeout_strict_correct": 33,
+        "local_notimeout_lenient_correct": 33,
+        "local_notimeout_boxed_extracted": 474,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 0,
+        "diff_item_ids_vs_server": [],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 0,
+        "lenient_diff_item_ids_vs_server": [],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [],
+        "diff_count_vs_local_notimeout": 4,
+        "diff_item_ids_vs_local_notimeout": [
+          699,
+          1224,
+          1410,
+          2358
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 699,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1224,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1410,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 2358,
+            "local_notimeout_flags": [
+              0,
+              0,
+              0
+            ],
+            "v3_local_flags": [
+              0,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "X1O49": {
+        "gen_file": "data/gen_X1O49.jsonl",
+        "gen_sha256": "256b3eeba5b1bfecd42e6b88cdd4880d37285a1d0832407a857ca71e6a985936",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 4.99,
+        "v3_strict_correct": 54,
+        "v3_lenient_correct": 56,
+        "v3_boxed_extracted": 484,
+        "server_strict_correct": 54,
+        "server_lenient_correct": 56,
+        "server_boxed_extracted": 484,
+        "local_notimeout_strict_correct": 46,
+        "local_notimeout_lenient_correct": 48,
+        "local_notimeout_boxed_extracted": 484,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 0,
+        "diff_item_ids_vs_server": [],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 0,
+        "lenient_diff_item_ids_vs_server": [],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [],
+        "diff_count_vs_local_notimeout": 8,
+        "diff_item_ids_vs_local_notimeout": [
+          274,
+          379,
+          1156,
+          1224,
+          1343,
+          2212,
+          2222,
+          3831
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 274,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 379,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1156,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1224,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1343,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 2212,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 2222,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 3831,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "shuf_X1O49": {
+        "gen_file": "data/genB1_X1O49.jsonl",
+        "gen_sha256": "434b04895ff8dab4c3de8b10e43c7dcda18511f469c0fb393ad025380c11c780",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 5.03,
+        "v3_strict_correct": 54,
+        "v3_lenient_correct": 54,
+        "v3_boxed_extracted": 504,
+        "server_strict_correct": 54,
+        "server_lenient_correct": 54,
+        "server_boxed_extracted": 504,
+        "local_notimeout_strict_correct": 47,
+        "local_notimeout_lenient_correct": 47,
+        "local_notimeout_boxed_extracted": 504,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 0,
+        "diff_item_ids_vs_server": [],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 0,
+        "lenient_diff_item_ids_vs_server": [],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [],
+        "diff_count_vs_local_notimeout": 7,
+        "diff_item_ids_vs_local_notimeout": [
+          379,
+          983,
+          1224,
+          1410,
+          2769,
+          3278,
+          3530
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 379,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 983,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1224,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1410,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 2769,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 3278,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 3530,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "X1O50": {
+        "gen_file": "data/gen_X1O50.jsonl",
+        "gen_sha256": "c94086e861493b465cafa2a9aa183736d0ae95a5b6226533ecc6780da7bb247b",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 5.09,
+        "v3_strict_correct": 44,
+        "v3_lenient_correct": 44,
+        "v3_boxed_extracted": 517,
+        "server_strict_correct": 44,
+        "server_lenient_correct": 44,
+        "server_boxed_extracted": 517,
+        "local_notimeout_strict_correct": 39,
+        "local_notimeout_lenient_correct": 39,
+        "local_notimeout_boxed_extracted": 517,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 0,
+        "diff_item_ids_vs_server": [],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 0,
+        "lenient_diff_item_ids_vs_server": [],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [],
+        "diff_count_vs_local_notimeout": 5,
+        "diff_item_ids_vs_local_notimeout": [
+          645,
+          1056,
+          1464,
+          3530,
+          3533
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 645,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1056,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1464,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 3530,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 3533,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "shuf_X1O50": {
+        "gen_file": "data/genB1_X1O50.jsonl",
+        "gen_sha256": "5ab805c501ed80dd42c93490af7f4852e4560565251b3b55bb3a76a21b1364bb",
+        "order_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+        "n_items": 600,
+        "elapsed_seconds": 6.33,
+        "v3_strict_correct": 32,
+        "v3_lenient_correct": 34,
+        "v3_boxed_extracted": 532,
+        "server_strict_correct": 32,
+        "server_lenient_correct": 34,
+        "server_boxed_extracted": 532,
+        "local_notimeout_strict_correct": 28,
+        "local_notimeout_lenient_correct": 30,
+        "local_notimeout_boxed_extracted": 532,
+        "timeout_item_count": 0,
+        "timeout_item_ids": [],
+        "diff_count_vs_server": 0,
+        "diff_item_ids_vs_server": [],
+        "strict_diff_count_vs_server": 0,
+        "strict_diff_item_ids_vs_server": [],
+        "lenient_diff_count_vs_server": 0,
+        "lenient_diff_item_ids_vs_server": [],
+        "boxed_diff_count_vs_server": 0,
+        "boxed_diff_item_ids_vs_server": [],
+        "diffs_vs_server_detail": [],
+        "diff_count_vs_local_notimeout": 4,
+        "diff_item_ids_vs_local_notimeout": [
+          699,
+          1130,
+          1410,
+          2280
+        ],
+        "diffs_vs_local_notimeout_detail": [
+          {
+            "item_id": 699,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1130,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 1410,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "item_id": 2280,
+            "local_notimeout_flags": [
+              0,
+              0,
+              1
+            ],
+            "v3_local_flags": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "x1_items_v3_regression_out_sha256": "c2662fdd9e412a33e33bfa92736450966b41c0ec5fa3f43dd95593a9658885aa",
+    "seed2047_timeout_sidecar": {
+      "row": "row6_R_P_const",
+      "seed": 2047,
+      "run_id": "f1200_exe54r_r1",
+      "grader_wrapper": "codex_grade_local_exe54r_v3.py",
+      "grader_wrapper_sha256": "499e6f35ee955126f32f6bf09487b252cb57be2242693d4c6dd70782afd8af25",
+      "grade_out_file": "grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json",
+      "grade_out_sha256": "d2cd288d4d5b854cbbada913bea9d0183f1da54c210915edea7b275712f9d026",
+      "timeout_seconds_per_comparison": 5,
+      "n_total": 1200,
+      "timeout_item_count": 4,
+      "timeout_item_ids_in_order": [
+        4595,
+        3515,
+        3444,
+        4681
+      ],
+      "timeout_item_ids_sorted": [
+        3444,
+        3515,
+        4595,
+        4681
+      ],
+      "timeout_item_order_indices": [
+        213,
+        450,
+        675,
+        1058
+      ],
+      "timeout_item_flags": {
+        "4595": [
+          0,
+          0,
+          0
+        ],
+        "3515": [
+          0,
+          0,
+          0
+        ],
+        "3444": [
+          0,
+          0,
+          0
+        ],
+        "4681": [
+          0,
+          0,
+          0
+        ]
+      },
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 171,
+        "strict_pct": 14.25,
+        "lenient_correct": 195,
+        "lenient_pct": 16.25,
+        "boxed_extracted": 776,
+        "boxed_pct": 64.67
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1196,
+        "strict_correct": 171,
+        "strict_pct": 14.3,
+        "lenient_correct": 195,
+        "lenient_pct": 16.3,
+        "boxed_extracted": 776,
+        "boxed_pct": 64.88
+      }
+    },
+    "seed2047_timeout_sidecar_sha256": "0839c46207a2969981d5449bcfcce6fb8c9f031c583a66654fb90d7810403cba"
+  }
+}

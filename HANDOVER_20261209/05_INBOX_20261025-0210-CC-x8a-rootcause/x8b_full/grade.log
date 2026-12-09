@@ -1,0 +1,10 @@
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] X8B47: n 600 strict 80 lenient 84 boxed 344
+[S0] shuf_X8B47: n 600 strict 64 lenient 71 boxed 316
+[S0] X8B49: n 600 strict 72 lenient 78 boxed 357
+[S0] shuf_X8B49: n 600 strict 63 lenient 71 boxed 357
+[S0] X8B50: n 600 strict 65 lenient 69 boxed 331
+Timeout during comparison
+[S0] shuf_X8B50: n 600 strict 72 lenient 79 boxed 329
+[S0-DONE] /tmp/cts_x8b/x8b_items.json

@@ -1,0 +1,78 @@
+{
+ "version": "EXE59-Qb-r4 (from EXE58 q_eval r3)",
+ "condition": "C2",
+ "latents_sha256": "e3f51134de520e39884f46dc00824719a364efe9133f4910458a7e56f2c72133",
+ "meta_sha256": "124ca1cfe41c989232b404528d5f5f78d0bc77ca0f66deb5b6c6812089b055c8",
+ "dev_order_sha256": "e93611a3994ce1aec34d1900955e511f2f699750b90bd2803d65b7ed0969f61d",
+ "inputs_sha256": {
+  "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+  "s7_train_993.json": "3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c",
+  "dev600_records.jsonl": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+  "enc31_a.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+  "features_file": "e3f51134de520e39884f46dc00824719a364efe9133f4910458a7e56f2c72133",
+  "m3b_sources.json": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+  "tokenizer.json": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+  "model.safetensors": "43fb96cec3045b72852c787540300dc5b258634b7a025f7c80355ac0788b9651",
+  "train993_rows_json_sha256 (parsed lines only)": "3bcbc642d09d47ecf75577d84c08397af67915b6ffc7d6506bea0395845943d3"
+ },
+ "d1v2_per_item_sha256": "33640efc5f1a64eb02c676892e6dfa75c5664faaace06507bad2a1951a4c8210",
+ "n_train": 992,
+ "n_dev": 600,
+ "n_classes": 345,
+ "features": {
+  "N": {
+   "alpha_cv": {
+    "0.1": 0.194791,
+    "1.0": 0.196643,
+    "10.0": 0.211206,
+    "100.0": 0.263801,
+    "1000.0": 0.327768,
+    "10000.0": 0.347155,
+    "100000.0": 0.306565,
+    "1000000.0": 0.265386
+   },
+   "alpha": 10000.0,
+   "alpha_at_grid_edge": false,
+   "top1": 0.013333333333333334,
+   "top1_count": 8,
+   "top5": 0.06,
+   "mrr": 0.05104351023990272,
+   "null_mean": 0.003158333333333333,
+   "null_p95_idx189": 0.006666666666666667,
+   "null_max": 0.01,
+   "null_alpha_counts": {
+    "0.1": 39,
+    "1.0": 3,
+    "10.0": 11,
+    "100.0": 20,
+    "1000.0": 30,
+    "10000.0": 24,
+    "100000.0": 15,
+    "1000000.0": 58
+   },
+   "real_pred_raw_norm_finite": true,
+   "real_pred_raw_norm_min": 0.026526441478148133,
+   "real_pred_raw_norm_max": 0.3318910574493659
+  }
+ },
+ "contrasts": {
+  "N - BoW": [
+   -0.006667,
+   -0.02,
+   0.006667
+  ],
+  "N - E_ref": [
+   -0.001667,
+   -0.013333,
+   0.01
+  ]
+ },
+ "elapsed_s": 4897.7,
+ "Q_vs_D1v2_prompt_baselines_REPORT_ONLY": {
+  "q1_beats_own_null": true,
+  "q2_lower_vs_BoW_gt0": false,
+  "q3_lower_vs_Eref_gt0": false,
+  "pass": false
+ },
+ "per_item_npy_sha256": "82380b0de8a625df3bb3307641702db2c83b44e2ca4893eedf657e52c43d07b5"
+}

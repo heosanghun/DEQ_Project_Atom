@@ -1,0 +1,45 @@
+=== D2/X8C smoke start 2026-10-25 08:34:57 ===
+1216fad996cbbfcfd0728b1701b680bcc11df44478b68e8359ac91797bfc76d9  /tmp/cts_d2_stage/d2_fixed_prefix_nll.py
+b229c06a4b77d45e6a1e921120b52266a38b29332425b3da492703db6503849b  /tmp/cts_d2_stage/d2_helpers.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_d2_stage/x8b_runtime.py
+83e6559ccc8e1b6f788d102c2dc15a919af309b62fec1c629f936250000d316c  /tmp/cts_d2_stage/candidate/expected_sources.json
+53b4f2df892d5a59ecbfc0b2528e01c00250db7f07f22bdc167869937c53842b  /tmp/cts_x8c_stage/g2v13_x8c_train.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_x8c_stage/x8b_runtime.py
+6a703251aacb117a9df48a00e668de94c8445db0cd64e83c80c8987c5d3d015f  /tmp/cts_x8c_stage/x8c_objectives.py
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+lrwxrwxrwx 1 shoon shoon 85  8월 10 11:30 data/stage2/math_train_prompts_5000.jsonl -> /home/shoon/workspace/Cognitive-Tree-Search/data/stage2/math_train_prompts_5000.jsonl
+[D2-X8A47-own] rc=0 08:35:14
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[D2] 1/2 elapsed=0.9s
+[D2] 2/2 elapsed=1.1s
+[D2-DONE] /tmp/cts_d2_smoke/d2_X8A47_dev2_own.jsonl
+[D2-X8A47-empty] rc=0 08:35:30
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[D2] 1/2 elapsed=0.8s
+[D2] 2/2 elapsed=1.0s
+[D2-DONE] /tmp/cts_d2_smoke/d2_X8A47_dev2_empty.jsonl
+[D2-X8B47-own] rc=0 08:35:46
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[D2] 1/2 elapsed=0.8s
+[D2] 2/2 elapsed=1.1s
+[D2-DONE] /tmp/cts_d2_smoke/d2_X8B47_dev2_own.jsonl
+[X8C-baseline] rc=0 08:35:58
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[Step    0] loss 0.8529 ans_ce 6.9337 l_fp 0.00000 res 0.0004 gates [0.0, -0.0, 0.0, -0.0] (1s)
+[Step    4] loss 0.8508 ans_ce 6.9202 l_fp 0.00000 res 0.0011 gates [0.001, 0.0, 0.0, -0.0] (7s)
+[SAVE] /tmp/cts_x8c_smoke/bridge_Cbaseline.pt /tmp/cts_x8c_smoke/deq_Cbaseline.pt updates 5 skipped 0
+[X8C-S] rc=0 08:35:58
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[Step    0] loss 0.8529 ans_ce 6.9337 l_fp 0.00000 res 0.0004 gates [0.0, -0.0, 0.0, -0.0] (1s)
+[Step    4] loss 0.8506 ans_ce 6.9261 l_fp 0.00001 res 0.0008 gates [0.001, 0.0, 0.0, -0.0] (7s)
+[SAVE] /tmp/cts_x8c_smoke/bridge_CS.pt /tmp/cts_x8c_smoke/deq_CS.pt updates 5 skipped 0
+[D2-X8B47-empty] rc=0 08:36:02
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[D2] 1/2 elapsed=0.6s
+[D2] 2/2 elapsed=0.8s
+[D2-DONE] /tmp/cts_d2_smoke/d2_X8B47_dev2_empty.jsonl
+[X8C-baseline] contract legacy_damped_step_squared lam_eff 0.00625 | step0 loss 0.852929 l_fp 1.535e-07 | step4 loss 0.850807 l_fp 1.125e-06 | read_grad step1 0.00421 fp_grad 0.00570
+[X8C-S] contract undamped_previous_r_squared lam_eff 0.1 | step0 loss 0.852929 l_fp 2.456e-06 | step4 loss 0.850572 l_fp 9.298e-06 | read_grad step1 0.00431 fp_grad 0.10787
+=== D2/X8C smoke end 2026-10-25 08:36:02 ===

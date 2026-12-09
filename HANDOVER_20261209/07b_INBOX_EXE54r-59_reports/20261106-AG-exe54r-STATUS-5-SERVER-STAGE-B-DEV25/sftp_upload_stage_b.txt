@@ -1,0 +1,12 @@
+-mkdir /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106
+mkdir /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+cd /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+lcd D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage
+put enc31_latents_exe54r.py
+put dev25_ids.json
+put F_ids.json
+put compare_dev25_server.py
+put merge_and_manifest_f1200_server.py
+put exe54r_stage_b_server.sh
+put SHA256SUMS_stage_b.txt
+ls -l

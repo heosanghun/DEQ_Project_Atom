@@ -1,0 +1,11 @@
+--- merge_and_manifest_f1200_server_v4.py
++++ merge_and_manifest_f1200_server_v4_r1.py
+@@ -103,7 +103,7 @@
+     args = ap.parse_args()
+ 
+     gpus_used = [u.strip() for u in args.gpus_used_csv.split(",") if u.strip()]
+-    if not (1 <= int(args.num_shards) <= 3) or len(gpus_used) != int(args.num_shards) or len(set(gpus_used)) != len(gpus_used):
++    if not (1 <= int(args.num_shards) <= 6) or len(gpus_used) != int(args.num_shards) or len(set(gpus_used)) != len(gpus_used):
+         raise ValueError(f"Invalid num_shards={args.num_shards} or gpus_used={gpus_used}")
+     for u in gpus_used:
+         if u in FORBIDDEN_UUIDS or u not in ALLOWED_UUIDS:

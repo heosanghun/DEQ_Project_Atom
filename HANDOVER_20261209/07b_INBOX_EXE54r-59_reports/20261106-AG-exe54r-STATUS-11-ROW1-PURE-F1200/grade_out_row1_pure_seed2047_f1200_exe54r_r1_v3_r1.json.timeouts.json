@@ -1,0 +1,27 @@
+{
+  "grader_wrapper": "codex_grade_local_exe54r_v3_r1.py",
+  "grader_wrapper_sha256": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "shim_description": "windows: math-verify 5s daemon-thread timeout shim with PyThreadState_SetAsyncExc rc check, post-join check, and per-item timeout ID export",
+  "labels": {
+    "row1_pure_seed2047": {
+      "n_total": 1200,
+      "timeout_item_count": 0,
+      "timeout_item_ids_in_order": [],
+      "timeout_item_ids_sorted": [],
+      "timed_out_items_detail": [],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 174,
+        "lenient_correct": 215,
+        "boxed_extracted": 480
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1200,
+        "strict_correct": 174,
+        "lenient_correct": 215,
+        "boxed_extracted": 480
+      }
+    }
+  }
+}

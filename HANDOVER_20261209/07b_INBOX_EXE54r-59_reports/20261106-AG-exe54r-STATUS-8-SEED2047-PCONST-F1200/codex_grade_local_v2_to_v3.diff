@@ -1,0 +1,66 @@
+--- codex_grade_local_exe54r_v2.py
++++ codex_grade_local_exe54r_v3.py
+@@ -1,11 +1,11 @@
+ #!/usr/bin/env python3
+-"""codex_grade_local_exe54r_v2.py - per-item strict/lenient/boxed flags with the LOCKED grader (s5_eval_grader_v2.py, SHA 90cc93e4...).
+-Copy of handoff/codex/scripts/codex_grade_local.py adapted ONLY for EXE-261106-54R F_ids.json (1,200 items from data/stage2/math_train_prompts_5000.jsonl).
++"""codex_grade_local_exe54r_v3.py - per-item strict/lenient/boxed flags with the LOCKED grader (s5_eval_grader_v2.py, SHA 90cc93e4...).
++Copy of codex_grade_local_exe54r_v2.py with Windows thread-based 5s timeout shim matching POSIX signal.alarm(timeout_seconds=5) in math_verify.utils.timeout.
+ Verifies s5_eval_grader_v2.py SHA256 (90cc93e4...), math_train_prompts_5000.jsonl SHA256 (f2cf899a...), and F_ids.json SHA256 (5ef0cb9f...).
+ Loads gold solutions ONLY for the 1,200 authorized item IDs in F_ids.json.
+-Usage: python codex_grade_local_exe54r_v2.py <spec.json> <out.json>   spec = {label: [gen_jsonl_path, order_json_path]}
++Usage: python codex_grade_local_exe54r_v3.py <spec.json> <out.json>   spec = {label: [gen_jsonl_path, order_json_path]}
+ """
+-import json, os, sys, hashlib
++import ctypes, json, os, sys, hashlib, threading
+ 
+ CTS_ROOT = r"D:\AI\cts"
+ HANDOFF_SCRIPTS = os.path.join(CTS_ROOT, "handoff", "codex", "scripts")
+@@ -28,10 +28,43 @@
+     if os.name == "posix":
+         return "posix: math-verify signal.alarm timeout kept (same as server)"
+     import math_verify.grader as _g, math_verify.parser as _p
+-    def _no_timeout(timeout_seconds=None, **_kw):
+-        return lambda f: f
+-    _g.timeout = _no_timeout; _p.timeout = _no_timeout
+-    return "windows: math-verify per-call multiprocessing timeout replaced by no-op (equivalence logic unchanged)"
++    from math_verify.errors import TimeoutException
++
++    def _win_thread_timeout(timeout_seconds=5, **_kw):
++        if timeout_seconds is None or timeout_seconds <= 0:
++            return lambda f: f
++
++        def decorator(func):
++            def wrapper(*args, **kwargs):
++                res = [None]
++                exc = [None]
++
++                def target():
++                    try:
++                        res[0] = func(*args, **kwargs)
++                    except BaseException as e:
++                        exc[0] = e
++
++                t = threading.Thread(target=target, daemon=True)
++                t.start()
++                t.join(timeout_seconds)
++                if t.is_alive():
++                    if t.ident is not None:
++                        ctypes.pythonapi.PyThreadState_SetAsyncExc(
++                            ctypes.c_ulong(t.ident), ctypes.py_object(SystemExit)
++                        )
++                    raise TimeoutException("Operation timed out!")
++                if exc[0] is not None:
++                    raise exc[0]
++                return res[0]
++
++            return wrapper
++
++        return decorator
++
++    _g.timeout = _win_thread_timeout
++    _p.timeout = _win_thread_timeout
++    return "windows: math-verify 5s daemon-thread timeout shim (matches POSIX signal.alarm timeout_seconds=5)"
+ 
+ 
+ def main():

@@ -1,0 +1,71 @@
+=== X8-B full start 2026-10-25 01:57:23 launcher_sha 1e3785d64230e389a037c744b92a4ac14033bd7e1cca9c4c538f345d283f15c2 ===
+2ed1c05a6059d1b127ad881ef587d892c66b16e1d043a928f4bf1f99ef0803fb  /tmp/cts_x8b_stage/g2v12_x8b_train.py
+cd5a8e093f2a3c0e76e4bbd2a3d096184ce0c01c4aef1d3fd24e95efd78c344c  /tmp/cts_x8b_stage/g2v12_x8b_latents.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_x8b_stage/x8b_runtime.py
+ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d  /tmp/cts_x_stage/g2v9_xattn.py
+48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f  /tmp/cts_x_stage/g2v10_train.py
+14e466006b9a29c4d30181c424f5e6fb9872c781d03c3313c71fc433f7c2f3b3  /tmp/cts_x_stage/g2v9_gen.py
+5172ad4a24e9e9f1de75c471ef0a35836f5296f60940c7c83b4245a5bf07dcae  /tmp/cts_x_stage/make_s0spec_x.py
+0c026ea2d7e863d3035a7918cec23dd83206794db7ea2c092ed3aa97c62fad69  results_s7/p6r/g2v9x5base/gen_Ctrain.jsonl
+005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a  results_s7/g2v2/zstar_zsrcinj_train1000.pt
+d43613d6b640b965c9c8a3d6ad422d7a8492fe0b0c2eed9a379064495c200433  results_s7/g2v2/zstar_zsrcinj_dev600.pt
+340ef5c2bfb718fc371c932746476555d8d5a2bcd54c7413acc40e35840e45a7  results_s7/zsrc_train1000_P4.pt
+0da3748af2a3776c7fa91da50268a7829233939f56218d73f4b4511a6a8e5cff  results_s7/zsrc_heldout600.pt
+f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9  /home/shoon/checkpoints/m1_final_frozen.pt
+[SELFTEST-OK] identity-at-init, gate-grad-at-init, effect-after-open, grad-flow, none-latent-identity; params 4098
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+[TR-X8B49] rc=0 02:30:47 [Step 1499] loss 0.0637 ans_ce 0.2582 l_fp 0.00211 res 0.0511 gates [-0.001, -0.016, 0.043, 0.036] (1840s)
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_bu
+[TR-X8B50] rc=0 02:30:51 [Step 1499] loss 0.0653 ans_ce 0.2386 l_fp 0.00210 res 0.0508 gates [-0.001, -0.016, -0.051, 0.028] (1845s)
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_bu
+[TR-X8B47] rc=0 02:31:04 [Step 1499] loss 0.0677 ans_ce 0.1662 l_fp 0.00248 res 0.0538 gates [0.001, -0.016, -0.042, -0.034] (1856s)
+[DATA] items 992 of 993 | targets rows dup 0 empty 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5.0 gen_bu
+[LAT-X8B49] rc=0 02:31:47 [SAVE] items 600 missing 0 -> /tmp/cts_x8b/latdev_X8B49.pt; res_last mean 0.04569
+[LAT-X8B50] rc=0 02:31:52 [SAVE] items 600 missing 0 -> /tmp/cts_x8b/latdev_X8B50.pt; res_last mean 0.04644
+[LAT-X8B47] rc=0 02:32:07 [SAVE] items 600 missing 0 -> /tmp/cts_x8b/latdev_X8B47.pt; res_last mean 0.04973
+[GEN-X8B49] rc=0 rows=600 05:24:09
+[GEN-X8B50] rc=0 rows=600 05:25:29
+[GEN-X8B47] rc=0 rows=600 05:28:55
+[GENS-X8B49] rc=0 rows=600 08:19:23
+[GENS-X8B50] rc=0 rows=600 08:22:30
+[GENS-X8B47] rc=0 rows=600 08:29:36
+[CHECK-gen-X8B47] rc=0 rows=600 unique_ids=600
+[CHECK-genB1-X8B47] rc=0 rows=600 unique_ids=600
+[CHECK-gen-X8B49] rc=0 rows=600 unique_ids=600
+[CHECK-genB1-X8B49] rc=0 rows=600 unique_ids=600
+[CHECK-gen-X8B50] rc=0 rows=600 unique_ids=600
+[CHECK-genB1-X8B50] rc=0 rows=600 unique_ids=600
+[SPEC] 7
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] X8B47: n 600 strict 80 lenient 84 boxed 344
+[S0] shuf_X8B47: n 600 strict 64 lenient 71 boxed 316
+[S0] X8B49: n 600 strict 72 lenient 78 boxed 357
+[S0] shuf_X8B49: n 600 strict 63 lenient 71 boxed 357
+[S0] X8B50: n 600 strict 65 lenient 69 boxed 331
+[S0] shuf_X8B50: n 600 strict 72 lenient 79 boxed 329
+[S0-DONE] /tmp/cts_x8b/x8b_items.json
+33308846228caeb8b58cc01aa8e7ebdaced0fed536e94c6846c4226f49723e5f  results_s7/p6r/g2v9x8b/genB1_X8B47.jsonl
+ea729c6710fdab85b3b31e4a5d3a91f56621473470d9ef96401507986e9722ba  results_s7/p6r/g2v9x8b/genB1_X8B49.jsonl
+50057440a70ae29f3c1082d45e5273bc8efbb7f0ebc385d6ee41284f24798c0c  results_s7/p6r/g2v9x8b/genB1_X8B50.jsonl
+a00f87f1575f9c475c91ac94f58c6b87878e2cfc400ee0f0edcb85d17d08c96e  results_s7/p6r/g2v9x8b/gen_X8B47.jsonl
+5c4e01a74927247ef16f0880c0721cfbd5acd1e63d74392048dfd7c0c0d5d18f  results_s7/p6r/g2v9x8b/gen_X8B49.jsonl
+7741a4c027984a9c5051268b78527fd72812770564aa3bfdd25e73626ed16e2b  results_s7/p6r/g2v9x8b/gen_X8B50.jsonl
+4af794784fee2f3eb57552858c3326586bf7fd36d65c23e0050b43997db47a8e  /tmp/cts_x8b/x8b_items.json
+9db6966fc3290ecf70bb37543fe9df5443d34151966428ae90c1a31c4ec791d6  /tmp/cts_x8b/manifest_X8B47.json
+a83a8a923a423ae01c74e2dc6902c30dd3c64097a1e7d94d173eb98eee534e31  /tmp/cts_x8b/manifest_X8B49.json
+b191173ba2ac6ae12318164478165912bb46c055015a5781c5599b370efd645c  /tmp/cts_x8b/manifest_X8B50.json
+100f74cae89b600139ad7c43c2e5699a7e5e3b65d72fb08ab52392c1a779d444  /tmp/cts_x8b/bridge_X8B47.pt
+22e10f569b57f78103606b895c7e39867b5746650a69608889ff0174c8036ac3  /tmp/cts_x8b/bridge_X8B49.pt
+4f8fa2aadc3e434bc5994ad86f246427dd4a1e187049a2ee56447978c946e8fb  /tmp/cts_x8b/bridge_X8B50.pt
+00322be7b89121697d23129e9be3d89c9bdf7dc3f5ebc15f304449650e8a40e2  /tmp/cts_x8b/deq_X8B47.pt
+8ff97c0b1c8164ad87bfde958f1f930bfad5a4aa67e24ad05705a3720ec35845  /tmp/cts_x8b/deq_X8B49.pt
+56fb73c75fd4f7afd2128831e3b741e01ebf2563053ae3c7abed559805a8647a  /tmp/cts_x8b/deq_X8B50.pt
+f009870bf78106a13deb4539f5b074fbd17bca539e9a545d5d4cbf6c03f15efb  /tmp/cts_x8b/latdev_X8B47.pt
+de56d202f6f9437214aab98cebed8600f32ef052f30aedcaf76330b373c647e9  /tmp/cts_x8b/latdev_X8B49.pt
+13c48d3b447e90b05c1130bc92a8d56db482efb9f5bc6d72bbd74627050e789c  /tmp/cts_x8b/latdev_X8B50.pt
+64b42d6af07af077ba675561e7e1796eaa7454ec950ad834a4015656f3eca656  /tmp/cts_x8b/latdev_X8B47.pt.res.json
+f1395a975803b2ed3d8e0b8818f95af9c24ed037915db455b278532cf61c4f93  /tmp/cts_x8b/latdev_X8B49.pt.res.json
+1544777a0aa6c9ea451ac61b0b37e011384db6665d8449eb76f5332815930679  /tmp/cts_x8b/latdev_X8B50.pt.res.json
+=== X8-B end 2026-10-25 08:30:15 ===

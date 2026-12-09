@@ -1,0 +1,310 @@
+--- step3_rgate_gradckpt_eval_memfix_exe54r.py
++++ step3_rgate_gradckpt_eval_memfix_exe54r_v2.py
+@@ -80,6 +80,199 @@
+         "2cdf697f00efe007967de4e6a65943866afae12263d9d205c68532d3bd82e763",
+     ),
+ }
++EXPECTED_EXE54R_F_IDS_SHA256 = "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
++EXPECTED_EXE54R_F_ORDER_JSON_SHA256 = "96246770f0aad1f608fc337dccd228c9d340e78e129a0047e23410e85759a898"
++EXPECTED_EXE54R_F_DONOR_MAP_SHA256 = "be3f03b157e704e80f3e13052a3c4dd480b4ae184c85583d5a62c6dd9834653d"
++EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256 = "315cc1264584ba4ff2f2fd8d37f0c9d2ffc2f156834e5eee3a54263587dd062b"
++EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256 = "9233a76830bb9a5da19785dae0f46dae8990f34b044276e2e168b57feb2e7632"
++
++
++def extract_raw_q_keys_and_synthetic_flag(raw_pt_obj: dict) -> tuple[list[int], bool]:
++    container = raw_pt_obj["latents"] if isinstance(raw_pt_obj, dict) and isinstance(raw_pt_obj.get("latents"), dict) else raw_pt_obj
++    if not isinstance(container, dict):
++        raise ValueError("Latent .pt root/latents must be a dict")
++    q_ids: list[int] = []
++    has_synthetic_flag = bool(raw_pt_obj.get("synthetic_cpu_order_check_only"))
++    for k, v in container.items():
++        ks = str(k)
++        if ks.startswith("q") and ks[1:].isdigit():
++            q_ids.append(int(ks[1:]))
++        elif ks.isdigit():
++            q_ids.append(int(ks))
++        if isinstance(v, dict) and v.get("synthetic_cpu_order_check_only"):
++            has_synthetic_flag = True
++    return q_ids, has_synthetic_flag
++
++
++def verify_custom_eval_inputs_pre_load(
++    *,
++    is_custom_eval_ids: bool,
++    cpu_smoke_test: bool,
++    is_cpu_order_check_only: bool,
++    dev_order: list[int],
++    dev_order_sha: str,
++    donors: dict[int, int],
++    donor_map_sha256: str,
++    prompt_mode: str,
++    prompt_ids_contract_sha256: str,
++    ordered_prefix_list_sha256: str,
++    expected_eval_ids_sha256: str,
++    needs_e_latents: bool,
++    enc31_sha: str | None,
++    expected_enc_latents_sha256: str,
++    e_raw_q_ids: list[int] | None,
++    e_has_synthetic_flag: bool,
++    e_dev_dict: dict[int, torch.Tensor] | None,
++    needs_z_latents: bool,
++    zstar31_sha: str | None,
++    expected_zstar_latents_sha256: str,
++    z_raw_q_ids: list[int] | None,
++    z_has_synthetic_flag: bool,
++    z_dev_dict: dict[int, torch.Tensor] | None,
++) -> dict | None:
++    """Pre-model-load guard for custom evaluation sets (e.g., EXE-54R F_ids.json, Codex 79298a3 §3.4).
++    Rejects unapproved eval_ids_json SHA/order, unpinned or mismatched E/Z latent SHAs,
++    synthetic/mock/zero latent files on real evaluation runs, and key/order mismatches."""
++    if not is_custom_eval_ids or cpu_smoke_test:
++        return None
++
++    exp_ids_sha = (expected_eval_ids_sha256 or "").strip() or EXPECTED_EXE54R_F_IDS_SHA256
++    if dev_order_sha != exp_ids_sha:
++        raise ValueError(f"Custom eval_ids_json SHA256 mismatch: got {dev_order_sha} != expected {exp_ids_sha}")
++    if len(dev_order) == 0 or len(set(dev_order)) != len(dev_order):
++        raise ValueError("Custom eval_order must be non-empty with unique item IDs")
++
++    eval_order_json_sha = sha256_bytes(json.dumps(dev_order, separators=(",", ":")).encode("utf-8"))
++    self_matches = sum(1 for q in dev_order if donors.get(q) == q)
++    if self_matches != 0 or set(donors.keys()) != set(dev_order) or set(donors.values()) != set(dev_order):
++        raise ValueError(f"Invalid shift-1 donor bijection on custom eval_order: self_matches={self_matches}")
++
++    if exp_ids_sha == EXPECTED_EXE54R_F_IDS_SHA256:
++        if eval_order_json_sha != EXPECTED_EXE54R_F_ORDER_JSON_SHA256:
++            raise ValueError(f"F_ids eval_order_json_sha256 mismatch: {eval_order_json_sha} != {EXPECTED_EXE54R_F_ORDER_JSON_SHA256}")
++        if donor_map_sha256 != EXPECTED_EXE54R_F_DONOR_MAP_SHA256:
++            raise ValueError(f"F_ids donor_map_sha256 mismatch: {donor_map_sha256} != {EXPECTED_EXE54R_F_DONOR_MAP_SHA256}")
++        if prompt_mode == "full":
++            if prompt_ids_contract_sha256 != EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256:
++                raise ValueError(
++                    f"F_ids prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {EXPECTED_EXE54R_F_PROMPT_IDS_CONTRACT_SHA256}"
++                )
++            if ordered_prefix_list_sha256 != EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256:
++                raise ValueError(
++                    f"F_ids ordered_prefix_list_sha256 mismatch: {ordered_prefix_list_sha256} != {EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256}"
++                )
++
++    if needs_e_latents:
++        if e_dev_dict is None or e_raw_q_ids is None:
++            raise ValueError("E latents required by selected rows but not loaded")
++        if set(e_raw_q_ids) != set(dev_order) or list(e_dev_dict.keys()) != dev_order:
++            raise ValueError("E latent keys do not match custom eval_order")
++        if not is_cpu_order_check_only:
++            if e_has_synthetic_flag:
++                raise ValueError("Refusing to run real evaluation with synthetic/mock E latent file")
++            exp_e_sha = (expected_enc_latents_sha256 or "").strip()
++            if not exp_e_sha:
++                raise ValueError("--expected_enc_latents_sha256 is required for real custom evaluation using E latents")
++            if enc31_sha != exp_e_sha:
++                raise ValueError(f"Custom enc_latents SHA256 mismatch: got {enc31_sha} != expected {exp_e_sha}")
++            for q, t in e_dev_dict.items():
++                if tuple(t.shape) != (64, 2560) or not bool(torch.isfinite(t).all().item()) or int(torch.count_nonzero(t).item()) == 0:
++                    raise ValueError(f"Invalid, non-finite, or all-zero E latent tensor on item {q}")
++
++    if needs_z_latents:
++        if z_dev_dict is None or z_raw_q_ids is None:
++            raise ValueError("Z latents required by selected rows but not loaded")
++        if set(z_raw_q_ids) != set(dev_order) or list(z_dev_dict.keys()) != dev_order:
++            raise ValueError("Z latent keys do not match custom eval_order")
++        if not is_cpu_order_check_only:
++            if z_has_synthetic_flag:
++                raise ValueError("Refusing to run real evaluation with synthetic/mock Z latent file (synthetic_cpu_order_check_only)")
++            exp_z_sha = (expected_zstar_latents_sha256 or "").strip()
++            if not exp_z_sha:
++                raise ValueError("--expected_zstar_latents_sha256 is required for real custom evaluation using Z latents")
++            if zstar31_sha != exp_z_sha:
++                raise ValueError(f"Custom zstar_latents SHA256 mismatch: got {zstar31_sha} != expected {exp_z_sha}")
++            for q, t in z_dev_dict.items():
++                if tuple(t.shape) != (64, 2560) or not bool(torch.isfinite(t).all().item()) or int(torch.count_nonzero(t).item()) == 0:
++                    raise ValueError(f"Invalid, non-finite, or all-zero Z latent tensor on item {q}")
++
++    return {
++        "verified": True,
++        "is_cpu_order_check_only": is_cpu_order_check_only,
++        "eval_ids_sha256": dev_order_sha,
++        "expected_eval_ids_sha256": exp_ids_sha,
++        "eval_order_json_sha256": eval_order_json_sha,
++        "donor_map_sha256": donor_map_sha256,
++        "donor_self_matches": self_matches,
++        "prompt_ids_contract_sha256": prompt_ids_contract_sha256,
++        "ordered_prefix_list_sha256": ordered_prefix_list_sha256,
++        "enc_latents_sha256": enc31_sha,
++        "zstar_latents_sha256": zstar31_sha,
++    }
++
++
++def verify_custom_eval_generation_outputs_post_gen(
++    *,
++    do_gen: bool,
++    selected_rows: list[tuple[str, bool, str]],
++    row_outputs_summary: dict[str, dict],
++    seed: int,
++    target_policy: str,
++    prompt_mode: str,
++    dev_order: list[int],
++    donors: dict[int, int],
++    prepared: dict[int, dict],
++) -> dict | None:
++    """Post-generation contract verification for generation runs even when NLL binding is absent (Codex 79298a3 §3.4)."""
++    if not do_gen:
++        return None
++    expected_prefix_shas = [str(prepared[q]["prefix_ids_sha256"]) for q in dev_order]
++    verified_rows: dict[str, dict] = {}
++    for row_name, attach_bridge, latent_mode in selected_rows:
++        if row_name not in row_outputs_summary:
++            raise ValueError(f"Missing row output summary for {row_name}")
++        gen_p_str = row_outputs_summary[row_name].get("gen_path")
++        if not gen_p_str or not Path(gen_p_str).exists():
++            raise FileNotFoundError(f"Missing generated JSONL for {row_name}: {gen_p_str}")
++        recs = [json.loads(line) for line in Path(gen_p_str).read_text(encoding="utf-8").splitlines() if line.strip()]
++        if len(recs) != len(dev_order):
++            raise ValueError(f"Row {row_name} item count mismatch: {len(recs)} != {len(dev_order)}")
++        rec_ids = [int(r["id"]) for r in recs]
++        if rec_ids != dev_order:
++            raise ValueError(f"Row {row_name} item order mismatch against dev_order")
++        rec_prefix_shas = [str(r["prompt_ids_sha256"]) for r in recs]
++        if rec_prefix_shas != expected_prefix_shas:
++            raise ValueError(f"Row {row_name} prompt_ids_sha256 list mismatch against prepared contract")
++        for q, r in zip(dev_order, recs):
++            if int(r["seed"]) != int(seed) or str(r["row"]) != row_name:
++                raise ValueError(f"Row {row_name} seed/row metadata mismatch on item {q}")
++            if str(r["target_policy"]) != target_policy or str(r["prompt_mode"]) != prompt_mode:
++                raise ValueError(f"Row {row_name} policy/prompt_mode metadata mismatch on item {q}")
++            lid = r["latent_id"]
++            if not attach_bridge or latent_mode == "none":
++                if lid is not None:
++                    raise ValueError(f"Expected latent_id=None on {row_name} item {q}, got {lid!r}")
++            elif latent_mode in ("raw_zero", "P_const"):
++                if lid != latent_mode:
++                    raise ValueError(f"Expected latent_id={latent_mode!r} on {row_name} item {q}, got {lid!r}")
++            elif latent_mode in ("E_matched", "Z_matched"):
++                if int(lid) != q:
++                    raise ValueError(f"Expected matched latent_id={q} on {row_name} item {q}, got {lid!r}")
++            elif latent_mode in ("E_shuffled", "Z_shuffled"):
++                dq = donors[q]
++                if int(lid) != dq or int(lid) == q:
++                    raise ValueError(f"Expected shuffled donor latent_id={dq} (!= {q}) on {row_name} item {q}, got {lid!r}")
++        verified_rows[row_name] = {
++            "n_items": len(recs),
++            "gen_sha256": row_outputs_summary[row_name]["gen_sha256"],
++            "order_and_donor_and_prefix_matched": True,
++        }
++    return {
++        "verified": True,
++        "n_rows_verified": len(verified_rows),
++        "n_items_per_row": len(dev_order),
++        "rows": verified_rows,
++    }
+ STEP3_LAYERS = [10, 20, 30, 40]
+ EOS_STOP_IDS = {1, 106}
+ TARGET_POLICIES = ("answer_only_v2_eos", "solution_v1_eos")
+@@ -2714,16 +2907,20 @@
+             if needs_e_latents or (enc31_path is not None and enc31_path.exists() and not is_custom_eval_ids):
+                 assert enc31_path is not None
+                 ed_raw = torch.load(enc31_path, map_location="cpu", weights_only=False)
++                e_raw_q_ids, e_has_synthetic_flag = extract_raw_q_keys_and_synthetic_flag(ed_raw)
+                 e_dev_dict = {q: extract_tensor(ed_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
+                 del ed_raw
+             else:
++                e_raw_q_ids, e_has_synthetic_flag = None, False
+                 e_dev_dict = None
+             if needs_z_latents or (zstar31_path is not None and zstar31_path.exists()):
+                 assert zstar31_path is not None
+                 zd_raw = torch.load(zstar31_path, map_location="cpu", weights_only=False)
++                z_raw_q_ids, z_has_synthetic_flag = extract_raw_q_keys_and_synthetic_flag(zd_raw)
+                 z_dev_dict = {q: extract_tensor(zd_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
+                 del zd_raw
+             else:
++                z_raw_q_ids, z_has_synthetic_flag = None, False
+                 z_dev_dict = None
+             gc.collect()
+         else:
+@@ -2737,6 +2934,8 @@
+             train_manifest_sha = None
+             train_manifest_path_str = None
+             p_const_tensor = None
++            e_raw_q_ids, e_has_synthetic_flag = None, False
++            z_raw_q_ids, z_has_synthetic_flag = None, False
+             e_dev_dict = None
+             z_dev_dict = None
+ 
+@@ -2886,11 +3085,36 @@
+         )
+ 
+         cpu_check_out = getattr(args, "cpu_eval_order_prefix_check_json", "").strip()
++        ordered_prefix_shas = [str(prepared[q]["prefix_ids_sha256"]) for q in dev_order]
++        ordered_prefix_list_sha256 = sha256_bytes(
++            json.dumps(ordered_prefix_shas, separators=(",", ":")).encode("utf-8")
++        )
++        custom_eval_pre_binding = verify_custom_eval_inputs_pre_load(
++            is_custom_eval_ids=is_custom_eval_ids,
++            cpu_smoke_test=bool(args.cpu_smoke_test),
++            is_cpu_order_check_only=bool(cpu_check_out),
++            dev_order=dev_order,
++            dev_order_sha=dev_order_sha,
++            donors=donors,
++            donor_map_sha256=donor_map_sha256,
++            prompt_mode=args.prompt_mode,
++            prompt_ids_contract_sha256=prompt_ids_contract_sha256,
++            ordered_prefix_list_sha256=ordered_prefix_list_sha256,
++            expected_eval_ids_sha256=getattr(args, "expected_eval_ids_sha256", ""),
++            needs_e_latents=needs_e_latents,
++            enc31_sha=enc31_sha,
++            expected_enc_latents_sha256=getattr(args, "expected_enc_latents_sha256", ""),
++            e_raw_q_ids=e_raw_q_ids,
++            e_has_synthetic_flag=e_has_synthetic_flag,
++            e_dev_dict=e_dev_dict,
++            needs_z_latents=needs_z_latents,
++            zstar31_sha=zstar31_sha,
++            expected_zstar_latents_sha256=getattr(args, "expected_zstar_latents_sha256", ""),
++            z_raw_q_ids=z_raw_q_ids,
++            z_has_synthetic_flag=z_has_synthetic_flag,
++            z_dev_dict=z_dev_dict,
++        )
+         if cpu_check_out:
+-            ordered_prefix_shas = [str(prepared[q]["prefix_ids_sha256"]) for q in dev_order]
+-            ordered_prefix_list_sha256 = sha256_bytes(
+-                json.dumps(ordered_prefix_shas, separators=(",", ":")).encode("utf-8")
+-            )
+             check_payload = {
+                 "eval_ids_path": str(dev_order_path),
+                 "eval_ids_sha256": dev_order_sha,
+@@ -3418,6 +3642,17 @@
+             donors=donors,
+             item_problem_removal_meta=item_problem_removal_meta,
+         )
++        custom_eval_post_gen_binding = verify_custom_eval_generation_outputs_post_gen(
++            do_gen=do_gen,
++            selected_rows=selected_rows,
++            row_outputs_summary=row_outputs_summary,
++            seed=int(args.seed),
++            target_policy=args.target_policy,
++            prompt_mode=args.prompt_mode,
++            dev_order=dev_order,
++            donors=donors,
++            prepared=prepared,
++        )
+ 
+         evaluated_names = set(row_outputs_summary.keys())
+         unmeasured_rows = []
+@@ -3476,6 +3711,8 @@
+             "prompt_ids_contract_sha256": prompt_ids_contract_sha256,
+             "donor_map_sha256": donor_map_sha256,
+             "nll_to_generation_phase_binding": nll_to_generation_phase_binding,
++            "custom_eval_pre_binding": custom_eval_pre_binding,
++            "custom_eval_post_gen_binding": custom_eval_post_gen_binding,
+             "reused_pure_binding_verification": reused_pure_binding_verification,
+             "c2_checkpoint_binding": c2_binding,
+             "tokenizer_verification": tok_meta,
+@@ -3534,6 +3771,9 @@
+     ap.add_argument("--enc_latents", default="", help="EXE-261106-54R: optional E latent .pt path override (e.g. encF.pt)")
+     ap.add_argument("--zstar_latents", default="", help="EXE-261106-54R: optional Z latent .pt path override (e.g. zstarF.pt)")
+     ap.add_argument("--cpu_eval_order_prefix_check_json", default="", help="EXE-261106-54R §4: write CPU order/prefix parity check JSON and exit before loading Gemma")
++    ap.add_argument("--expected_eval_ids_sha256", default="", help="EXE-261106-54R: pinned SHA256 for custom --eval_ids_json (defaults to F_ids.json SHA256)")
++    ap.add_argument("--expected_enc_latents_sha256", default="", help="EXE-261106-54R: pinned SHA256 required for real custom evaluation using E latents")
++    ap.add_argument("--expected_zstar_latents_sha256", default="", help="EXE-261106-54R: pinned SHA256 required for real custom evaluation using Z latents")
+     ap.add_argument("--x5o47_ckpt", default="/home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/x5/bridge_X5O47.pt")
+     ap.add_argument("--oracle_latents", default="/home/shoon/cts_e1_s5/results_s7/oracle_latents.pt")
+     ap.add_argument("--work_dir", default="/home/shoon/cts_e1_s5/results_s7/cc_archive_20261030_step3")

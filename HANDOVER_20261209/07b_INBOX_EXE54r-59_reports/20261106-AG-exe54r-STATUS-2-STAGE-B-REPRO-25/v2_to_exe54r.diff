@@ -1,0 +1,236 @@
+--- step3_rgate_gradckpt_eval_memfix_exe53_v2.py
++++ step3_rgate_gradckpt_eval_memfix_exe54r.py
+@@ -66,6 +66,20 @@
+ EXPECTED_STEP3S_DECODE_CONTRACT = {"do_sample": False, "max_new_tokens": 512, "eos_stop_ids": [1, 106]}
+ 
+ STEP3_SEEDS = (2047, 2049, 2050)
++EXPECTED_EXE54R_ARMB_CKPT_SHAS = {
++    2047: (
++        "19c1d36e74854c8f0321c5d5cbd545b10eda5d2e0467d7675dd7a64d595c4515",
++        "1f6826a2acde3ec9c137e6b5108ea80bb699b1d6a95a877185f9391d8a61cdc3",
++    ),
++    2049: (
++        "e2fb7eaf09d3493e82fe6f255fcf2bd30a3e4b63750ad023823b34afdec19de8",
++        "5979b8e5b2649a858391ddc0ac2c2ac4333765f158491fb05e2e2325ce47ed90",
++    ),
++    2050: (
++        "dfda77f14f8bc9ef30c73358484b9730ce69b89cc128af46f46fcb95fd0f1964",
++        "2cdf697f00efe007967de4e6a65943866afae12263d9d205c68532d3bd82e763",
++    ),
++}
+ STEP3_LAYERS = [10, 20, 30, 40]
+ EOS_STOP_IDS = {1, 106}
+ TARGET_POLICIES = ("answer_only_v2_eos", "solution_v1_eos")
+@@ -623,16 +637,23 @@
+     """
+     allowed_set = set(EXE53_ALLOWED_ROWS_2TO6)
+     selected_names = [r[0] for r in selected_rows]
+-    if eval_phase in ("nll_only", "generation_only") or bool((bind_nll_man_arg or "").strip()):
++    clean_arg = (bind_nll_man_arg or "").strip()
++    if eval_phase == "nll_only" or bool(clean_arg):
+         invalid_rows = [rn for rn in selected_names if rn not in allowed_set]
+         if not selected_names or invalid_rows:
+             raise ValueError(
+                 f"Phase {eval_phase!r} / NLL binding only permits rows in {list(EXE53_ALLOWED_ROWS_2TO6)}, got {selected_names}"
+             )
+-
+-    clean_arg = (bind_nll_man_arg or "").strip()
+-    if eval_phase == "generation_only" and not clean_arg:
+-        raise ValueError("--bind_nll_manifest_json is required when --eval_phase=generation_only")
++    elif eval_phase == "generation_only":
++        allowed_gen_only = allowed_set | {"row1_pure"}
++        invalid_rows = [rn for rn in selected_names if rn not in allowed_gen_only]
++        if not selected_names or invalid_rows:
++            raise ValueError(
++                f"Phase {eval_phase!r} only permits rows in {sorted(allowed_gen_only)}, got {selected_names}"
++            )
++
++    if eval_phase == "generation_only" and prompt_mode == "empty" and not clean_arg:
++        raise ValueError("--bind_nll_manifest_json is required when --eval_phase=generation_only and --prompt_mode=empty")
+     if not clean_arg:
+         return None
+ 
+@@ -2531,14 +2552,22 @@
+ 
+     selected_rows = select_eval_rows(args.rows, args.eval_pure, seed=int(args.seed), target_policy=args.target_policy)
+     rows_2to6_set = set(EXE53_ALLOWED_ROWS_2TO6)
+-    if eval_phase in ("nll_only", "generation_only") or bool(getattr(args, "bind_nll_manifest_json", "").strip()):
++    has_bind_nll = bool(getattr(args, "bind_nll_manifest_json", "").strip())
++    if eval_phase == "nll_only" or has_bind_nll:
+         disallowed = [r[0] for r in selected_rows if r[0] not in rows_2to6_set]
+         if not selected_rows or disallowed:
+             raise ValueError(
+                 f"Phase {eval_phase!r} / NLL binding only permits rows in {list(EXE53_ALLOWED_ROWS_2TO6)}, got {[r[0] for r in selected_rows]}"
+             )
+-    if eval_phase == "generation_only" and not getattr(args, "bind_nll_manifest_json", "").strip():
+-        raise ValueError("--bind_nll_manifest_json is required when --eval_phase=generation_only")
++    elif eval_phase == "generation_only":
++        allowed_gen_only = rows_2to6_set | {"row1_pure"}
++        disallowed = [r[0] for r in selected_rows if r[0] not in allowed_gen_only]
++        if not selected_rows or disallowed:
++            raise ValueError(
++                f"Phase {eval_phase!r} only permits rows in {sorted(allowed_gen_only)}, got {[r[0] for r in selected_rows]}"
++            )
++    if eval_phase == "generation_only" and args.prompt_mode == "empty" and not has_bind_nll:
++        raise ValueError("--bind_nll_manifest_json is required when --eval_phase=generation_only and --prompt_mode=empty")
+     rows_tag = (
+         "all"
+         if len(selected_rows) == len(ALL_ROW_SPECS)
+@@ -2598,15 +2627,19 @@
+         if not args.cpu_smoke_test and snap_cfg_sha != EXPECTED_SNAPSHOT_CONFIG_SHA:
+             raise ValueError(f"Snapshot config.json SHA mismatch: {snap_cfg_sha} != {EXPECTED_SNAPSHOT_CONFIG_SHA}")
+ 
+-        dev_order_path = Path(args.dev_items).resolve()
++        eval_ids_arg = getattr(args, "eval_ids_json", "").strip()
++        dev_order_path = Path(eval_ids_arg if eval_ids_arg else args.dev_items).resolve()
+         dev_order_sha = sha256_file(dev_order_path)
+-        if not args.cpu_smoke_test and dev_order_sha != EXPECTED_DEV_ORDER_SHA:
++        is_custom_eval_ids = bool(eval_ids_arg) and (dev_order_sha != EXPECTED_DEV_ORDER_SHA)
++        if not args.cpu_smoke_test and not is_custom_eval_ids and dev_order_sha != EXPECTED_DEV_ORDER_SHA:
+             raise ValueError("dev600 order SHA mismatch")
+         dj = json.loads(dev_order_path.read_text(encoding="utf-8"))
+         dev_order = [int(x) for x in (dj["indices"] if isinstance(dj, dict) else dj)]
+         donors = build_locked_donor_map(dev_order, shift=1)
+ 
+         needs_bridge = any(attach_bridge for _, attach_bridge, _ in selected_rows)
++        needs_e_latents = any(lm_mode in ("E_matched", "E_shuffled") for _, _, lm_mode in selected_rows)
++        needs_z_latents = any(lm_mode in ("Z_matched", "Z_shuffled") for _, _, lm_mode in selected_rows)
+ 
+         data_path = Path(args.data).resolve()
+         data_sha = sha256_file(data_path)
+@@ -2614,11 +2647,13 @@
+             raise ValueError(f"math_train_prompts_5000.jsonl SHA mismatch: {data_sha} != {EXPECTED_DATA_JSONL_SHA}")
+ 
+         if needs_bridge:
+-            enc31_path = Path(args.enc31_latents).resolve()
+-            zstar31_path = Path(args.zstar31_latents).resolve()
+-            enc31_sha = sha256_file(enc31_path)
+-            zstar31_sha = sha256_file(zstar31_path)
+-            if not args.cpu_smoke_test:
++            enc_arg = getattr(args, "enc_latents", "").strip() or args.enc31_latents
++            zstar_arg = getattr(args, "zstar_latents", "").strip() or args.zstar31_latents
++            enc31_path = Path(enc_arg).resolve() if (needs_e_latents or Path(enc_arg).exists()) else None
++            zstar31_path = Path(zstar_arg).resolve() if (needs_z_latents or Path(zstar_arg).exists()) else None
++            enc31_sha = sha256_file(enc31_path) if (enc31_path is not None and enc31_path.exists()) else None
++            zstar31_sha = sha256_file(zstar31_path) if (zstar31_path is not None and zstar31_path.exists()) else None
++            if not args.cpu_smoke_test and not is_custom_eval_ids:
+                 if enc31_sha != EXPECTED_ENC31_SHA:
+                     raise ValueError(f"enc31.pt SHA mismatch: {enc31_sha} != {EXPECTED_ENC31_SHA}")
+                 if zstar31_sha != EXPECTED_ZSTAR31_SHA:
+@@ -2626,6 +2661,13 @@
+ 
+             r_ckpt_sha = sha256_file(r_ckpt_path)
+             p_ckpt_sha = sha256_file(p_ckpt_path)
++            if not args.cpu_smoke_test and args.target_policy == "solution_v1_eos" and int(args.seed) in EXPECTED_EXE54R_ARMB_CKPT_SHAS:
++                exp_r_sha, exp_p_sha = EXPECTED_EXE54R_ARMB_CKPT_SHAS[int(args.seed)]
++                if r_ckpt_sha != exp_r_sha or p_ckpt_sha != exp_p_sha:
++                    raise ValueError(
++                        f"EXE-54R Arm B checkpoint SHA mismatch against EXE-53 STATUS-4 Table 3 for seed {args.seed}: "
++                        f"got ({r_ckpt_sha}, {p_ckpt_sha}) != expected ({exp_r_sha}, {exp_p_sha})"
++                    )
+             r_ck = torch.load(r_ckpt_path, map_location="cpu", weights_only=True)
+             p_ck = torch.load(p_ckpt_path, map_location="cpu", weights_only=True)
+             c2_binding = verify_eval_checkpoint_binding(
+@@ -2669,11 +2711,20 @@
+                 train_manifest_path_str = None
+ 
+             p_const_tensor = p_ck["p_const"].detach().float().reshape(64, 2560).cpu().contiguous()
+-            ed_raw = torch.load(enc31_path, map_location="cpu", weights_only=True)
+-            zd_raw = torch.load(zstar31_path, map_location="cpu", weights_only=True)
+-            e_dev_dict = {q: extract_tensor(ed_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
+-            z_dev_dict = {q: extract_tensor(zd_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
+-            del ed_raw, zd_raw
++            if needs_e_latents or (enc31_path is not None and enc31_path.exists() and not is_custom_eval_ids):
++                assert enc31_path is not None
++                ed_raw = torch.load(enc31_path, map_location="cpu", weights_only=False)
++                e_dev_dict = {q: extract_tensor(ed_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
++                del ed_raw
++            else:
++                e_dev_dict = None
++            if needs_z_latents or (zstar31_path is not None and zstar31_path.exists()):
++                assert zstar31_path is not None
++                zd_raw = torch.load(zstar31_path, map_location="cpu", weights_only=False)
++                z_dev_dict = {q: extract_tensor(zd_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
++                del zd_raw
++            else:
++                z_dev_dict = None
+             gc.collect()
+         else:
+             enc31_sha = None
+@@ -2694,7 +2745,7 @@
+         tok_meta = ao2.verify_tokenizer_and_eos(tok, snap_dir, allow_custom_smoke_tok=args.cpu_smoke_test)
+         prepared_ao2 = {
+             q: ao2.build_answer_only_v2_item(
+-                tok, q, records[q]["prompt"], records[q]["solution"], prompt_mode=args.prompt_mode, eos_token_id=int(tok.eos_token_id)
++                tok, q, records[q]["prompt"], records[q]["solution"], prompt_mode=args.prompt_mode, max_seq_len=4096, eos_token_id=int(tok.eos_token_id)
+             )
+             for q in dev_order
+         }
+@@ -2712,7 +2763,7 @@
+                 separators=(",", ":"),
+             ).encode("utf-8")
+         )
+-        if not args.cpu_smoke_test and args.prompt_mode == "full":
++        if not args.cpu_smoke_test and not is_custom_eval_ids and args.prompt_mode == "full":
+             if ao2_target_contract_sha256 != EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256:
+                 raise RuntimeError(
+                     f"dev600 ao2_target_contract_sha256 mismatch: {ao2_target_contract_sha256} != {EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256}"
+@@ -2723,7 +2774,7 @@
+                 )
+         prepared_ao2_full = {
+             q: ao2.build_answer_only_v2_item(
+-                tok, q, records[q]["prompt"], records[q]["solution"], prompt_mode="full", eos_token_id=int(tok.eos_token_id)
++                tok, q, records[q]["prompt"], records[q]["solution"], prompt_mode="full", max_seq_len=4096, eos_token_id=int(tok.eos_token_id)
+             )
+             for q in dev_order
+         }
+@@ -2833,6 +2884,35 @@
+             prepared=prepared,
+             prepared_ao2=prepared_ao2,
+         )
++
++        cpu_check_out = getattr(args, "cpu_eval_order_prefix_check_json", "").strip()
++        if cpu_check_out:
++            ordered_prefix_shas = [str(prepared[q]["prefix_ids_sha256"]) for q in dev_order]
++            ordered_prefix_list_sha256 = sha256_bytes(
++                json.dumps(ordered_prefix_shas, separators=(",", ":")).encode("utf-8")
++            )
++            check_payload = {
++                "eval_ids_path": str(dev_order_path),
++                "eval_ids_sha256": dev_order_sha,
++                "is_custom_eval_ids": is_custom_eval_ids,
++                "n_items": len(dev_order),
++                "eval_order": dev_order,
++                "eval_order_json_sha256": sha256_bytes(json.dumps(dev_order, separators=(",", ":")).encode("utf-8")),
++                "donor_map_sha256": donor_map_sha256,
++                "donor_self_matches": sum(1 for q in dev_order if donors[q] == q),
++                "prompt_ids_contract_sha256": prompt_ids_contract_sha256,
++                "ordered_prefix_list_sha256": ordered_prefix_list_sha256,
++                "ao2_target_contract_sha256": ao2_target_contract_sha256,
++                "e_latents_loaded_count": len(e_dev_dict) if e_dev_dict is not None else 0,
++                "z_latents_loaded_count": len(z_dev_dict) if z_dev_dict is not None else 0,
++                "z_latents_keys_match_eval_order": bool(z_dev_dict is not None and list(z_dev_dict.keys()) == dev_order),
++                "c2_checkpoint_binding": c2_binding,
++            }
++            Path(cpu_check_out).resolve().write_text(
++                json.dumps(check_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
++            )
++            print(f"[CPU-EVAL-ORDER-PREFIX-CHECK-OK] n={len(dev_order)} out={cpu_check_out}", flush=True)
++            return
+ 
+         dev = torch.device(args.device)
+         gem, _ = load_gemma4_e4b(
+@@ -3447,9 +3527,13 @@
+     ap.add_argument("--source_root", default="/home/shoon/cts_e1_s5")
+     ap.add_argument("--train_items", default="/home/shoon/cts_e1_s5/configs/s7_train_993.json")
+     ap.add_argument("--dev_items", default="/home/shoon/cts_e1_s5/results_s7/p6_item_order.json")
++    ap.add_argument("--eval_ids_json", default="", help="EXE-261106-54R: optional evaluation ID list JSON (e.g. F_ids.json or p6_item_order.json)")
+     ap.add_argument("--data", default="/home/shoon/cts_e1_s5/data/stage2/math_train_prompts_5000.jsonl")
+     ap.add_argument("--enc31_latents", default="/home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21/enc31.pt")
+     ap.add_argument("--zstar31_latents", default="/home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21b/zstar31.pt")
++    ap.add_argument("--enc_latents", default="", help="EXE-261106-54R: optional E latent .pt path override (e.g. encF.pt)")
++    ap.add_argument("--zstar_latents", default="", help="EXE-261106-54R: optional Z latent .pt path override (e.g. zstarF.pt)")
++    ap.add_argument("--cpu_eval_order_prefix_check_json", default="", help="EXE-261106-54R §4: write CPU order/prefix parity check JSON and exit before loading Gemma")
+     ap.add_argument("--x5o47_ckpt", default="/home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/x5/bridge_X5O47.pt")
+     ap.add_argument("--oracle_latents", default="/home/shoon/cts_e1_s5/results_s7/oracle_latents.pt")
+     ap.add_argument("--work_dir", default="/home/shoon/cts_e1_s5/results_s7/cc_archive_20261030_step3")

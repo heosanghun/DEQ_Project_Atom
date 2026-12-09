@@ -1,0 +1,64 @@
+=== XC start 2026-10-26 00:05:10 launcher_sha 0c8be8308a1f20c7d80c290d944e481431715e8172d91e748f667a6ea29141c7 ===
+/          1147256832
+/home      2152611840
+g2v16_contrast_train.py: OK
+44c167889537dcc5d8e3a5a725bf52a25f135f5c7dda41b620bf08726d87ee5e  /tmp/cts_xc_stage/g2v16_contrast_train.py
+ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d  /tmp/cts_x_stage/g2v9_xattn.py
+524df1796848d6d435adbc742071244d7a3b9b0508102b9c77a6b6bea874acbc  /tmp/cts_x_stage/g2v9_train.py
+14e466006b9a29c4d30181c424f5e6fb9872c781d03c3313c71fc433f7c2f3b3  /tmp/cts_x_stage/g2v9_gen.py
+5172ad4a24e9e9f1de75c471ef0a35836f5296f60940c7c83b4245a5bf07dcae  /tmp/cts_x_stage/make_s0spec_x.py
+0c026ea2d7e863d3035a7918cec23dd83206794db7ea2c092ed3aa97c62fad69  results_s7/p6r/g2v9x5base/gen_Ctrain.jsonl
+005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a  results_s7/g2v2/zstar_zsrcinj_train1000.pt
+d43613d6b640b965c9c8a3d6ad422d7a8492fe0b0c2eed9a379064495c200433  results_s7/g2v2/zstar_zsrcinj_dev600.pt
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+[SMOKE] rc=0 00:05:49
+[DATA] items 16 of 993 | targets rows dup 0 empty 0 missing 0 | {'replaced': 341, 'appended': 651, 'skip_no_gold': 1, 'skip_no_target': 0, 'budget_truncated': 575, 'skip_answer_truncated': 0, 'finished_own': 437} | answer_weight 5
+[BRIDGE] layers [10, 20, 30, 40] of 42, params 20,971,524, center norm/slot 321.3
+[Step    0] loss 1.3529 ans_ce 6.9337 (n 4) gap 0.0000 gates [-0.0, -0.0, -0.0, -0.0] maxmem 21.9GiB (2s)
+[Step    4] loss 1.3649 ans_ce 6.9273 (n 4) gap -0.0253 gates [-0.001, -0.001, -0.0, 0.0] maxmem 27.4GiB (7s)
+[SAVE] /tmp/cts_xc/bridge_S.pt (84,549,695 bytes) updates 5 seq_trunc 0 skipped 0
+[SMOKE-CHECK] contrast_n 20 gap [0.0, -0.019580751657485962, 0.0038383007049560547, -0.006438612937927246, -0.02525925636291504]
+[TR-XC50] rc=0 00:47:51 [Step 1499] loss 0.1992 ans_ce 0.6808 (n 4) gap 1.8366 gates [0.003, 0.015, 0.048, 0.031] maxmem 37.1GiB (2486s)
+[TR-XC47] rc=0 00:47:57 [Step 1499] loss 0.2614 ans_ce 1.0376 (n 4) gap 1.1328 gates [-0.004, -0.012, -0.035, 0.031] maxmem 37.1GiB (2489s)
+[TR-XC49] rc=0 00:48:05 [Step 1499] loss 0.2413 ans_ce 0.8001 (n 4) gap 1.5742 gates [-0.002, -0.013, 0.061, 0.034] maxmem 37.1GiB (2497s)
+[GEN-XC50] rc=0 rows=600 03:51:14
+[GEN-XC47] rc=0 rows=600 03:53:52
+[GEN-XC49] rc=0 rows=600 03:58:46
+[GENS-XC47] rc=0 rows=600 06:55:17
+[GENS-XC50] rc=0 rows=600 06:55:42
+[GENS-XC49] rc=0 rows=600 07:10:34
+[CHECK-gen-XC47] rc=0 rows=600 unique_ids=600
+[CHECK-genB1-XC47] rc=0 rows=600 unique_ids=600
+[CHECK-gen-XC49] rc=0 rows=600 unique_ids=600
+[CHECK-genB1-XC49] rc=0 rows=600 unique_ids=600
+[CHECK-gen-XC50] rc=0 rows=600 unique_ids=600
+[CHECK-genB1-XC50] rc=0 rows=600 unique_ids=600
+[SPEC] 7
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] XC47: n 600 strict 81 lenient 95 boxed 285
+[S0] shuf_XC47: n 600 strict 71 lenient 88 boxed 284
+[S0] XC49: n 600 strict 55 lenient 64 boxed 341
+[S0] shuf_XC49: n 600 strict 58 lenient 70 boxed 315
+[S0] XC50: n 600 strict 73 lenient 84 boxed 282
+[S0] shuf_XC50: n 600 strict 62 lenient 84 boxed 277
+[S0-DONE] /tmp/cts_xc/xc_items.json
+4f238c6bc0b438106709f22824829cfbc73c79a0326d3a1ccb9ebf7c6d04354b  results_s7/p6r/g2v9xc/genB1_XC47.jsonl
+99dfa763211380e3299953ac2875e92369801b87152fbbb11bbf77a33f6577db  results_s7/p6r/g2v9xc/genB1_XC49.jsonl
+e944e49650d0fa2826f3f4dd90b17c821e83655f95e4c605894ec71418d7608a  results_s7/p6r/g2v9xc/genB1_XC50.jsonl
+b4f35578227723956dd8531da5aaed4c2c2454b3d0bc96a7692691d4659f1ede  results_s7/p6r/g2v9xc/gen_XC47.jsonl
+195af415bdad600d2463121251b51ee65acd1bcdbfe3ed341c0065b1d7d1d302  results_s7/p6r/g2v9xc/gen_XC49.jsonl
+662b6065f5fe5fc3a5d4cbc1ddc16308adbaf789f049994563a624c3fd3eaa25  results_s7/p6r/g2v9xc/gen_XC50.jsonl
+7724526f69288cf2a3c9aef8b22afda9d05af61aaa2716d64b7436359044d326  /tmp/cts_xc/xc_items.json
+4c338e6f39648b7ceed8b8706c992984d7c7bcbdf1ba6ea55a3f99d2d42413f8  /tmp/cts_xc/manifest_S.json
+78b1fe01992f70f34c98fb5d71dddfbe5396b4971cb7d6da5ad56ad4dd88c85e  /tmp/cts_xc/manifest_XC47.json
+1f524164d4c6793ef6dbdc67fe471817e0be565c1854a9e2ee5a19c579505e6e  /tmp/cts_xc/manifest_XC49.json
+cd4c2784ad9880028016f37d51cee5aaeac150d4616bdb2478e38d9b7067fd45  /tmp/cts_xc/manifest_XC50.json
+5c178b0920b6d2047457e8889349f6a12de9dcf2d667e393e78026d34c9796f7  /tmp/cts_xc/bridge_S.pt
+6efa1351c7c470aca06cd0426ef8cad37c60650ef953bc4b3a8ae7e3f47ea17b  /tmp/cts_xc/bridge_XC47.pt
+d0f768dfde8c088e1b39a2d2d6e11c7aa36613082d071ebaf4b8fdb39aa96067  /tmp/cts_xc/bridge_XC49.pt
+3c24aa1e73bd0c349063b3e4fdd4c308b7b72a8c2996cbb1843307b4a5b5b4fa  /tmp/cts_xc/bridge_XC50.pt
+/           806846464
+/home      2147966976
+=== XC end 2026-10-26 07:11:21 ===

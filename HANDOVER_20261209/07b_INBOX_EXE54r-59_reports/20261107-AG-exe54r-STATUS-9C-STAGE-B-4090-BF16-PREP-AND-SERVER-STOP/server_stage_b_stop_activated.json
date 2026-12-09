@@ -1,0 +1,21 @@
+{
+  "directive_commit": "350577d45145deb32b3f08801b12b8af2bf71012",
+  "executed_at_kst": "2026-11-07T00:28:39.561637+09:00",
+  "ssh_rc": 0,
+  "server_stage_b_autostart_enabled": false,
+  "polling_30min_disabled": true,
+  "remote_stop_files": [
+    {
+      "stop_path": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v8_r3/STOP",
+      "stop_exists": true,
+      "stop_content": "{\"stopped_by\": \"CC_350577d_STAGE_B_ON_4090\", \"ts_utc\": \"2026-11-06T15:28:48.592102+00:00\"}",
+      "stop_sha256": "9d38ec2a2c034375de37cbba79b403688af7a25cdae9bdb61e3b4fbed40ffdab"
+    },
+    {
+      "stop_path": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out_v8_r4/STOP",
+      "stop_exists": true,
+      "stop_content": "{\"stopped_by\": \"CC_350577d_STAGE_B_ON_4090\", \"ts_utc\": \"2026-11-06T15:28:48.592102+00:00\"}",
+      "stop_sha256": "9d38ec2a2c034375de37cbba79b403688af7a25cdae9bdb61e3b4fbed40ffdab"
+    }
+  ]
+}

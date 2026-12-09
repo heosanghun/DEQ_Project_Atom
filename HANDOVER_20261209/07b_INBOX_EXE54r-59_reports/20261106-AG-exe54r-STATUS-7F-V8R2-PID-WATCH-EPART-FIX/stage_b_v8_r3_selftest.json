@@ -1,0 +1,123 @@
+{
+  "generated_at_utc": "2026-11-06T08:16:35.955514+00:00",
+  "static_checks": {
+    "kill_command_count": 0,
+    "signal_flag_count": 0,
+    "nohup_direct_launch_count": 4,
+    "launcher_pid_reference_count": 10,
+    "watcher_wait_call_count": 5
+  },
+  "tests": {
+    "test1_pid_registration_and_release_gate": {
+      "case_1a_alive_launcher_pid_only": {
+        "rc": 1,
+        "released_entries": 0,
+        "launcher_pid_file_exists": true
+      },
+      "case_1b_corrupt_pid_file": {
+        "rc": 1,
+        "released_entries": 0
+      },
+      "case_1c_both_clean_exited": {
+        "rc": 0,
+        "released_entries": 1
+      }
+    },
+    "test2_watcher_lifecycle_and_stop_guard": {
+      "case_2a_watcher_death_during_wait": {
+        "wait_rc": 3,
+        "stop_created": true,
+        "stop_line": "[WATCHER_DEAD_DURING_WAIT] watcher_pid=99991 target_pid=6412 stage=stage4_zstarF ts=2026-11-06 17:16:56"
+      },
+      "case_2b_run_scoped_watcher_exit_flag": {
+        "prior_flags_ignored": true
+      },
+      "case_2c_resume_refuses_existing_stop": {
+        "rc": 1,
+        "stop_preserved": true
+      }
+    },
+    "test3_enc_provenance_positive_and_5_negative": {
+      "stop_chunk0_rc": 3,
+      "part0_items": 25,
+      "provenance_fields_present": [
+        "f_ids_sha256",
+        "script_sha256",
+        "model_snapshot_sha256",
+        "scale_s",
+        "shard_ids_sha256"
+      ],
+      "positive_resume_rc": 0,
+      "positive_resume_items": 50,
+      "positive_resume_max_abs_diff": 0.0,
+      "negative_rejection_cases": {
+        "f_ids_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta f_ids_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t3_enc\\neg_f_ids_sha256\\enc.pt.part0000.pt.meta.json: '0000000000000000000000000000000000000000000000000000000000000000' != '6d5c5fc2a4786ff215112f89ff361a53e797abe4cb7ff8101b83a5a3329777c1'"
+        },
+        "script_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta script_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t3_enc\\neg_script_sha256\\enc.pt.part0000.pt.meta.json: '1111111111111111111111111111111111111111111111111111111111111111' != '76bd560a1866a1700399a039e923fd513ae23dbc42e250815294e7d2c1fe8cc0'"
+        },
+        "model_snapshot_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta model_snapshot_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t3_enc\\neg_model_snapshot_sha256\\enc.pt.part0000.pt.meta.json: '2222222222222222222222222222222222222222222222222222222222222222' != 'fd61d4d4552f92c3d8f34fb68f871fc59fd4a4a4419b1911078b6fb9f6a67ed2'"
+        },
+        "scale_s": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta scale_s mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t3_enc\\neg_scale_s\\enc.pt.part0000.pt.meta.json: 9.999999 != 2.513243087120274"
+        },
+        "shard_ids_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta shard_ids_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t3_enc\\neg_shard_ids_sha256\\enc.pt.part0000.pt.meta.json: '3333333333333333333333333333333333333333333333333333333333333333' != '6d5c5fc2a4786ff215112f89ff361a53e797abe4cb7ff8101b83a5a3329777c1'"
+        }
+      }
+    },
+    "test4_zstar_provenance_positive_and_5_negative": {
+      "stop_chunk0_rc": 3,
+      "part0_items": 25,
+      "provenance_fields_present": [
+        "f_ids_sha256",
+        "script_sha256",
+        "model_snapshot_sha256",
+        "scale_s",
+        "shard_ids_sha256"
+      ],
+      "positive_resume_rc": 0,
+      "positive_resume_items": 50,
+      "positive_resume_max_abs_diff": 0.0,
+      "negative_rejection_cases": {
+        "f_ids_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta f_ids_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t4_zstar\\neg_f_ids_sha256\\zstar.pt.part0000.pt.meta.json: '0000000000000000000000000000000000000000000000000000000000000000' != '6d5c5fc2a4786ff215112f89ff361a53e797abe4cb7ff8101b83a5a3329777c1'"
+        },
+        "script_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta script_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t4_zstar\\neg_script_sha256\\zstar.pt.part0000.pt.meta.json: '1111111111111111111111111111111111111111111111111111111111111111' != '629c6b728abf60dc88c001afb778806f0faec48b4e3410048e38b6c939c088ae'"
+        },
+        "model_snapshot_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta model_snapshot_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t4_zstar\\neg_model_snapshot_sha256\\zstar.pt.part0000.pt.meta.json: '2222222222222222222222222222222222222222222222222222222222222222' != '617833f0e0cab35804c94015978edd8017ba1fc037e7f2c5901ba0644f5d86e7'"
+        },
+        "scale_s": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta scale_s mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t4_zstar\\neg_scale_s\\zstar.pt.part0000.pt.meta.json: 9.999999 != 2.513243087120274"
+        },
+        "shard_ids_sha256": {
+          "rc": 1,
+          "rejected": true,
+          "error_excerpt": "ValueError: part meta shard_ids_sha256 mismatch in C:\\Users\\Sims\\AppData\\Local\\Temp\\stage_b_v8_r3_test_wlifctgb\\t4_zstar\\neg_shard_ids_sha256\\zstar.pt.part0000.pt.meta.json: '3333333333333333333333333333333333333333333333333333333333333333' != '6d5c5fc2a4786ff215112f89ff361a53e797abe4cb7ff8101b83a5a3329777c1'"
+        }
+      }
+    }
+  }
+}

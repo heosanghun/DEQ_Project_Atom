@@ -1,0 +1,351 @@
+{
+  "report_file": "STATUS-EXE54R-14B-SHA-ERRATA.md",
+  "report_sha256": "bf47a8ea4eeee705c75219059afd36219cba0c3cc9f568c04b8f7a3cf1fc6ac4",
+  "citation_count": 48,
+  "citations": [
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/meta/cc_judgment_commit",
+      "raw_value": "b69222bca7699cd409e8fd6a0bf995a648546778",
+      "rendered": "b69222bca7699cd409e8fd6a0bf995a648546778"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_h1_canonical_judgment_md_sha256",
+      "raw_value": "93898b700d22b4cb3291b7fa8dc07aa55562bad5754d45824603795d6cc60f6e",
+      "rendered": "93898b700d22b4cb3291b7fa8dc07aa55562bad5754d45824603795d6cc60f6e"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/meta/status14_commit",
+      "raw_value": "0952483d3acb5337f2fbb1d99925117bf7d40218",
+      "rendered": "0952483d3acb5337f2fbb1d99925117bf7d40218"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/computed_from_disk_sha256",
+      "raw_value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/matches_cc_measured_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/item_id",
+      "raw_value": 3304,
+      "rendered": "3304"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/order_index",
+      "raw_value": 232,
+      "rendered": "232"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/gpu_4090_standby_s4_3/active_gpu_jobs_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/gpu_4090_standby_s4_3/new_gpu_work_started_int",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/status14_transcribed_sha256",
+      "raw_value": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11",
+      "rendered": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/computed_from_disk_sha256",
+      "raw_value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/f_ids_sha256",
+      "raw_value": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "rendered": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/in_f_ids_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/gpu_4090_standby_s4_3/active_gpu_jobs_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/file_name",
+      "raw_value": "EXE-261106-54R-FRESH-SPLIT-Z-CONFIRM.md",
+      "rendered": "EXE-261106-54R-FRESH-SPLIT-Z-CONFIRM.md"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/status14_transcribed_sha256",
+      "raw_value": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11",
+      "rendered": "ce4dfad7b177960cd6d03f88b947431bfb44a5293023c15023c150283a097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/computed_from_disk_sha256",
+      "raw_value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/matches_cc_measured_int",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_stage_b_4090_md_sha256",
+      "raw_value": "454f099d2188c5f0ef32357811f0a43b1233c13bc7dc26614a036fa879188fd0",
+      "rendered": "454f099d2188c5f0ef32357811f0a43b1233c13bc7dc26614a036fa879188fd0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_canonical_grading_md_sha256",
+      "raw_value": "d57db83cbb937dac03b31e7f4c617dbe377bfbdf9299534593634a8a863e9854",
+      "rendered": "d57db83cbb937dac03b31e7f4c617dbe377bfbdf9299534593634a8a863e9854"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_dev25_reconcile_md_sha256",
+      "raw_value": "e45fd6debabaeea0e06cf4133062a1490aa4a75e9e899381eddd550a97bea229",
+      "rendered": "e45fd6debabaeea0e06cf4133062a1490aa4a75e9e899381eddd550a97bea229"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_e_fp32_after_diag_md_sha256",
+      "raw_value": "c9eae766f5c03d01369376bb633736499dac447700bbbc1e48122e46e9a2ed46",
+      "rendered": "c9eae766f5c03d01369376bb633736499dac447700bbbc1e48122e46e9a2ed46"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_h1_relaunch_md_sha256",
+      "raw_value": "4343e770ebde47661779c2db4fd3808785cc211dc69d850f9573d4bd42f24631",
+      "rendered": "4343e770ebde47661779c2db4fd3808785cc211dc69d850f9573d4bd42f24631"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/decision_h1_canonical_judgment_md_sha256",
+      "raw_value": "93898b700d22b4cb3291b7fa8dc07aa55562bad5754d45824603795d6cc60f6e",
+      "rendered": "93898b700d22b4cb3291b7fa8dc07aa55562bad5754d45824603795d6cc60f6e"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/cc_recompute_py_sha256",
+      "raw_value": "b56ff22d611b9e14a687016e54ffb448a8ef4ae907227119bb29a822882bc035",
+      "rendered": "b56ff22d611b9e14a687016e54ffb448a8ef4ae907227119bb29a822882bc035"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/cc_recompute_out_sha256",
+      "raw_value": "d5856fe2c453def41de0a82b9d70dd83d57770128faf61977352a58591ca40dd",
+      "rendered": "d5856fe2c453def41de0a82b9d70dd83d57770128faf61977352a58591ca40dd"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/row_label",
+      "raw_value": "row5_R_Z_shuffled_seed2047",
+      "rendered": "row5_R_Z_shuffled_seed2047"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/item_id",
+      "raw_value": 3304,
+      "rendered": "3304"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/order_index",
+      "raw_value": 232,
+      "rendered": "232"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/server_flags",
+      "raw_value": [
+        1,
+        1,
+        1
+      ],
+      "rendered": "[1, 1, 1]"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/local_flags",
+      "raw_value": [
+        0,
+        0,
+        1
+      ],
+      "rendered": "[0, 0, 1]"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/gold_answer",
+      "raw_value": "125\\%",
+      "rendered": "125\\%"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/gen_tokens",
+      "raw_value": 155,
+      "rendered": "155"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/extracted_last_boxed",
+      "raw_value": "\\frac{5}{4}",
+      "rendered": "\\frac{5}{4}"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/server_platform",
+      "raw_value": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35",
+      "rendered": "Linux-6.8.0-51-generic-x86_64-with-glibc2.35"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/server_python_version",
+      "raw_value": "3.12.13",
+      "rendered": "3.12.13"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/server_sympy_version",
+      "raw_value": "1.14.0",
+      "rendered": "1.14.0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/local_platform",
+      "raw_value": "Windows-11-10.0.26200-SP0",
+      "rendered": "Windows-11-10.0.26200-SP0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/local_python_version",
+      "raw_value": "3.13.3",
+      "rendered": "3.13.3"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/local_math_verify_version",
+      "raw_value": "0.9.0",
+      "rendered": "0.9.0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/local_sympy_version",
+      "raw_value": "1.14.0",
+      "rendered": "1.14.0"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/local_antlr4_version",
+      "raw_value": "4.9.3",
+      "rendered": "4.9.3"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/computed_from_disk_sha256",
+      "raw_value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/status14_grade_out_sha256",
+      "raw_value": "35c2cb8e0e03fa0435be7bec2064bd4b034280301f429e226b106d4916adb72c",
+      "rendered": "35c2cb8e0e03fa0435be7bec2064bd4b034280301f429e226b106d4916adb72c"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/sha256_errata_s3/computed_from_disk_sha256",
+      "raw_value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/item_id",
+      "raw_value": 3304,
+      "rendered": "3304"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/gold_answer",
+      "raw_value": "125\\%",
+      "rendered": "125\\%"
+    },
+    {
+      "source_file": "status14b_sha_errata_manifest.json",
+      "source_sha256": "ce0505b020b389613f42835e778b13ad2661d359f1043a45a8e85c432460901e",
+      "json_pointer": "/item_3304_diag/extracted_last_boxed",
+      "raw_value": "\\frac{5}{4}",
+      "rendered": "\\frac{5}{4}"
+    }
+  ]
+}

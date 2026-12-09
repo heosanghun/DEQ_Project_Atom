@@ -1,0 +1,33 @@
+[LOCAL-SHIM] posix: math-verify signal.alarm timeout kept
+Timeout during comparison
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2047 order_idx=213 item_id=4595 events=1 elapsed_s=5.048 flags=[0, 0, 0]
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2047 order_idx=450 item_id=3515 events=1 elapsed_s=5.129 flags=[0, 0, 0]
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2047 order_idx=675 item_id=3444 events=1 elapsed_s=5.013 flags=[0, 0, 0]
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2047 order_idx=1058 item_id=4681 events=1 elapsed_s=5.031 flags=[0, 0, 0]
+[S0] row6_R_P_const_seed2047: n 1200 strict 171 lenient 195 boxed 776 timeout_items 4 ids=[4595, 3515, 3444, 4681] row_elapsed_s=27.797
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2049 order_idx=786 item_id=3544 events=1 elapsed_s=5.005 flags=[0, 0, 0]
+[S0] row6_R_P_const_seed2049: n 1200 strict 181 lenient 196 boxed 864 timeout_items 1 ids=[3544] row_elapsed_s=10.522
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2050 order_idx=213 item_id=4595 events=1 elapsed_s=5.01 flags=[0, 0, 0]
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row6_R_P_const_seed2050 order_idx=786 item_id=3544 events=1 elapsed_s=5.005 flags=[0, 0, 0]
+[S0] row6_R_P_const_seed2050: n 1200 strict 191 lenient 208 boxed 812 timeout_items 2 ids=[4595, 3544] row_elapsed_s=15.921
+[S0] row4_R_Z_matched_seed2047: n 1200 strict 160 lenient 180 boxed 918 timeout_items 0 ids=[] row_elapsed_s=5.956
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row5_R_Z_shuffled_seed2047 order_idx=213 item_id=4595 events=1 elapsed_s=5.006 flags=[0, 0, 0]
+[S0] row5_R_Z_shuffled_seed2047: n 1200 strict 139 lenient 154 boxed 915 timeout_items 1 ids=[4595] row_elapsed_s=10.492
+[S0] row4_R_Z_matched_seed2049: n 1200 strict 186 lenient 194 boxed 919 timeout_items 0 ids=[] row_elapsed_s=5.719
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row5_R_Z_shuffled_seed2049 order_idx=39 item_id=2598 events=1 elapsed_s=5.005 flags=[0, 0, 0]
+Timeout during comparison
+[S0-ITEM-TIMEOUT] row5_R_Z_shuffled_seed2049 order_idx=786 item_id=3544 events=1 elapsed_s=5.004 flags=[0, 0, 0]
+[S0] row5_R_Z_shuffled_seed2049: n 1200 strict 156 lenient 165 boxed 917 timeout_items 2 ids=[2598, 3544] row_elapsed_s=15.562
+[S0] row4_R_Z_matched_seed2050: n 1200 strict 175 lenient 190 boxed 944 timeout_items 0 ids=[] row_elapsed_s=5.438
+[S0] row5_R_Z_shuffled_seed2050: n 1200 strict 174 lenient 188 boxed 955 timeout_items 0 ids=[] row_elapsed_s=5.719
+[S0] row1_pure_seed2047: n 1200 strict 174 lenient 215 boxed 480 timeout_items 0 ids=[] row_elapsed_s=6.6
+[S0-DONE] grade_out_10rows_f1200_exe54r_server_linux_v1.json timeouts_sidecar: grade_out_10rows_f1200_exe54r_server_linux_v1.json.timeouts.json

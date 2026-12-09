@@ -1,0 +1,787 @@
+{
+  "report_file": "STATUS-EXE54R-3-CC-8214A7B-REMEDIATION.md",
+  "report_sha256": "54d35e0879b32e4847ded61cd12b2991c08cbfd2fcc76a39afd57528cf6c85fe",
+  "citations_count": 130,
+  "citations": [
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "status2_commit",
+      "raw_value": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e",
+      "rendered": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.n_items",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "status2_report_sha256",
+      "raw_value": "f11f21172ef5de0a4a36787e9653980f5ca65df0d2de5fa8f2a9404d43274788",
+      "rendered": "f11f21172ef5de0a4a36787e9653980f5ca65df0d2de5fa8f2a9404d43274788"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_commit",
+      "raw_value": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0",
+      "rendered": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_path",
+      "raw_value": "INBOX/20261025-0210-CC-x8a-rootcause/NOTE-CC-EXE54R-F-PRIOR-USE-HOLD-C-20261106.md",
+      "rendered": "INBOX/20261025-0210-CC-x8a-rootcause/NOTE-CC-EXE54R-F-PRIOR-USE-HOLD-C-20261106.md"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_sha256",
+      "raw_value": "0b7ad518fdd85cb35ab2bb7b4a3266d0985e5b4fbbc920b2c0bb02ec0a1132c3",
+      "rendered": "0b7ad518fdd85cb35ab2bb7b4a3266d0985e5b4fbbc920b2c0bb02ec0a1132c3"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "codex_delta_commit",
+      "raw_value": "c8673cbb60154120481dbd7ef704a117d894ff70",
+      "rendered": "c8673cbb60154120481dbd7ef704a117d894ff70"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "codex_delta_reply_sha256",
+      "raw_value": "c49aa9522751e8a6ed99fd29d7dba0431f4bfe68e82c9df809f45110289532a5",
+      "rendered": "c49aa9522751e8a6ed99fd29d7dba0431f4bfe68e82c9df809f45110289532a5"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.enc_dev25_log_file",
+      "raw_value": "stage_b_dev25_enc31_run.log",
+      "rendered": "stage_b_dev25_enc31_run.log"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.zstar_dev25_log_file",
+      "raw_value": "stage_b_dev25_zstar_run.log",
+      "rendered": "stage_b_dev25_zstar_run.log"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_commit",
+      "raw_value": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0",
+      "rendered": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "status2_commit",
+      "raw_value": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e",
+      "rendered": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_max",
+      "raw_value": 0.01862362,
+      "rendered": "0.01862362"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_threshold",
+      "raw_value": 0.001,
+      "rendered": "0.001"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.gemma4_e4b_total_fp32_gib",
+      "raw_value": 29.79,
+      "rendered": "29.79"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.rtx4090_total_vram_gib",
+      "raw_value": 23.99,
+      "rendered": "23.99"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.winerror_code",
+      "raw_value": 1455,
+      "rendered": "1455"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_s7_x_series_step3_exposure_pool1758",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_fresh_m7_eval_exposure_pool1758",
+      "raw_value": 1758,
+      "rendered": "1758"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_fresh_m7_eval_exposure_f1200",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_discrepancy_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_total_checks_count",
+      "raw_value": 9,
+      "rendered": "9"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.enc_dev25_pt_sha256",
+      "raw_value": "fe08ecfba579c6262d62a3e3ba77c12d211629c1dbc0dc785b0a0bfa8be2b588",
+      "rendered": "fe08ecfba579c6262d62a3e3ba77c12d211629c1dbc0dc785b0a0bfa8be2b588"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.enc_dev25_meta_json_sha256",
+      "raw_value": "974390526eef27ec39a125a90634ba28a759334d8dfe44ae31e1bd91883f6ec8",
+      "rendered": "974390526eef27ec39a125a90634ba28a759334d8dfe44ae31e1bd91883f6ec8"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.dev25_ids_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.first_key",
+      "raw_value": "q0006",
+      "rendered": "q0006"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.last_key",
+      "raw_value": "q0226",
+      "rendered": "q0226"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.verified_key_shape_dtype_and_record_id_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.dev25_ids_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "source_data.total_items",
+      "raw_value": 5000,
+      "rendered": "5000"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.s5_heldout_80_sha256",
+      "raw_value": "27899edbea218b46bc0a5caabada4eb1c1c9dcc17772c001de43374cb208b8c5",
+      "rendered": "27899edbea218b46bc0a5caabada4eb1c1c9dcc17772c001de43374cb208b8c5"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.s5_heldout_80_count",
+      "raw_value": 80,
+      "rendered": "80"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.remaining_after_id_exclusion",
+      "raw_value": 1758,
+      "rendered": "1758"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.strict_1758_only_f_ids_sha256",
+      "raw_value": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "rendered": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.strict_1758_only_matches_f_ids_json",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.enc_dev25_meta_json_sha256",
+      "raw_value": "974390526eef27ec39a125a90634ba28a759334d8dfe44ae31e1bd91883f6ec8",
+      "rendered": "974390526eef27ec39a125a90634ba28a759334d8dfe44ae31e1bd91883f6ec8"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.enc_dev25_log_file",
+      "raw_value": "stage_b_dev25_enc31_run.log",
+      "rendered": "stage_b_dev25_enc31_run.log"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.enc_dev25_log_sha256",
+      "raw_value": "7066a093302b3cf8dd048ff8df16ca392aa9313e7c873859db414d6f90029d18",
+      "rendered": "7066a093302b3cf8dd048ff8df16ca392aa9313e7c873859db414d6f90029d18"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.zstar_dev25_log_file",
+      "raw_value": "stage_b_dev25_zstar_run.log",
+      "rendered": "stage_b_dev25_zstar_run.log"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.zstar_dev25_log_sha256",
+      "raw_value": "907fe8999612fd52a9ce43ff76e4e2bf15cf0a4af13b3c97c5ef34f7d08b2604",
+      "rendered": "907fe8999612fd52a9ce43ff76e4e2bf15cf0a4af13b3c97c5ef34f7d08b2604"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_server_json_union_path",
+      "raw_value": "shared/reports/g2v4dev/g2v4b_server_json_union.json",
+      "rendered": "shared/reports/g2v4dev/g2v4b_server_json_union.json"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_server_json_union_sha256",
+      "raw_value": "cd7c8f1f94ca2df2ccee1cf750c783f03514bc88a1a31baf41b79eb200d4fde2",
+      "rendered": "cd7c8f1f94ca2df2ccee1cf750c783f03514bc88a1a31baf41b79eb200d4fde2"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_server_json_union_count",
+      "raw_value": 3240,
+      "rendered": "3240"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.g2v2_exclude_count",
+      "raw_value": 2242,
+      "rendered": "2242"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.g2v2_fresh1000_count",
+      "raw_value": 1000,
+      "rendered": "1000"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.total_unique_excluded_ids",
+      "raw_value": 3242,
+      "rendered": "3242"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_server_json_union_is_subset_of_local_3242",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_excl_total_count",
+      "raw_value": 3242,
+      "rendered": "3242"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_server_json_union_overlap_pool1758",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_server_json_union_overlap_f1200",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_fresh_json_documented_in",
+      "raw_value": "shared/reports/RESULT-G2v4-confirm.md:L5",
+      "rendered": "shared/reports/RESULT-G2v4-confirm.md:L5"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4_select_script_path",
+      "raw_value": "scripts/g2v4_select_fresh_v2.py",
+      "rendered": "scripts/g2v4_select_fresh_v2.py"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_fresh_json_documented_sha256_prefix",
+      "raw_value": "de150ca09d15",
+      "rendered": "de150ca09d15"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_fresh_json_report_sha256",
+      "raw_value": "2204b72f678b58045b1069c2b24ae73a7cc8bb2f8669037ed90c20e178597a0b",
+      "rendered": "2204b72f678b58045b1069c2b24ae73a7cc8bb2f8669037ed90c20e178597a0b"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_fresh_m7_eval_exposure_pool1758",
+      "raw_value": 1758,
+      "rendered": "1758"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.g2v4b_excl_total_count",
+      "raw_value": 3242,
+      "rendered": "3242"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_fresh_m7_eval_exposure_pool1758",
+      "raw_value": 1758,
+      "rendered": "1758"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_g2v4b_fresh_m7_eval_exposure_f1200",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "codex_be9ca18_programmatic_followup.inbox_jsonl_files_scanned_count",
+      "raw_value": 247,
+      "rendered": "247"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.s7_train_993_count",
+      "raw_value": 993,
+      "rendered": "993"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.p6_item_order_dev600_count",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_s7_x_series_step3_exposure_pool1758",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_s7_x_series_step3_exposure_f1200",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_total_checks_count",
+      "raw_value": 9,
+      "rendered": "9"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_passed_checks_count",
+      "raw_value": 9,
+      "rendered": "9"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_total_checks_count",
+      "raw_value": 9,
+      "rendered": "9"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_1_exposure_and_g2v4_distinction.computed_discrepancy_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.enc_dev25_pt_sha256",
+      "raw_value": "fe08ecfba579c6262d62a3e3ba77c12d211629c1dbc0dc785b0a0bfa8be2b588",
+      "rendered": "fe08ecfba579c6262d62a3e3ba77c12d211629c1dbc0dc785b0a0bfa8be2b588"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.enc_dev25_meta_json_sha256",
+      "raw_value": "974390526eef27ec39a125a90634ba28a759334d8dfe44ae31e1bd91883f6ec8",
+      "rendered": "974390526eef27ec39a125a90634ba28a759334d8dfe44ae31e1bd91883f6ec8"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.dev25_ids_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.dev25_ids_sha256",
+      "raw_value": "7de09940d1e4f33285b85af507dad95065115af54a3b509e72b8644df026a3e1",
+      "rendered": "7de09940d1e4f33285b85af507dad95065115af54a3b509e72b8644df026a3e1"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.enc_dev25_latents_key_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.first_key",
+      "raw_value": "q0006",
+      "rendered": "q0006"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.last_key",
+      "raw_value": "q0226",
+      "rendered": "q0226"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.exact_key_order_match",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.verified_key_shape_dtype_and_record_id_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.dev25_ids_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_2_stage_b_index_to_key_measurement.encF_and_zstarF_status",
+      "raw_value": "not_generated_paused_at_stage_b_stop_point_1",
+      "rendered": "not_generated_paused_at_stage_b_stop_point_1"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.s5_heldout_80_sha256",
+      "raw_value": "27899edbea218b46bc0a5caabada4eb1c1c9dcc17772c001de43374cb208b8c5",
+      "rendered": "27899edbea218b46bc0a5caabada4eb1c1c9dcc17772c001de43374cb208b8c5"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.s5_heldout_80_count",
+      "raw_value": 80,
+      "rendered": "80"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_in_5000_source_count",
+      "raw_value": 80,
+      "rendered": "80"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_in_g2v2_exclude_count",
+      "raw_value": 80,
+      "rendered": "80"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.s5_heldout_80_count",
+      "raw_value": 80,
+      "rendered": "80"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_newly_excluded_marginal_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.s5_heldout_80_count",
+      "raw_value": 80,
+      "rendered": "80"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_in_pool1758_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_in_f1200_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.stage_a_script_all_5000_id_check_lines",
+      "raw_value": "L229-L240",
+      "rendered": "L229-L240"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.stage_a_script_all_5000_boxed_none_check_lines",
+      "raw_value": "L257-L261",
+      "rendered": "L257-L261"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "eligibility_summary.full_5000_no_gold_box_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_prompt_or_gold_printed_or_saved",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.stage_a_script_pool1758_only_tokenization_lines",
+      "raw_value": "L274-L310",
+      "rendered": "L274-L310"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT/stage_a_f_extraction_manifest.json",
+      "json_path": "exclusion_summary.remaining_after_id_exclusion",
+      "raw_value": 1758,
+      "rendered": "1758"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.heldout80_passed_to_ao2_or_sol1_tokenizer_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.strict_1758_only_eligible_count",
+      "raw_value": 1758,
+      "rendered": "1758"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.strict_1758_only_f_ids_sha256",
+      "raw_value": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "rendered": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_3_boxed_and_heldout80_scope.strict_1758_only_matches_f_ids_json",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.enc_dev25_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.enc_dev25_log_file",
+      "raw_value": "stage_b_dev25_enc31_run.log",
+      "rendered": "stage_b_dev25_enc31_run.log"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.enc_dev25_log_sha256",
+      "raw_value": "7066a093302b3cf8dd048ff8df16ca392aa9313e7c873859db414d6f90029d18",
+      "rendered": "7066a093302b3cf8dd048ff8df16ca392aa9313e7c873859db414d6f90029d18"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.zstar_dev25_exit_code",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.zstar_dev25_log_file",
+      "raw_value": "stage_b_dev25_zstar_run.log",
+      "rendered": "stage_b_dev25_zstar_run.log"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "remediation_4_stage_b_execution_logs_and_argv.zstar_dev25_log_sha256",
+      "raw_value": "907fe8999612fd52a9ce43ff76e4e2bf15cf0a4af13b3c97c5ef34f7d08b2604",
+      "rendered": "907fe8999612fd52a9ce43ff76e4e2bf15cf0a4af13b3c97c5ef34f7d08b2604"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.n_items",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.token_ids_sha256_match_count",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.token_ids_sha256_total",
+      "raw_value": 25,
+      "rendered": "25"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_cosine_sim_min",
+      "raw_value": 0.99982657,
+      "rendered": "0.99982657"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_cosine_sim_max",
+      "raw_value": 0.99991392,
+      "rendered": "0.99991392"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.server_torch_version",
+      "raw_value": "2.11.0+cu128",
+      "rendered": "2.11.0+cu128"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.local_torch_version",
+      "raw_value": "2.7.1+cu118",
+      "rendered": "2.7.1+cu118"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_max",
+      "raw_value": 0.01862362,
+      "rendered": "0.01862362"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_threshold",
+      "raw_value": 0.001,
+      "rendered": "0.001"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.gemma4_e4b_total_fp32_gib",
+      "raw_value": 29.79,
+      "rendered": "29.79"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.gemma4_e4b_lm_only_fp32_gib",
+      "raw_value": 28.01,
+      "rendered": "28.01"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.rtx4090_total_vram_gib",
+      "raw_value": 23.99,
+      "rendered": "23.99"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.winerror_code",
+      "raw_value": 1455,
+      "rendered": "1455"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_commit",
+      "raw_value": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0",
+      "rendered": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "status2_commit",
+      "raw_value": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e",
+      "rendered": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_max",
+      "raw_value": 0.01862362,
+      "rendered": "0.01862362"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_threshold",
+      "raw_value": 0.001,
+      "rendered": "0.001"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.winerror_code",
+      "raw_value": 1455,
+      "rendered": "1455"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_commit",
+      "raw_value": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0",
+      "rendered": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "cc_note_commit",
+      "raw_value": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0",
+      "rendered": "8214a7b9d9a9593c65ddc33877d0b3a107657ed0"
+    },
+    {
+      "file": "status3_cc_8214a7b_remediation_manifest.json",
+      "json_path": "status2_commit",
+      "raw_value": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e",
+      "rendered": "cf29c1b0ebdbc5b25281e89a04357ce3c5e2fa8e"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_min",
+      "raw_value": 0.01312089,
+      "rendered": "0.01312089"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_rel_l2_max",
+      "raw_value": 0.01862362,
+      "rendered": "0.01862362"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_cosine_sim_min",
+      "raw_value": 0.99982657,
+      "rendered": "0.99982657"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_e_repro.e_cosine_sim_max",
+      "raw_value": 0.99991392,
+      "rendered": "0.99991392"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.gemma4_e4b_lm_only_bf16_gib",
+      "raw_value": 14.0,
+      "rendered": "14.0"
+    },
+    {
+      "file": "../20261106-AG-exe54r-STATUS-2-STAGE-B-REPRO-25/stage_b_repro25_and_stage_c_cpu_manifest.json",
+      "json_path": "stage_b_dev25_z_repro.m1_final_frozen_fp32_lora_cts_tensors_mib",
+      "raw_value": 66.26,
+      "rendered": "66.26"
+    }
+  ]
+}

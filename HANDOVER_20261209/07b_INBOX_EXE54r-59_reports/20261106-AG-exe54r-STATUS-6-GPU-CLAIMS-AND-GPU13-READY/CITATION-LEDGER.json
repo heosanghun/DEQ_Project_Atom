@@ -1,0 +1,424 @@
+{
+  "report_file": "STATUS-EXE54R-6-GPU-CLAIMS-CHECK-AND-GPU13-STAGE.md",
+  "report_sha256": "558b2bb018cc3b8337242afe7922e42909c955f5e2787c8dab921d48cb939631",
+  "cite_script_file": "cite_exe54r_status6_gpu_claims_and_gpu13_ready.py",
+  "cite_script_sha256": "0b377e08896e2728a87a50add57c3fa7fff6a36fb0705a5d43fe7e5e02f4621f",
+  "manifest_file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+  "manifest_sha256": "499d0338b5f3795dc0bf41af8e505f4c165d9121e1c1b099060d3b0040f54d2e",
+  "citations_count": 59,
+  "citations": [
+    {
+      "index": 1,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 2,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.pci_bus_id",
+      "raw_value": "00000000:72:00.0",
+      "rendered": "00000000:72:00.0"
+    },
+    {
+      "index": 3,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 4,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 5,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 6,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.pci_bus_id",
+      "raw_value": "00000000:77:00.0",
+      "rendered": "00000000:77:00.0"
+    },
+    {
+      "index": 7,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 8,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 9,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_claimed_at",
+      "raw_value": "2026-10-30T00:03+09:00",
+      "rendered": "2026-10-30T00:03+09:00"
+    },
+    {
+      "index": 10,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_gpu_index_field",
+      "raw_value": "4,5,1,3,6,7",
+      "rendered": "4,5,1,3,6,7"
+    },
+    {
+      "index": 11,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.num_shards",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 12,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.sftp_upload_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 13,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 14,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 15,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 16,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 17,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.check_output_sha256",
+      "raw_value": "2ba3e95f04e809d3ec3a6aa3731c0721a6d58db38c928ecb4b1269ca73a022d7",
+      "rendered": "2ba3e95f04e809d3ec3a6aa3731c0721a6d58db38c928ecb4b1269ca73a022d7"
+    },
+    {
+      "index": 18,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 19,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 20,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.num_shards",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 21,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.exe54r_stage_b_server_v3_gpu13_lines",
+      "raw_value": 203,
+      "rendered": "203"
+    },
+    {
+      "index": 22,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.exe54r_stage_b_server_v3_gpu13_sha256",
+      "raw_value": "4a59802b88a2b5709c0ac276b1f999e37c0b13774a841ec5d42c664b4d521ddd",
+      "rendered": "4a59802b88a2b5709c0ac276b1f999e37c0b13774a841ec5d42c664b4d521ddd"
+    },
+    {
+      "index": 23,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.merge_and_manifest_f1200_server_v2_lines",
+      "raw_value": 158,
+      "rendered": "158"
+    },
+    {
+      "index": 24,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.merge_and_manifest_f1200_server_v2_sha256",
+      "raw_value": "be140cfa7784c028bd1b8916dd9e827e65e46e1a7ad117090f9693429fd0cee6",
+      "rendered": "be140cfa7784c028bd1b8916dd9e827e65e46e1a7ad117090f9693429fd0cee6"
+    },
+    {
+      "index": 25,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.sha256sums_stage_b_v3_gpu13_sha256",
+      "raw_value": "1dce5e66185907db97eda53bccff82830dc8a5e7503883ea3ff01d2715cb6829",
+      "rendered": "1dce5e66185907db97eda53bccff82830dc8a5e7503883ea3ff01d2715cb6829"
+    },
+    {
+      "index": 26,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 27,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_uuid",
+      "raw_value": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+      "rendered": "GPU-9410691f-6857-1642-ec7c-7596970e2f48"
+    },
+    {
+      "index": 28,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.pci_bus_id",
+      "raw_value": "00000000:72:00.0",
+      "rendered": "00000000:72:00.0"
+    },
+    {
+      "index": 29,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 30,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 31,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 32,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.listed_in_gpu_claims_md",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 33,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 34,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_uuid",
+      "raw_value": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+      "rendered": "GPU-a9fed959-7113-e747-dac4-a515ac50c160"
+    },
+    {
+      "index": 35,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.pci_bus_id",
+      "raw_value": "00000000:77:00.0",
+      "rendered": "00000000:77:00.0"
+    },
+    {
+      "index": 36,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 37,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 38,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 39,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.listed_in_gpu_claims_md",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 40,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "directive.lines",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "index": 41,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "directive.bytes",
+      "raw_value": 2048,
+      "rendered": "2048"
+    },
+    {
+      "index": 42,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.claims_entries_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 43,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_claimed_at",
+      "raw_value": "2026-10-30T00:03+09:00",
+      "rendered": "2026-10-30T00:03+09:00"
+    },
+    {
+      "index": 44,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_gpu_index_field",
+      "raw_value": "4,5,1,3,6,7",
+      "rendered": "4,5,1,3,6,7"
+    },
+    {
+      "index": 45,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.stopped_before_gpu_start_per_d29e254_sec2_3",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 46,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.num_shards",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 47,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.dev25_shard0_items",
+      "raw_value": 13,
+      "rendered": "13"
+    },
+    {
+      "index": 48,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.dev25_shard1_items",
+      "raw_value": 12,
+      "rendered": "12"
+    },
+    {
+      "index": 49,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.items_per_f_shard",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 50,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "staged_v3_gpu13_files.sftp_upload_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 51,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_gpu_index_field",
+      "raw_value": "4,5,1,3,6,7",
+      "rendered": "4,5,1,3,6,7"
+    },
+    {
+      "index": 52,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 53,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 54,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 55,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 56,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_gpu_index_field",
+      "raw_value": "4,5,1,3,6,7",
+      "rendered": "4,5,1,3,6,7"
+    },
+    {
+      "index": 57,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_claims_inspection.conflicting_claim_release_when",
+      "raw_value": "on request / after runs finish",
+      "rendered": "on request / after runs finish"
+    },
+    {
+      "index": 58,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.0.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 59,
+      "file": "status6_gpu_claims_and_gpu13_ready_manifest.json",
+      "json_path": "gpu_1_and_3_live_status.1.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    }
+  ]
+}

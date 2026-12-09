@@ -1,0 +1,16 @@
+--- run_h1_6rows_and_grade_v3r1.py
++++ run_h1_6rows_and_grade_v3r2.py
+@@ -80,11 +80,12 @@
+         raise ValueError(f"zstarF.pt SHA256 mismatch on disk: {sha256_file(zstarf_path)} != {zstarf_sha}")
+ 
+     gpu_uuid = get_local_4090_uuid()
+-    run_id = "f1200_exe54r_r1"
++    run_id = "f1200_exe54r_r2"
+     rows_arg = "row4_R_Z_matched,row5_R_Z_shuffled"
+     rows_tag = "row4_R_Z_matched_row5_R_Z_shuffled"
+ 
+     env = os.environ.copy()
++    env.pop("PYTHONPATH", None)
+     env["PYTHONUTF8"] = "1"
+     env["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
+     env["CUDA_VISIBLE_DEVICES"] = gpu_uuid

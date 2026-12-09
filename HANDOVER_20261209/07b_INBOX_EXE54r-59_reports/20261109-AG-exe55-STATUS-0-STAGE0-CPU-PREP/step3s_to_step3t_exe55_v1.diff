@@ -1,0 +1,875 @@
+--- step3_rgate_gradckpt_eval_memfix.py
++++ step3t_rgate_gradckpt_eval_memfix_exe55_v1.py
+@@ -63,13 +63,16 @@
+ EXPECTED_STEP3S_ELIGIBLE_IDS_SHA256 = "cc1e35fb577a081db3384238cc6b837f7816b03d50e945be963049682cc8f72d"
+ EXPECTED_STEP3S_EXCLUDED_LENGTH_SHA256 = "0ae91b246828d5429f5f7a62756cd6f33a9e80498d030d36adf08baea5be0248"
+ EXPECTED_STEP3S_SKIPPED_ALL_SHA256 = "607627fab24861b47383d094319d96f9209ac541722752db13f8643ba66713ef"
++EXPECTED_TRAIN992_ELIGIBLE_IDS_SHA256 = "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91"
++EXPECTED_TRAIN992_EXCLUDED_LENGTH_SHA256 = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
++EXPECTED_TRAIN992_SKIPPED_ALL_SHA256 = "6c0a214658d21b607703095b4506a227b6abbcde55913eb07701d9e0fa1dc12a"
+ EXPECTED_STEP3S_DECODE_CONTRACT = {"do_sample": False, "max_new_tokens": 512, "eos_stop_ids": [1, 106]}
+ 
+ STEP3_SEEDS = (2047, 2049, 2050)
+ STEP3_LAYERS = [10, 20, 30, 40]
+ EOS_STOP_IDS = {1, 106}
+-TARGET_POLICIES = ("answer_only_v2_eos", "solution_v1_eos")
+-TRAIN_SUBSET_POLICIES = ("step3s_shared_878",)
++TARGET_POLICIES = ("answer_only_v2_eos", "solution_v1_eos", "self_v1")
++TRAIN_SUBSET_POLICIES = ("step3s_shared_878", "self_v1_train992")
+ ALL_ROW_SPECS = [
+     ("row1_pure", False, None),
+     ("row2_R_E_matched", True, "E_matched"),
+@@ -475,14 +478,15 @@
+ 
+ 
+ def resolve_helper_script(pkg_dir: Path, filename: str) -> Path:
+-    """Locate helper script in `pkg_dir` first, falling back to `INBOX/20261030-AG-exe52-local`."""
++    """Locate helper script in `pkg_dir` first, falling back to `INBOX/20261030-AG-exe52-local` or `INBOX/20261031-AG-step3s-prep4`."""
+     cand = pkg_dir / filename
+     if cand.exists():
+         return cand
+-    fallback = pkg_dir.parents[1] / "INBOX" / "20261030-AG-exe52-local" / filename
+-    if fallback.exists():
+-        return fallback
+-    raise FileNotFoundError(f"Cannot locate helper script {filename} in {pkg_dir} or {fallback.parent}")
++    for sub in ("20261030-AG-exe52-local", "20261031-AG-step3s-prep4"):
++        fallback = pkg_dir.parents[1] / "INBOX" / sub / filename
++        if fallback.exists():
++            return fallback
++    raise FileNotFoundError(f"Cannot locate helper script {filename} in {pkg_dir} or sibling INBOX folders")
+ 
+ 
+ def resolve_step3_paths(args: argparse.Namespace) -> dict[str, Path]:
+@@ -590,7 +594,7 @@
+         # - row7b_R_raw_zero omitted on all seeds
+         # - row1_pure included only if --eval_pure is explicitly requested (normally reused from Step 3 via --reuse_pure_*)
+         allowed = {"row2_R_E_matched", "row3_R_E_shuffled", "row4_R_Z_matched", "row5_R_Z_shuffled", "row6_R_P_const"}
+-        if int(seed) == STEP3_SEEDS[0] and str(target_policy) == "solution_v1_eos":
++        if int(seed) == STEP3_SEEDS[0] and str(target_policy) in ("solution_v1_eos", "self_v1"):
+             allowed.add("row7_R_none")
+         if eval_pure:
+             allowed.add("row1_pure")
+@@ -1258,6 +1262,41 @@
+     }
+     d7_check = seed_averaged_item_bootstrap(mock_3seed, dev_ids_600, seed=2026, n_boot=10000)
+     assert d7_check["n_items"] == 600 and d7_check["n_seeds_averaged_per_item"] == 3
++
++    # Check (g): Step 3T `self_v1` weighted CE loss & contract check (`EXE-261109-55` §3 & §6.1)
++    self1_path = pkg_dir / "self_v1.py"
++    self1 = load_module_from_path("self_v1", self1_path)
++    self1_manifest_path = pkg_dir / "self_v1_stage0_cpu_manifest.json"
++    if not self1_manifest_path.exists():
++        self1.main()
++    self1_manifest = json.loads(self1_manifest_path.read_text(encoding="utf-8"))
++    assert self1_manifest["stage0_unit_tests"]["all_unit_checks_passed"] is True
++    assert self1_manifest["train993_static_budget_and_exclusion_audit"]["n_eligible_with_gold_box_train992"] == 992
++    assert self1_manifest["train993_static_budget_and_exclusion_audit"]["train992_eligible_ids_sha256"] == EXPECTED_TRAIN992_ELIGIBLE_IDS_SHA256
++
++    rows_self_2047 = [r[0] for r in select_eval_rows("step3s_auto", False, seed=2047, target_policy="self_v1")]
++    rows_self_2049 = [r[0] for r in select_eval_rows("step3s_auto", False, seed=2049, target_policy="self_v1")]
++    assert "row7_R_none" in rows_self_2047 and "row7_R_none" not in rows_self_2049
++
++    with torch.no_grad():
++        h_w = lm(x_in_0)
++        lg_w = ao2.apply_logit_softcap(head(h_w.index_select(1, pos_t - 1)).float(), softcap_test)
++        tg_w = target_0.index_select(1, pos_t)
++        tl_w = F.cross_entropy(lg_w.reshape(-1, V), tg_w.reshape(-1), reduction="none")
++        w_ones = torch.ones_like(tl_w)
++        unweighted_diff = float(((tl_w * w_ones).sum() / w_ones.sum() - tl_w.mean()).abs().item())
++        assert unweighted_diff < 1e-7
++        w_five = torch.ones_like(tl_w)
++        w_five[1:-1] = 5.0
++        weighted_val = float(((tl_w * w_five).sum() / w_five.sum()).item())
++        manual_val = float((tl_w[0] * 1.0 + tl_w[1:-1].sum() * 5.0 + tl_w[-1] * 1.0).item() / (2.0 + 5.0 * (tl_w.numel() - 2)))
++        weighted_diff = abs(weighted_val - manual_val)
++        assert weighted_diff < 1e-6
++
++    log(
++        f"[CHECK-G-SELF-V1-OK] train992_elig={self1_manifest['train993_static_budget_and_exclusion_audit']['n_eligible_with_gold_box_train992']} "
++        f"weighted_ce_err={weighted_diff:.2e} row7_on_2047={'row7_R_none' in rows_self_2047}"
++    )
+ 
+     end_time = datetime.datetime.now(datetime.timezone.utc).isoformat()
+ 
+@@ -1334,6 +1373,17 @@
+         },
+         "check_f_balanced_ez_schedules": schedules_meta,
+         "check_d7_seed_averaged_bootstrap": d7_check,
++        "check_g_self_v1_weighted_ce_and_contract": {
++            "self_v1_sha256": sha256_file(self1_path),
++            "self_v1_stage0_cpu_manifest_sha256": sha256_file(self1_manifest_path),
++            "all_unit_checks_passed": self1_manifest["stage0_unit_tests"]["all_unit_checks_passed"],
++            "train992_eligible_count": self1_manifest["train993_static_budget_and_exclusion_audit"]["n_eligible_with_gold_box_train992"],
++            "train992_eligible_ids_sha256": self1_manifest["train993_static_budget_and_exclusion_audit"]["train992_eligible_ids_sha256"],
++            "unweighted_vs_mean_abs_err": unweighted_diff,
++            "weighted_w5_vs_manual_abs_err": weighted_diff,
++            "rows_self_v1_seed2047": rows_self_2047,
++            "rows_self_v1_seed2049": rows_self_2049,
++        },
+     }
+ 
+     out_json_path.write_text(json.dumps(report_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+@@ -1439,6 +1489,10 @@
+     max_train_target_tokens: int,
+     ao2_mod,
+     sol1_mod=None,
++    self1_mod=None,
++    train_pure_gen_jsonl: str = "",
++    expected_train_pure_gen_sha256: str = "",
++    answer_weight: float = 5.0,
+ ) -> tuple[dict[int, dict], dict[int, dict], list[int], list[int], list[dict]]:
+     """Build `(built_full, built_empty, train_992_ids, train_eligible_ids, skipped_items)` for `target_policy` & `train_subset_policy`."""
+     if target_policy not in TARGET_POLICIES:
+@@ -1449,15 +1503,20 @@
+     # First identify canonical train_992 (items with valid \boxed{gold}) and Step 3S shared 878-item subset S
+     train_992_ids: list[int] = []
+     shared_s878_ids: list[int] = []
++    self1_eligible_ids: list[int] = []
+     ao2_full_map: dict[int, dict] = {}
+     ao2_empty_map: dict[int, dict] = {}
+     sol1_full_map: dict[int, dict] = {}
+     sol1_empty_map: dict[int, dict] = {}
++    self1_full_map: dict[int, dict] = {}
++    self1_empty_map: dict[int, dict] = {}
+     skipped_items: list[dict] = []
+ 
+-    need_sol1 = True
+-    if sol1_mod is None:
+-        raise ValueError("sol1_mod is required for step3s_shared_878")
++    need_sol1 = train_subset_policy == "step3s_shared_878" or target_policy == "solution_v1_eos"
++    if need_sol1 and sol1_mod is None:
++        raise ValueError("sol1_mod is required for step3s_shared_878 or solution_v1_eos")
++    if target_policy == "self_v1" and self1_mod is None:
++        raise ValueError("self1_mod is required for target_policy=self_v1")
+ 
+     for q in train_ids_all:
+         bf_ao2 = ao2_mod.build_answer_only_v2_item(
+@@ -1467,7 +1526,13 @@
+             tok, q, records[q]["prompt"], records[q]["solution"], prompt_mode="empty", eos_token_id=int(tok.eos_token_id)
+         )
+         if not bf_ao2.get("eligible") or not be_ao2.get("eligible"):
+-            skipped_items.append({"id": q, "reason": bf_ao2.get("reason") or be_ao2.get("reason")})
++            skipped_items.append(
++                {
++                    "id": q,
++                    "exclusion_category": "no_gold_box",
++                    "reason": bf_ao2.get("reason") or be_ao2.get("reason"),
++                }
++            )
+             continue
+         train_992_ids.append(q)
+         ao2_full_map[q] = bf_ao2
+@@ -1501,17 +1566,92 @@
+                 shared_s878_ids.append(q)
+                 sol1_full_map[q] = bf_s1
+                 sol1_empty_map[q] = be_s1
++            elif train_subset_policy == "step3s_shared_878":
++                skipped_items.append(
++                    {
++                        "id": q,
++                        "exclusion_category": "target_exceeds_448_tokens",
++                        "reason": bf_s1.get("reason") or be_s1.get("reason"),
++                        "target_tokens_len": bf_s1.get("target_tokens_len"),
++                    }
++                )
++
++    if target_policy == "self_v1":
++        assert self1_mod is not None
++        if not train_pure_gen_jsonl.strip():
++            raise ValueError("--train_pure_gen_jsonl is required when --target_policy=self_v1")
++        expected_pshas = {q: ao2_full_map[q]["prefix_ids_sha256"] for q in train_992_ids}
++        pure_map, pure_meta = self1_mod.load_pure_generation_jsonl(
++            Path(train_pure_gen_jsonl).resolve(),
++            expected_ids=train_992_ids,
++            expected_prompt_shas=expected_pshas,
++            expected_file_sha256=expected_train_pure_gen_sha256.strip() or None,
++        )
++        if pure_meta["missing_expected_ids_count"] > 0:
++            raise RuntimeError(
++                f"Pure generation JSONL missing {pure_meta['missing_expected_ids_count']} train992 IDs: "
++                f"{pure_meta['missing_expected_ids'][:10]}"
++            )
++        for q in train_992_ids:
++            prec = pure_map.get(q)
++            own_txt = prec["generation"] if prec is not None else None
++            fin = (prec.get("stop_id") is not None) if prec is not None else False
++            p_toks = int(prec["tokens"]) if prec is not None else None
++            p_stop = prec.get("stop_id") if prec is not None else None
++            bf_self = self1_mod.build_self_v1_item(
++                tok,
++                q,
++                records[q]["prompt"],
++                records[q]["solution"],
++                own_txt,
++                finished=fin,
++                prompt_mode="full",
++                max_target_tokens=int(max_train_target_tokens),
++                answer_weight=float(answer_weight),
++                max_seq_len=2048,
++                eos_token_id=int(tok.eos_token_id),
++                pure_gen_tokens_len=p_toks,
++                pure_gen_stop_id=p_stop,
++            )
++            be_self = self1_mod.build_self_v1_item(
++                tok,
++                q,
++                records[q]["prompt"],
++                records[q]["solution"],
++                own_txt,
++                finished=fin,
++                prompt_mode="empty",
++                max_target_tokens=int(max_train_target_tokens),
++                answer_weight=float(answer_weight),
++                max_seq_len=2048,
++                eos_token_id=int(tok.eos_token_id),
++                pure_gen_tokens_len=p_toks,
++                pure_gen_stop_id=p_stop,
++            )
++            if bf_self.get("eligible") and be_self.get("eligible"):
++                self1_mod.verify_self_v1_item_contract(bf_self, tok=tok)
++                self1_mod.verify_self_v1_item_contract(be_self, tok=tok)
++                self1_eligible_ids.append(q)
++                self1_full_map[q] = bf_self
++                self1_empty_map[q] = be_self
+             else:
+                 skipped_items.append(
+                     {
+                         "id": q,
+-                        "reason": bf_s1.get("reason") or be_s1.get("reason"),
+-                        "target_tokens_len": bf_s1.get("target_tokens_len"),
++                        "exclusion_category": bf_self.get("exclusion_category") or be_self.get("exclusion_category"),
++                        "reason": bf_self.get("reason") or be_self.get("reason"),
+                     }
+                 )
+ 
+-    train_eligible_ids = list(shared_s878_ids)
+-    if target_policy == "solution_v1_eos":
++    if train_subset_policy == "self_v1_train992":
++        train_eligible_ids = list(self1_eligible_ids) if target_policy == "self_v1" else list(train_992_ids)
++    else:
++        train_eligible_ids = list(shared_s878_ids)
++
++    if target_policy == "self_v1":
++        built_full = {q: self1_full_map[q] for q in train_eligible_ids}
++        built_empty = {q: self1_empty_map[q] for q in train_eligible_ids}
++    elif target_policy == "solution_v1_eos":
+         built_full = {q: sol1_full_map[q] for q in train_eligible_ids}
+         built_empty = {q: sol1_empty_map[q] for q in train_eligible_ids}
+     else:
+@@ -1700,15 +1840,22 @@
+ 
+ 
+ def run_server_train_r_and_pconst(args: argparse.Namespace) -> None:
+-    """Phase B Step 3 / Step 3S D1~D5: train Common Reader `R` (1,500 steps) and then `P_const` (1,500 steps) for a given seed."""
++    """Phase B Step 3 / Step 3S / Step 3T D1~D5: train Common Reader `R` (1,500 steps) and then `P_const` (1,500 steps) for a given seed."""
+     start_time = datetime.datetime.now(datetime.timezone.utc).isoformat()
+     t0 = time.time()
+     pkg_dir = Path(__file__).resolve().parent
+     diag_mod = load_module_from_path("p0_diag", resolve_helper_script(pkg_dir, "p0_x8d47_unmeasured_diag.py"))
+     ao2_path = resolve_helper_script(pkg_dir, "answer_only_v2.py")
+     ao2 = load_module_from_path("answer_only_v2", ao2_path)
+-    sol1_path = pkg_dir / "solution_v1.py"
++    try:
++        sol1_path = resolve_helper_script(pkg_dir, "solution_v1.py")
++    except FileNotFoundError:
++        sol1_path = pkg_dir / "solution_v1.py"
+     sol1 = load_module_from_path("solution_v1", sol1_path) if sol1_path.exists() else None
++    self1_path = pkg_dir / "self_v1.py"
++    self1 = load_module_from_path("self_v1", self1_path) if self1_path.exists() else None
++    if args.target_policy == "self_v1" and self1 is None:
++        raise FileNotFoundError(f"self_v1.py is required in {pkg_dir} when --target_policy=self_v1")
+ 
+     if args.cpu_smoke_test and (not args.allow_cpu or args.device != "cpu"):
+         raise ValueError("--cpu_smoke_test is only permitted when --allow_cpu and --device cpu are set")
+@@ -1749,6 +1896,7 @@
+             "g2v9_xattn": real_xattn,
+             "answer_only_v2": ao2,
+             "solution_v1": sol1,
++            "self_v1": self1,
+             "p0_diag": diag_mod,
+         })
+         os.makedirs(resolved_paths["work_dir"], exist_ok=True)
+@@ -1795,13 +1943,21 @@
+             max_train_target_tokens=int(args.max_train_target_tokens),
+             ao2_mod=ao2,
+             sol1_mod=sol1,
++            self1_mod=self1,
++            train_pure_gen_jsonl=args.train_pure_gen_jsonl,
++            expected_train_pure_gen_sha256=args.expected_train_pure_gen_sha256,
++            answer_weight=float(args.answer_weight),
+         )
+ 
+         if not args.cpu_smoke_test:
+             if len(train_992_ids) != 992:
+                 raise RuntimeError(f"Expected 992 train_992 items, got {len(train_992_ids)}")
+-            if len(train_eligible_ids) != 878:
+-                raise RuntimeError(f"Expected 878 eligible Step 3S train items in S, got {len(train_eligible_ids)}")
++            if args.train_subset_policy == "self_v1_train992":
++                if len(train_eligible_ids) != 992:
++                    raise RuntimeError(f"Expected 992 eligible Step 3T train items in train992_elig, got {len(train_eligible_ids)}")
++            else:
++                if len(train_eligible_ids) != 878:
++                    raise RuntimeError(f"Expected 878 eligible Step 3S train items in S, got {len(train_eligible_ids)}")
+         if len(train_eligible_ids) < 2:
+             raise RuntimeError(f"Need >= 2 eligible train items, got {len(train_eligible_ids)}")
+ 
+@@ -1878,13 +2034,28 @@
+         excluded_length_sha256 = ao2.token_hash(excluded_length_ids)
+         skipped_items_all_sha256 = ao2.token_hash([int(x["id"]) for x in skipped_items])
+         excluded_train_ids_sha256 = excluded_length_sha256
++        if args.target_policy == "self_v1":
++            assert self1 is not None
++            self_v1_summary = self1.summarize_self_v1_items(built_full, skipped_items)
++            train_pure_gen_sha256 = sha256_file(Path(args.train_pure_gen_jsonl).resolve())
++        else:
++            self_v1_summary = None
++            train_pure_gen_sha256 = None
+         if not args.cpu_smoke_test:
+-            if schedule["eligible_train_ids_sha256"] != EXPECTED_STEP3S_ELIGIBLE_IDS_SHA256:
+-                raise RuntimeError(f"Step 3S eligible_train_ids_sha256 mismatch: {schedule['eligible_train_ids_sha256']}")
+-            if excluded_length_sha256 != EXPECTED_STEP3S_EXCLUDED_LENGTH_SHA256:
+-                raise RuntimeError(f"Step 3S excluded_length_sha256 mismatch: {excluded_length_sha256}")
+-            if skipped_items_all_sha256 != EXPECTED_STEP3S_SKIPPED_ALL_SHA256:
+-                raise RuntimeError(f"Step 3S skipped_items_all_sha256 mismatch: {skipped_items_all_sha256}")
++            if args.train_subset_policy == "self_v1_train992":
++                if schedule["eligible_train_ids_sha256"] != EXPECTED_TRAIN992_ELIGIBLE_IDS_SHA256:
++                    raise RuntimeError(
++                        f"Step 3T eligible_train_ids_sha256 mismatch: {schedule['eligible_train_ids_sha256']} != {EXPECTED_TRAIN992_ELIGIBLE_IDS_SHA256}"
++                    )
++                if len(excluded_length_ids) != 0:
++                    raise RuntimeError(f"Expected 0 excluded_length_ids in self_v1_train992, got {len(excluded_length_ids)}")
++            else:
++                if schedule["eligible_train_ids_sha256"] != EXPECTED_STEP3S_ELIGIBLE_IDS_SHA256:
++                    raise RuntimeError(f"Step 3S eligible_train_ids_sha256 mismatch: {schedule['eligible_train_ids_sha256']}")
++                if excluded_length_sha256 != EXPECTED_STEP3S_EXCLUDED_LENGTH_SHA256:
++                    raise RuntimeError(f"Step 3S excluded_length_sha256 mismatch: {excluded_length_sha256}")
++                if skipped_items_all_sha256 != EXPECTED_STEP3S_SKIPPED_ALL_SHA256:
++                    raise RuntimeError(f"Step 3S skipped_items_all_sha256 mismatch: {skipped_items_all_sha256}")
+ 
+         # Verify step-0 identity on first train item before training
+         first_q = train_eligible_ids[0]
+@@ -1908,10 +2079,14 @@
+         bridge.train()
+         opt_r = torch.optim.AdamW(bridge.adapters.parameters(), lr=args.lr, weight_decay=0.01)
+         r_telemetry = []
++        r_supervised_target_tokens_total = 0
++        r_sequence_tokens_total = 0
++        r_skipped_training_samples_count = 0
+         for step_obj in schedule["steps_schedule"]:
+             step_idx = int(step_obj["step"])
+             opt_r.zero_grad()
+             step_loss = 0.0
++            step_unweighted_loss = 0.0
+             step_body_loss = 0.0
+             step_eos_loss = 0.0
+             step_box_in_sol_loss = 0.0
+@@ -1920,6 +2095,8 @@
+                 item_rec = built_empty[q] if smp["drop_problem"] else built_full[q]
+                 z_in = e_dict[q] if smp["latent_cond"] == "E" else z_dict[q]
+                 bridge.set_latent(z_in.to(dev))
++                r_supervised_target_tokens_total += len(item_rec["answer_positions"])
++                r_sequence_tokens_total += len(item_rec["input_ids"])
+ 
+                 ids_t = torch.tensor(item_rec["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
+                 pli = lm.get_per_layer_inputs(ids_t, None) if hasattr(lm, "get_per_layer_inputs") else None
+@@ -1933,19 +2110,41 @@
+                 logits = ao2.apply_logit_softcap(head(h_last.index_select(1, ans_pos - 1)).float(), softcap)
+                 targets = ids_t.index_select(1, ans_pos)
+                 token_losses = F.cross_entropy(logits.reshape(-1, logits.shape[-1]), targets.reshape(-1), reduction="none")
+-                loss = token_losses.mean() / 4.0
+-                loss.backward()
+-                step_loss += float(loss.detach().item())
+-                step_body_loss += float(token_losses[:-1].mean().detach().item()) / 4.0
+-                step_eos_loss += float(token_losses[-1].detach().item()) / 4.0
+-                if args.target_policy == "solution_v1_eos" and "final_boxed_positions_in_solution" in item_rec:
++                if args.target_policy == "self_v1":
++                    w_t = torch.tensor(item_rec["answer_weights"], device=dev, dtype=torch.float32)
++                    w_sum = w_t.sum()
++                    if float(w_sum.item()) <= 0.0:
++                        r_skipped_training_samples_count += 1
++                        raise RuntimeError(f"Non-positive weight sum on item {q} during R training")
++                    loss = ((token_losses * w_t).sum() / w_sum) / 4.0
++                    loss.backward()
++                    step_loss += float(loss.detach().item())
++                    step_unweighted_loss += float(token_losses.mean().detach().item()) / 4.0
++                    step_body_loss += float(token_losses[:-1].mean().detach().item()) / 4.0
++                    step_eos_loss += float(token_losses[-1].detach().item()) / 4.0
+                     first_p = int(item_rec["first_answer_token_pos"])
+                     rel_idx = torch.tensor(
+-                        [int(p) - first_p for p in item_rec["final_boxed_positions_in_solution"]],
++                        [int(p) - first_p for p in item_rec["final_boxed_positions_in_self"]],
+                         device=dev,
+                         dtype=torch.long,
+                     )
+                     step_box_in_sol_loss += float(token_losses.index_select(0, rel_idx).mean().detach().item()) / 4.0
++                    w_t = w_sum = rel_idx = None
++                else:
++                    loss = token_losses.mean() / 4.0
++                    loss.backward()
++                    step_loss += float(loss.detach().item())
++                    step_unweighted_loss += float(loss.detach().item())
++                    step_body_loss += float(token_losses[:-1].mean().detach().item()) / 4.0
++                    step_eos_loss += float(token_losses[-1].detach().item()) / 4.0
++                    if args.target_policy == "solution_v1_eos" and "final_boxed_positions_in_solution" in item_rec:
++                        first_p = int(item_rec["first_answer_token_pos"])
++                        rel_idx = torch.tensor(
++                            [int(p) - first_p for p in item_rec["final_boxed_positions_in_solution"]],
++                            device=dev,
++                            dtype=torch.long,
++                        )
++                        step_box_in_sol_loss += float(token_losses.index_select(0, rel_idx).mean().detach().item()) / 4.0
+                 ids_t = pli = out_lm = h_last = ans_pos = logits = targets = token_losses = loss = None
+                 if dev.type == "cuda" and torch.cuda.memory_reserved() > 17_500_000_000:
+                     torch.cuda.empty_cache()
+@@ -1963,6 +2162,11 @@
+                 tel_entry["loss_solution_plus_eos"] = round(step_loss, 6)
+                 tel_entry["loss_solution_only"] = round(step_body_loss, 6)
+                 tel_entry["loss_final_boxed_in_solution_only"] = round(step_box_in_sol_loss, 6)
++            elif args.target_policy == "self_v1":
++                tel_entry["loss_self_weighted_plus_eos"] = round(step_loss, 6)
++                tel_entry["loss_self_unweighted_plus_eos"] = round(step_unweighted_loss, 6)
++                tel_entry["loss_self_body_only"] = round(step_body_loss, 6)
++                tel_entry["loss_final_boxed_in_self_only"] = round(step_box_in_sol_loss, 6)
+             r_telemetry.append(tel_entry)
+             if step_idx % 100 == 0 or step_idx == args.steps - 1:
+                 gates = [round(float(torch.tanh(ad.gate.detach())), 4) for ad in bridge.adapters.values()]
+@@ -1999,11 +2203,16 @@
+                 "target_policy": args.target_policy,
+                 "train_subset_policy": args.train_subset_policy,
+                 "max_train_target_tokens": int(args.max_train_target_tokens),
++                "answer_weight": float(args.answer_weight) if args.target_policy == "self_v1" else None,
++                "train_pure_gen_sha256": train_pure_gen_sha256,
+                 "n_eligible_train_items": len(train_eligible_ids),
+                 "eligible_train_ids_sha256": schedule["eligible_train_ids_sha256"],
+                 "excluded_train_ids_sha256": excluded_train_ids_sha256,
+                 "excluded_length_sha256": excluded_length_sha256,
+                 "skipped_items_all_sha256": skipped_items_all_sha256,
++                "r_supervised_target_tokens_total": r_supervised_target_tokens_total,
++                "r_sequence_tokens_total": r_sequence_tokens_total,
++                "r_skipped_training_samples_count": r_skipped_training_samples_count,
+                 "reader_init_meta": reader_init_meta,
+                 "optimizer_config": optimizer_config,
+                 "center_meta": center_meta,
+@@ -2015,6 +2224,7 @@
+                 "g2v9_xattn_sha256": EXPECTED_G2V9_XATTN_SHA,
+                 "answer_only_v2_sha256": sha256_file(ao2_path),
+                 "solution_v1_sha256": sha256_file(sol1_path) if sol1_path.exists() else None,
++                "self_v1_sha256": sha256_file(self1_path) if self1_path.exists() else None,
+                 "final_logit_softcapping": softcap,
+             },
+             out_r_ckpt,
+@@ -2027,16 +2237,22 @@
+         center_dev = center.to(dev).float()
+         opt_p = torch.optim.AdamW([p_const], lr=args.lr, weight_decay=0.01)
+         p_telemetry = []
++        p_const_supervised_target_tokens_total = 0
++        p_const_sequence_tokens_total = 0
++        p_const_skipped_training_samples_count = 0
+ 
+         for step_obj in schedule["steps_schedule"]:
+             step_idx = int(step_obj["step"])
+             opt_p.zero_grad()
+             step_loss_p = 0.0
++            step_unweighted_loss_p = 0.0
+             unique_pair_visits = (step_obj["batch"][0], step_obj["batch"][2])
+             for smp in unique_pair_visits:
+                 q = int(smp["id"])
+                 item_rec = built_empty[q] if smp["drop_problem"] else built_full[q]
+                 set_bridge_latent(bridge, p_const, real_xattn.rms_norm, allow_grad=True)
++                p_const_supervised_target_tokens_total += len(item_rec["answer_positions"])
++                p_const_sequence_tokens_total += len(item_rec["input_ids"])
+ 
+                 ids_t = torch.tensor(item_rec["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
+                 pli = lm.get_per_layer_inputs(ids_t, None) if hasattr(lm, "get_per_layer_inputs") else None
+@@ -2049,7 +2265,19 @@
+                 ans_pos = torch.tensor(item_rec["answer_positions"], device=dev, dtype=torch.long)
+                 logits = ao2.apply_logit_softcap(head(h_last.index_select(1, ans_pos - 1)).float(), softcap)
+                 targets = ids_t.index_select(1, ans_pos)
+-                loss_p = F.cross_entropy(logits.reshape(-1, logits.shape[-1]), targets.reshape(-1), reduction="mean") / 2.0
++                if args.target_policy == "self_v1":
++                    token_losses_p = F.cross_entropy(logits.reshape(-1, logits.shape[-1]), targets.reshape(-1), reduction="none")
++                    w_t_p = torch.tensor(item_rec["answer_weights"], device=dev, dtype=torch.float32)
++                    w_sum_p = w_t_p.sum()
++                    if float(w_sum_p.item()) <= 0.0:
++                        p_const_skipped_training_samples_count += 1
++                        raise RuntimeError(f"Non-positive weight sum on item {q} during P_const training")
++                    loss_p = ((token_losses_p * w_t_p).sum() / w_sum_p) / 2.0
++                    step_unweighted_loss_p += float(token_losses_p.mean().detach().item()) / 2.0
++                    token_losses_p = w_t_p = w_sum_p = None
++                else:
++                    loss_p = F.cross_entropy(logits.reshape(-1, logits.shape[-1]), targets.reshape(-1), reduction="mean") / 2.0
++                    step_unweighted_loss_p += float(loss_p.detach().item())
+                 loss_p.backward()
+                 step_loss_p += float(loss_p.detach().item())
+                 ids_t = pli = out_lm = h_last = ans_pos = logits = targets = loss_p = None
+@@ -2070,6 +2298,9 @@
+             }
+             if args.target_policy == "solution_v1_eos":
+                 p_tel_entry["loss_solution_plus_eos"] = round(step_loss_p, 6)
++            elif args.target_policy == "self_v1":
++                p_tel_entry["loss_self_weighted_plus_eos"] = round(step_loss_p, 6)
++                p_tel_entry["loss_self_unweighted_plus_eos"] = round(step_unweighted_loss_p, 6)
+             p_telemetry.append(p_tel_entry)
+             if step_idx % 100 == 0 or step_idx == args.steps - 1:
+                 print(
+@@ -2101,11 +2332,16 @@
+                 "target_policy": args.target_policy,
+                 "train_subset_policy": args.train_subset_policy,
+                 "max_train_target_tokens": int(args.max_train_target_tokens),
++                "answer_weight": float(args.answer_weight) if args.target_policy == "self_v1" else None,
++                "train_pure_gen_sha256": train_pure_gen_sha256,
+                 "n_eligible_train_items": len(train_eligible_ids),
+                 "eligible_train_ids_sha256": schedule["eligible_train_ids_sha256"],
+                 "excluded_train_ids_sha256": excluded_train_ids_sha256,
+                 "excluded_length_sha256": excluded_length_sha256,
+                 "skipped_items_all_sha256": skipped_items_all_sha256,
++                "p_const_supervised_target_tokens_total": p_const_supervised_target_tokens_total,
++                "p_const_sequence_tokens_total": p_const_sequence_tokens_total,
++                "p_const_skipped_training_samples_count": p_const_skipped_training_samples_count,
+                 "r_ckpt_sha256": r_ckpt_sha,
+                 "p_const_init_meta": p_const_init_meta,
+                 "p_const_final_sha256": tensor_sha256(p_const),
+@@ -2123,6 +2359,7 @@
+             "g2v9_xattn": real_xattn,
+             "answer_only_v2": ao2,
+             "solution_v1": sol1,
++            "self_v1": self1,
+             "p0_diag": diag_mod,
+         }, grad_ckpt_meta=grad_ckpt_meta)
+         if runtime_meta_start["runtime_loaded_modules"] != runtime_meta_end["runtime_loaded_modules"]:
+@@ -2145,6 +2382,10 @@
+             "target_policy": args.target_policy,
+             "train_subset_policy": args.train_subset_policy,
+             "max_train_target_tokens": int(args.max_train_target_tokens),
++            "answer_weight": float(args.answer_weight) if args.target_policy == "self_v1" else None,
++            "train_pure_gen_jsonl": str(Path(args.train_pure_gen_jsonl).resolve()) if args.target_policy == "self_v1" else None,
++            "train_pure_gen_sha256": train_pure_gen_sha256,
++            "self_v1_summary": self_v1_summary,
+             "n_eligible_train_items": len(train_eligible_ids),
+             "eligible_train_ids_sha256": schedule["eligible_train_ids_sha256"],
+             "excluded_train_ids_sha256": excluded_train_ids_sha256,
+@@ -2152,6 +2393,12 @@
+             "skipped_items_all_sha256": skipped_items_all_sha256,
+             "skipped_train_items_count": len(skipped_items),
+             "skipped_train_items": skipped_items,
++            "r_supervised_target_tokens_total": r_supervised_target_tokens_total,
++            "r_sequence_tokens_total": r_sequence_tokens_total,
++            "r_skipped_training_samples_count": r_skipped_training_samples_count,
++            "p_const_supervised_target_tokens_total": p_const_supervised_target_tokens_total,
++            "p_const_sequence_tokens_total": p_const_sequence_tokens_total,
++            "p_const_skipped_training_samples_count": p_const_skipped_training_samples_count,
+             "reader_init_meta": reader_init_meta,
+             "optimizer_config": optimizer_config,
+             "tokenizer_verification": tok_meta,
+@@ -2169,6 +2416,8 @@
+                 "g2v9_xattn.py": EXPECTED_G2V9_XATTN_SHA,
+                 "answer_only_v2.py": sha256_file(ao2_path),
+                 "solution_v1.py": sha256_file(sol1_path) if sol1_path.exists() else None,
++                "self_v1.py": sha256_file(self1_path) if self1_path.exists() else None,
++                "train_pure_gen.jsonl": train_pure_gen_sha256,
+                 "snapshot_config.json": snap_cfg_sha,
+             },
+             "gemma_params_sha256_before": gemma_sha_before,
+@@ -2198,17 +2447,24 @@
+ 
+ 
+ def run_server_eval_rows(args: argparse.Namespace) -> None:
+-    """Phase B Step 3 / Step 3S Evaluation on `dev600` (Generation + Conditional NLL)."""
++    """Phase B Step 3 / Step 3S / Step 3T Evaluation on `dev600` (or Stage 1 `row1_pure` generation on `train993`)."""
+     start_time = datetime.datetime.now(datetime.timezone.utc).isoformat()
+     t0 = time.time()
+     pkg_dir = Path(__file__).resolve().parent
+     diag_mod = load_module_from_path("p0_diag", resolve_helper_script(pkg_dir, "p0_x8d47_unmeasured_diag.py"))
+     ao2_path = resolve_helper_script(pkg_dir, "answer_only_v2.py")
+     ao2 = load_module_from_path("answer_only_v2", ao2_path)
+-    sol1_path = pkg_dir / "solution_v1.py"
++    try:
++        sol1_path = resolve_helper_script(pkg_dir, "solution_v1.py")
++    except FileNotFoundError:
++        sol1_path = pkg_dir / "solution_v1.py"
+     sol1 = load_module_from_path("solution_v1", sol1_path) if sol1_path.exists() else None
+-    if args.target_policy == "solution_v1_eos" and sol1 is None:
+-        raise FileNotFoundError(f"solution_v1.py is required in {pkg_dir} when --target_policy=solution_v1_eos")
++    self1_path = pkg_dir / "self_v1.py"
++    self1 = load_module_from_path("self_v1", self1_path) if self1_path.exists() else None
++    if args.target_policy in ("solution_v1_eos", "self_v1") and sol1 is None:
++        raise FileNotFoundError(f"solution_v1.py is required when --target_policy={args.target_policy}")
++    if args.target_policy == "self_v1" and self1 is None:
++        raise FileNotFoundError(f"self_v1.py is required in {pkg_dir} when --target_policy=self_v1")
+ 
+     if args.cpu_smoke_test and (not args.allow_cpu or args.device != "cpu"):
+         raise ValueError("--cpu_smoke_test is only permitted when --allow_cpu and --device cpu are set")
+@@ -2266,6 +2522,7 @@
+             "g2v9_xattn": real_xattn,
+             "answer_only_v2": ao2,
+             "solution_v1": sol1,
++            "self_v1": self1,
+             "p0_diag": diag_mod,
+         })
+         os.makedirs(out_dir, exist_ok=True)
+@@ -2279,8 +2536,16 @@
+ 
+         dev_order_path = Path(args.dev_items).resolve()
+         dev_order_sha = sha256_file(dev_order_path)
+-        if not args.cpu_smoke_test and dev_order_sha != EXPECTED_DEV_ORDER_SHA:
+-            raise ValueError("dev600 order SHA mismatch")
++        is_train993_pure_gen = (dev_order_sha == EXPECTED_TRAIN_ORDER_SHA)
++        if not args.cpu_smoke_test:
++            if is_train993_pure_gen:
++                if selected_rows != [("row1_pure", False, None)]:
++                    raise ValueError(
++                        f"train993 order (SHA={dev_order_sha}) is only permitted in eval_rows when generating Stage 1 row1_pure "
++                        f"(got selected_rows={selected_rows})"
++                    )
++            elif dev_order_sha != EXPECTED_DEV_ORDER_SHA:
++                raise ValueError(f"dev600 order SHA mismatch: {dev_order_sha}")
+         dj = json.loads(dev_order_path.read_text(encoding="utf-8"))
+         dev_order = [int(x) for x in (dj["indices"] if isinstance(dj, dict) else dj)]
+         donors = build_locked_donor_map(dev_order, shift=1)
+@@ -2377,13 +2642,30 @@
+             )
+             for q in dev_order
+         }
+-        ao2_target_contract_sha256 = sha256_bytes(
+-            json.dumps(
+-                {str(q): evidence_ao2_token_contract(prepared_ao2[q]) for q in dev_order},
+-                sort_keys=True,
+-                separators=(",", ":"),
+-            ).encode("utf-8")
+-        )
++        if is_train993_pure_gen:
++            assert self1 is not None
++            for q in dev_order:
++                if not prepared_ao2[q].get("eligible", False):
++                    p_ids, p_sha = self1.build_prompt_ids(tok, records[q]["prompt"], prompt_mode=args.prompt_mode)
++                    prepared_ao2[q]["prefix_ids"] = p_ids
++                    prepared_ao2[q]["prefix_ids_sha256"] = p_sha
++                    prepared_ao2[q]["input_ids"] = list(p_ids)
++                    prepared_ao2[q]["first_answer_token_pos"] = len(p_ids)
++            ao2_target_contract_sha256 = sha256_bytes(
++                json.dumps(
++                    {str(q): evidence_ao2_token_contract(prepared_ao2[q]) for q in dev_order if prepared_ao2[q].get("eligible", False)},
++                    sort_keys=True,
++                    separators=(",", ":"),
++                ).encode("utf-8")
++            )
++        else:
++            ao2_target_contract_sha256 = sha256_bytes(
++                json.dumps(
++                    {str(q): evidence_ao2_token_contract(prepared_ao2[q]) for q in dev_order},
++                    sort_keys=True,
++                    separators=(",", ":"),
++                ).encode("utf-8")
++            )
+         prompt_ids_contract_sha256 = sha256_bytes(
+             json.dumps(
+                 {str(q): str(prepared_ao2[q]["prefix_ids_sha256"]) for q in dev_order},
+@@ -2392,15 +2674,22 @@
+             ).encode("utf-8")
+         )
+         if not args.cpu_smoke_test and args.prompt_mode == "full":
+-            if ao2_target_contract_sha256 != EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256:
+-                raise RuntimeError(
+-                    f"dev600 ao2_target_contract_sha256 mismatch: {ao2_target_contract_sha256} != {EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256}"
+-                )
+-            if prompt_ids_contract_sha256 != EXPECTED_DEV_PROMPT_IDS_CONTRACT_SHA256:
+-                raise RuntimeError(
+-                    f"dev600 prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {EXPECTED_DEV_PROMPT_IDS_CONTRACT_SHA256}"
+-                )
+-        if args.target_policy == "solution_v1_eos":
++            if is_train993_pure_gen:
++                assert self1 is not None
++                if prompt_ids_contract_sha256 != self1.LOCKED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256:
++                    raise RuntimeError(
++                        f"train993 prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {self1.LOCKED_TRAIN993_PROMPT_FULL_CONTRACT_SHA256}"
++                    )
++            else:
++                if ao2_target_contract_sha256 != EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256:
++                    raise RuntimeError(
++                        f"dev600 ao2_target_contract_sha256 mismatch: {ao2_target_contract_sha256} != {EXPECTED_DEV_AO2_TARGET_CONTRACT_SHA256}"
++                    )
++                if prompt_ids_contract_sha256 != EXPECTED_DEV_PROMPT_IDS_CONTRACT_SHA256:
++                    raise RuntimeError(
++                        f"dev600 prompt_ids_contract_sha256 mismatch: {prompt_ids_contract_sha256} != {EXPECTED_DEV_PROMPT_IDS_CONTRACT_SHA256}"
++                    )
++        if not is_train993_pure_gen and args.target_policy in ("solution_v1_eos", "self_v1"):
+             assert sol1 is not None
+             prepared_sol1 = {
+                 q: sol1.build_solution_v1_item(
+@@ -2417,7 +2706,7 @@
+             }
+             for q in dev_order:
+                 if not prepared_sol1[q].get("eligible"):
+-                    raise RuntimeError(f"Dev item {q} unexpectedly ineligible under solution_v1_eos: {prepared_sol1[q].get('reason')}")
++                    raise RuntimeError(f"Dev item {q} unexpectedly ineligible under {args.target_policy}: {prepared_sol1[q].get('reason')}")
+                 sol1.verify_item_loss_mask_contract(prepared_sol1[q])
+                 if prepared_sol1[q]["prefix_ids_sha256"] != prepared_ao2[q]["prefix_ids_sha256"]:
+                     raise RuntimeError(f"Prefix SHA mismatch between solution_v1 and answer_only_v2 on dev item {q}")
+@@ -2716,59 +3005,70 @@
+                             raise ValueError(f"Unknown latent_mode: {latent_mode}")
+ 
+                         # 1. Conditional NLL
+-                        ids_t = torch.tensor(item["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
+-                        pli = lm.get_per_layer_inputs(ids_t, None) if hasattr(lm, "get_per_layer_inputs") else None
+-                        out_lm = lm(
+-                            inputs_embeds=emb(ids_t),
+-                            use_cache=False,
+-                            return_dict=True,
+-                            **({"per_layer_inputs": pli} if pli is not None else {}),
+-                        )
+-                        if args.target_policy == "solution_v1_eos":
+-                            assert sol1 is not None
+-                            sol_nll = sol1.compute_solution_and_eos_nll(
+-                                head,
+-                                out_lm.last_hidden_state,
+-                                ids_t,
+-                                item["solution_positions"],
+-                                item["final_boxed_positions_in_solution"],
+-                                item["eos_position"],
+-                                softcap=softcap,
+-                            )
+-                            ids_t = pli = out_lm = None
+-                            item_ao2 = prepared_ao2[q]
+-                            ids_ao2 = torch.tensor(item_ao2["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
+-                            pli_ao2 = lm.get_per_layer_inputs(ids_ao2, None) if hasattr(lm, "get_per_layer_inputs") else None
+-                            out_ao2 = lm(
+-                                inputs_embeds=emb(ids_ao2),
++                        if not item.get("eligible", True):
++                            nll_decomp = {
++                                "eligible": False,
++                                "reason": item.get("reason", "no_gold_box"),
++                                "final_logit_softcapping": softcap,
++                            }
++                            tok_contract_val = {"eligible": False, "reason": item.get("reason", "no_gold_box")}
++                            ao2_contract_val = {"eligible": False, "reason": item.get("reason", "no_gold_box")}
++                        else:
++                            ids_t = torch.tensor(item["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
++                            pli = lm.get_per_layer_inputs(ids_t, None) if hasattr(lm, "get_per_layer_inputs") else None
++                            out_lm = lm(
++                                inputs_embeds=emb(ids_t),
+                                 use_cache=False,
+                                 return_dict=True,
+-                                **({"per_layer_inputs": pli_ao2} if pli_ao2 is not None else {}),
++                                **({"per_layer_inputs": pli} if pli is not None else {}),
+                             )
+-                            ao2_nll = ao2.compute_answer_and_eos_nll(
+-                                head, out_ao2.last_hidden_state, ids_ao2, item_ao2["box_positions"], item_ao2["eos_position"], softcap=softcap
+-                            )
+-                            ids_ao2 = pli_ao2 = out_ao2 = None
+-                            nll_decomp = {
+-                                "final_logit_softcapping": softcap,
+-                                "solution_plus_eos": sol_nll["solution_plus_eos"],
+-                                "final_boxed_in_solution_only": sol_nll["final_boxed_in_solution_only"],
+-                                "solution_only": sol_nll["solution_only"],
+-                                "eos_only": sol_nll["eos_only"],
+-                                "box_plus_eos": ao2_nll["box_plus_eos"],
+-                                "box_only": ao2_nll["box_only"],
+-                                "ao2_eos_only": ao2_nll["eos_only"],
+-                                "answer_only_v2_ref": {
++                            if not is_train993_pure_gen and args.target_policy in ("solution_v1_eos", "self_v1"):
++                                assert sol1 is not None
++                                sol_nll = sol1.compute_solution_and_eos_nll(
++                                    head,
++                                    out_lm.last_hidden_state,
++                                    ids_t,
++                                    item["solution_positions"],
++                                    item["final_boxed_positions_in_solution"],
++                                    item["eos_position"],
++                                    softcap=softcap,
++                                )
++                                ids_t = pli = out_lm = None
++                                item_ao2 = prepared_ao2[q]
++                                ids_ao2 = torch.tensor(item_ao2["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
++                                pli_ao2 = lm.get_per_layer_inputs(ids_ao2, None) if hasattr(lm, "get_per_layer_inputs") else None
++                                out_ao2 = lm(
++                                    inputs_embeds=emb(ids_ao2),
++                                    use_cache=False,
++                                    return_dict=True,
++                                    **({"per_layer_inputs": pli_ao2} if pli_ao2 is not None else {}),
++                                )
++                                ao2_nll = ao2.compute_answer_and_eos_nll(
++                                    head, out_ao2.last_hidden_state, ids_ao2, item_ao2["box_positions"], item_ao2["eos_position"], softcap=softcap
++                                )
++                                ids_ao2 = pli_ao2 = out_ao2 = None
++                                nll_decomp = {
++                                    "final_logit_softcapping": softcap,
++                                    "solution_plus_eos": sol_nll["solution_plus_eos"],
++                                    "final_boxed_in_solution_only": sol_nll["final_boxed_in_solution_only"],
++                                    "solution_only": sol_nll["solution_only"],
++                                    "eos_only": sol_nll["eos_only"],
+                                     "box_plus_eos": ao2_nll["box_plus_eos"],
+                                     "box_only": ao2_nll["box_only"],
+-                                    "eos_only": ao2_nll["eos_only"],
+-                                },
+-                            }
+-                        else:
+-                            nll_decomp = ao2.compute_answer_and_eos_nll(
+-                                head, out_lm.last_hidden_state, ids_t, item["box_positions"], item["eos_position"], softcap=softcap
+-                            )
+-                            ids_t = pli = out_lm = None
++                                    "ao2_eos_only": ao2_nll["eos_only"],
++                                    "answer_only_v2_ref": {
++                                        "box_plus_eos": ao2_nll["box_plus_eos"],
++                                        "box_only": ao2_nll["box_only"],
++                                        "eos_only": ao2_nll["eos_only"],
++                                    },
++                                }
++                            else:
++                                nll_decomp = ao2.compute_answer_and_eos_nll(
++                                    head, out_lm.last_hidden_state, ids_t, item["box_positions"], item["eos_position"], softcap=softcap
++                                )
++                                ids_t = pli = out_lm = None
++                            tok_contract_val = evidence_token_contract(item)
++                            ao2_contract_val = evidence_ao2_token_contract(prepared_ao2[q])
+                         if dev.type == "cuda" and torch.cuda.memory_reserved() > 16_500_000_000:
+                             torch.cuda.empty_cache()
+                         fn.write(
+@@ -2782,8 +3082,8 @@
+                                     "latent_donor": donor_used,
+                                     "r_ckpt_sha256": r_ckpt_sha,
+                                     "p_ckpt_sha256": p_ckpt_sha,
+-                                    "token_contract": evidence_token_contract(item),
+-                                    "answer_only_v2_token_contract": evidence_ao2_token_contract(prepared_ao2[q]),
++                                    "token_contract": tok_contract_val,
++                                    "answer_only_v2_token_contract": ao2_contract_val,
+                                     "nll": nll_decomp,
+                                 },
+                                 ensure_ascii=False,
+@@ -2868,6 +3168,7 @@
+             "g2v9_xattn": real_xattn,
+             "answer_only_v2": ao2,
+             "solution_v1": sol1,
++            "self_v1": self1,
+             "p0_diag": diag_mod,
+         })
+         if runtime_meta_start["runtime_loaded_modules"] != runtime_meta_end["runtime_loaded_modules"]:
+@@ -2888,6 +3189,7 @@
+             "seed": int(args.seed),
+             "prompt_mode": args.prompt_mode,
+             "target_policy": args.target_policy,
++            "eval_split_is_train993_pure_gen": is_train993_pure_gen,
+             "rows_evaluated": [r[0] for r in selected_rows],
+             "unmeasured_rows": unmeasured_rows,
+             "omitted_rows": omitted_rows,
+@@ -2917,6 +3219,7 @@
+                 "g2v9_xattn.py": EXPECTED_G2V9_XATTN_SHA,
+                 "answer_only_v2.py": sha256_file(ao2_path),
+                 "solution_v1.py": sha256_file(sol1_path) if sol1_path.exists() else None,
++                "self_v1.py": sha256_file(self1_path) if self1_path.exists() else None,
+                 "snapshot_config.json": snap_cfg_sha,
+             },
+             "row7_none_vs_row1_pure_q0_logit_exact_match": row7_q0_exact,
+@@ -2940,8 +3243,11 @@
+     ap.add_argument("--target_policy", choices=list(TARGET_POLICIES), default="answer_only_v2_eos")
+     ap.add_argument("--train_subset_policy", choices=list(TRAIN_SUBSET_POLICIES), default="step3s_shared_878")
+     ap.add_argument("--max_train_target_tokens", type=int, default=448)
+-    ap.add_argument("--reuse_pure_gen_jsonl", default="", help="Optional path to Step 3 gen_row1_pure_seed2047_full.jsonl for Step 3S reuse")
+-    ap.add_argument("--reuse_pure_nll_jsonl", default="", help="Optional path to Step 3 nll_row1_pure_seed2047_full.jsonl for Step 3S reuse")
++    ap.add_argument("--train_pure_gen_jsonl", default="", help="Path to Stage 1 train993 pure greedy generation JSONL when --target_policy=self_v1")
++    ap.add_argument("--expected_train_pure_gen_sha256", default="", help="Expected 64-hex SHA256 of --train_pure_gen_jsonl")
++    ap.add_argument("--answer_weight", type=float, default=5.0, help="X5 answer span weight w for --target_policy=self_v1 (default: 5.0)")
++    ap.add_argument("--reuse_pure_gen_jsonl", default="", help="Optional path to Step 3 gen_row1_pure_seed2047_full.jsonl for Step 3S/3T reuse")
++    ap.add_argument("--reuse_pure_nll_jsonl", default="", help="Optional path to Step 3 nll_row1_pure_seed2047_full.jsonl for Step 3S/3T reuse")
+     ap.add_argument("--reuse_pure_eval_manifest_json", default="", help="Approved eval_manifest JSON for reused row1_pure verification")
+     ap.add_argument("--expected_pure_gen_sha256", default="", help="Expected 64-hex SHA256 of reused gen_row1_pure JSONL")
+     ap.add_argument("--expected_pure_nll_sha256", default="", help="Expected 64-hex SHA256 of reused nll_row1_pure JSONL")

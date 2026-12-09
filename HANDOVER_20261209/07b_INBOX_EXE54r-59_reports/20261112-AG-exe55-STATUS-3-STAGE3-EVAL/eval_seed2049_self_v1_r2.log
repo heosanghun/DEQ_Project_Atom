@@ -1,0 +1,28 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=50/600 mean_tok=382.56 vram_alloc_gb=13.988 vram_res_gb=14.387
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=100/600 mean_tok=358.71 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=150/600 mean_tok=370.71 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=200/600 mean_tok=371.12 vram_alloc_gb=13.988 vram_res_gb=14.082
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=250/600 mean_tok=369.17 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=300/600 mean_tok=371.26 vram_alloc_gb=13.988 vram_res_gb=15.305
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=350/600 mean_tok=378.63 vram_alloc_gb=13.988 vram_res_gb=15.107
+Traceback (most recent call last):
+  File "D:\AI\CTS_file\INBOX\20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN\step3t_rgate_gradckpt_eval_memfix_exe55_v2.py", line 3346, in <module>
+    main()
+    ~~~~^^
+  File "D:\AI\CTS_file\INBOX\20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN\step3t_rgate_gradckpt_eval_memfix_exe55_v2.py", line 3342, in main
+    run_server_eval_rows(args)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\AI\CTS_file\INBOX\20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN\step3t_rgate_gradckpt_eval_memfix_exe55_v2.py", line 3074, in run_server_eval_rows
+    sol_nll = sol1.compute_solution_and_eos_nll(
+        head,
+    ...<5 lines>...
+        softcap=softcap,
+    )
+  File "D:\AI\CTS_file\INBOX\20261031-AG-step3s-prep4\solution_v1.py", line 567, in compute_solution_and_eos_nll
+    logits = apply_logit_softcap(head(hidden.index_select(1, pos - 1)), eff_softcap)
+  File "D:\AI\CTS_file\INBOX\20261031-AG-step3s-prep4\solution_v1.py", line 202, in apply_logit_softcap
+    return torch.tanh(logits_fp32 / sc) * sc
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.18 GiB. GPU 0 has a total capacity of 23.99 GiB of which 5.41 GiB is free. Of the allocated memory 16.39 GiB is allocated by PyTorch, and 35.56 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

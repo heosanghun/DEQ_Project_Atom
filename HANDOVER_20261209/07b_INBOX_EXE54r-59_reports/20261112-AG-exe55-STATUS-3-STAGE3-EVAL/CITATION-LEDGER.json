@@ -1,0 +1,17 @@
+{
+  "generator_script": "cite_exe55_status3_stage3_eval.py",
+  "generator_sha256": "cb59e2db9484c66d961c42f53f7d7a9a66ac1319efd1a0eba9f474e6a44abe91",
+  "status_markdown": "STATUS-EXE55-3-STAGE3-EVAL.md",
+  "status_markdown_sha256": "2760911eb80cc8ccac9ab06706aea4eb8b66e1e491256d254c8d1fc25bee759b",
+  "summary_json": "stage3_final_canonical_summary.json",
+  "summary_json_sha256": "52e408124e809b275322c4454139b6aba52dee1acf42e026fc0c4a3404b0e092",
+  "forbidden_substrings_checked": [
+    "통과",
+    "PASS",
+    "성공",
+    "달성",
+    "비열등성",
+    "PerLayerCrossAttention"
+  ],
+  "forbidden_substrings_found": 0
+}

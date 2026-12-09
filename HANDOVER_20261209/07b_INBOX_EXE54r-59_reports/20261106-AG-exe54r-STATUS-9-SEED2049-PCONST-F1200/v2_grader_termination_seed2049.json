@@ -1,0 +1,8 @@
+﻿{
+    "terminated_pid":  53020,
+    "parent_pid":  50736,
+    "command_line":  "C:\\Python313\\python.exe -B D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-9-SEED2049-PCONST-F1200\\codex_grade_local_exe54r_v2.py D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-9-SEED2049-PCONST-F1200\\grade_spec_row6_R_P_const_seed2049_f1200_exe54r_r1_v2.json D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-9-SEED2049-PCONST-F1200\\grade_out_row6_R_P_const_seed2049_f1200_exe54r_r1_v2.json",
+    "terminated_at_utc":  "2026-11-06T13:55:01.9005364Z",
+    "terminated_at_kst":  "2026-11-06T22:55:01.9045469+09:00",
+    "reason":  "codex_grade_local_exe54r_v2.py hung on sympy symbolic equivalence without timeout per NOTE-CC-EXE54R-SEED2049-GRADER-SWITCH-20261106.md section 2.3"
+}

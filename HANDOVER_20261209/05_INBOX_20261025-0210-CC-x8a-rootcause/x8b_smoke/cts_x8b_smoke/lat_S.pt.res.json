@@ -1,0 +1,106 @@
+{
+ "items": "/tmp/cts_x8b_smoke/items8.json",
+ "deq_state": "/tmp/cts_x8b_smoke/deq_S.pt",
+ "k_unroll": 2,
+ "alpha": 0.25,
+ "g0": 0.25,
+ "n_items": 8,
+ "n_missing": 0,
+ "res_last_mean": 0.00767190259648487,
+ "res_last_max": 0.007949269376695156,
+ "res_by_item": {
+  "14": [
+   0.00887089129537344,
+   0.00794081948697567
+  ],
+  "29": [
+   0.008856886066496372,
+   0.007949269376695156
+  ],
+  "30": [
+   0.008750593289732933,
+   0.007793299853801727
+  ],
+  "31": [
+   0.008412512950599194,
+   0.007436945103108883
+  ],
+  "41": [
+   0.00907165091484785,
+   0.00789914932101965
+  ],
+  "53": [
+   0.009078127332031727,
+   0.007900171913206577
+  ],
+  "55": [
+   0.007971970364451408,
+   0.006983931176364422
+  ],
+  "62": [
+   0.008556587621569633,
+   0.007471634540706873
+  ]
+ },
+ "res_definition": "rho_k=||z(k+1)-z(k)||/||z(k)||; NOT output residual",
+ "r_output_by_item": {
+  "14": 0.02760243971272064,
+  "29": 0.02771494901643562,
+  "30": 0.027218144177848617,
+  "31": 0.02563072262470541,
+  "41": 0.028271071695063467,
+  "53": 0.02802929851166682,
+  "55": 0.0248051899963993,
+  "62": 0.025858173368067432
+ },
+ "r_output_definition": "fresh ||F_theta(z_K)-z_K||/||z_K||, FP64 norm",
+ "r_output_mean": 0.026891248637863414,
+ "r_output_below_0p01": 0,
+ "precision_policy": "fp32_trainables_bf16_frozen_v1",
+ "sources": {
+  "g2v9_xattn": {
+   "path": "/tmp/cts_x_stage/g2v9_xattn.py",
+   "sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+  },
+  "g2v9_train": {
+   "path": "/tmp/cts_x_stage/g2v9_train.py",
+   "sha256": "524df1796848d6d435adbc742071244d7a3b9b0508102b9c77a6b6bea874acbc"
+  },
+  "g2v10_train": {
+   "path": "/tmp/cts_x_stage/g2v10_train.py",
+   "sha256": "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f"
+  },
+  "g2v3_m3_full_train": {
+   "path": "/home/shoon/cts_e1_s5/scripts/g2v3_m3_full_train.py",
+   "sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+  },
+  "g2v3_m3_eval_latents_v2": {
+   "path": "/home/shoon/cts_e1_s5/scripts/g2v3_m3_eval_latents_v2.py",
+   "sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+  },
+  "cts.model.gemma_loader": {
+   "path": "/home/shoon/cts_e1_s5/cts/model/gemma_loader.py",
+   "sha256": "dda80724c3607ba7c06ddf74a1d40c3080fa3287af31b900e0341fe2e620a78d"
+  },
+  "cts.backbone.gemma_adapter": {
+   "path": "/home/shoon/cts_e1_s5/cts/backbone/gemma_adapter.py",
+   "sha256": "0a9a70c68b80de7fac75b6c129cb57985861a29d9eb962f3758200572e1ae903"
+  },
+  "cts.train.lora_compat": {
+   "path": "/home/shoon/cts_e1_s5/cts/train/lora_compat.py",
+   "sha256": "e3a32ea78fefefe1c381a8b0507236a1a754a61afd056cbd4e5231f555c23b04"
+  },
+  "cts.routing.sparse_moe_ref": {
+   "path": "/home/shoon/cts_e1_s5/cts/routing/sparse_moe_ref.py",
+   "sha256": "33028c0b292a8c88feb8b59bade110a4379eaa77504c1bdee53813f87e693b3b"
+  },
+  "cts.deq.gemma_latent_forward": {
+   "path": "/home/shoon/cts_e1_s5/cts/deq/gemma_latent_forward.py",
+   "sha256": "f30de30846e5982f0a19356d9a0a09ce27c51bafad769ab93440dabc16ca2e90"
+  },
+  "cts.model.module_partition": {
+   "path": "/home/shoon/cts_e1_s5/cts/model/module_partition.py",
+   "sha256": "0b117db52c14dffedc4f18420a92db24ac2dd048b496522d0e96ee0076825b37"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+C:\Users\Sims\AppData\Roaming\Python\Python313\site-packages\transformers\modeling_rope_utils.py:238: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  ** (torch.arange(0, 2 * rope_angles, 2, dtype=torch.int64).to(device=device, dtype=torch.float) / head_dim)
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=50/1200 mean_tok=389.42 vram_alloc_gb=13.909 vram_res_gb=14.049
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=100/1200 mean_tok=407.91 vram_alloc_gb=13.909 vram_res_gb=14.049
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=150/1200 mean_tok=418.83 vram_alloc_gb=13.909 vram_res_gb=14.049
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=200/1200 mean_tok=426.45 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=250/1200 mean_tok=424.15 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=300/1200 mean_tok=415.90 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=350/1200 mean_tok=416.19 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=400/1200 mean_tok=416.30 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=450/1200 mean_tok=417.05 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=500/1200 mean_tok=416.81 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=550/1200 mean_tok=415.60 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=600/1200 mean_tok=417.79 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=650/1200 mean_tok=416.61 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=700/1200 mean_tok=417.48 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=750/1200 mean_tok=418.17 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=800/1200 mean_tok=416.33 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=850/1200 mean_tok=416.89 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=900/1200 mean_tok=417.33 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=950/1200 mean_tok=415.66 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=1000/1200 mean_tok=416.01 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=1050/1200 mean_tok=415.90 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=1100/1200 mean_tok=416.68 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=1150/1200 mean_tok=416.12 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-PROGRESS] phase=generation_only policy=solution_v1_eos row=row1_pure idx=1200/1200 mean_tok=416.52 vram_alloc_gb=13.909 vram_res_gb=14.582
+[EVAL-ROW-DONE] phase=generation_only policy=solution_v1_eos row=row1_pure seed=2047 gen=gen_row1_pure_seed2047_full_f1200_exe54r_r1.jsonl nll=NONE
+[EVAL-MANIFEST-DONE] policy=solution_v1_eos seed=2047 manifest=D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-11-ROW1-PURE-F1200\eval_manifest_seed2047_full_row1_pure_f1200_exe54r_r1.json

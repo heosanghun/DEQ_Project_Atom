@@ -1,0 +1,11 @@
+{
+ "condition": "C1",
+ "e_cut_sha256": "91527af3aa7177058485c296bc4b54f3352898fdb487b8a325158f400f6d968f",
+ "sources_sha256": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+ "ctx_field": "ctx_cut",
+ "n_items": 2,
+ "n_nonfinite": 0,
+ "r_1000_median": 0.05073977388383638,
+ "r_1000_lt_1e-2": 0,
+ "out_sha256": "609db2d3f3c420d0113b93068abbc232e7e5830fb0377d3cdee742bafdb24caa"
+}

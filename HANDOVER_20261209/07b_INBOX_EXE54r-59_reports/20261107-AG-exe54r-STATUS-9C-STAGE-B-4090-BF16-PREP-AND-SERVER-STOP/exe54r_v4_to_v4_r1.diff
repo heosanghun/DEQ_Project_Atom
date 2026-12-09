@@ -1,0 +1,114 @@
+--- step3_rgate_gradckpt_eval_memfix_exe54r_v4.py
++++ step3_rgate_gradckpt_eval_memfix_exe54r_v4_r1.py
+@@ -129,6 +129,7 @@
+     z_raw_q_ids: list[int] | None,
+     z_has_synthetic_flag: bool,
+     z_dev_dict: dict[int, torch.Tensor] | None,
++    z_src_dev_dict: dict[int, torch.Tensor] | None = None,
+ ) -> dict | None:
+     """Pre-model-load guard for custom evaluation sets (e.g., EXE-54R F_ids.json, Codex 79298a3 §3.4).
+     Rejects unapproved eval_ids_json SHA/order, unpinned or mismatched E/Z latent SHAs,
+@@ -168,9 +169,10 @@
+             f"F_ids ordered_prefix_list_sha256 mismatch: {ordered_prefix_list_sha256} != {EXPECTED_EXE54R_F_ORDERED_PREFIX_LIST_SHA256}"
+         )
+ 
+-    if needs_e_latents:
++    require_e_check = bool(needs_e_latents or (needs_z_latents and not is_cpu_order_check_only))
++    if require_e_check:
+         if e_dev_dict is None or e_raw_q_ids is None:
+-            raise ValueError("E latents required by selected rows but not loaded")
++            raise ValueError("E latents (encF.pt) required by selected E/Z rows on custom F but not loaded")
+         if set(e_raw_q_ids) != set(dev_order) or list(e_dev_dict.keys()) != dev_order:
+             raise ValueError("E latent keys do not match custom eval_order")
+         if not is_cpu_order_check_only:
+@@ -178,13 +180,14 @@
+                 raise ValueError("Refusing to run real evaluation with synthetic/mock E latent file")
+             exp_e_sha = (expected_enc_latents_sha256 or "").strip()
+             if not exp_e_sha:
+-                raise ValueError("--expected_enc_latents_sha256 is required for real custom evaluation using E latents")
++                raise ValueError("--expected_enc_latents_sha256 is required for real custom evaluation using E/Z latents")
+             if enc31_sha != exp_e_sha:
+                 raise ValueError(f"Custom enc_latents SHA256 mismatch: got {enc31_sha} != expected {exp_e_sha}")
+             for q, t in e_dev_dict.items():
+                 if tuple(t.shape) != (64, 2560) or not bool(torch.isfinite(t).all().item()) or int(torch.count_nonzero(t).item()) == 0:
+                     raise ValueError(f"Invalid, non-finite, or all-zero E latent tensor on item {q}")
+ 
++    z_src_matches_enc_all = False
+     if needs_z_latents:
+         if z_dev_dict is None or z_raw_q_ids is None:
+             raise ValueError("Z latents required by selected rows but not loaded")
+@@ -201,6 +204,13 @@
+             for q, t in z_dev_dict.items():
+                 if tuple(t.shape) != (64, 2560) or not bool(torch.isfinite(t).all().item()) or int(torch.count_nonzero(t).item()) == 0:
+                     raise ValueError(f"Invalid, non-finite, or all-zero Z latent tensor on item {q}")
++            if z_src_dev_dict is None or set(z_src_dev_dict.keys()) != set(dev_order):
++                raise ValueError("zstar_latents missing per-item z_src tensors for custom eval_order verification")
++            assert e_dev_dict is not None
++            for q in dev_order:
++                if not torch.equal(z_src_dev_dict[q], e_dev_dict[q]):
++                    raise ValueError(f"zstar_latents z_src tensor does not match enc_latents z_src on item {q}")
++            z_src_matches_enc_all = True
+ 
+     return {
+         "verified": True,
+@@ -214,6 +224,7 @@
+         "ordered_prefix_list_sha256": ordered_prefix_list_sha256,
+         "enc_latents_sha256": enc31_sha,
+         "zstar_latents_sha256": zstar31_sha,
++        "zstar_z_src_matches_enc_latents_all_1200": z_src_matches_enc_all,
+     }
+ 
+ 
+@@ -2891,7 +2902,9 @@
+         if needs_bridge:
+             enc_arg = getattr(args, "enc_latents", "").strip() or args.enc31_latents
+             zstar_arg = getattr(args, "zstar_latents", "").strip() or args.zstar31_latents
+-            enc31_path = Path(enc_arg).resolve() if (needs_e_latents or (Path(enc_arg).exists() and not is_custom_eval_ids)) else None
++            is_cpu_order_only_flag = bool(getattr(args, "cpu_eval_order_prefix_check_json", "").strip())
++            load_e_for_z_guard = bool(needs_z_latents and not is_cpu_order_only_flag)
++            enc31_path = Path(enc_arg).resolve() if (needs_e_latents or load_e_for_z_guard or (Path(enc_arg).exists() and not is_custom_eval_ids)) else None
+             zstar31_path = Path(zstar_arg).resolve() if (needs_z_latents or (Path(zstar_arg).exists() and not is_custom_eval_ids)) else None
+             enc31_sha = sha256_file(enc31_path) if (enc31_path is not None and enc31_path.exists()) else None
+             zstar31_sha = sha256_file(zstar31_path) if (zstar31_path is not None and zstar31_path.exists()) else None
+@@ -2953,7 +2966,7 @@
+                 train_manifest_path_str = None
+ 
+             p_const_tensor = p_ck["p_const"].detach().float().reshape(64, 2560).cpu().contiguous()
+-            if needs_e_latents or (enc31_path is not None and enc31_path.exists() and not is_custom_eval_ids):
++            if needs_e_latents or load_e_for_z_guard or (enc31_path is not None and enc31_path.exists() and not is_custom_eval_ids):
+                 assert enc31_path is not None
+                 ed_raw = torch.load(enc31_path, map_location="cpu", weights_only=False)
+                 e_raw_q_ids, e_has_synthetic_flag = extract_raw_q_keys_and_synthetic_flag(ed_raw)
+@@ -2967,10 +2980,16 @@
+                 zd_raw = torch.load(zstar31_path, map_location="cpu", weights_only=False)
+                 z_raw_q_ids, z_has_synthetic_flag = extract_raw_q_keys_and_synthetic_flag(zd_raw)
+                 z_dev_dict = {q: extract_tensor(zd_raw, q).detach().float().reshape(64, 2560).cpu().contiguous() for q in dev_order}
++                z_src_dev_dict = {
++                    q: zd_raw[f"q{q:04d}"]["z_src"].detach().float().reshape(64, 2560).cpu().contiguous()
++                    for q in dev_order
++                    if isinstance(zd_raw, dict) and isinstance(zd_raw.get(f"q{q:04d}"), dict) and isinstance(zd_raw[f"q{q:04d}"].get("z_src"), torch.Tensor)
++                }
+                 del zd_raw
+             else:
+                 z_raw_q_ids, z_has_synthetic_flag = None, False
+                 z_dev_dict = None
++                z_src_dev_dict = None
+             gc.collect()
+         else:
+             enc31_sha = None
+@@ -2987,6 +3006,7 @@
+             z_raw_q_ids, z_has_synthetic_flag = None, False
+             e_dev_dict = None
+             z_dev_dict = None
++            z_src_dev_dict = None
+ 
+         records = ao2.load_authorized_records(data_path, dev_order)
+         tok = load_tokenizer()
+@@ -3162,6 +3182,7 @@
+             z_raw_q_ids=z_raw_q_ids,
+             z_has_synthetic_flag=z_has_synthetic_flag,
+             z_dev_dict=z_dev_dict,
++            z_src_dev_dict=z_src_dev_dict,
+         )
+         if cpu_check_out:
+             check_payload = {

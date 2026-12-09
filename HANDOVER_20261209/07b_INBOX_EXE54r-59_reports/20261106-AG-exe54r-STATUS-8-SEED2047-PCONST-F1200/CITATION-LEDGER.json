@@ -1,0 +1,896 @@
+{
+  "report_file": "STATUS-EXE54R-8-SEED2047-PCONST-F1200.md",
+  "manifest_file": "status8_seed2047_pconst_f1200_manifest.json",
+  "total_citations": 127,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 2,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 3,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/manifest_elapsed_seconds",
+      "raw_value": 15187.41,
+      "rendered": "15187.41"
+    },
+    {
+      "index": 4,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/timeout_seconds_per_comparison",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 5,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/strict_correct",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "index": 6,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 7,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/strict_pct",
+      "raw_value": 14.25,
+      "rendered": "14.25"
+    },
+    {
+      "index": 8,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/lenient_correct",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "index": 9,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 10,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/lenient_pct",
+      "raw_value": 16.25,
+      "rendered": "16.25"
+    },
+    {
+      "index": 11,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/boxed_extracted",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "index": 12,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 13,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/boxed_pct",
+      "raw_value": 64.67,
+      "rendered": "64.67"
+    },
+    {
+      "index": 14,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/directives/h2_comparison_computed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 15,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 16,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 17,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/rc",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 18,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 19,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/child_pid",
+      "raw_value": 85816,
+      "rendered": "85816"
+    },
+    {
+      "index": 20,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/manifest_elapsed_seconds",
+      "raw_value": 15187.41,
+      "rendered": "15187.41"
+    },
+    {
+      "index": 21,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 22,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 23,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/0",
+      "raw_value": 4595,
+      "rendered": "4595"
+    },
+    {
+      "index": 24,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/1",
+      "raw_value": 3515,
+      "rendered": "3515"
+    },
+    {
+      "index": 25,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/2",
+      "raw_value": 3444,
+      "rendered": "3444"
+    },
+    {
+      "index": 26,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/3",
+      "raw_value": 4681,
+      "rendered": "4681"
+    },
+    {
+      "index": 27,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/timeout_seconds_per_comparison",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 28,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v3_elapsed_seconds",
+      "raw_value": 80.74,
+      "rendered": "80.74"
+    },
+    {
+      "index": 29,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v3_returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 30,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/directives/h2_comparison_computed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 31,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/seed",
+      "raw_value": 2047,
+      "rendered": "2047"
+    },
+    {
+      "index": 32,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/rc",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 33,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 34,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/e_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 35,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/z_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 36,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/1/seed",
+      "raw_value": 2049,
+      "rendered": "2049"
+    },
+    {
+      "index": 37,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/1/rc",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 38,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/1/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 39,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/1/e_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 40,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/1/z_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 41,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/2/seed",
+      "raw_value": 2050,
+      "rendered": "2050"
+    },
+    {
+      "index": 42,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/2/rc",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 43,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/2/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 44,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/2/e_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 45,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/2/z_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 46,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/3/seed",
+      "raw_value": 2047,
+      "rendered": "2047"
+    },
+    {
+      "index": 47,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/3/rc",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 48,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/3/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 49,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/3/e_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 50,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/3/z_latents_loaded_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 51,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_1/child_pid",
+      "raw_value": 18368,
+      "rendered": "18368"
+    },
+    {
+      "index": 52,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_1/returncode",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 53,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_1/elapsed_seconds",
+      "raw_value": 2.27,
+      "rendered": "2.27"
+    },
+    {
+      "index": 54,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/child_pid",
+      "raw_value": 85816,
+      "rendered": "85816"
+    },
+    {
+      "index": 55,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 56,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/manifest_elapsed_seconds",
+      "raw_value": 15187.41,
+      "rendered": "15187.41"
+    },
+    {
+      "index": 57,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/sitecustomize_loaded",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 58,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/usercustomize_loaded",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 59,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/runtime_loaded_modules_unchanged",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 60,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/pre_binding_verified",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 61,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/post_binding_verified",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 62,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/post_init_bus_verified",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 63,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 64,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/prefix_ids_sha256_unique_count",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 65,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/donor_self_matches",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 66,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/prefix_tokens_len_min",
+      "raw_value": 27,
+      "rendered": "27"
+    },
+    {
+      "index": 67,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/prefix_tokens_len_median",
+      "raw_value": 68,
+      "rendered": "68"
+    },
+    {
+      "index": 68,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/prefix_tokens_len_max",
+      "raw_value": 1692,
+      "rendered": "1692"
+    },
+    {
+      "index": 69,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/removed_problem_tokens_len_max",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 70,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/tokens_mean",
+      "raw_value": 237.84,
+      "rendered": "237.84"
+    },
+    {
+      "index": 71,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/tokens_median",
+      "raw_value": 173,
+      "rendered": "173"
+    },
+    {
+      "index": 72,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/tokens_max",
+      "raw_value": 512,
+      "rendered": "512"
+    },
+    {
+      "index": 73,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/eos_stop_rate",
+      "raw_value": 0.7825,
+      "rendered": "0.7825"
+    },
+    {
+      "index": 74,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/gpu_memory_used_mib",
+      "raw_value": 1322,
+      "rendered": "1322"
+    },
+    {
+      "index": 75,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/gpu_memory_total_mib",
+      "raw_value": 24564,
+      "rendered": "24564"
+    },
+    {
+      "index": 76,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/v4_prep/preflight_checks/0/seed",
+      "raw_value": 2047,
+      "rendered": "2047"
+    },
+    {
+      "index": 77,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 78,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/strict_correct",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "index": 79,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/strict_pct",
+      "raw_value": 14.25,
+      "rendered": "14.25"
+    },
+    {
+      "index": 80,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/lenient_correct",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "index": 81,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/lenient_pct",
+      "raw_value": 16.25,
+      "rendered": "16.25"
+    },
+    {
+      "index": 82,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/boxed_extracted",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "index": 83,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/boxed_pct",
+      "raw_value": 64.67,
+      "rendered": "64.67"
+    },
+    {
+      "index": 84,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v1_returncode",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 85,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v3_returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 86,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v3_elapsed_seconds",
+      "raw_value": 80.74,
+      "rendered": "80.74"
+    },
+    {
+      "index": 87,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/gpu_count",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 88,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/cuda_probed_gpu_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 89,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/gpu1_mem_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 90,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/gpu1_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 91,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/gpu3_mem_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 92,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/gpu3_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 93,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 94,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/autostart_triggered",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 95,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/gpu_count",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 96,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/cuda_probed_gpu_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 97,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/gpu1_mem_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 98,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/gpu1_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 99,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/gpu3_mem_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 100,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/gpu3_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 101,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 102,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/autostart_triggered",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 103,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_1/elapsed_seconds",
+      "raw_value": 2.27,
+      "rendered": "2.27"
+    },
+    {
+      "index": 104,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_1/returncode",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 105,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v1_returncode",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 106,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v1_elapsed_seconds",
+      "raw_value": 0.79,
+      "rendered": "0.79"
+    },
+    {
+      "index": 107,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 108,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/0",
+      "raw_value": 4595,
+      "rendered": "4595"
+    },
+    {
+      "index": 109,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/1",
+      "raw_value": 3515,
+      "rendered": "3515"
+    },
+    {
+      "index": 110,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/2",
+      "raw_value": 3444,
+      "rendered": "3444"
+    },
+    {
+      "index": 111,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/3",
+      "raw_value": 4681,
+      "rendered": "4681"
+    },
+    {
+      "index": 112,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v2_timeout_hang_items/0",
+      "raw_value": 4595,
+      "rendered": "4595"
+    },
+    {
+      "index": 113,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/timeout_seconds_per_comparison",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 114,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/v3_elapsed_seconds",
+      "raw_value": 80.74,
+      "rendered": "80.74"
+    },
+    {
+      "index": 115,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/directives/h2_comparison_computed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 116,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1754/gpu1_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 117,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/server_polls/poll_1823/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 118,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/eval_attempt_2/n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 119,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/lenient_correct",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "index": 120,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 121,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/lenient_pct",
+      "raw_value": 16.25,
+      "rendered": "16.25"
+    },
+    {
+      "index": 122,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/strict_correct",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "index": 123,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 124,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/strict_pct",
+      "raw_value": 14.25,
+      "rendered": "14.25"
+    },
+    {
+      "index": 125,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/boxed_extracted",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "index": 126,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/n_graded",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 127,
+      "source_file": "status8_seed2047_pconst_f1200_manifest.json",
+      "json_pointer": "/grading/boxed_pct",
+      "raw_value": 64.67,
+      "rendered": "64.67"
+    }
+  ]
+}

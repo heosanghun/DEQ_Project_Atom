@@ -1,0 +1,680 @@
+{
+  "provenance": {
+    "collected_at_utc": "2026-11-12T02:41:15.967641+00:00",
+    "cts_file_script_path": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN\\step3t_rgate_gradckpt_eval_memfix_exe55_v3.py",
+    "cts_file_script_sha256": "28a93c1ad2ef99c9df17b7d1a64e51116aefb17c2c58d9b19f68c75980fa3c04",
+    "answer_only_v2_sha256": null,
+    "git_commit": "69569cbaafcff7b97dff3e94c42f7b97051c8b0e",
+    "cts_file_git_commit": "69569cbaafcff7b97dff3e94c42f7b97051c8b0e"
+  },
+  "sitecustomize_loaded": false,
+  "usercustomize_loaded": false,
+  "sys_flags": {
+    "debug": 0,
+    "inspect": 0,
+    "interactive": 0,
+    "optimize": 0,
+    "dont_write_bytecode": 0,
+    "no_user_site": 0,
+    "no_site": 0,
+    "ignore_environment": 0,
+    "verbose": 0,
+    "bytes_warning": 0,
+    "quiet": 0,
+    "hash_randomization": 1,
+    "isolated": 0,
+    "utf8_mode": 1,
+    "safe_path": 0,
+    "int_max_str_digits": 4300
+  },
+  "site_status": {
+    "sitecustomize_loaded": false,
+    "usercustomize_loaded": false,
+    "enable_user_site": true,
+    "user_site": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages",
+    "pythonpath_env": ""
+  },
+  "p_core_pin_info": {
+    "pinned": true,
+    "affinity_mask": "0xFFFF",
+    "priority_class": "HIGH_PRIORITY_CLASS",
+    "set_priority_rc": 1,
+    "set_affinity_rc": 1
+  },
+  "oom_and_memory_config": {
+    "gradient_checkpointing_enabled": false,
+    "gradient_checkpointing_detail": null,
+    "cuda_per_process_memory_fraction": null,
+    "pytorch_cuda_alloc_conf": "",
+    "module_params_sha256_mode": "chunked_cpu_16777216_elems_zero_gpu_copy_if_contiguous",
+    "explicit_microbatch_and_post_loop_cleanup": true
+  },
+  "runtime_loaded_modules_at_start": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "self_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1.py",
+      "module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  },
+  "runtime_loaded_modules": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "self_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1.py",
+      "module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  },
+  "runtime_loaded_modules_unchanged": true,
+  "git_commit": "69569cbaafcff7b97dff3e94c42f7b97051c8b0e",
+  "script_sha256": "28a93c1ad2ef99c9df17b7d1a64e51116aefb17c2c58d9b19f68c75980fa3c04",
+  "seed": 2050,
+  "prompt_mode": "full",
+  "target_policy": "self_v1",
+  "eval_split_is_train993_pure_gen": false,
+  "rows_evaluated": [
+    "row2_R_E_matched",
+    "row3_R_E_shuffled",
+    "row4_R_Z_matched",
+    "row5_R_Z_shuffled",
+    "row6_R_P_const"
+  ],
+  "unmeasured_rows": [
+    "row7_R_none"
+  ],
+  "omitted_rows": [
+    "row7b_R_raw_zero"
+  ],
+  "run_id": "stage3_self_v1_r2",
+  "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+  "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+  "train_manifest_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage2_train\\train_manifest_seed2050_stage2_self_v1.json",
+  "train_manifest_sha256": "7c7947dfa135456c927858606c048656fe25cdc55905d720f5eb43e87c9b187f",
+  "gemma_params_sha256": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+  "lm_head_tied": true,
+  "lm_head_params_sha256": null,
+  "decode_contract": {
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "eos_stop_ids": [
+      1,
+      106
+    ]
+  },
+  "ao2_target_contract_sha256": "a9a6f78635a9ae0f4214646cc4b74f1457c7338b6306c8b2d6c611d81a8264c3",
+  "prompt_ids_contract_sha256": "02e0136727ea7a560aa7cee5c1012f33c4c22d491bf012d9dfec62528acce6d8",
+  "reused_pure_binding_verification": null,
+  "c2_checkpoint_binding": {
+    "verified": true,
+    "seed": 2050,
+    "r_ckpt_seed": 2050,
+    "p_ckpt_seed": 2050,
+    "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+    "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+    "p_ckpt_bound_r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+    "schedule_sha256": "5277a46e0338bd567241f7a8f04a8b89cc552c6469c7cf920e1433baf10e020f",
+    "target_policy": "self_v1",
+    "train_subset_policy": "self_v1_train992",
+    "eligible_train_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+    "enc31_sha256": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+    "zstar31_sha256": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d"
+  },
+  "tokenizer_verification": {
+    "eos_token_id": 1,
+    "resolved_tokenizer_dir": "D:\\AI\\cts\\gemma-4-E4B",
+    "tokenizer_json_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+    "tokenizer_config_sha256": "6a9383197f000d2723684efd2210f5bf217bc29fa2cf360ae1574201b47af060",
+    "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+  },
+  "final_logit_softcapping": 30.0,
+  "cpu_smoke_test": false,
+  "input_sha256": {
+    "r_ckpt": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+    "p_ckpt": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+    "enc31.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+    "zstar31.pt": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d",
+    "p6_item_order.json": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+    "math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+    "g2v9_xattn.py": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d",
+    "answer_only_v2.py": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458",
+    "solution_v1.py": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1",
+    "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+    "snapshot_config.json": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+  },
+  "row7_none_vs_row1_pure_q0_logit_exact_match": true,
+  "gpu": {
+    "mode": "cuda_local4090_uuid_verified",
+    "host_profile": "local4090",
+    "job_name": "EXE-STEP3-EVAL-self_v1-seed2050-full-step3s_auto",
+    "run_id": "eval_self_v1_seed2050_full_step3s_auto_stage3_self_v1_r2_87996",
+    "cuda_visible_devices": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+    "selected_gpu": {
+      "nvidia_smi_index": 0,
+      "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "pci_bus_id": "00000000:01:00.0",
+      "name": "NVIDIA GeForce RTX 4090",
+      "memory_used_mib": 2302,
+      "memory_total_mib": 24564,
+      "driver_version": "591.86"
+    },
+    "all_gpus": [
+      {
+        "nvidia_smi_index": 0,
+        "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+        "pci_bus_id": "00000000:01:00.0",
+        "name": "NVIDIA GeForce RTX 4090",
+        "memory_used_mib": 2302,
+        "memory_total_mib": 24564,
+        "driver_version": "591.86"
+      }
+    ],
+    "other_compute_apps": [
+      {
+        "pid": "1880",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "18080",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\CrossDeviceResume.exe"
+      },
+      {
+        "pid": "20488",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA Overlay.exe"
+      },
+      {
+        "pid": "21720",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA Overlay.exe"
+      },
+      {
+        "pid": "11784",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\explorer.exe"
+      },
+      {
+        "pid": "23760",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe"
+      },
+      {
+        "pid": "23716",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"
+      },
+      {
+        "pid": "3496",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\156.0.4314.50\\msedgewebview2.exe"
+      },
+      {
+        "pid": "20364",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe"
+      },
+      {
+        "pid": "29404",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.26082.121.0_x64__8wekyb3d8bbwe\\PhoneExperienceHost.exe"
+      },
+      {
+        "pid": "14600",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1013.4894.0_x64__2p2nqsd0c76g0\\app\\ChatGPT.exe"
+      },
+      {
+        "pid": "39516",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\78fb63cda1a9e2b2\\bin\\node_modules\\@oai\\sky\\bin\\windows\\swift\\x64\\codex-computer-use-swift.exe"
+      },
+      {
+        "pid": "45612",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\LogiOptionsPlus\\logioptionsplus_agent.exe"
+      },
+      {
+        "pid": "24052",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\wememo\\wememo.exe"
+      },
+      {
+        "pid": "19308",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\AcrobatNotificationClient_1.0.4.0_x86__e1rzdqpraam7r\\AcrobatNotificationClient.exe"
+      },
+      {
+        "pid": "40224",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Kakao Enterprise\\KakaoWork\\cef\\Kakaowork.CefSharp.BrowserSubprocess.exe"
+      },
+      {
+        "pid": "50704",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Common Files\\Adobe\\Adobe OS Extension\\AdobeNotificationClient.exe"
+      },
+      {
+        "pid": "50844",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe"
+      },
+      {
+        "pid": "44040",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Adobe\\Adobe Creative Cloud\\ACC\\Creative Cloud UI Helper.exe"
+      },
+      {
+        "pid": "98596",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Claude_4.23118.0.0_x64__pzs8sxrjxfjjc\\app\\claude.exe"
+      },
+      {
+        "pid": "90776",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Claude_4.23118.0.0_x64__pzs8sxrjxfjjc\\app\\claude.exe"
+      },
+      {
+        "pid": "63296",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      },
+      {
+        "pid": "37708",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "92696",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      {
+        "pid": "32076",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      {
+        "pid": "99560",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\Windows.PrintDialog_cw5n1h2txyewy\\PrintDialog.exe"
+      },
+      {
+        "pid": "93224",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.ScreenSketch_11.2608.41.0_x64__8wekyb3d8bbwe\\SnippingTool\\SnippingTool.exe"
+      },
+      {
+        "pid": "20112",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Microsoft Office\\Office16\\POWERPNT.EXE"
+      },
+      {
+        "pid": "73680",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe\\Photos.exe"
+      },
+      {
+        "pid": "84084",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe\\Photos.exe"
+      },
+      {
+        "pid": "36144",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AcroCEF\\AcroCEF.exe"
+      },
+      {
+        "pid": "30348",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Hnc\\Office 2020\\HOffice110\\Bin\\Hword.exe"
+      },
+      {
+        "pid": "17008",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\9426MICRO-STARINTERNATION.MSICenter_2.0.74.0_x64__kzh8wxbdkxb8p\\DCv2\\DCv2.exe"
+      },
+      {
+        "pid": "2740",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Kakao Enterprise\\KakaoWork\\KakaoWork.exe"
+      },
+      {
+        "pid": "79192",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2607.14.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe"
+      },
+      {
+        "pid": "69620",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe\\Photos.exe"
+      },
+      {
+        "pid": "93116",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      },
+      {
+        "pid": "42308",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Naver\\Naver Whale\\Application\\5.41.429.5\\whale.exe"
+      },
+      {
+        "pid": "57044",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\System32\\ApplicationFrameHost.exe"
+      },
+      {
+        "pid": "61828",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe"
+      },
+      {
+        "pid": "58076",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\System32\\ShellHost.exe"
+      },
+      {
+        "pid": "5680",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe"
+      },
+      {
+        "pid": "21612",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe"
+      }
+    ],
+    "torch_version": "2.7.1+cu118",
+    "cuda_version": "11.8",
+    "post_init_bus_verification": {
+      "verified": true,
+      "pid": 87996,
+      "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "verified_pci_bus_id": "00000000:01:00.0",
+      "expected_pci_bus_id": "00000000:01:00.0"
+    }
+  },
+  "start_time": "2026-11-12T02:41:15.437095+00:00",
+  "end_time": "2026-11-12T14:24:54.681097+00:00",
+  "elapsed_seconds": 42219.24,
+  "resumed_rows_overlap_verification": {
+    "row2_R_E_matched": {
+      "row": "row2_R_E_matched",
+      "seed": 2050,
+      "prior_run_id": "stage3_self_v1",
+      "prior_gen_jsonl": "gen_row2_R_E_matched_seed2050_full_stage3_self_v1.jsonl",
+      "prior_gen_sha256": "030e30a319d622fbdef58221510b8ef25d64383924e23990a9cec70bf01a59e6",
+      "prior_nll_jsonl": "nll_row2_R_E_matched_seed2050_full_stage3_self_v1.jsonl",
+      "prior_nll_sha256": "8f0aa196cb0b39105876b7863d2875a3a5196c7b181ece43c1750e73a856a8bb",
+      "prior_completed_items": 600,
+      "copied_prefix_items": 580,
+      "overlap_regenerated_and_verified_items": 20,
+      "overlap_idx_start": 580,
+      "overlap_idx_end_inclusive": 599,
+      "overlap_first_id": 4834,
+      "overlap_last_id": 4978,
+      "id_match_count": 20,
+      "generated_token_ids_match_count": 20,
+      "generation_match_count": 20,
+      "nll_match_count": 20,
+      "diff_count": 0
+    },
+    "row3_R_E_shuffled": {
+      "row": "row3_R_E_shuffled",
+      "seed": 2050,
+      "prior_run_id": "stage3_self_v1",
+      "prior_gen_jsonl": "gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1.jsonl",
+      "prior_gen_sha256": "e8d83dc00b7f6a9d59d3c83824b8f58272b33d5ad04c59940b5cfc5934078087",
+      "prior_nll_jsonl": "nll_row3_R_E_shuffled_seed2050_full_stage3_self_v1.jsonl",
+      "prior_nll_sha256": "a7efcbba52346298270f344b35c5871dc87b499e96650d71534b442ebe67dcdc",
+      "prior_completed_items": 540,
+      "copied_prefix_items": 520,
+      "overlap_regenerated_and_verified_items": 20,
+      "overlap_idx_start": 520,
+      "overlap_idx_end_inclusive": 539,
+      "overlap_first_id": 4260,
+      "overlap_last_id": 4401,
+      "id_match_count": 20,
+      "generated_token_ids_match_count": 20,
+      "generation_match_count": 20,
+      "nll_match_count": 20,
+      "diff_count": 0
+    }
+  },
+  "rows": {
+    "row2_R_E_matched": {
+      "gen_jsonl": "gen_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "030e30a319d622fbdef58221510b8ef25d64383924e23990a9cec70bf01a59e6",
+      "nll_jsonl": "nll_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "8f0aa196cb0b39105876b7863d2875a3a5196c7b181ece43c1750e73a856a8bb",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 405.79,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4917
+    },
+    "row3_R_E_shuffled": {
+      "gen_jsonl": "gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "82ce9935689578669a10b573992e45af10bda80c420f06354ffa7977551da4f6",
+      "nll_jsonl": "nll_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "f5cbe5a4f5548bb035a56cb0efdc335c6097bd6851c4e1d11d6ccad9f56e32bc",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 406.9,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4783
+    },
+    "row4_R_Z_matched": {
+      "gen_jsonl": "gen_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "011549d01b1ecd29fbd408648b2f94d5a7c9d9fd1e1b6c7b0cbd7bf470710a91",
+      "nll_jsonl": "nll_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "3b8f8e7298bf05ea997aa465ff23ce2ec0a55ca6535c43b40056bcce0f533954",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 412.65,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4583
+    },
+    "row5_R_Z_shuffled": {
+      "gen_jsonl": "gen_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "dfbc7728b2e5c3e4b3c0c12617a84dddf0ea73d9408627b7e27487e8ac0d2c60",
+      "nll_jsonl": "nll_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "bcdbf7bc6d96311f5093988191e83e57af59c3da6dff33b0bb7ea0252ac1344f",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 406.7,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4717
+    },
+    "row6_R_P_const": {
+      "gen_jsonl": "gen_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "f86cb8a40d1a4a9d8f877814a222f1eed4f109447660d47d2456ea68e367a8bf",
+      "nll_jsonl": "nll_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "6f5f8bc96fc0209e5a6dc791472b65cce4b051bc4d777526e13b8b6aecdf720a",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 420.0,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4283
+    }
+  },
+  "rows_summary": {
+    "row2_R_E_matched": {
+      "gen_jsonl": "gen_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "030e30a319d622fbdef58221510b8ef25d64383924e23990a9cec70bf01a59e6",
+      "nll_jsonl": "nll_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "8f0aa196cb0b39105876b7863d2875a3a5196c7b181ece43c1750e73a856a8bb",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 405.79,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4917
+    },
+    "row3_R_E_shuffled": {
+      "gen_jsonl": "gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "82ce9935689578669a10b573992e45af10bda80c420f06354ffa7977551da4f6",
+      "nll_jsonl": "nll_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "f5cbe5a4f5548bb035a56cb0efdc335c6097bd6851c4e1d11d6ccad9f56e32bc",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 406.9,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4783
+    },
+    "row4_R_Z_matched": {
+      "gen_jsonl": "gen_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "011549d01b1ecd29fbd408648b2f94d5a7c9d9fd1e1b6c7b0cbd7bf470710a91",
+      "nll_jsonl": "nll_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "3b8f8e7298bf05ea997aa465ff23ce2ec0a55ca6535c43b40056bcce0f533954",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 412.65,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4583
+    },
+    "row5_R_Z_shuffled": {
+      "gen_jsonl": "gen_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "dfbc7728b2e5c3e4b3c0c12617a84dddf0ea73d9408627b7e27487e8ac0d2c60",
+      "nll_jsonl": "nll_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "bcdbf7bc6d96311f5093988191e83e57af59c3da6dff33b0bb7ea0252ac1344f",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 406.7,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4717
+    },
+    "row6_R_P_const": {
+      "gen_jsonl": "gen_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_sha256": "f86cb8a40d1a4a9d8f877814a222f1eed4f109447660d47d2456ea68e367a8bf",
+      "nll_jsonl": "nll_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "nll_sha256": "6f5f8bc96fc0209e5a6dc791472b65cce4b051bc4d777526e13b8b6aecdf720a",
+      "r_ckpt_sha256": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012",
+      "p_ckpt_sha256": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+      "n_items": 600,
+      "tokens_mean": 420.0,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4283
+    }
+  },
+  "resumed_after_interruptions": {
+    "directive_ref": "WAKE-CC-to-AG-EXE55-STAGE3-OOM-20261111.md (686fba3) & REPLY-CC-AG.md (69569cb)",
+    "interrupted_runs_preserved_untouched": {
+      "stage3_self_v1": {
+        "observation": "Stopped without Python traceback; AGY system notice reported background tasks stopped due to server restart at 2026-11-12T11:38:27+09:00 (2026-11-12T02:38:27Z)",
+        "startup_provenance_json": "child_startup_provenance_eval_seed2050_full_step3s_auto_stage3_self_v1.json",
+        "startup_provenance_sha256": "bf50ea477964cd138d4cfa29347f30e2c269d0b2a721a7fea56c5ffd03465812",
+        "gen_row2_R_E_matched_seed2050_full_stage3_self_v1.jsonl": {
+          "lines": 600,
+          "sha256": "030e30a319d622fbdef58221510b8ef25d64383924e23990a9cec70bf01a59e6"
+        },
+        "nll_row2_R_E_matched_seed2050_full_stage3_self_v1.jsonl": {
+          "lines": 600,
+          "sha256": "8f0aa196cb0b39105876b7863d2875a3a5196c7b181ece43c1750e73a856a8bb"
+        },
+        "gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1.jsonl": {
+          "lines": 540,
+          "sha256": "e8d83dc00b7f6a9d59d3c83824b8f58272b33d5ad04c59940b5cfc5934078087"
+        },
+        "nll_row3_R_E_shuffled_seed2050_full_stage3_self_v1.jsonl": {
+          "lines": 541,
+          "sha256": "a7efcbba52346298270f344b35c5871dc87b499e96650d71534b442ebe67dcdc"
+        }
+      }
+    },
+    "completed_run_id": "stage3_self_v1_r2",
+    "completed_eval_manifest_json": "eval_manifest_seed2050_full_step3s_auto_stage3_self_v1_r2.json",
+    "completed_eval_manifest_sha256": "adb008be90899d9025a9bb964963e23d9bb150e7564894a571c8c248d3fbe8b6"
+  }
+}

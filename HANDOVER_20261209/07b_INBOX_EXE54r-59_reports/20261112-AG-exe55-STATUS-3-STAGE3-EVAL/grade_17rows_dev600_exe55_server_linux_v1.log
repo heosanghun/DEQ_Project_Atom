@@ -1,0 +1,22 @@
+[SHIM] posix: math-verify signal.alarm(5) timeout kept completely unmodified
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[STARTUP-PROVENANCE] /home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.startup.json {"math-verify": "0.9.0", "sympy": "1.14.0", "antlr4-python3-runtime": "4.13.2", "latex2sympy2-extended": "1.11.0", "math_verify_module_dunder_version": null, "sympy_module_dunder_version": "1.14.0"}
+[S0] row1_pure_seed2047: n=600 strict=74 lenient=94 boxed=227 observed_alarm=[] time_estimated=[] row_elapsed_s=4.634
+[S0] row2_R_E_matched_seed2047: n=600 strict=78 lenient=86 boxed=321 observed_alarm=[] time_estimated=[] row_elapsed_s=3.439
+[S0] row3_R_E_shuffled_seed2047: n=600 strict=84 lenient=93 boxed=344 observed_alarm=[] time_estimated=[] row_elapsed_s=3.76
+[S0] row4_R_Z_matched_seed2047: n=600 strict=91 lenient=103 boxed=320 observed_alarm=[] time_estimated=[] row_elapsed_s=3.133
+[S0] row5_R_Z_shuffled_seed2047: n=600 strict=82 lenient=92 boxed=334 observed_alarm=[] time_estimated=[] row_elapsed_s=2.822
+[S0] row6_R_P_const_seed2047: n=600 strict=95 lenient=112 boxed=288 observed_alarm=[] time_estimated=[] row_elapsed_s=2.889
+[S0] row7_R_none_seed2047: n=600 strict=74 lenient=94 boxed=227 observed_alarm=[] time_estimated=[] row_elapsed_s=2.74
+[S0] row2_R_E_matched_seed2049: n=600 strict=91 lenient=104 boxed=294 observed_alarm=[] time_estimated=[] row_elapsed_s=3.048
+[S0] row3_R_E_shuffled_seed2049: n=600 strict=89 lenient=105 boxed=315 observed_alarm=[] time_estimated=[] row_elapsed_s=2.982
+[S0] row4_R_Z_matched_seed2049: n=600 strict=97 lenient=104 boxed=317 observed_alarm=[] time_estimated=[] row_elapsed_s=3.099
+[S0] row5_R_Z_shuffled_seed2049: n=600 strict=94 lenient=106 boxed=320 observed_alarm=[] time_estimated=[] row_elapsed_s=3.069
+[S0] row6_R_P_const_seed2049: n=600 strict=113 lenient=126 boxed=299 observed_alarm=[] time_estimated=[] row_elapsed_s=3.091
+[S0] row2_R_E_matched_seed2050: n=600 strict=90 lenient=111 boxed=288 observed_alarm=[] time_estimated=[] row_elapsed_s=2.748
+[S0] row3_R_E_shuffled_seed2050: n=600 strict=86 lenient=101 boxed=300 observed_alarm=[] time_estimated=[] row_elapsed_s=2.904
+[S0] row4_R_Z_matched_seed2050: n=600 strict=79 lenient=96 boxed=277 observed_alarm=[] time_estimated=[] row_elapsed_s=3.036
+[S0] row5_R_Z_shuffled_seed2050: n=600 strict=94 lenient=112 boxed=283 observed_alarm=[] time_estimated=[] row_elapsed_s=3.099
+[S0] row6_R_P_const_seed2050: n=600 strict=103 lenient=114 boxed=284 observed_alarm=[] time_estimated=[] row_elapsed_s=3.27
+[S0-DONE] /home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json startup: /home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.startup.json timeouts: /home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.timeouts.json
+[GRADE-RUNNER-EXIT] exit_code=0 elapsed_s=56.873 exit_json=/home/shoon/cts_e1_s5/results_s7/exe55_canonical_grade_dev600_r1/grade_out_17rows_dev600_exe55_server_linux_v1.json.exit.json

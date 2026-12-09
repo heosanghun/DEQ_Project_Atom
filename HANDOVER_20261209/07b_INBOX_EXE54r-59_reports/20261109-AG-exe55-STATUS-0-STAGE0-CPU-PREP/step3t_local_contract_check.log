@@ -1,0 +1,8 @@
+[CHECK-A-OK] step0_max_abs_logit_diff=0.00000000 open_gate_none_diff=0.00000000 open_gate_center_diff=0.00000000 open_gate_raw_zero_diff=0.12100375
+[CHECK-B-OK] delta_at_center=0.00000000 delta_at_init=0.055855 two_pass_grad_max_diff=2.33e-10 p_const_grad_norms=[0.04523544, 0.04523451, 0.04523338] p_const_update_l2=0.040735 c2_binding_guard=True
+[CHECK-C-OK] dev600_donors=600 self_matches=0 E_Z_NLL_identical=True donor_map_sha256=944422e8859cfd80
+[CHECK-D-E-OK] eos_in_loss_mask=True softcap=30.0 nll_decomp_sum_err=9.54e-07 train992_removed_tokens_median=50
+[CHECK-F-SEED-2047-OK] steps=1500 E=3000 Z=3000 drop_frac=0.5 visits_range=[3,4] drops_range=[1,2] sha=5687b3221d506b32
+[CHECK-F-SEED-2049-OK] steps=1500 E=3000 Z=3000 drop_frac=0.5 visits_range=[3,4] drops_range=[1,2] sha=1deb65007eec7831
+[CHECK-F-SEED-2050-OK] steps=1500 E=3000 Z=3000 drop_frac=0.5 visits_range=[3,4] drops_range=[1,2] sha=5277a46e0338bd56
+[CHECK-G-SELF-V1-OK] train992_elig=992 weighted_ce_err=1.59e-07 row7_on_2047=True

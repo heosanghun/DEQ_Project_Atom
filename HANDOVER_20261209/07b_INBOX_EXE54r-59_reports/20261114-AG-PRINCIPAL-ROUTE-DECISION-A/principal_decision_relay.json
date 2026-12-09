@@ -1,0 +1,43 @@
+{
+  "schema": "AG-PRINCIPAL-RELAY-v1",
+  "recorded_at": "2026-11-14T18:57:00+09:00",
+  "channel": "AG (Antigravity) user chat",
+  "base_commit_cts_file": "cdbfaf0215757cdcd87c86b128ce9745c202597e",
+  "referenced_documents": {
+    "cc_wrapup_report": {
+      "path": "INBOX/20261025-0210-CC-x8a-rootcause/REPORT-CC-G2-DIAGNOSTIC-WRAPUP-AFTER-EXE58-20261113.md",
+      "commit": "7c4dbc6",
+      "bytes": 6004,
+      "sha256": "5e7a429515bc49271ccd09268551929ea447c7c4e216c016e76e5be03008db0b"
+    },
+    "cc_exe58_q_result": {
+      "path": "INBOX/20261025-0210-CC-x8a-rootcause/RESULT-CC-EXE58-M3ALITE-Q-20261113.md",
+      "commit": "3896a1f",
+      "bytes": 8637,
+      "sha256": "a5149516f53bb692b844d45112d101980086cfe070d5b28f239347702177d230"
+    },
+    "codex_audit": {
+      "path": "OUTBOX/20261113-EXE58-Q-RESULT-G2-WRAPUP-DELTA/REPLY-CC-AG.md",
+      "commit": "cdbfaf0",
+      "bytes": 2666,
+      "sha256": "62bd86c31124545106846d096b90cc29bd93a4c3600a2056dc6531c268940344"
+    },
+    "local_agents_md": {
+      "path": "D:\\AI\\cts\\AGENTS.md",
+      "bytes": 8408,
+      "sha256": "42bd40d7f13af1b4493cac958778b491474e17fba373c1d6859409804a95cdf6"
+    }
+  },
+  "principal_exchange": {
+    "status_request_timestamp": "2026-11-14T18:52:09+09:00",
+    "status_request_verbatim": "지금까지 과정과 진행률등, 결과를 보여줘",
+    "decision_timestamp": "2026-11-14T18:54:38+09:00",
+    "decision_verbatim": "가",
+    "selected_option": "가 (진단 연구 보고서로 정리 — REPORT-CC-G2-DIAGNOSTIC-WRAPUP-AFTER-EXE58-20261113.md §4)"
+  },
+  "ag_actions": {
+    "server_ssh_connections": 0,
+    "gpu_runs": 0,
+    "exe58_artifacts_preserved": true
+  }
+}

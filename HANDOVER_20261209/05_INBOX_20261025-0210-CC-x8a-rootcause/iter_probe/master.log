@@ -1,0 +1,44 @@
+=== iter probe start 2026-10-25 23:53:23 launcher_sha d600b90cc020aecc4d8b8db70373a7d71477f4e31fe7eba9c1646f4dd1b7f200 ===
+/          1147269120
+/home      2152701952
+iter_probe_deq.py: OK
+map_probe_helpers.py: OK
+[CHECK] GPU6 mem=13 apps=0
+[ITER-PROBE] rc=0 23:54:41
+[ITER] initial train 14 a=0.25 finite=True r0=0.00184 r_last=0.00119 min=0.00086 tail_ratio=0.9710781892511798 k<0.01=0 drift_last=0.0040
+[ITER] initial train 14 a=0.1 finite=True r0=0.00184 r_last=0.00103 min=0.00103 tail_ratio=0.97754549961239 k<0.01=0 drift_last=0.0027
+[ITER] initial train 29 a=0.25 finite=True r0=0.00176 r_last=0.00076 min=0.00076 tail_ratio=0.9922624013113175 k<0.01=0 drift_last=0.0044
+[ITER] initial train 29 a=0.1 finite=True r0=0.00176 r_last=0.00095 min=0.00095 tail_ratio=0.9924692076994208 k<0.01=0 drift_last=0.0030
+[ITER] initial train 30 a=0.25 finite=True r0=0.00164 r_last=0.00072 min=0.00072 tail_ratio=0.9846521551147228 k<0.01=0 drift_last=0.0040
+[ITER] initial train 30 a=0.1 finite=True r0=0.00164 r_last=0.00090 min=0.00090 tail_ratio=0.986377026419784 k<0.01=0 drift_last=0.0027
+[ITER] initial train 31 a=0.25 finite=True r0=0.00172 r_last=0.00079 min=0.00078 tail_ratio=0.9866148970163298 k<0.01=0 drift_last=0.0041
+[ITER] initial train 31 a=0.1 finite=True r0=0.00172 r_last=0.00097 min=0.00097 tail_ratio=0.9885158617426028 k<0.01=0 drift_last=0.0028
+[ITER] initial dev 6 a=0.25 finite=True r0=0.00180 r_last=0.00084 min=0.00084 tail_ratio=0.9996326996235032 k<0.01=0 drift_last=0.0042
+[ITER] initial dev 6 a=0.1 finite=True r0=0.00180 r_last=0.00101 min=0.00101 tail_ratio=0.9904415114408135 k<0.01=0 drift_last=0.0028
+[ITER] initial dev 35 a=0.25 finite=True r0=0.00165 r_last=0.00080 min=0.00080 tail_ratio=0.9923715281866544 k<0.01=0 drift_last=0.0037
+[ITER] initial dev 35 a=0.1 finite=True r0=0.00165 r_last=0.00094 min=0.00094 tail_ratio=0.9907230503437514 k<0.01=0 drift_last=0.0027
+[ITER] initial dev 38 a=0.25 finite=True r0=0.00177 r_last=0.00084 min=0.00084 tail_ratio=0.9921332885550372 k<0.01=0 drift_last=0.0043
+[ITER] initial dev 38 a=0.1 finite=True r0=0.00177 r_last=0.00102 min=0.00102 tail_ratio=0.9933058223888471 k<0.01=0 drift_last=0.0029
+[ITER] initial dev 43 a=0.25 finite=True r0=0.00168 r_last=0.00075 min=0.00075 tail_ratio=0.9929962887844644 k<0.01=0 drift_last=0.0041
+[ITER] initial dev 43 a=0.1 finite=True r0=0.00168 r_last=0.00093 min=0.00093 tail_ratio=0.9924936887717234 k<0.01=0 drift_last=0.0028
+[ITER] X8D47 train 14 a=0.25 finite=True r0=0.51959 r_last=0.02422 min=0.02422 tail_ratio=0.9252193736663599 k<0.01=None drift_last=1.0879
+[ITER] X8D47 train 14 a=0.1 finite=True r0=0.51959 r_last=0.14920 min=0.14920 tail_ratio=0.9507322413819177 k<0.01=None drift_last=0.8720
+[ITER] X8D47 train 29 a=0.25 finite=True r0=0.52753 r_last=0.02538 min=0.02538 tail_ratio=0.9306603102161551 k<0.01=None drift_last=1.0949
+[ITER] X8D47 train 29 a=0.1 finite=True r0=0.52753 r_last=0.15122 min=0.15122 tail_ratio=0.9483351036673261 k<0.01=None drift_last=0.8860
+[ITER] X8D47 train 30 a=0.25 finite=True r0=0.54916 r_last=0.02493 min=0.02493 tail_ratio=0.9243754589405012 k<0.01=None drift_last=1.1335
+[ITER] X8D47 train 30 a=0.1 finite=True r0=0.54916 r_last=0.14994 min=0.14994 tail_ratio=0.9491998890571319 k<0.01=None drift_last=0.9182
+[ITER] X8D47 train 31 a=0.25 finite=True r0=0.59185 r_last=0.03503 min=0.03503 tail_ratio=0.9389163689053915 k<0.01=None drift_last=1.1897
+[ITER] X8D47 train 31 a=0.1 finite=True r0=0.59185 r_last=0.14439 min=0.14439 tail_ratio=0.9459275874410294 k<0.01=None drift_last=0.9784
+[ITER] X8D47 dev 6 a=0.25 finite=True r0=0.62394 r_last=0.02267 min=0.02267 tail_ratio=0.9214889092278955 k<0.01=None drift_last=1.2789
+[ITER] X8D47 dev 6 a=0.1 finite=True r0=0.62394 r_last=0.15020 min=0.15020 tail_ratio=0.9440657821479798 k<0.01=None drift_last=1.0351
+[ITER] X8D47 dev 35 a=0.25 finite=True r0=0.58797 r_last=0.02268 min=0.02268 tail_ratio=0.9155706672398978 k<0.01=None drift_last=1.2078
+[ITER] X8D47 dev 35 a=0.1 finite=True r0=0.58797 r_last=0.14427 min=0.14427 tail_ratio=0.9473395886800021 k<0.01=None drift_last=0.9758
+[ITER] X8D47 dev 38 a=0.25 finite=True r0=0.58628 r_last=0.03508 min=0.03508 tail_ratio=0.9402348971844858 k<0.01=None drift_last=1.1962
+[ITER] X8D47 dev 38 a=0.1 finite=True r0=0.58628 r_last=0.15207 min=0.15207 tail_ratio=0.9458314432684953 k<0.01=None drift_last=0.9762
+[ITER] X8D47 dev 43 a=0.25 finite=True r0=0.55693 r_last=0.02688 min=0.02688 tail_ratio=0.9296565600047758 k<0.01=None drift_last=1.1439
+[ITER] X8D47 dev 43 a=0.1 finite=True r0=0.55693 r_last=0.14530 min=0.14530 tail_ratio=0.9469105408213865 k<0.01=None drift_last=0.9289
+[SAVE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/iter_probe/iter_probe.json
+aba47cc8cf16c7e9dfe115fd01d080bfc2d535e612a3f13d9c1a8da23f6ccaf0  /tmp/cts_iter_stage/iter_probe_deq.py
+480824ec8fba94c47d550926514bc8329696bad4dd4cdfbca39e0447bd6e406d  /tmp/cts_iter_stage/map_probe_helpers.py
+3dacbd109419fef2b9935752d91a23260a6b25b6a282e96f22456452db640b08  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/iter_probe/iter_probe.json
+=== iter probe end 2026-10-25 23:54:41 ===

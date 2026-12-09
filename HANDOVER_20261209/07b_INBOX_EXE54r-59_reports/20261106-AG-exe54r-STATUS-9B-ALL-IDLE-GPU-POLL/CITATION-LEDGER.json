@@ -1,0 +1,1064 @@
+{
+  "report_file": "STATUS-EXE54R-9B-SERVER-8GPU-INSPECTION-AND-V8R4-ALL-IDLE.md",
+  "manifest_file": "status9b_all_idle_gpu_poll_manifest.json",
+  "total_citations": 151,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/gpu_count",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 2,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/max_allowed_shards",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 3,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/cuda_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 4,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/mem_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 5,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/mem_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 6,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 7,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/autostart_triggered",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 8,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/current_seed",
+      "raw_value": 2050,
+      "rendered": "2050"
+    },
+    {
+      "index": 9,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/completed_items",
+      "raw_value": 308,
+      "rendered": "308"
+    },
+    {
+      "index": 10,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/total_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 11,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/gpu_count",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 12,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/ssh_returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 13,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/max_allowed_shards",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 14,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/max_allowed_shards",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 15,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/remote_v8_r4_nul_byte_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 16,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/remote_v8_r4_kill_substring_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 17,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 18,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/current_seed",
+      "raw_value": 2050,
+      "rendered": "2050"
+    },
+    {
+      "index": 19,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/completed_items",
+      "raw_value": 308,
+      "rendered": "308"
+    },
+    {
+      "index": 20,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/total_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 21,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 22,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/mem_used_mib",
+      "raw_value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 23,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 24,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/err_in_smi_table",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 25,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/reset_required",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 26,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/numeric_compute_pids_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 27,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/na_rows_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 28,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/smi_table_processes_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 29,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/matching_environ_unique_pids",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 30,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/cuda_probe_executed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 31,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 32,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 33,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/mem_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 34,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 35,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/err_in_smi_table",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 36,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/reset_required",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 37,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/numeric_compute_pids_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 38,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/na_rows_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 39,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/smi_table_processes_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 40,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/matching_environ_unique_pids",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 41,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/cuda_is_available",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 42,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/cuda_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 43,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 44,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 45,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/mem_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 46,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 47,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/err_in_smi_table",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 48,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/reset_required",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 49,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/numeric_compute_pids_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 50,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/na_rows_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 51,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/smi_table_processes_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 52,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/matching_environ_unique_pids",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 53,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/cuda_probe_executed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 54,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 55,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 56,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/mem_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 57,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 58,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/err_in_smi_table",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 59,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/reset_required",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 60,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/numeric_compute_pids_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 61,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/na_rows_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 62,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/smi_table_processes_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 63,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/matching_environ_unique_pids",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 64,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/cuda_is_available",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 65,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/cuda_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 66,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 67,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/index",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 68,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/mem_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 69,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 70,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/err_in_smi_table",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 71,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/reset_required",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 72,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/numeric_compute_pids_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 73,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/compute_pids_detail/0/pid",
+      "raw_value": 357229,
+      "rendered": "357229"
+    },
+    {
+      "index": 74,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/compute_pids_detail/0/used_mem_mib",
+      "raw_value": 32376,
+      "rendered": "32376"
+    },
+    {
+      "index": 75,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/smi_table_processes/0/pid",
+      "raw_value": 5056,
+      "rendered": "5056"
+    },
+    {
+      "index": 76,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/matching_environ_unique_pids",
+      "raw_value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 77,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/cuda_probe_executed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 78,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 79,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 80,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/mem_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 81,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 82,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/err_in_smi_table",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 83,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/reset_required",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 84,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/numeric_compute_pids_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 85,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/compute_pids_detail/0/pid",
+      "raw_value": 357230,
+      "rendered": "357230"
+    },
+    {
+      "index": 86,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/compute_pids_detail/0/used_mem_mib",
+      "raw_value": 32392,
+      "rendered": "32392"
+    },
+    {
+      "index": 87,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/smi_table_processes/0/pid",
+      "raw_value": 5056,
+      "rendered": "5056"
+    },
+    {
+      "index": 88,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/matching_environ_unique_pids",
+      "raw_value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 89,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/cuda_probe_executed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 90,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 91,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 92,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/mem_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 93,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 94,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/err_in_smi_table",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 95,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/reset_required",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 96,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/numeric_compute_pids_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 97,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/compute_pids_detail/0/pid",
+      "raw_value": 357231,
+      "rendered": "357231"
+    },
+    {
+      "index": 98,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/compute_pids_detail/0/used_mem_mib",
+      "raw_value": 32392,
+      "rendered": "32392"
+    },
+    {
+      "index": 99,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/smi_table_processes/0/pid",
+      "raw_value": 5056,
+      "rendered": "5056"
+    },
+    {
+      "index": 100,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/matching_environ_unique_pids",
+      "raw_value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 101,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/cuda_probe_executed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 102,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 103,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 104,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/mem_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 105,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/mem_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 106,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/err_in_smi_table",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 107,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/reset_required",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 108,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/numeric_compute_pids_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 109,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/compute_pids_detail/0/pid",
+      "raw_value": 357232,
+      "rendered": "357232"
+    },
+    {
+      "index": 110,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/compute_pids_detail/0/used_mem_mib",
+      "raw_value": 32376,
+      "rendered": "32376"
+    },
+    {
+      "index": 111,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/smi_table_processes/0/pid",
+      "raw_value": 5056,
+      "rendered": "5056"
+    },
+    {
+      "index": 112,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/matching_environ_unique_pids",
+      "raw_value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 113,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/cuda_probe_executed",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 114,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/eligible_for_autostart",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 115,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/ssh_returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 116,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/local_elapsed_seconds",
+      "raw_value": 5.23,
+      "rendered": "5.23"
+    },
+    {
+      "index": 117,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/gpu_count",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 118,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/max_gpu_cap_removed",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 119,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/max_allowed_shards",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 120,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/cuda_probed_gpu_count",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 121,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 122,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/autostart_triggered",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 123,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/stale_claims_resolved_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 124,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/remote_v8_r4_nul_byte_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 125,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/remote_v8_r4_kill_substring_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 126,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/current_seed",
+      "raw_value": 2050,
+      "rendered": "2050"
+    },
+    {
+      "index": 127,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/completed_items",
+      "raw_value": 308,
+      "rendered": "308"
+    },
+    {
+      "index": 128,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/local_4090_progress/total_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 129,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/0/index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 130,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 131,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/2/index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 132,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 133,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/mem_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 134,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 135,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/3/index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 136,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/1/cuda_probe_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 137,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/index",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 138,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/compute_pids_detail/0/pid",
+      "raw_value": 357229,
+      "rendered": "357229"
+    },
+    {
+      "index": 139,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/4/mem_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 140,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 141,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/compute_pids_detail/0/pid",
+      "raw_value": 357230,
+      "rendered": "357230"
+    },
+    {
+      "index": 142,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/5/mem_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 143,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 144,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/compute_pids_detail/0/pid",
+      "raw_value": 357231,
+      "rendered": "357231"
+    },
+    {
+      "index": 145,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/6/mem_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 146,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 147,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/compute_pids_detail/0/pid",
+      "raw_value": 357232,
+      "rendered": "357232"
+    },
+    {
+      "index": 148,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/gpus/7/mem_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 149,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 150,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/eligible_gpu_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 151,
+      "source_file": "status9b_all_idle_gpu_poll_manifest.json",
+      "json_pointer": "/inspection_summary/max_allowed_shards",
+      "raw_value": 6,
+      "rendered": "6"
+    }
+  ]
+}

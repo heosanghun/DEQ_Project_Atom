@@ -1,0 +1,5 @@
+cd /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7-SERVER-STAGE-B-LAUNCH-AND-DEV25/merge_and_manifest_f1200_server_v3.py merge_and_manifest_f1200_server_v3.py
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7-SERVER-STAGE-B-LAUNCH-AND-DEV25/exe54r_stage_b_server_v4_gpu13.sh exe54r_stage_b_server_v4_gpu13.sh
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7-SERVER-STAGE-B-LAUNCH-AND-DEV25/SHA256SUMS_stage_b_v4_gpu13.txt SHA256SUMS_stage_b_v4_gpu13.txt
+ls -la

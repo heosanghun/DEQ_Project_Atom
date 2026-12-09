@@ -1,0 +1,141 @@
+{
+  "all_tests_rc_zero": true,
+  "static_audit": {
+    "bash_syntax_rc": 0,
+    "v8_r2_sh_lines": 825,
+    "v8_r2_sh_bytes": 36960,
+    "v8_r2_sh_nul_byte_count": 0,
+    "enc31_v3_lines": 176,
+    "enc31_v3_bytes": 9009,
+    "enc31_v3_nul_byte_count": 0,
+    "kill_or_pkill_token_count": 0,
+    "kill_substring_count": 0,
+    "terminate_owned_children_count": 0,
+    "direct_nohup_python_launch_count": 4
+  },
+  "line_refs": {
+    "watcher_block_start": 478,
+    "watcher_block_end": 524,
+    "check_watcher_ok_start": 527,
+    "dev25_e_nohup_line": 539,
+    "dev25_z_nohup_line": 595,
+    "f_e_nohup_line": 723,
+    "f_z_nohup_line": 778,
+    "dev25_e_rc3_line": 555,
+    "dev25_z_rc3_line": 627,
+    "f_e_rc3_line": 739,
+    "f_z_rc3_line": 810,
+    "cleanup_fn_start": 318,
+    "fresh_check_start": 368,
+    "gpu_preflight_start": 401
+  },
+  "sec31_pid_registration_cases": [
+    {
+      "case": "registered_alive",
+      "cleanup_rc": 1,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": true
+    },
+    {
+      "case": "registered_gone",
+      "cleanup_rc": 0,
+      "release_appends": 1,
+      "claim_unchanged": false,
+      "still_alive_flag_written": false
+    },
+    {
+      "case": "empty_registry_launched_alive",
+      "cleanup_rc": 1,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": true
+    },
+    {
+      "case": "empty_registry_launched_gone",
+      "cleanup_rc": 1,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": true
+    },
+    {
+      "case": "partial_registry_alive",
+      "cleanup_rc": 1,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": true
+    },
+    {
+      "case": "partial_registry_gone",
+      "cleanup_rc": 1,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": true
+    },
+    {
+      "case": "two_records_one_alive",
+      "cleanup_rc": 1,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": true
+    },
+    {
+      "case": "ownership_not_acquired",
+      "cleanup_rc": 0,
+      "release_appends": 0,
+      "claim_unchanged": true,
+      "still_alive_flag_written": false
+    },
+    {
+      "case": "no_children_launched_clean",
+      "cleanup_rc": 0,
+      "release_appends": 1,
+      "claim_unchanged": false,
+      "still_alive_flag_written": false
+    }
+  ],
+  "sec31_shard_precheck_reject_rc": 1,
+  "sec32_watcher_lifecycle_cases": [
+    {
+      "case": "watch_query_failure",
+      "rc": 1,
+      "stop_written": true,
+      "watcher_error_flag_written": true,
+      "query_called": true
+    },
+    {
+      "case": "watch_prior_exit_flag",
+      "rc": 1,
+      "stop_written": true,
+      "watcher_error_flag_written": true,
+      "query_called": true
+    },
+    {
+      "case": "watch_current_run_exit_flag",
+      "rc": 0,
+      "stop_written": false,
+      "watcher_error_flag_written": false,
+      "query_called": false
+    },
+    {
+      "case": "watch_dead_check",
+      "rc": 1,
+      "stop_written": true,
+      "watcher_error_flag_written": true,
+      "query_called": false
+    }
+  ],
+  "sec33_epart_binding": {
+    "initial_stop_rc": 3,
+    "part0_saved_input_sha_keys": [
+      "helper",
+      "ids_json",
+      "data",
+      "self"
+    ],
+    "mismatched_scale_s_reject_rc": 1,
+    "mismatched_input_sha_reject_rc": 1,
+    "matching_input_resume_rc": 0,
+    "matching_input_final_items": 50
+  }
+}

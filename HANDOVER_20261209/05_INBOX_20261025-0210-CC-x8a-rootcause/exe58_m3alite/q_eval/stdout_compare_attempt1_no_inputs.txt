@@ -1,0 +1,11 @@
+﻿python : Traceback (most recent call last):
+At line:1 char:772
++ ...  -Tail 4 }; python cc_m3alite_compare.py q_eval *> q_eval\stdout_comp ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\AI\CTS_file\INBOX\20261025-0210-CC-x8a-rootcause\exe58_m3alite\cc_m3alite_compare.py", line 13, in <module>
+    j = json.load(open(QOUT / f"cc_m3alite_q_{c}.json", encoding="utf-8"))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'q_eval\\cc_m3alite_q_L0.json'

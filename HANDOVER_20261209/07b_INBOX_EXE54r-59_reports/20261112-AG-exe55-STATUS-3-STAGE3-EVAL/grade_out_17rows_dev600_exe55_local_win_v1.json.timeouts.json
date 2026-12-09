@@ -1,0 +1,591 @@
+{
+  "startup_provenance_path": "grade_out_17rows_dev600_exe55_local_win_v1.json.startup.json",
+  "startup_provenance_sha256": "b90984c8b198018e5419e2a8c6867f790b18efc9681b289f9aa99ec01382c026",
+  "startup_provenance": {
+    "recorded_at_stage": "wrapper_startup_before_grading",
+    "started_at_utc": "2026-11-12T14:42:30.205747+00:00",
+    "raw_argv": [
+      "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\codex_grade_exe55_dev600_v1.py",
+      "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_spec_17rows_dev600_exe55_local_win_v1.json",
+      "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_out_17rows_dev600_exe55_local_win_v1.json"
+    ],
+    "python_executable": "C:\\Python313\\python.exe",
+    "python_executable_realpath": "C:\\Python313\\python.exe",
+    "python_version": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "python_version_short": "3.13.3",
+    "os_name": "nt",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cwd": "D:\\AI\\cts",
+    "wrapper_file": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\codex_grade_exe55_dev600_v1.py",
+    "wrapper_realpath": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\codex_grade_exe55_dev600_v1.py",
+    "wrapper_sha256": "0441c758bfec8344a765a4d281fff4cf16f7e1b927f93456742dad8883e22b51",
+    "scripts_dir": "/home/shoon/cts_e1_s5/scripts",
+    "spec_json_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\grade_spec_17rows_dev600_exe55_local_win_v1.json",
+    "spec_json_sha256": "57d82748a121bb637d03de4864f70639ae39f5c2b98acb3b5eb9cb6e359ca2c8",
+    "dev600_records_path": "D:\\AI\\cts\\handoff\\codex\\data\\dev600_records.jsonl",
+    "dev600_records_sha256": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+    "locked_grader_expected_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+    "p6_item_order_expected_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+    "shim_description": "windows: math-verify 5s daemon-thread timeout shim with PyThreadState_SetAsyncExc (direct events labeled '관측된 경보')",
+    "timeout_label_definitions": {
+      "관측된 경보": "observed_alarm: timeout exception event directly intercepted by wrapper",
+      "시간 추정": "time_estimated: no direct alarm event intercepted by wrapper; inferred from item_elapsed_seconds >= 4.0"
+    },
+    "package_versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "antlr4-python3-runtime": "4.9.3",
+      "latex2sympy2-extended": "1.11.0",
+      "math_verify_module_dunder_version": null,
+      "sympy_module_dunder_version": "1.14.0"
+    },
+    "imported_helpers": {
+      "s5_eval_grader_v2": {
+        "module_name": "s5_eval_grader_v2",
+        "module_file": "D:\\home\\shoon\\cts_e1_s5\\scripts\\s5_eval_grader_v2.py",
+        "realpath": "D:\\AI\\cts_step3_local\\source_root\\scripts\\s5_eval_grader_v2.py",
+        "sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+      },
+      "s7_eval_score_p6_v36": {
+        "module_name": "s7_eval_score_p6_v36",
+        "module_file": "D:\\home\\shoon\\cts_e1_s5\\scripts\\s7_eval_score_p6_v36.py",
+        "realpath": "D:\\AI\\cts_step3_local\\source_root\\scripts\\s7_eval_score_p6_v36.py",
+        "sha256": "547e1d91aa998908a0c436198f9890be961f18d643efec2c43dd700d415587cd"
+      },
+      "math_verify": {
+        "module_name": "math_verify",
+        "module_file": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\__init__.py",
+        "realpath": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\__init__.py",
+        "sha256": "b98dfd79aa33cbb6ee36476a717aca4546b56704af6343b9eb790dca9960c706"
+      },
+      "math_verify.grader": {
+        "module_name": "math_verify.grader",
+        "module_file": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\grader.py",
+        "realpath": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\grader.py",
+        "sha256": "8a789b7a1706333039cb9e3154c651d1dab4fc5d62c16aae0792f546a42a888a"
+      },
+      "math_verify.parser": {
+        "module_name": "math_verify.parser",
+        "module_file": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\parser.py",
+        "realpath": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\parser.py",
+        "sha256": "ea527a5a2403d97109a616bc92b7cc153320d6cecf4f823c070c727f5b77b5d0"
+      },
+      "math_verify.errors": {
+        "module_name": "math_verify.errors",
+        "module_file": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\errors.py",
+        "realpath": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\math_verify\\errors.py",
+        "sha256": "9f2a6839452d578e13ed733c4226e31b5f5b353fb7321a0c4bde2b13d18e9fc8"
+      },
+      "sympy": {
+        "module_name": "sympy",
+        "module_file": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\sympy\\__init__.py",
+        "realpath": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\sympy\\__init__.py",
+        "sha256": "4e9476348ba105feab28d82f5bcf6cdba2e3e84de6e059bbfe7a13728c0a4ab0"
+      },
+      "antlr4": {
+        "module_name": "antlr4",
+        "module_file": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\antlr4\\__init__.py",
+        "realpath": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages\\antlr4\\__init__.py",
+        "sha256": "83c506a5f96794c59c0322ed8a17a3ceb8003f5528ddbf468707c8f109d98edc"
+      }
+    }
+  },
+  "labels": {
+    "row1_pure_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\gen_row1_pure_seed2047_full.jsonl",
+      "gen_jsonl_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 5.102,
+      "max_item_elapsed_seconds": 0.121,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 74,
+        "lenient_correct": 92,
+        "boxed_extracted": 227
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 74,
+        "lenient_correct": 92,
+        "boxed_extracted": 227
+      }
+    },
+    "row2_R_E_matched_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row2_R_E_matched_seed2047_full_stage3_self_v1.jsonl",
+      "gen_jsonl_sha256": "f16f07e04b3ba6e2c1fb096922202b4d3f7f190571dd02547ea5582c423aa0aa",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 5.133,
+      "max_item_elapsed_seconds": 0.223,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 78,
+        "lenient_correct": 86,
+        "boxed_extracted": 321
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 78,
+        "lenient_correct": 86,
+        "boxed_extracted": 321
+      }
+    },
+    "row3_R_E_shuffled_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row3_R_E_shuffled_seed2047_full_stage3_self_v1.jsonl",
+      "gen_jsonl_sha256": "555005ee6f1727532b712e4f51a378302bee9e1c3731cf8c83af46b73abf37b7",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 5.649,
+      "max_item_elapsed_seconds": 0.961,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 84,
+        "lenient_correct": 92,
+        "boxed_extracted": 344
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 84,
+        "lenient_correct": 92,
+        "boxed_extracted": 344
+      }
+    },
+    "row4_R_Z_matched_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row4_R_Z_matched_seed2047_full_stage3_self_v1.jsonl",
+      "gen_jsonl_sha256": "17d06fda7448a4a90cc0952987c503e43d85cde1a3f16fcafc64efe4e2ad89b2",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.714,
+      "max_item_elapsed_seconds": 0.134,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 91,
+        "lenient_correct": 102,
+        "boxed_extracted": 320
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 91,
+        "lenient_correct": 102,
+        "boxed_extracted": 320
+      }
+    },
+    "row5_R_Z_shuffled_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row5_R_Z_shuffled_seed2047_full_stage3_self_v1.jsonl",
+      "gen_jsonl_sha256": "6fbbb6bc7b68ab64271285840065fc4bfc8487903c6fb66238d628a87dd011fe",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.611,
+      "max_item_elapsed_seconds": 0.197,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 82,
+        "lenient_correct": 92,
+        "boxed_extracted": 334
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 82,
+        "lenient_correct": 92,
+        "boxed_extracted": 334
+      }
+    },
+    "row6_R_P_const_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_jsonl_sha256": "11b192a13fa42c0f1d1b32820bf42285ed59c08a318a18d4124292c68be34a00",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.476,
+      "max_item_elapsed_seconds": 0.229,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 95,
+        "lenient_correct": 111,
+        "boxed_extracted": 288
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 95,
+        "lenient_correct": 111,
+        "boxed_extracted": 288
+      }
+    },
+    "row7_R_none_seed2047": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_jsonl_sha256": "41ea73b4a93e496793fcaecc6608c64079c9a1abe56cb87c5b0ec85befe8306a",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.33,
+      "max_item_elapsed_seconds": 0.108,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 74,
+        "lenient_correct": 92,
+        "boxed_extracted": 227
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 74,
+        "lenient_correct": 92,
+        "boxed_extracted": 227
+      }
+    },
+    "row2_R_E_matched_seed2049": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row2_R_E_matched_seed2049_full_stage3_self_v1_r3.jsonl",
+      "gen_jsonl_sha256": "c7764ca68fc03f3f200878f671d040f6906a962755dcecd2b9b50d5103571420",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.653,
+      "max_item_elapsed_seconds": 0.136,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 91,
+        "lenient_correct": 104,
+        "boxed_extracted": 294
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 91,
+        "lenient_correct": 104,
+        "boxed_extracted": 294
+      }
+    },
+    "row3_R_E_shuffled_seed2049": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row3_R_E_shuffled_seed2049_full_stage3_self_v1_r3.jsonl",
+      "gen_jsonl_sha256": "b94ba382287cad0e921dd0ee096e2fbda789f6c0361bca271de3e8c9cc2e3f40",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.769,
+      "max_item_elapsed_seconds": 0.146,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 89,
+        "lenient_correct": 105,
+        "boxed_extracted": 315
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 89,
+        "lenient_correct": 105,
+        "boxed_extracted": 315
+      }
+    },
+    "row4_R_Z_matched_seed2049": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row4_R_Z_matched_seed2049_full_stage3_self_v1_r3.jsonl",
+      "gen_jsonl_sha256": "2a4de304d650aab9ed51362aab468b352d4918352146febf2c3e937756fdf92a",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.845,
+      "max_item_elapsed_seconds": 0.32,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 97,
+        "lenient_correct": 104,
+        "boxed_extracted": 317
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 97,
+        "lenient_correct": 104,
+        "boxed_extracted": 317
+      }
+    },
+    "row5_R_Z_shuffled_seed2049": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row5_R_Z_shuffled_seed2049_full_stage3_self_v1_r3.jsonl",
+      "gen_jsonl_sha256": "0180518531731266a3c1db2262926d63396c92207b7846109e0f7c2954531ff5",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.86,
+      "max_item_elapsed_seconds": 0.242,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 94,
+        "lenient_correct": 106,
+        "boxed_extracted": 320
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 94,
+        "lenient_correct": 106,
+        "boxed_extracted": 320
+      }
+    },
+    "row6_R_P_const_seed2049": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row6_R_P_const_seed2049_full_stage3_self_v1_r3.jsonl",
+      "gen_jsonl_sha256": "ee53e6c69faa8fc685222e17863961bad4dcc0b19dbf3e2eb5e5eb585237fa91",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.697,
+      "max_item_elapsed_seconds": 0.235,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 113,
+        "lenient_correct": 126,
+        "boxed_extracted": 299
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 113,
+        "lenient_correct": 126,
+        "boxed_extracted": 299
+      }
+    },
+    "row2_R_E_matched_seed2050": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row2_R_E_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_jsonl_sha256": "030e30a319d622fbdef58221510b8ef25d64383924e23990a9cec70bf01a59e6",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.218,
+      "max_item_elapsed_seconds": 0.13,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 90,
+        "lenient_correct": 110,
+        "boxed_extracted": 288
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 90,
+        "lenient_correct": 110,
+        "boxed_extracted": 288
+      }
+    },
+    "row3_R_E_shuffled_seed2050": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row3_R_E_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_jsonl_sha256": "82ce9935689578669a10b573992e45af10bda80c420f06354ffa7977551da4f6",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.592,
+      "max_item_elapsed_seconds": 0.149,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 86,
+        "lenient_correct": 101,
+        "boxed_extracted": 300
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 86,
+        "lenient_correct": 101,
+        "boxed_extracted": 300
+      }
+    },
+    "row4_R_Z_matched_seed2050": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row4_R_Z_matched_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_jsonl_sha256": "011549d01b1ecd29fbd408648b2f94d5a7c9d9fd1e1b6c7b0cbd7bf470710a91",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.642,
+      "max_item_elapsed_seconds": 0.292,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 79,
+        "lenient_correct": 96,
+        "boxed_extracted": 277
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 79,
+        "lenient_correct": 96,
+        "boxed_extracted": 277
+      }
+    },
+    "row5_R_Z_shuffled_seed2050": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row5_R_Z_shuffled_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_jsonl_sha256": "dfbc7728b2e5c3e4b3c0c12617a84dddf0ea73d9408627b7e27487e8ac0d2c60",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 4.783,
+      "max_item_elapsed_seconds": 0.267,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 94,
+        "lenient_correct": 112,
+        "boxed_extracted": 283
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 94,
+        "lenient_correct": 112,
+        "boxed_extracted": 283
+      }
+    },
+    "row6_R_P_const_seed2050": {
+      "gen_jsonl_path": "D:\\AI\\CTS_file\\INBOX\\20261112-AG-exe55-STATUS-3-STAGE3-EVAL\\gen_row6_R_P_const_seed2050_full_stage3_self_v1_r2.jsonl",
+      "gen_jsonl_sha256": "f86cb8a40d1a4a9d8f877814a222f1eed4f109447660d47d2456ea68e367a8bf",
+      "order_json_path": "D:\\AI\\cts\\handoff\\codex\\data\\p6_item_order.json",
+      "order_json_sha256": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "n_total": 600,
+      "row_elapsed_seconds": 5.01,
+      "max_item_elapsed_seconds": 0.375,
+      "observed_alarm_count": 0,
+      "observed_alarm_item_ids_in_order": [],
+      "observed_alarm_items_detail": [],
+      "time_estimated_count": 0,
+      "time_estimated_item_ids_in_order": [],
+      "time_estimated_items_detail": [],
+      "any_timeout_union_count": 0,
+      "any_timeout_union_item_ids_in_order": [],
+      "full_600_summary": {
+        "n": 600,
+        "strict_correct": 103,
+        "lenient_correct": 113,
+        "boxed_extracted": 284
+      },
+      "excluding_any_timeout_summary": {
+        "n_non_timeout": 600,
+        "strict_correct": 103,
+        "lenient_correct": 113,
+        "boxed_extracted": 284
+      }
+    }
+  },
+  "finished_at_utc": "2026-11-12T14:43:52.179132+00:00",
+  "total_elapsed_seconds": 81.973,
+  "wrapper_completed_normally": true
+}

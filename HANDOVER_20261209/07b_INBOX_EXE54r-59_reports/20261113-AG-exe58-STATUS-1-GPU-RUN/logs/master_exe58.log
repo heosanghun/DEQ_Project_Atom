@@ -1,0 +1,57 @@
+=== EXE-58 M3a-lite r2 MASTER START 2026-11-13T16:40:18+09:00 ===
+launcher_sha256=974fac66d59d31f009e009ecf9740b1cb10b7d714495486939a3ee2e38f7756b
+[SHA] /home/shoon/cts_e1_s5/exe58_m3alite_20261113/src/cc_m3alite_train.py -> 0920aebc58f1d1b4f9f4c5a4e391d09e9e930440580e9a363ba1d7929674d15b
+[SHA] /home/shoon/cts_e1_s5/exe58_m3alite_20261113/src/cc_m3alite_latents.py -> a217e84874c0254ce921228948381740eeff48691130ed1b51b20998dbce12b0
+[SHA] results_s7/cc_archive_20261027/enc21/enc31.pt -> 576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d
+[SHA] configs/s7_train_993.json -> 3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c
+[SHA] results_s7/p6_item_order.json -> 6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c
+[SHA] data/stage2/math_train_prompts_5000.jsonl -> f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df
+[SHA] /home/shoon/checkpoints/m1_final_frozen.pt -> f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9
+[GPU_CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=19MiB apps=0
+[GPU_CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=19MiB apps=0
+[GPU_CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=19MiB apps=0
+=== STEP 3: SMOKE START 2026-11-13T16:42:06+09:00 ===
+[SMOKE-TRAIN-L1] rc=0 elapsed=95s 2026-11-13T16:43:41+09:00
+[SMOKE-TRAIN-L2] rc=0 elapsed=95s 2026-11-13T16:43:41+09:00
+[SMOKE-TRAIN-L0] rc=0 elapsed=96s 2026-11-13T16:43:42+09:00
+[SMOKE-LAT-L1] rc=0 elapsed=136s 2026-11-13T16:44:22+09:00
+[SMOKE-LAT-L2] rc=0 elapsed=138s 2026-11-13T16:44:24+09:00
+[SMOKE-LAT-L0] rc=0 elapsed=138s 2026-11-13T16:44:24+09:00
+[SMOKE-RCS] L1=0 L0=0 L2=0
+SMOKE_GATE_OK {"conditions": {"L1": {"n_items_trained": 8, "steps": 5, "last_loss": 0.88130983710289, "last_aux": 0.8808874487876892, "last_l_fp": 0.004223686526529491, "last_res": 0.06804675608873367, "latents_n_items": 5, "latents_n_nonfinite": 0, "latents_r_last_median": 0.0625896155834198, "latents_r_last_max": 0.06458404660224915}, "L0": {"n_items_trained": 8, "steps": 5, "last_loss": 0.00041652733489172533, "last_aux": 0.0, "last_l_fp": 0.004165273276157677, "last_res": 0.0666213408112526, "latents_n_items": 5, "latents_n_nonfinite": 0, "latents_r_last_median": 0.062257468700408936, "latents_r_last_max": 0.06480797380208969}, "L2": {"n_items_trained": 8, "steps": 5, "last_loss": 0.8939603194594383, "last_aux": 0.8930654525756836, "last_l_fp": 0.008948795031756163, "last_res": 0.09776803851127625, "latents_n_items": 5, "latents_n_nonfinite": 0, "latents_r_last_median": 0.09058138728141785, "latents_r_last_max": 0.09372785687446594}}, "all_ok": true}
+=== STEP 3: SMOKE COMPLETE 2026-11-13T16:44:26+09:00 ===
+=== STEP 4: MAIN RUN START 2026-11-13T16:44:26+09:00 ===
+[FULL-TRAIN-L0] START 2026-11-13T16:44:26+09:00 on GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c
+[FULL-TRAIN-L1] START 2026-11-13T16:44:26+09:00 on GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a
+[FULL-TRAIN-L2] START 2026-11-13T16:44:26+09:00 on GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+[FULL-TRAIN-L2] END rc=0 train_wall_s=361 2026-11-13T16:50:27+09:00
+[FULL-LAT-L2] START 2026-11-13T16:50:27+09:00 on GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+[FULL-LAT-L2] END rc=0 latents_wall_s=65 total_wall_s=426 2026-11-13T16:51:32+09:00
+[FULL-TRAIN-L0] END rc=0 train_wall_s=1156 2026-11-13T17:03:42+09:00
+[FULL-LAT-L0] START 2026-11-13T17:03:42+09:00 on GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c
+[FULL-TRAIN-L1] END rc=0 train_wall_s=1157 2026-11-13T17:03:43+09:00
+[FULL-LAT-L1] START 2026-11-13T17:03:43+09:00 on GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a
+[FULL-LAT-L1] END rc=0 latents_wall_s=145 total_wall_s=1302 2026-11-13T17:06:08+09:00
+[FULL-LAT-L0] END rc=0 latents_wall_s=147 total_wall_s=1303 2026-11-13T17:06:09+09:00
+[FULL-RCS] L1=0 L0=0 L2=0 2026-11-13T17:06:09+09:00
+53fd3404959fab76f412d9714a832fad9417df070086a636683282d27d1932b8  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/deq_state_L0.pt
+5187117709ddc56a7b7f8a27111dd0fa859ecd8207055a2a594ec8dee8d6d33d  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/manifest_L0.json
+c45aaf5fdf517b23bd2f2e748cb2c1f4f974dc7085ec5f51f1b8fc68e24eedcc  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L0.pt
+84405ef92f18614ac0f699a922464b580d14563c44dc540fe1d99ac544f76174  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/meta_L0.json
+9bcbbeded36fa44658598dee1d97709216a3562d1f8f05a516e65f7c57822fd0  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/deq_state_L1.pt
+dba4e59664fdcad056ba336bd276285387c981b783e833927b4342b37c697abc  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/manifest_L1.json
+7cfbded8e1fdf6904f71bbc0ef691162a56caf93c2b2c5e5daa21bddf7a716ce  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L1.pt
+5e170a530ae927078ee3ba0fa6d7f458a6afc207943494764dc1c7ff16cf1bec  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/meta_L1.json
+ec2d9c761c6b6100e60d3e43b6139dcc0de0c44721f35d2be41e7881b2ceb728  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/deq_state_L2.pt
+898d4f17cc060ac54c25afa34fc01e82bc395818194d89be0e096e7a7b46fa76  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/manifest_L2.json
+4413451c4115d9b8ff486feb3275e6405a0a21fa6531936d8b0bfa258555a8cc  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/latents_L2.pt
+d579ff21986d94ab2d4315d57b32609f412a25c4d2418c16e1c6c1ddb89d3e29  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/out/meta_L2.json
+1f5a5f568ac65ef224b49f3ebeda167b5513eb866057721598ac4005ff71f679  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/smoke/smoke_verification_summary.json
+b48896ba1a1bda1922aa2896a8c4e11f6eb56d3657635be44ad8dc07fbc36115  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/train_L0.log
+9692d922cd4aa9c557863d1586ddcbcb94cbd6b7670912152fd8baf1cbebc534  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/latents_L0.log
+6e1fb7c388e975f2aabe6651608f6040a4b5c83a3499f276fd798998488374ed  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/train_L1.log
+9ed4c6119ee674c1e1cad1d330ec59e4b8cc24e0e6018e75eabb9bbe59ceef9b  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/latents_L1.log
+c3e0b2cd14a88aaa8149ede27a7b960d70d52ea200c8a8005d0e369b01746614  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/train_L2.log
+b021348cdc13ce613bc47265a851a1363d9a0d97f356e84edef630d7d6fb7f48  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/latents_L2.log
+53cf1421435bb5c2aab26cef1684f7ee44fd2f583f1abedd390524c4028c39be  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/logs/gpu_claims_added.txt
+=== EXE-58 M3a-lite r2 MASTER COMPLETE 2026-11-13T17:06:23+09:00 ===

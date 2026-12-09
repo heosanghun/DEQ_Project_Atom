@@ -1,0 +1,996 @@
+{
+  "report_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/STATUS-EXE54R-7C-WATCHER-NUL-AND-GRADER-PIN-FIX.md",
+  "report_sha256": "fbc5ac385b5d30e53c21c18ca0c81214c15ed9882cdfd46d38129b3533da367a",
+  "manifest_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+  "manifest_sha256": "a833895719f18a018c16fa59f0784b5f4987673a9010705ba45021662201d401",
+  "citation_count": 141,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.f_ids_file_sha256",
+      "value": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "rendered": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "index": 2,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_accepted_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 3,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_rejected_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 4,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 5,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_tr_octal_escape_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 6,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_py_hex_escape_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 7,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:18:26+09:00",
+      "rendered": "2026-11-06T15:18:26+09:00"
+    },
+    {
+      "index": 8,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 9,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_v2_lines",
+      "value": 100,
+      "rendered": "100"
+    },
+    {
+      "index": 10,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_v2_bytes",
+      "value": 4506,
+      "rendered": "4506"
+    },
+    {
+      "index": 11,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 12,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_case_count",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 13,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[0].authorized_ids_count",
+      "value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 14,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[0].accepted",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 15,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[1].order_sha256",
+      "value": "b08078ed25457350cc52943b62a85a4993a9e8d91603927c224efc7695dd2537",
+      "rendered": "b08078ed25457350cc52943b62a85a4993a9e8d91603927c224efc7695dd2537"
+    },
+    {
+      "index": 16,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[1].accepted",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 17,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_lines",
+      "value": 658,
+      "rendered": "658"
+    },
+    {
+      "index": 18,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_bytes",
+      "value": 28703,
+      "rendered": "28703"
+    },
+    {
+      "index": 19,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_tr_octal_escape_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 20,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_py_hex_escape_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 21,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 22,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_case_count",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 23,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_cases[0].rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 24,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_cases[1].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 25,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_cases[2].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 26,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.bash_watcher_case_count",
+      "value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 27,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.bash_watcher_accepted_count",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 28,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.bash_watcher_rejected_count",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 29,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.python_first_then_wrapper_verified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 30,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.orphan_blocks_claim_release_verified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 31,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.termination_order_cases[1]",
+      "value": "TERM_ORDER_CLEAN rc=0 order=1020 1021 1010",
+      "rendered": "TERM_ORDER_CLEAN rc=0 order=1020 1021 1010"
+    },
+    {
+      "index": 32,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.termination_order_cases[0]",
+      "value": "[TERMINATE_OWNED] caller=1099 py_count=2 wrap_count=1 waited_s=0 remaining_alive=0",
+      "rendered": "[TERMINATE_OWNED] caller=1099 py_count=2 wrap_count=1 waited_s=0 remaining_alive=0"
+    },
+    {
+      "index": 33,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.termination_order_cases[4]",
+      "value": "TERM_ORDER_ORPHAN rc=1 flag_exists=1",
+      "rendered": "TERM_ORDER_ORPHAN rc=1 flag_exists=1"
+    },
+    {
+      "index": 34,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.termination_order_cases[3]",
+      "value": "[ORPHAN_OWNED_CHILD] remaining_pids=1020 after 2s",
+      "rendered": "[ORPHAN_OWNED_CHILD] remaining_pids=1020 after 2s"
+    },
+    {
+      "index": 35,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:18:26+09:00",
+      "rendered": "2026-11-06T15:18:26+09:00"
+    },
+    {
+      "index": 36,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.exec_meta.sftp_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 37,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.exec_meta.ssh_rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 38,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.remote_v6_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 39,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:18:26+09:00",
+      "rendered": "2026-11-06T15:18:26+09:00"
+    },
+    {
+      "index": 40,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 41,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.autostart_triggered",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 42,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[0].order_sha256",
+      "value": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+      "rendered": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21"
+    },
+    {
+      "index": 43,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[0].accepted",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 44,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[0].authorized_ids_count",
+      "value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 45,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[1].order_sha256",
+      "value": "b08078ed25457350cc52943b62a85a4993a9e8d91603927c224efc7695dd2537",
+      "rendered": "b08078ed25457350cc52943b62a85a4993a9e8d91603927c224efc7695dd2537"
+    },
+    {
+      "index": 46,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[1].accepted",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 47,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.grader_pin_cases[1].authorized_ids_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 48,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_lines",
+      "value": 658,
+      "rendered": "658"
+    },
+    {
+      "index": 49,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 50,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.remote_v6_nul_byte_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 51,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_bytes",
+      "value": 28703,
+      "rendered": "28703"
+    },
+    {
+      "index": 52,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_tr_octal_escape_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 53,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.launcher_v6_py_hex_escape_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 54,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_case_count",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 55,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_cases[0].rc",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 56,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_cases[1].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 57,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.environ_script_bytes_cases[2].rc",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 58,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.bash_watcher_case_count",
+      "value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 59,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.bash_watcher_accepted_count",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 60,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.bash_watcher_rejected_count",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 61,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.python_first_then_wrapper_verified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 62,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.selftest.orphan_blocks_claim_release_verified",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 63,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:18:26+09:00",
+      "rendered": "2026-11-06T15:18:26+09:00"
+    },
+    {
+      "index": 64,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].index",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 65,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 66,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].mem_used_mib",
+      "value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 67,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 68,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 69,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 70,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[0].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 71,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].index",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 72,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 73,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 74,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 75,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 76,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 77,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[1].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 78,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].index",
+      "value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 79,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].allowed_by_policy",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 80,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 81,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 82,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 83,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 84,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[2].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 85,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].index",
+      "value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 86,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 87,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].mem_used_mib",
+      "value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 88,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 89,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 90,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].matching_environ_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 91,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[3].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 92,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].index",
+      "value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 93,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 94,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 95,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 96,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 97,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 98,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[4].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 99,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].index",
+      "value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 100,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 101,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 102,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 103,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 104,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 105,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[5].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 106,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].index",
+      "value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 107,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 108,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].mem_used_mib",
+      "value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 109,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 110,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 111,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 112,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[6].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 113,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].index",
+      "value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 114,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].allowed_by_policy",
+      "value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 115,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].mem_used_mib",
+      "value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 116,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].mem_total_mib",
+      "value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 117,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].compute_apps_count",
+      "value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 118,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].matching_environ_count",
+      "value": 146,
+      "rendered": "146"
+    },
+    {
+      "index": 119,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.gpus[7].eligible_for_autostart",
+      "value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 120,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.poll_ts",
+      "value": "2026-11-06T15:18:26+09:00",
+      "rendered": "2026-11-06T15:18:26+09:00"
+    },
+    {
+      "index": 121,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.server_poll.eligible_gpu_count",
+      "value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 122,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.agents_md_sha256",
+      "value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "index": 123,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.exe54r_md_sha256",
+      "value": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+      "rendered": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11"
+    },
+    {
+      "index": 124,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.cc_decision_no_server_reorder_sha256",
+      "value": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda",
+      "rendered": "f0c5aedb43915cc20571177988fcec7ea5c45b21a3076aa505efe1c7d7a2bbda"
+    },
+    {
+      "index": 125,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.cc_note_resume_fix_sha256",
+      "value": "c5855112835b3387a968be7cc051399a7b68ac52ac8b6c1d1b9816d202920546",
+      "rendered": "c5855112835b3387a968be7cc051399a7b68ac52ac8b6c1d1b9816d202920546"
+    },
+    {
+      "index": 126,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.cc_note_grader_watcher_sha256",
+      "value": "d1da43a485f971806a1040fa9c701327d541063f1bc800ab2f2283e5cf1bd7f5",
+      "rendered": "d1da43a485f971806a1040fa9c701327d541063f1bc800ab2f2283e5cf1bd7f5"
+    },
+    {
+      "index": 127,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.codex_audit_7b_sha256",
+      "value": "99562b1ab5cdd10bd5a88558ba620ced07245414de0bf07315b7ffc993c69978",
+      "rendered": "99562b1ab5cdd10bd5a88558ba620ced07245414de0bf07315b7ffc993c69978"
+    },
+    {
+      "index": 128,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.codex_audit_cc_delta_sha256",
+      "value": "2b988bb7bd91c89d4924cdb4e56a7d6e26e32e7baaec4730631ca262ff1c377c",
+      "rendered": "2b988bb7bd91c89d4924cdb4e56a7d6e26e32e7baaec4730631ca262ff1c377c"
+    },
+    {
+      "index": 129,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.launcher_v6_auto_sha256",
+      "value": "ca6eb1792662496fde2de553fa287163c1e54ab33857ce979cfb8a66b386e9dc",
+      "rendered": "ca6eb1792662496fde2de553fa287163c1e54ab33857ce979cfb8a66b386e9dc"
+    },
+    {
+      "index": 130,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.diff_v5_to_v6_sha256",
+      "value": "12bf117368f8e6dddec0a68c9f41c617bde6e1f9b95c06753de1c7f45e9f919d",
+      "rendered": "12bf117368f8e6dddec0a68c9f41c617bde6e1f9b95c06753de1c7f45e9f919d"
+    },
+    {
+      "index": 131,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.stage_sums_v6_sha256",
+      "value": "83862af92ff08174a490a70138f3acf50608bfd736b1faa978a0b75d1f0e0cba",
+      "rendered": "83862af92ff08174a490a70138f3acf50608bfd736b1faa978a0b75d1f0e0cba"
+    },
+    {
+      "index": 132,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.grader_v2_sha256",
+      "value": "30c8dac0f3f02da869b177473ef4a3764fc63eb1a8d2299d4644d9d71d33c5ca",
+      "rendered": "30c8dac0f3f02da869b177473ef4a3764fc63eb1a8d2299d4644d9d71d33c5ca"
+    },
+    {
+      "index": 133,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.diff_grader_v1_to_v2_sha256",
+      "value": "4c1fe75b9747b8919c232b1aa7dc04a1306eb2a48490d933a5f64c0224361609",
+      "rendered": "4c1fe75b9747b8919c232b1aa7dc04a1306eb2a48490d933a5f64c0224361609"
+    },
+    {
+      "index": 134,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.prepare_script_sha256",
+      "value": "ef73acd8c812de31108373abe3a6497c5e588fa73729a11e73b30dc2675be774",
+      "rendered": "ef73acd8c812de31108373abe3a6497c5e588fa73729a11e73b30dc2675be774"
+    },
+    {
+      "index": 135,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.selftest_json_sha256",
+      "value": "3725d8d42f8d9a2a80a5b20acfeabcc32c5e22840a9656c664c42f6a20237d22",
+      "rendered": "3725d8d42f8d9a2a80a5b20acfeabcc32c5e22840a9656c664c42f6a20237d22"
+    },
+    {
+      "index": 136,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.selftest_log_sha256",
+      "value": "1d69a25c3adc9617d10bb00ee8b7cba99e544f18258482e7e053a530a65ea4fd",
+      "rendered": "1d69a25c3adc9617d10bb00ee8b7cba99e544f18258482e7e053a530a65ea4fd"
+    },
+    {
+      "index": 137,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.upload_script_sha256",
+      "value": "701c3d6cb4d6efe6efd9561d51a794c8158ccf99bf61563b9cf934cf3a93d71c",
+      "rendered": "701c3d6cb4d6efe6efd9561d51a794c8158ccf99bf61563b9cf934cf3a93d71c"
+    },
+    {
+      "index": 138,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.sftp_batch_sha256",
+      "value": "ce83952b44498f538f2f681e4f52262cf7b0491d79e07d8290941cb4719390d5",
+      "rendered": "ce83952b44498f538f2f681e4f52262cf7b0491d79e07d8290941cb4719390d5"
+    },
+    {
+      "index": 139,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.exec_meta_json_sha256",
+      "value": "b9d15d2f0f40a5c76051bdcecee17d6d26521793ec73135df1e35383252b1a3d",
+      "rendered": "b9d15d2f0f40a5c76051bdcecee17d6d26521793ec73135df1e35383252b1a3d"
+    },
+    {
+      "index": 140,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.poll_json_sha256",
+      "value": "77a5611daa873fe8e96098972cbc57b5900a434aca9d12cfba1952006a347795",
+      "rendered": "77a5611daa873fe8e96098972cbc57b5900a434aca9d12cfba1952006a347795"
+    },
+    {
+      "index": 141,
+      "source_file": "INBOX/20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX/status7c_watcher_nul_and_grader_pin_manifest.json",
+      "json_path": "$.hashes.poll_log_sha256",
+      "value": "c667aaaefedc77fbcdc1cfcafc37d37492a49e2895353f71da4d17c0c3f3e4df",
+      "rendered": "c667aaaefedc77fbcdc1cfcafc37d37492a49e2895353f71da4d17c0c3f3e4df"
+    }
+  ]
+}

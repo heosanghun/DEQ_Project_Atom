@@ -1,0 +1,26 @@
+{
+ "condition": "C2",
+ "k_unroll": 4,
+ "n_items": 2,
+ "n_trainable_keys": 436,
+ "n_nonfinite": 0,
+ "r_last_median": 0.05618436262011528,
+ "r_last_max": 0.05618436262011528,
+ "deq_state_sha256": "ad093d985cdd18591e1d6c9358f45de0a1f5ff788277cfce40710d4c6cac7790",
+ "enc31_sha256": "91527af3aa7177058485c296bc4b54f3352898fdb487b8a325158f400f6d968f",
+ "sources_sha256": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+ "ctx_field": "ctx_cut",
+ "backbone_sha256": "f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9",
+ "out_sha256": "68c58e5af9d0f92b4801d6cd3b1adf964ff1323a55ab24e4fc50e8544fbc8c99",
+ "script_sha256": "6eb208cec3878aa2f7c26ea3b36302cb457ffd32de1250c5d7990e02c9740b62",
+ "per_item": {
+  "14": {
+   "r_last": 0.05618436262011528,
+   "finite": true
+  },
+  "29": {
+   "r_last": 0.05115503817796707,
+   "finite": true
+  }
+ }
+}

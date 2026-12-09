@@ -1,0 +1,265 @@
+{
+  "status_id": "STATUS-EXE54R-5-RUNNER-V3-AND-SERVER-GPU567-BUSY",
+  "created_at_utc": "2026-11-06T04:22:25.645220+00:00",
+  "directives_and_audits": {
+    "cc_v3_guards_note_commit": "c67c5038dbe76dd469d9c1d55b3932d043253727",
+    "cc_v3_guards_note_sha256": "bbe17ebec9946a7b7b6b64afe92501362dcb9fc3e68f81ec26884f671f759ac2",
+    "cc_stage_b_on_server_commit": "3e3063890981f8953543a1953ee9125d9548d2b6",
+    "cc_stage_b_on_server_sha256": "876ffd7a5ea79310840c1bbd25ffa2b00b4e3f2aab2f22e4d065bd4203b30788",
+    "cc_option_a_resume_c_commit": "3a53787ad8b9150b53caae50e1c9d43476cf1c24",
+    "cc_option_a_resume_c_sha256": "8d5d15b7d6bbee28d60a1c3a44f15e01bb0bbbe275eeb7e1d09ffccf27212182",
+    "cc_principal_delegation_commit": "ba37a8e07f6686375162ff9f6d7313d4df05285b",
+    "cc_principal_delegation_sha256": "5d6bf08e2bda7796c8e77cfad5b3f4b036480cd168c24acda1e45d6704af9e8d",
+    "cc_sealed80_scope_commit": "34068ca6d687ca4da820969dbcd41465c879f565",
+    "cc_sealed80_scope_sha256": "0ea83baaab38c733c1a60de2ae69368a8a5eb24f55ea50c0f68a42058c246ed1",
+    "codex_status4_delta_commit": "c514cce5ef4b545a1e62d3ff770e0410953c7b41",
+    "codex_status4_delta_audit_sha256": "2194c15bd9a9a70085f2eaeaea805b48f780e9800f2c9f167e7abc01acf6cd43",
+    "codex_v3_guards_delta_commit": "0aca94294938e2b16e321b9d7ecdf7aae7c0da70",
+    "codex_v3_guards_delta_audit_sha256": "3f89ef787e2474bb8d41535f596cc6c647f9f7b574842ec6127da83421a6ab4d"
+  },
+  "runner_v3": {
+    "v2_runner_path": "INBOX/20261106-AG-exe54r-STATUS-4-CODEX-02E79AF-FIX/step3_rgate_gradckpt_eval_memfix_exe54r_v2.py",
+    "v2_runner_sha256": "e04fd92fd35d0c00e8607558ea03ef2c79c0511e2544ad8f10d99220b905da92",
+    "v3_runner_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/step3_rgate_gradckpt_eval_memfix_exe54r_v3.py",
+    "v3_runner_sha256": "c8e70fff3c452362c7aa949ec7d882cb2b9e4d1d3a5cccd635b7db8516de9fb1",
+    "v3_runner_lines": 3871,
+    "v3_runner_bytes": 209422,
+    "diff_v2_to_v3_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/exe54r_v2_to_exe54r_v3.diff",
+    "diff_v2_to_v3_sha256": "2ae4f56f86b554f0d852c225942530185511d8affc882176af7e4d6a82e195b1",
+    "diff_v2_to_v3_lines": 132,
+    "diff_exe53_v2_to_v3_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/exe53_v2_to_exe54r_v3.diff",
+    "diff_exe53_v2_to_v3_sha256": "3fee55be874565f67ea1ffa082f7a34da813148a12901109fe40d578ef5c0903",
+    "diff_exe53_v2_to_v3_lines": 546
+  },
+  "cpu_checks_and_selftest": {
+    "cpu_check1_json_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/stage_c_v3_cpu_check1_dev600.json",
+    "cpu_check1_json_sha256": "97a4662588dde917a6b4f4ef5bf95526256b2a9b8bfb2d209ac9c66e7b65fd6a",
+    "cpu_check1_log_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/stage_c_v3_cpu_check1_dev600.log",
+    "cpu_check1_log_sha256": "6ce6ac9c34af66a946db938ec3e2b435f712d7bf153af5243352f8da253082cc",
+    "cpu_check1_exit_code": 0,
+    "cpu_check1_equals_status2_payload": true,
+    "cpu_check2_json_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/stage_c_v3_cpu_check2_f1200.json",
+    "cpu_check2_json_sha256": "643edca0cedc847fe210b881fafb5b332ffab0f8e409b5d4f4525b0782d567f6",
+    "cpu_check2_log_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/stage_c_v3_cpu_check2_f1200.log",
+    "cpu_check2_log_sha256": "643edca0cedc847fe210b881fafb5b332ffab0f8e409b5d4f4525b0782d567f6",
+    "cpu_check2_log_file_sha256": "04d4ccd0de8d992511eb9ef23d004a07100e6ba72490fc3450df7c119bd25773",
+    "cpu_check2_exit_code": 0,
+    "cpu_check2_equals_status2_payload": true,
+    "selftest_json_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/v3_codex_19cases_selftest.json",
+    "selftest_json_sha256": "97334c158e45c0cfde3c778dfdfd98a4be51a3d1e877d90c1c4af98eb07b229d",
+    "selftest_log_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/v3_codex_19cases_selftest.log",
+    "selftest_log_sha256": "415277d796a843903e6883b97d2389093280000f815f2eab54b80e0c1763bc90",
+    "selftest_summary": {
+      "runner_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/step3_rgate_gradckpt_eval_memfix_exe54r_v3.py",
+      "runner_sha256": "c8e70fff3c452362c7aa949ec7d882cb2b9e4d1d3a5cccd635b7db8516de9fb1",
+      "selftest_exit_code": 0,
+      "total_cases_count": 23,
+      "codex_19_cases_count": 19,
+      "codex_19_accepted_count": 3,
+      "codex_19_rejected_count": 15,
+      "codex_19_none_count": 1,
+      "codex_3_defects_now_rejected_count": 3,
+      "extra_v3_negative_cases_count": 4,
+      "extra_v3_negative_rejected_count": 4
+    }
+  },
+  "transcript_and_agents_provenance": {
+    "transcript_excerpt_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/transcript_steps_120314_120355_excerpt.json",
+    "transcript_excerpt_sha256": "98ccf3b3f42ff76a9f817a63029dc3a610ab0b774fcc1ca5de70c7b1fb1e1890",
+    "transcript_steps_count": 8,
+    "e_task_120315_parsed_exit_code": 0,
+    "e_task_120315_tool_created_at": "2026-11-06T11:28:37+09:00",
+    "e_task_120315_tool_completed_at": "2026-11-06T02:31:15Z",
+    "z_task_120341_parsed_exit_code": 1,
+    "z_task_120341_tool_created_at": "2026-11-06T11:31:55+09:00",
+    "z_task_120341_tool_completed_at": "2026-11-06T02:32:43Z",
+    "agents_md_snapshot_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/AGENTS_MD_SNAPSHOT.md",
+    "agents_md_sha256": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+    "agents_md_bytes": 6087,
+    "agents_md_lines": 43,
+    "agents_md_mtime_utc": "2026-11-06T03:41:39.832594+00:00"
+  },
+  "server_stage_b_and_gpu_diag": {
+    "server_stage_b_launch_log_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_dev25_launch_and_wait.log",
+    "server_stage_b_launch_log_sha256": "f07a9d98377c96ef9c21e6bf13e7405263da1ff29b1e8342511e39f39993ce69",
+    "server_stage_b_launcher_v2_sha256": "88e0fd395f984bb8537d8c7ae956c0686aeb7cf15e20d5f3f964937981d7d02e",
+    "server_linux_canonical_inputs_verified_count": 10,
+    "server_disk_avail_bytes": 96270864384,
+    "server_disk_min_required_bytes": 10737418240,
+    "server_preflight_failed_gpu_uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+    "server_preflight_failed_gpu_mem_mib": 32418,
+    "server_preflight_failed_gpu_apps": 1,
+    "server_gpu_diag_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_gpu_diag_20261106_1305.txt",
+    "server_gpu_diag_sha256": "4c8c89786b260941aac68b38a07a622186e4e3f927a6d6fbb903b865443cc9ff",
+    "server_gpus_total_count": 8,
+    "server_idle_gpus_count": 4,
+    "server_idle_gpu_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "server_busy_gpus_count": 4,
+    "server_busy_gpu_indices": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "server_hrm_repro_master_pid": 357222,
+    "server_hrm_repro_elapsed": "7-05:28:24",
+    "server_gpu_table": [
+      {
+        "gpu_index": 0,
+        "gpu_uuid": "GPU-71be98b0-6b81-9257-c622-97dc97d46480",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 30,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 0,
+        "pid": null,
+        "process_name": null,
+        "app_mem_mib": 0,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": true,
+        "is_permanently_sealed_gpu4": false
+      },
+      {
+        "gpu_index": 1,
+        "gpu_uuid": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 19,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 0,
+        "pid": null,
+        "process_name": null,
+        "app_mem_mib": 0,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": true,
+        "is_permanently_sealed_gpu4": false
+      },
+      {
+        "gpu_index": 2,
+        "gpu_uuid": "GPU-c81311d8-d210-3857-843e-bb38d24771e1",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 19,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 0,
+        "pid": null,
+        "process_name": null,
+        "app_mem_mib": 0,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": true,
+        "is_permanently_sealed_gpu4": false
+      },
+      {
+        "gpu_index": 3,
+        "gpu_uuid": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 19,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 0,
+        "pid": null,
+        "process_name": null,
+        "app_mem_mib": 0,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": true,
+        "is_permanently_sealed_gpu4": false
+      },
+      {
+        "gpu_index": 4,
+        "gpu_uuid": "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 32402,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 1,
+        "pid": 357229,
+        "process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "app_mem_mib": 32376,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": false,
+        "is_permanently_sealed_gpu4": true
+      },
+      {
+        "gpu_index": 5,
+        "gpu_uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 32418,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 1,
+        "pid": 357230,
+        "process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "app_mem_mib": 32392,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": false,
+        "is_permanently_sealed_gpu4": false
+      },
+      {
+        "gpu_index": 6,
+        "gpu_uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 32418,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 1,
+        "pid": 357231,
+        "process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "app_mem_mib": 32392,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": false,
+        "is_permanently_sealed_gpu4": false
+      },
+      {
+        "gpu_index": 7,
+        "gpu_uuid": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b",
+        "model": "NVIDIA RTX A6000",
+        "memory_used_mib": 32402,
+        "memory_total_mib": 49140,
+        "compute_apps_count": 1,
+        "pid": 357232,
+        "process_name": "/home/shoon/HRM_repro/.venv/bin/python3",
+        "app_mem_mib": 32376,
+        "meets_idle_threshold_lt_1024mib_and_0_apps": false,
+        "is_permanently_sealed_gpu4": false
+      }
+    ],
+    "server_stage_files": {
+      "compare_dev25_server.py": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/compare_dev25_server.py",
+        "sha256": "9f27d14deb24b03577064c0289bb570a2ba65e761327c11bca52bf905472240e",
+        "bytes": 7347
+      },
+      "dev25_ids.json": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/dev25_ids.json",
+        "sha256": "7de09940d1e4f33285b85af507dad95065115af54a3b509e72b8644df026a3e1",
+        "bytes": 191
+      },
+      "enc31_latents_exe54r.py": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/enc31_latents_exe54r.py",
+        "sha256": "9bd41aec8c412f16927dfd9ede46c900191a25a1c1236eedce678d24ccb7cce4",
+        "bytes": 4949
+      },
+      "exe54r_stage_b_server.sh": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/exe54r_stage_b_server.sh",
+        "sha256": "9b318920484d4abaaf4e7fb4a20aec53cacedd04fb29a5793df6ff35b60a36bd",
+        "bytes": 8831
+      },
+      "exe54r_stage_b_server_v2.sh": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/exe54r_stage_b_server_v2.sh",
+        "sha256": "88e0fd395f984bb8537d8c7ae956c0686aeb7cf15e20d5f3f964937981d7d02e",
+        "bytes": 8945
+      },
+      "F_ids.json": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/F_ids.json",
+        "sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+        "bytes": 9424
+      },
+      "merge_and_manifest_f1200_server.py": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/merge_and_manifest_f1200_server.py",
+        "sha256": "6ec3b5d28bc7f320ef16a6720276d3e164f8e8a21c7590445b0d30db62e00720",
+        "bytes": 6277
+      },
+      "SHA256SUMS_stage_b.txt": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/SHA256SUMS_stage_b.txt",
+        "sha256": "28eb479032ffeee7100d184a5e45a2fad5769daf94f946110519c9deeeb1eba9",
+        "bytes": 530
+      },
+      "SHA256SUMS_stage_b_v2.txt": {
+        "rel_path": "INBOX/20261106-AG-exe54r-STATUS-5-SERVER-STAGE-B-DEV25/server_stage/SHA256SUMS_stage_b_v2.txt",
+        "sha256": "91341fd7e1584dda9fda195e2b46b7a1d3123a96a43d8469041caf6ec1f6373f",
+        "bytes": 533
+      }
+    }
+  }
+}

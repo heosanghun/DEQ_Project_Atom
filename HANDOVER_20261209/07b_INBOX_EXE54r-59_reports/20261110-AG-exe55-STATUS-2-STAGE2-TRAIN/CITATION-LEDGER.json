@@ -1,0 +1,39 @@
+{
+  "report_id": "STATUS-EXE55-2-STAGE2-TRAIN",
+  "generated_at_utc": "2026-11-09T20:52:59.942050+00:00",
+  "cts_file_git_head_at_generation": "2f8ddba9232ebc97e35c0bdd28c8a07dc7f6d326",
+  "agents_md_sha256": "08de870b77c291631802e11faffc1e27386c4cce6af0f68dc8a9faf22a4ae116",
+  "cited_inputs": {
+    "EXE-261109-55-SELF-TARGET-STEP3T.md": "45498b6e1c649c458b6b0e50acb739d510971ae4a28abe830af9806fae298f7b",
+    "DECISION-CC-EXE55-STAGE0-ACCEPT-GPU-GO-20261109.md": "e21725dff359b96688ee55771e00f4cab8023c4485b789de5e261f68f0456551",
+    "NOTE-CC-EXE55-STAGE1-ACCEPT-20261110.md": "657236c9072699e28ae05a972f873c1d12623d8e7110d854fd0d2dfb34eb6b67",
+    "NOTE-CC-EXE55-STAGE1-ACCEPT-CORRIGENDUM-20261110.md": "b2ae3913d3116b39d4beb3823db14a8404e80feca2b374368b26704fb872d4cc",
+    "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+    "step3t_rgate_gradckpt_eval_memfix_exe55_v2.py": "482fe517cb28507c6958995a7bd63bb1a5d2983cd191e66defc3bb9cfc2292c2",
+    "gen_row1_pure_seed2047_full_train993_stage1_v4.jsonl": "a136528d699441ae58c2eaf485247358fd95f61f1b0ad4814929d2b48174d0c8",
+    "server_gpu_probe_20261110.log": "352460858097a3626083a57532c15d4476ec9cbc42344a5bd4d520ec5efb8d54"
+  },
+  "stage2_packaged_outputs": {
+    "train_manifest_seed2047_stage2_self_v1.json": "30c1e4f3a813ddce8a5efeee28af59303887fae7e0a00b6fb74dfee15c04b951",
+    "train_manifest_seed2049_stage2_self_v1.json": "c8053633d70fe55e9b8f25018c2bd01e2aa9041adcee70cf8f10d561a2360535",
+    "train_manifest_seed2050_stage2_self_v1.json": "7c7947dfa135456c927858606c048656fe25cdc55905d720f5eb43e87c9b187f",
+    "p_const_seed2047.pt": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+    "p_const_seed2049.pt": "e95054788f4fe1741a98fad7821e8f97102e5fa57f3b4c67d1d4bd70da1c7d57",
+    "p_const_seed2050.pt": "50338a63fc2e575789ec0c26097c00a9a26f989aa63bbde1b76ee1168d2e2c4b",
+    "child_startup_provenance_train_seed2047.json": "2f2799dfeb13af83ed2f1deed29e86437013976e850091382e97ba9012e09e9b",
+    "child_startup_provenance_train_seed2049.json": "92aed10a379424b5b72e5b8f218aa6bd606cd4b3d269bf991b3a9875f7c1aa8e",
+    "child_startup_provenance_train_seed2050.json": "d45c28af337762077c4d559e4277c2a38b4afbf72c01edff5884a173e3d7c745",
+    "train_seed2047_self_v1.log": "c0bb64812292f6894549a4eaaed9132d9de8c6c6a27520cf1cfcbcf512d21acf",
+    "train_seed2049_self_v1.log": "e316d95a8035bfcca81f61f0e1d3bd22814096ca16c7a350c76389916f93a9ba",
+    "train_seed2050_self_v1.log": "600bf658f515ad50fb9c116a01c270018d21a06da49d2cb9ceb293010e52c200",
+    "stage2_3seed_training_summary.json": "200ac4314d1c6c5e248858341f1e8bdccfc04e89b7890767b033444f83906065",
+    "run_exe55_stage2_3seeds.py": "e57ed537464eab41b22fa8d7876d4fe30db781ec3ceae390abf588ebe9bb30d7",
+    "cite_exe55_status2_stage2_train.py": "34f4a64b37b8c24f2bc2316e538b9f52215e1a0cc45936ad0a44bd5135a85340"
+  },
+  "stage2_local_r_checkpoints": {
+    "bridge_R_seed2047.pt": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+    "bridge_R_seed2049.pt": "cc472e83f9f216329b9266346822a7a94666c94912c721e42111339107e6215d",
+    "bridge_R_seed2050.pt": "8113a24bed2b1100a370b2067bd3267fc148db27b740ae4648c0757319fd8012"
+  },
+  "status_md_sha256": "e8cb285ea6b46691771a756ecd7d09041fd7e9a2f933955f8801190f2e041047"
+}

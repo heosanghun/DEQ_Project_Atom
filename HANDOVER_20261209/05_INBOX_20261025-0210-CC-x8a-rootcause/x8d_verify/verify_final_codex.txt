@@ -1,0 +1,57 @@
+--- generation shuffled X8D47
+  "status": "PASS",
+  "rows": 600,
+  "sha256": "17a34604339b232ae079878eb8bdae03b2fc6f8f079a14a71938ceb5c6f95923"
+--- generation shuffled X8D49
+  "status": "PASS",
+  "rows": 600,
+  "sha256": "234425a3334a8195c3826d6cd5c816fc7f47749caf1d19404c0501ba6c4dd10f"
+--- generation shuffled X8D50
+  "status": "PASS",
+  "rows": 600,
+  "sha256": "017918de3fea30bdf057cc242ea718e19c15b13e3f86bf2ad3b8561a2058a4e6"
+--- grades 7
+  "status": "PASS",
+  "sha256": "8758d463280bb5e22add83ed438e0a9b156968ba7c01d0c7a010d32fde0420af",
+  "grader_source_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+--- tail resume master
+257fdabc5cb0f67b44e65eaedea384dc47802770baf3534cdc99b814f4f73337  results_s7/p6r/g2v9x8d/gen_X8D50.jsonl
+8758d463280bb5e22add83ed438e0a9b156968ba7c01d0c7a010d32fde0420af  /tmp/cts_x8d/x8d_items.json
+78966469b1ca2b74bd9a20061577c06425c4ae60f7810c3cb1a8cefd65344682  /tmp/cts_x8d/manifest_X8D47.json
+d756bab7815943d9ba3efec4b38f1f79da73d7fd603ff7a2756c5652cab4954d  /tmp/cts_x8d/manifest_X8D49.json
+566efba1b145f8c58d4df5cb57f4243ef9b5a242c619d38ac351e7119a94b86a  /tmp/cts_x8d/manifest_X8D50.json
+e88c30a2e2703918abffa69e18f96e1add6b4d7d5d805b2a9940db3425e687ef  /tmp/cts_x8d/bridge_X8D47.pt
+159f0d7d8dbfeeed5fae86f403f2ca098642a929ad83301246fcbe306233d8bf  /tmp/cts_x8d/bridge_X8D49.pt
+a7ea806fb147680234aa3b60926724274b696229ee7eaae8000aaa93af13168c  /tmp/cts_x8d/bridge_X8D50.pt
+dd0acb0201d374a799e0de7e158dc73664083d760d1f4ed90bb29127c5a90795  /tmp/cts_x8d/deq_X8D47.pt
+e9ace44a3aa5e903083cf8a24c155aca2450eb8fdc86964ade20283f9b046de2  /tmp/cts_x8d/deq_X8D49.pt
+a77b5f5f4c3aac78f6799b268c839c7d27a58e460354da112e2751e60ec05b5b  /tmp/cts_x8d/deq_X8D50.pt
+bec3347870f9e5d1407374ffdabec3ab8f43e318b5cdaf3568f1e10c15c7f871  /tmp/cts_x8d/latdev_X8D47.pt
+bec3347870f9e5d1407374ffdabec3ab8f43e318b5cdaf3568f1e10c15c7f871  /tmp/cts_x8d/latdev_X8D47.pt
+2a041c607afbcdfad990e49e2ba8138fe2d6e8c8b7c5174e63b096cfd5f51eca  /tmp/cts_x8d/latdev_X8D49.pt
+674b4fb476843c80046c7168174c18131f92c632ea97411dc0fca7d2475bed29  /tmp/cts_x8d/latdev_X8D50.pt
+7267afcc66cf0395dd356b6020fa85846abe2e6d970d31c03d19fc17aaeca185  /tmp/cts_x8d/latdev_X8D47.pt.res.json
+83418d0979c569307d956fe6ce655b224fc08bafbe0d3b705c737551ad2226d8  /tmp/cts_x8d/latdev_X8D49.pt.res.json
+96d7ed400a414134e75a85e30d246483d46398fb638a6fa869df213b7baaec58  /tmp/cts_x8d/latdev_X8D50.pt.res.json
+7267afcc66cf0395dd356b6020fa85846abe2e6d970d31c03d19fc17aaeca185  /tmp/cts_x8d/latdev_X8D47.pt.res.json
+/dev/sda3       436G  412G  1.2G 100% /
+/dev/sdc1       3.6T  3.4T  3.3G 100% /home
+=== X8-D resume end 2026-10-25 15:54:00 ===
+--- x8d0
+[WAITER] resume finished at 2026-10-25 15:55:39; flag=yes
+=== X8D0 start 2026-10-25 15:56:09 launcher_sha b9627f3aa37f40ca82b92cb952869350462ddf173c02ec225687ef376e218ea7 GPU0=GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a ===
+/dev/sda3       436G  412G  1.2G 100% /
+/dev/sdc1       3.6T  3.4T  3.3G 100% /home
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[INIT-2047] rc=0 [INITIAL-ONLY] /tmp/cts_x8d0/deq_initial2047.pt sha256 02a70021166b1059b907f1b90b103289b93246b79f20d9552f8618cb28c29aa9; zero optimizer updates
+bridge_X5O47.pt
+genB1_X5O47.log
+gen_X5O47.log
+grade.log
+manifest_X5O47.json
+rc_genB1_X5O47
+rc_gen_X5O47
+s0spec.json
+train_X5O47.log
+X5_DONE.flag
+x5_items.json

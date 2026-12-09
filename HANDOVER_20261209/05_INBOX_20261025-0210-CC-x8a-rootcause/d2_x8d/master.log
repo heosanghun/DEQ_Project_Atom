@@ -1,0 +1,42 @@
+=== D2-X8D + probe start 2026-10-25 22:13:28 launcher_sha 6d2ea4e4783a8d65fc53a1e770cd68731e69f9d61605e2ab696a8ef83fb8d8cb ===
+/          1148485632
+/home      2417373184
+map_probe_helpers.py: OK
+probe_x8d_map.py: OK
+prepare_d2_subset.py: OK
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b mem=13 apps=0
+[SUBSET] rc=0 {"n_latents": 201, "subset_sha256": "2ba7e404030dbf0e448403811d0a3de745773bb1cf6bd0a603c2ba2f76198494", "output": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/train201.json"}
+[LAT-train201-X8D47] rc=0 22:14:07 [SAVE] items 201 missing 0 -> /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/lat_train201_X8D47.pt; res_last mean 0.13460
+[PROBE] rc=0 22:14:29 [PROBE] initial 14 [PROBE] trained 14 
+[D2-X8D47-dev-own] rc=0 22:14:32 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_dev200_own.jsonl
+[D2-X8D47-train-own] rc=0 22:15:06 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_train200_own.jsonl
+[D2-X8D47-dev-empty] rc=0 22:15:17 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_dev200_empty.jsonl
+[D2-X8D0-dev-own] rc=0 22:15:32 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D0_dev200_own.jsonl
+[D2-X8D47-train-empty] rc=0 22:15:50 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_train200_empty.jsonl
+[D2-X8D0-dev-empty] rc=0 22:16:15 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D0_dev200_empty.jsonl
+[BRANCH-RC] A=0 B=0 C=0
+480824ec8fba94c47d550926514bc8329696bad4dd4cdfbca39e0447bd6e406d  /tmp/cts_rc_stage/map_probe_helpers.py
+8e2a686901b99c3980f06f9a9fb6b088eeb2c4bbf7b874629fcb44910fd49cc9  /tmp/cts_rc_stage/prepare_d2_subset.py
+fbca72d471001c75b62cdde0d4e3b85b09f5a21c0c3041acfbe9dc1ea7bda135  /tmp/cts_rc_stage/probe_x8d_map.py
+9875c66a2196570157ad231b787f92567806d21eb7138f6cc1f6df6faa61d3ab  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D0_dev200_empty.jsonl
+ae51bfc269d1924fca6d429aa899495fba73311ad695b4a2faf5d47ad36eda06  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D0_dev200_own.jsonl
+6607e99398ac5637f3e41f20846cec10a4c44a32a09bf00a1a778aa834c01d0f  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_dev200_empty.jsonl
+148f1e7e563a1990984be7d9630fc7c206fc66131ab76520bb747d3d1284f21e  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_dev200_own.jsonl
+91498494e7d6f0b3f3984dc0ded6a7b133949e7b94677cc798505dddc80aa57f  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_train200_empty.jsonl
+b9c4d15656d765ad4710a20c9bbca0c9cd1174f2c5f587efc4c06ae51aafc0e8  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_train200_own.jsonl
+86b98cde5d7c8b0884dc0cc298bf91f3bcd3be6eb5635ea5789b7a055b8d30c6  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D0_dev200_empty.summary.json
+e4334847621f0f86319535c4ac2128e4caf9f8308c24117422b6a95c914e8fec  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D0_dev200_own.summary.json
+f089118c0a20e966c17a370e88a96a4e978ad01e293d0ad485ea597d6d1c8371  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_dev200_empty.summary.json
+17e4be51163bcb6341d10d46483e0b5b693382c67cb2141c8e6e909f15dcfff1  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_dev200_own.summary.json
+d674377be56bb7609e28a3629d1ddb0a5be94d7c7d8dcea9d6f1702b23690888  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_train200_empty.summary.json
+e7a0bc3adbc84507c442f802cdcc732d40480e7902b4c777f6ae511ae61c1b29  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/d2_X8D47_train200_own.summary.json
+2ba7e404030dbf0e448403811d0a3de745773bb1cf6bd0a603c2ba2f76198494  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/train201.json
+dc076c59aad4e9429743b1a9d10db00fe4189922ef28f07c4d006ffa88f48020  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/train201.plan.json
+4bfc1953ad034e57c7085d1ca11c1c9b8e2bbae221d33685c8ee713be7c542d3  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/lat_train201_X8D47.pt
+54f73b5b37257604f37727aad2a7f6050c4a02b8c0a84dff3c02fcbcbde95f65  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/lat_train201_X8D47.pt.res.json
+db9d59d7e6a7be254a3bc6bf8118652cbe67bffab421b2940d160a171e76b1cc  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_x8d/probe/map_probe_X8D47_id14.json
+/          1148399616
+/home      2152706048
+=== D2-X8D + probe end 2026-10-25 22:16:17 ===

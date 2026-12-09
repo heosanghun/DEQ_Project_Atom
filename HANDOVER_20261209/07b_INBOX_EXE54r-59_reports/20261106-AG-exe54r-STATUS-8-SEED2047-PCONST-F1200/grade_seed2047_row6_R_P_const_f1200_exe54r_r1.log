@@ -1,0 +1,9 @@
+[LOCAL-SHIM] windows: math-verify per-call multiprocessing timeout replaced by no-op (equivalence logic unchanged)
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+Traceback (most recent call last):
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\codex_grade_local_exe54r.py", line 100, in <module>
+    main()
+    ~~~~^^
+  File "D:\AI\CTS_file\INBOX\20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200\codex_grade_local_exe54r.py", line 56, in main
+    raise ValueError(f"Order file SHA256 mismatch for {label}: {order_sha} != {EXPECTED_F_IDS_SHA256}")
+ValueError: Order file SHA256 mismatch for row6_R_P_const_seed2047: 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21 != ce0fc9fe7b128b06abdc4a83bb8993ce6f3f6ca5fefba3ae49f83ce77fb53e46

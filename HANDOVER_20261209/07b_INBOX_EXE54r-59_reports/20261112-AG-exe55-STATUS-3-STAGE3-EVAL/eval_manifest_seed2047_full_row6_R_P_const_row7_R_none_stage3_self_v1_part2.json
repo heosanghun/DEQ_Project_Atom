@@ -1,0 +1,769 @@
+{
+  "provenance": {
+    "collected_at_utc": "2026-11-10T15:27:28.665969+00:00",
+    "cts_file_script_path": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-1-STAGE1-TRAIN993-PURE-GEN\\step3t_rgate_gradckpt_eval_memfix_exe55_v2.py",
+    "cts_file_script_sha256": "482fe517cb28507c6958995a7bd63bb1a5d2983cd191e66defc3bb9cfc2292c2",
+    "answer_only_v2_sha256": null,
+    "git_commit": "592762764a98428cb1f10fcbad236084ed27d5d1",
+    "cts_file_git_commit": "592762764a98428cb1f10fcbad236084ed27d5d1"
+  },
+  "sitecustomize_loaded": false,
+  "usercustomize_loaded": false,
+  "sys_flags": {
+    "debug": 0,
+    "inspect": 0,
+    "interactive": 0,
+    "optimize": 0,
+    "dont_write_bytecode": 0,
+    "no_user_site": 0,
+    "no_site": 0,
+    "ignore_environment": 0,
+    "verbose": 0,
+    "bytes_warning": 0,
+    "quiet": 0,
+    "hash_randomization": 1,
+    "isolated": 0,
+    "utf8_mode": 1,
+    "safe_path": 0,
+    "int_max_str_digits": 4300
+  },
+  "site_status": {
+    "sitecustomize_loaded": false,
+    "usercustomize_loaded": false,
+    "enable_user_site": true,
+    "user_site": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages",
+    "pythonpath_env": ""
+  },
+  "p_core_pin_info": {
+    "pinned": true,
+    "affinity_mask": "0xFFFF",
+    "priority_class": "HIGH_PRIORITY_CLASS",
+    "set_priority_rc": 1,
+    "set_affinity_rc": 1
+  },
+  "oom_and_memory_config": {
+    "gradient_checkpointing_enabled": false,
+    "gradient_checkpointing_detail": null,
+    "cuda_per_process_memory_fraction": null,
+    "pytorch_cuda_alloc_conf": "",
+    "module_params_sha256_mode": "chunked_cpu_16777216_elems_zero_gpu_copy_if_contiguous",
+    "explicit_microbatch_and_post_loop_cleanup": true
+  },
+  "runtime_loaded_modules_at_start": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "self_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1.py",
+      "module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  },
+  "runtime_loaded_modules": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "self_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1.py",
+      "module_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  },
+  "runtime_loaded_modules_unchanged": true,
+  "git_commit": "592762764a98428cb1f10fcbad236084ed27d5d1",
+  "script_sha256": "482fe517cb28507c6958995a7bd63bb1a5d2983cd191e66defc3bb9cfc2292c2",
+  "seed": 2047,
+  "prompt_mode": "full",
+  "target_policy": "self_v1",
+  "eval_split_is_train993_pure_gen": false,
+  "rows_evaluated": [
+    "row6_R_P_const",
+    "row7_R_none"
+  ],
+  "unmeasured_rows": [],
+  "omitted_rows": [],
+  "run_id": "stage3_self_v1_part2",
+  "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+  "p_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+  "train_manifest_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage2_train\\train_manifest_seed2047_stage2_self_v1.json",
+  "train_manifest_sha256": "30c1e4f3a813ddce8a5efeee28af59303887fae7e0a00b6fb74dfee15c04b951",
+  "gemma_params_sha256": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+  "lm_head_tied": true,
+  "lm_head_params_sha256": null,
+  "decode_contract": {
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "eos_stop_ids": [
+      1,
+      106
+    ]
+  },
+  "ao2_target_contract_sha256": "a9a6f78635a9ae0f4214646cc4b74f1457c7338b6306c8b2d6c611d81a8264c3",
+  "prompt_ids_contract_sha256": "02e0136727ea7a560aa7cee5c1012f33c4c22d491bf012d9dfec62528acce6d8",
+  "reused_pure_binding_verification": {
+    "schema_version": "pure_seed2047_reuse_binding_v1",
+    "seed": 2047,
+    "prompt_mode": "full",
+    "prior_eval_manifest_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\eval_manifest_seed2047_full_all.json",
+    "prior_eval_manifest_sha256": "0fbd3f6699e99b56fef18ca96db11a0bcd20f4d0bb44df7ed826d47a2f430c9b",
+    "prior_train_manifest_path": "INBOX/20261030-AG-exe52-STATUS/train_manifest_seed2047.json",
+    "prior_train_manifest_sha256": "cd932fb9b7f42d83a887b386e915531ffae8580b7a1ec9eea63dcec03cd8df4c",
+    "prior_runner_script_path": "INBOX/20261030-AG-exe52-local/step3_rgate.py",
+    "prior_runner_script_sha256": "41b1a75bb8de8ea131ed04acf4a62ee40b7bb58ef62412d8a7f8c8b23ec91615",
+    "prior_answer_only_v2_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458",
+    "prior_git_commit": "ce60d9b04eaf3cbe30d4d4fc6b170a28ca0db60e",
+    "expected_pure_gen_jsonl": "INBOX/20261030-AG-exe52-STATUS/gen_row1_pure_seed2047_full.jsonl",
+    "expected_pure_gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+    "actual_pure_gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+    "expected_pure_nll_jsonl": "INBOX/20261030-AG-exe52-STATUS/nll_row1_pure_seed2047_full.jsonl",
+    "expected_pure_nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+    "actual_pure_nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+    "gemma_params_sha256": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+    "gemma_params_sha256_verified": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+    "lm_head_tied": true,
+    "lm_head_tied_verified": true,
+    "lm_head_params_sha256": null,
+    "lm_head_tie_evidence": {
+      "status_in_prior_eval_manifest": "not_recorded_directly_in_eval_manifest_cross_linked_from_train_manifest_and_source",
+      "measured_in_prior_eval_manifest_directly": false,
+      "measured_in_train_manifest_seed2047": true,
+      "train_manifest_seed2047_sha256": "cd932fb9b7f42d83a887b386e915531ffae8580b7a1ec9eea63dcec03cd8df4c",
+      "train_manifest_lm_head_tied_value": true,
+      "train_manifest_lm_head_params_sha256_before": null,
+      "train_manifest_lm_head_params_sha256_after": null,
+      "tie_word_embeddings_in_config_json": true,
+      "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20",
+      "gemma_params_sha256_includes_embed_tokens_weight": true,
+      "loader_verifier_script_sha256": "97420480e9957d5a32f434a34261c611f2cc8059968c4d916710354251b51feb"
+    },
+    "final_logit_softcapping": 30.0,
+    "final_logit_softcapping_verified": 30.0,
+    "decode_contract": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "eos_stop_ids": [
+        1,
+        106
+      ]
+    },
+    "decode_contract_source_evidence": {
+      "status_in_prior_eval_manifest": "not_recorded_directly_in_eval_manifest_extracted_from_pinned_runner_source",
+      "runner_script_sha256": "41b1a75bb8de8ea131ed04acf4a62ee40b7bb58ef62412d8a7f8c8b23ec91615",
+      "eos_stop_ids_line_53": "EOS_STOP_IDS = {1, 106}",
+      "greedy_generate_ids_line_1173": "def greedy_generate_ids(lm, head, emb, prompt_ids: list[int], max_new: int = 512, softcap: float = 30.0, ao2_mod=None) -> list[int]:",
+      "argmax_line_1192": "nxt = int(torch.argmax(logits[0, -1]).item())"
+    },
+    "tokenizer_verification": {
+      "eos_token_id": 1,
+      "resolved_tokenizer_dir": "D:\\AI\\cts\\gemma-4-E4B",
+      "tokenizer_json_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+      "tokenizer_config_sha256": "6a9383197f000d2723684efd2210f5bf217bc29fa2cf360ae1574201b47af060",
+      "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+    },
+    "tokenizer_json_sha256_verified": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+    "input_sha256": {
+      "enc31.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+      "zstar31.pt": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d",
+      "p6_item_order.json": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+      "math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+      "g2v9_xattn.py": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d",
+      "snapshot_config.json": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+    },
+    "answer_only_v2_token_contract_verified_items": 600,
+    "ao2_target_contract_sha256": "a9a6f78635a9ae0f4214646cc4b74f1457c7338b6306c8b2d6c611d81a8264c3",
+    "prompt_ids_contract_sha256": "02e0136727ea7a560aa7cee5c1012f33c4c22d491bf012d9dfec62528acce6d8",
+    "lm_head_params_sha256_verified": null,
+    "decode_contract_verified": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "eos_stop_ids": [
+        1,
+        106
+      ]
+    }
+  },
+  "c2_checkpoint_binding": {
+    "verified": true,
+    "seed": 2047,
+    "r_ckpt_seed": 2047,
+    "p_ckpt_seed": 2047,
+    "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+    "p_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+    "p_ckpt_bound_r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+    "schedule_sha256": "5687b3221d506b327406712c50a12f51858386625cb0cf68d79d858a5429b79a",
+    "target_policy": "self_v1",
+    "train_subset_policy": "self_v1_train992",
+    "eligible_train_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+    "enc31_sha256": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+    "zstar31_sha256": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d"
+  },
+  "tokenizer_verification": {
+    "eos_token_id": 1,
+    "resolved_tokenizer_dir": "D:\\AI\\cts\\gemma-4-E4B",
+    "tokenizer_json_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+    "tokenizer_config_sha256": "6a9383197f000d2723684efd2210f5bf217bc29fa2cf360ae1574201b47af060",
+    "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+  },
+  "final_logit_softcapping": 30.0,
+  "cpu_smoke_test": false,
+  "input_sha256": {
+    "r_ckpt": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+    "p_ckpt": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+    "enc31.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+    "zstar31.pt": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d",
+    "p6_item_order.json": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+    "math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+    "g2v9_xattn.py": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d",
+    "answer_only_v2.py": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458",
+    "solution_v1.py": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1",
+    "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+    "snapshot_config.json": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+  },
+  "row7_none_vs_row1_pure_q0_logit_exact_match": true,
+  "gpu": {
+    "mode": "cuda_local4090_uuid_verified",
+    "host_profile": "local4090",
+    "job_name": "EXE-STEP3-EVAL-self_v1-seed2047-full-row6_R_P_const_row7_R_none",
+    "run_id": "eval_self_v1_seed2047_full_row6_R_P_const_row7_R_none_stage3_self_v1_part2_42124",
+    "cuda_visible_devices": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+    "selected_gpu": {
+      "nvidia_smi_index": 0,
+      "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "pci_bus_id": "00000000:01:00.0",
+      "name": "NVIDIA GeForce RTX 4090",
+      "memory_used_mib": 1836,
+      "memory_total_mib": 24564,
+      "driver_version": "591.86"
+    },
+    "all_gpus": [
+      {
+        "nvidia_smi_index": 0,
+        "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+        "pci_bus_id": "00000000:01:00.0",
+        "name": "NVIDIA GeForce RTX 4090",
+        "memory_used_mib": 1836,
+        "memory_total_mib": 24564,
+        "driver_version": "591.86"
+      }
+    ],
+    "other_compute_apps": [
+      {
+        "pid": "1880",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "18080",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\CrossDeviceResume.exe"
+      },
+      {
+        "pid": "20488",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA Overlay.exe"
+      },
+      {
+        "pid": "21720",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA Overlay.exe"
+      },
+      {
+        "pid": "11784",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\explorer.exe"
+      },
+      {
+        "pid": "23760",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe"
+      },
+      {
+        "pid": "23716",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"
+      },
+      {
+        "pid": "3496",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\156.0.4314.50\\msedgewebview2.exe"
+      },
+      {
+        "pid": "20364",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe"
+      },
+      {
+        "pid": "29404",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.26082.121.0_x64__8wekyb3d8bbwe\\PhoneExperienceHost.exe"
+      },
+      {
+        "pid": "14600",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1013.4894.0_x64__2p2nqsd0c76g0\\app\\ChatGPT.exe"
+      },
+      {
+        "pid": "39516",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\78fb63cda1a9e2b2\\bin\\node_modules\\@oai\\sky\\bin\\windows\\swift\\x64\\codex-computer-use-swift.exe"
+      },
+      {
+        "pid": "45612",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\LogiOptionsPlus\\logioptionsplus_agent.exe"
+      },
+      {
+        "pid": "24052",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\wememo\\wememo.exe"
+      },
+      {
+        "pid": "19308",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\AcrobatNotificationClient_1.0.4.0_x86__e1rzdqpraam7r\\AcrobatNotificationClient.exe"
+      },
+      {
+        "pid": "40224",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Kakao Enterprise\\KakaoWork\\cef\\Kakaowork.CefSharp.BrowserSubprocess.exe"
+      },
+      {
+        "pid": "50704",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Common Files\\Adobe\\Adobe OS Extension\\AdobeNotificationClient.exe"
+      },
+      {
+        "pid": "50844",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe"
+      },
+      {
+        "pid": "44040",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Adobe\\Adobe Creative Cloud\\ACC\\Creative Cloud UI Helper.exe"
+      },
+      {
+        "pid": "98596",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Claude_4.23118.0.0_x64__pzs8sxrjxfjjc\\app\\claude.exe"
+      },
+      {
+        "pid": "90776",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Claude_4.23118.0.0_x64__pzs8sxrjxfjjc\\app\\claude.exe"
+      },
+      {
+        "pid": "63296",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+      },
+      {
+        "pid": "37708",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "57044",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\System32\\ApplicationFrameHost.exe"
+      },
+      {
+        "pid": "99900",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe"
+      },
+      {
+        "pid": "92696",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      {
+        "pid": "32076",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      {
+        "pid": "99560",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\SystemApps\\Windows.PrintDialog_cw5n1h2txyewy\\PrintDialog.exe"
+      },
+      {
+        "pid": "93224",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.ScreenSketch_11.2608.41.0_x64__8wekyb3d8bbwe\\SnippingTool\\SnippingTool.exe"
+      },
+      {
+        "pid": "95536",
+        "used_memory_mib": null,
+        "process_name": "C:\\Windows\\System32\\ShellHost.exe"
+      },
+      {
+        "pid": "20112",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Microsoft Office\\Office16\\POWERPNT.EXE"
+      },
+      {
+        "pid": "11648",
+        "used_memory_mib": null,
+        "process_name": "[Insufficient Permissions]"
+      },
+      {
+        "pid": "73680",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe\\Photos.exe"
+      },
+      {
+        "pid": "84084",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe\\Photos.exe"
+      },
+      {
+        "pid": "36144",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AcroCEF\\AcroCEF.exe"
+      },
+      {
+        "pid": "30348",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files (x86)\\Hnc\\Office 2020\\HOffice110\\Bin\\Hword.exe"
+      },
+      {
+        "pid": "17008",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\9426MICRO-STARINTERNATION.MSICenter_2.0.74.0_x64__kzh8wxbdkxb8p\\DCv2\\DCv2.exe"
+      },
+      {
+        "pid": "2740",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Kakao Enterprise\\KakaoWork\\KakaoWork.exe"
+      },
+      {
+        "pid": "32832",
+        "used_memory_mib": null,
+        "process_name": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe\\Photos.exe"
+      },
+      {
+        "pid": "104712",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe"
+      },
+      {
+        "pid": "87984",
+        "used_memory_mib": null,
+        "process_name": "C:\\Users\\Sims\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe"
+      }
+    ],
+    "torch_version": "2.7.1+cu118",
+    "cuda_version": "11.8",
+    "post_init_bus_verification": {
+      "verified": true,
+      "pid": 42124,
+      "uuid": "GPU-7e8e84cf-2140-9396-3b5a-1058504c7b65",
+      "verified_pci_bus_id": "00000000:01:00.0",
+      "expected_pci_bus_id": "00000000:01:00.0"
+    }
+  },
+  "start_time": "2026-11-10T15:27:28.222856+00:00",
+  "end_time": "2026-11-10T22:43:28.239597+00:00",
+  "elapsed_seconds": 26160.02,
+  "rows": {
+    "row1_pure": {
+      "gen_jsonl": "gen_row1_pure_seed2047_full.jsonl",
+      "gen_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\gen_row1_pure_seed2047_full.jsonl",
+      "gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+      "nll_jsonl": "nll_row1_pure_seed2047_full.jsonl",
+      "nll_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\nll_row1_pure_seed2047_full.jsonl",
+      "nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+      "r_ckpt_sha256": null,
+      "p_ckpt_sha256": null,
+      "n_items": 600,
+      "reused_from_step3": true,
+      "reused_pure_binding_verification": {
+        "schema_version": "pure_seed2047_reuse_binding_v1",
+        "seed": 2047,
+        "prompt_mode": "full",
+        "prior_eval_manifest_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\eval_manifest_seed2047_full_all.json",
+        "prior_eval_manifest_sha256": "0fbd3f6699e99b56fef18ca96db11a0bcd20f4d0bb44df7ed826d47a2f430c9b",
+        "prior_train_manifest_path": "INBOX/20261030-AG-exe52-STATUS/train_manifest_seed2047.json",
+        "prior_train_manifest_sha256": "cd932fb9b7f42d83a887b386e915531ffae8580b7a1ec9eea63dcec03cd8df4c",
+        "prior_runner_script_path": "INBOX/20261030-AG-exe52-local/step3_rgate.py",
+        "prior_runner_script_sha256": "41b1a75bb8de8ea131ed04acf4a62ee40b7bb58ef62412d8a7f8c8b23ec91615",
+        "prior_answer_only_v2_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458",
+        "prior_git_commit": "ce60d9b04eaf3cbe30d4d4fc6b170a28ca0db60e",
+        "expected_pure_gen_jsonl": "INBOX/20261030-AG-exe52-STATUS/gen_row1_pure_seed2047_full.jsonl",
+        "expected_pure_gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+        "actual_pure_gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+        "expected_pure_nll_jsonl": "INBOX/20261030-AG-exe52-STATUS/nll_row1_pure_seed2047_full.jsonl",
+        "expected_pure_nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+        "actual_pure_nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+        "gemma_params_sha256": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+        "gemma_params_sha256_verified": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+        "lm_head_tied": true,
+        "lm_head_tied_verified": true,
+        "lm_head_params_sha256": null,
+        "lm_head_tie_evidence": {
+          "status_in_prior_eval_manifest": "not_recorded_directly_in_eval_manifest_cross_linked_from_train_manifest_and_source",
+          "measured_in_prior_eval_manifest_directly": false,
+          "measured_in_train_manifest_seed2047": true,
+          "train_manifest_seed2047_sha256": "cd932fb9b7f42d83a887b386e915531ffae8580b7a1ec9eea63dcec03cd8df4c",
+          "train_manifest_lm_head_tied_value": true,
+          "train_manifest_lm_head_params_sha256_before": null,
+          "train_manifest_lm_head_params_sha256_after": null,
+          "tie_word_embeddings_in_config_json": true,
+          "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20",
+          "gemma_params_sha256_includes_embed_tokens_weight": true,
+          "loader_verifier_script_sha256": "97420480e9957d5a32f434a34261c611f2cc8059968c4d916710354251b51feb"
+        },
+        "final_logit_softcapping": 30.0,
+        "final_logit_softcapping_verified": 30.0,
+        "decode_contract": {
+          "do_sample": false,
+          "max_new_tokens": 512,
+          "eos_stop_ids": [
+            1,
+            106
+          ]
+        },
+        "decode_contract_source_evidence": {
+          "status_in_prior_eval_manifest": "not_recorded_directly_in_eval_manifest_extracted_from_pinned_runner_source",
+          "runner_script_sha256": "41b1a75bb8de8ea131ed04acf4a62ee40b7bb58ef62412d8a7f8c8b23ec91615",
+          "eos_stop_ids_line_53": "EOS_STOP_IDS = {1, 106}",
+          "greedy_generate_ids_line_1173": "def greedy_generate_ids(lm, head, emb, prompt_ids: list[int], max_new: int = 512, softcap: float = 30.0, ao2_mod=None) -> list[int]:",
+          "argmax_line_1192": "nxt = int(torch.argmax(logits[0, -1]).item())"
+        },
+        "tokenizer_verification": {
+          "eos_token_id": 1,
+          "resolved_tokenizer_dir": "D:\\AI\\cts\\gemma-4-E4B",
+          "tokenizer_json_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+          "tokenizer_config_sha256": "6a9383197f000d2723684efd2210f5bf217bc29fa2cf360ae1574201b47af060",
+          "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+        },
+        "tokenizer_json_sha256_verified": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+        "input_sha256": {
+          "enc31.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+          "zstar31.pt": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d",
+          "p6_item_order.json": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+          "math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+          "g2v9_xattn.py": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d",
+          "snapshot_config.json": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+        },
+        "answer_only_v2_token_contract_verified_items": 600,
+        "ao2_target_contract_sha256": "a9a6f78635a9ae0f4214646cc4b74f1457c7338b6306c8b2d6c611d81a8264c3",
+        "prompt_ids_contract_sha256": "02e0136727ea7a560aa7cee5c1012f33c4c22d491bf012d9dfec62528acce6d8",
+        "lm_head_params_sha256_verified": null,
+        "decode_contract_verified": {
+          "do_sample": false,
+          "max_new_tokens": 512,
+          "eos_stop_ids": [
+            1,
+            106
+          ]
+        }
+      }
+    },
+    "row6_R_P_const": {
+      "gen_jsonl": "gen_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_sha256": "11b192a13fa42c0f1d1b32820bf42285ed59c08a318a18d4124292c68be34a00",
+      "nll_jsonl": "nll_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_sha256": "25596e722be266ad945f31b4f0c68105791ae86bbb46ca909480faea90610a46",
+      "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+      "p_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+      "n_items": 600,
+      "tokens_mean": 402.2,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.485
+    },
+    "row7_R_none": {
+      "gen_jsonl": "gen_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_sha256": "41ea73b4a93e496793fcaecc6608c64079c9a1abe56cb87c5b0ec85befe8306a",
+      "nll_jsonl": "nll_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_sha256": "a387eaa2e8845faed81e590dbcac8afb79457ad162d92461ba85e5e74ad9562f",
+      "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+      "p_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+      "n_items": 600,
+      "tokens_mean": 418.07,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4
+    }
+  },
+  "rows_summary": {
+    "row1_pure": {
+      "gen_jsonl": "gen_row1_pure_seed2047_full.jsonl",
+      "gen_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\gen_row1_pure_seed2047_full.jsonl",
+      "gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+      "nll_jsonl": "nll_row1_pure_seed2047_full.jsonl",
+      "nll_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\nll_row1_pure_seed2047_full.jsonl",
+      "nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+      "r_ckpt_sha256": null,
+      "p_ckpt_sha256": null,
+      "n_items": 600,
+      "reused_from_step3": true,
+      "reused_pure_binding_verification": {
+        "schema_version": "pure_seed2047_reuse_binding_v1",
+        "seed": 2047,
+        "prompt_mode": "full",
+        "prior_eval_manifest_path": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-STATUS\\eval_manifest_seed2047_full_all.json",
+        "prior_eval_manifest_sha256": "0fbd3f6699e99b56fef18ca96db11a0bcd20f4d0bb44df7ed826d47a2f430c9b",
+        "prior_train_manifest_path": "INBOX/20261030-AG-exe52-STATUS/train_manifest_seed2047.json",
+        "prior_train_manifest_sha256": "cd932fb9b7f42d83a887b386e915531ffae8580b7a1ec9eea63dcec03cd8df4c",
+        "prior_runner_script_path": "INBOX/20261030-AG-exe52-local/step3_rgate.py",
+        "prior_runner_script_sha256": "41b1a75bb8de8ea131ed04acf4a62ee40b7bb58ef62412d8a7f8c8b23ec91615",
+        "prior_answer_only_v2_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458",
+        "prior_git_commit": "ce60d9b04eaf3cbe30d4d4fc6b170a28ca0db60e",
+        "expected_pure_gen_jsonl": "INBOX/20261030-AG-exe52-STATUS/gen_row1_pure_seed2047_full.jsonl",
+        "expected_pure_gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+        "actual_pure_gen_sha256": "ccaeb0399652067c3b076c0387ea5c7924904c2ea9f20f4376fcc2c7c9b8284b",
+        "expected_pure_nll_jsonl": "INBOX/20261030-AG-exe52-STATUS/nll_row1_pure_seed2047_full.jsonl",
+        "expected_pure_nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+        "actual_pure_nll_sha256": "514f44cffbf408812939507240a7cd5f39fe449c80297d6179ca7823f3117b97",
+        "gemma_params_sha256": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+        "gemma_params_sha256_verified": "afe9631d2e3b986e2757ea7b952fb1e54db4f5fe850373de1f36c92cb80cfa72",
+        "lm_head_tied": true,
+        "lm_head_tied_verified": true,
+        "lm_head_params_sha256": null,
+        "lm_head_tie_evidence": {
+          "status_in_prior_eval_manifest": "not_recorded_directly_in_eval_manifest_cross_linked_from_train_manifest_and_source",
+          "measured_in_prior_eval_manifest_directly": false,
+          "measured_in_train_manifest_seed2047": true,
+          "train_manifest_seed2047_sha256": "cd932fb9b7f42d83a887b386e915531ffae8580b7a1ec9eea63dcec03cd8df4c",
+          "train_manifest_lm_head_tied_value": true,
+          "train_manifest_lm_head_params_sha256_before": null,
+          "train_manifest_lm_head_params_sha256_after": null,
+          "tie_word_embeddings_in_config_json": true,
+          "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20",
+          "gemma_params_sha256_includes_embed_tokens_weight": true,
+          "loader_verifier_script_sha256": "97420480e9957d5a32f434a34261c611f2cc8059968c4d916710354251b51feb"
+        },
+        "final_logit_softcapping": 30.0,
+        "final_logit_softcapping_verified": 30.0,
+        "decode_contract": {
+          "do_sample": false,
+          "max_new_tokens": 512,
+          "eos_stop_ids": [
+            1,
+            106
+          ]
+        },
+        "decode_contract_source_evidence": {
+          "status_in_prior_eval_manifest": "not_recorded_directly_in_eval_manifest_extracted_from_pinned_runner_source",
+          "runner_script_sha256": "41b1a75bb8de8ea131ed04acf4a62ee40b7bb58ef62412d8a7f8c8b23ec91615",
+          "eos_stop_ids_line_53": "EOS_STOP_IDS = {1, 106}",
+          "greedy_generate_ids_line_1173": "def greedy_generate_ids(lm, head, emb, prompt_ids: list[int], max_new: int = 512, softcap: float = 30.0, ao2_mod=None) -> list[int]:",
+          "argmax_line_1192": "nxt = int(torch.argmax(logits[0, -1]).item())"
+        },
+        "tokenizer_verification": {
+          "eos_token_id": 1,
+          "resolved_tokenizer_dir": "D:\\AI\\cts\\gemma-4-E4B",
+          "tokenizer_json_sha256": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+          "tokenizer_config_sha256": "6a9383197f000d2723684efd2210f5bf217bc29fa2cf360ae1574201b47af060",
+          "config_json_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+        },
+        "tokenizer_json_sha256_verified": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+        "input_sha256": {
+          "enc31.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+          "zstar31.pt": "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d",
+          "p6_item_order.json": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+          "math_train_prompts_5000.jsonl": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+          "g2v9_xattn.py": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d",
+          "snapshot_config.json": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20"
+        },
+        "answer_only_v2_token_contract_verified_items": 600,
+        "ao2_target_contract_sha256": "a9a6f78635a9ae0f4214646cc4b74f1457c7338b6306c8b2d6c611d81a8264c3",
+        "prompt_ids_contract_sha256": "02e0136727ea7a560aa7cee5c1012f33c4c22d491bf012d9dfec62528acce6d8",
+        "lm_head_params_sha256_verified": null,
+        "decode_contract_verified": {
+          "do_sample": false,
+          "max_new_tokens": 512,
+          "eos_stop_ids": [
+            1,
+            106
+          ]
+        }
+      }
+    },
+    "row6_R_P_const": {
+      "gen_jsonl": "gen_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_sha256": "11b192a13fa42c0f1d1b32820bf42285ed59c08a318a18d4124292c68be34a00",
+      "nll_jsonl": "nll_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row6_R_P_const_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_sha256": "25596e722be266ad945f31b4f0c68105791ae86bbb46ca909480faea90610a46",
+      "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+      "p_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+      "n_items": 600,
+      "tokens_mean": 402.2,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.485
+    },
+    "row7_R_none": {
+      "gen_jsonl": "gen_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\gen_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "gen_sha256": "41ea73b4a93e496793fcaecc6608c64079c9a1abe56cb87c5b0ec85befe8306a",
+      "nll_jsonl": "nll_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_path": "D:\\AI\\cts_step3_local\\out_step3t_exe55\\stage3_eval\\nll_row7_R_none_seed2047_full_stage3_self_v1_part2.jsonl",
+      "nll_sha256": "a387eaa2e8845faed81e590dbcac8afb79457ad162d92461ba85e5e74ad9562f",
+      "r_ckpt_sha256": "ac8f2dac619ac1c428d7b2672d7f09c4114d0589e9095be9eec66c8765179575",
+      "p_ckpt_sha256": "7265ddac8e4f2ae6e9080902eb1b762b4c38f50d2e45127c232cf40cf93e4958",
+      "n_items": 600,
+      "tokens_mean": 418.07,
+      "tokens_median": 512,
+      "tokens_max": 512,
+      "eos_stop_rate": 0.4
+    }
+  }
+}

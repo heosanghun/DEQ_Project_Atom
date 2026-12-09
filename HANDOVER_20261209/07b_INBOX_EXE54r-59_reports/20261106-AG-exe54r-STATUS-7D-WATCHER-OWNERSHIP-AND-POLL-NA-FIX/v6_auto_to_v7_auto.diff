@@ -1,0 +1,480 @@
+--- exe54r_stage_b_server_v6_auto.sh
++++ exe54r_stage_b_server_v7_auto.sh
+@@ -1,14 +1,15 @@
+ #!/usr/bin/env bash
+-# EXE-261106-54R Stage B Auto-Start Launcher v6 (CC 122f783 / d6db558 / a1724e38 / 8174d4b, Codex aea50ed / 1647dc9 fixes).
++# EXE-261106-54R Stage B Auto-Start Launcher v7 (CC 122f783 / d6db558 / a1724e38 / 8174d4b, Codex aea50ed / 1647dc9 / 17f0381 fixes).
+ # Supports 1 to 3 allowed GPUs (nvidia-smi indices 1,3,4,5,6,7 by UUID; NEVER 0 or 2).
+-# Fixes per CC a1724e38 sec 2:
++# Fixes per CC a1724e38 sec 2 & Codex 17f0381 sec 3.3-3.5:
+ # - Zero 0x00 NUL bytes in script; uses text escapes ('\x00' in Python, tr '\000' ' ' in bash).
+ # - Watcher self PID obtained inside watcher loop via $BASHPID and excluded from termination.
+-# - Owned Python GPU child PIDs recorded directly in $O/owned_python_pids.list (via subshell $BASHPID before exec)
+-#   and shell wrapper PIDs recorded in $O/owned_wrapper_pids.list.
+-# - Termination sends SIGTERM to Python children first -> shell wrappers second, polls up to 30 seconds to confirm
+-#   termination, and only releases ~/GPU_CLAIMS.md if 0 owned children remain (if any remain, writes
+-#   $O/ORPHAN_OWNED_CHILD.flag, does NOT release claim, and exits 1).
++# - Exports per-run CTS_STAGE_B_RUN_ID into owned child subshells and verifies current process ownership
++#   (cmdline + environ run ID / ancestry) before sending SIGTERM to any recorded PID (B-WATCH-OWNERSHIP fix).
++# - Validates fresh/resume output directory $O and acquires ownership BEFORE installing EXIT trap;
++#   cleanup_and_release_claim is a no-op if OWNERSHIP_ACQUIRED != 1, guaranteeing zero interference with
++#   any existing directory rejected in fresh mode (B-FRESH-CLEANUP fix).
++# - Separates numeric compute PIDs from [N/A] unavailable rows in nvidia-smi compute-apps output (POLL-NA fix).
+ set -uo pipefail
+ MODE=${1:-fresh}
+ GPU_UUID_CSV=${2:-"GPU-9410691f-6857-1642-ec7c-7596970e2f48,GPU-a9fed959-7113-e747-dac4-a515ac50c160"}
+@@ -25,9 +26,12 @@
+ STAGE=$B_ROOT/exe54r_stage_b_stage
+ OLD_FAILED_O=$B_ROOT/exe54r_stage_b_out
+ OLD_V5_O=$B_ROOT/exe54r_stage_b_out_v5
+-O=${3:-$B_ROOT/exe54r_stage_b_out_v6}
++OLD_V6_O=$B_ROOT/exe54r_stage_b_out_v6
++O=${3:-$B_ROOT/exe54r_stage_b_out_v7}
+ CLAIMS_FILE=/home/shoon/GPU_CLAIMS.md
+ LAUNCHER_PID=$$
++RUN_INSTANCE_ID="exe54r_b_${LAUNCHER_PID}_$(date '+%s')"
++export CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID"
+ 
+ FORBIDDEN_U0=GPU-71be98b0-6b81-9257-c622-97dc97d46480
+ FORBIDDEN_U2=GPU-c81311d8-d210-3857-843e-bb38d24771e1
+@@ -38,6 +42,7 @@
+ ALLOWED_U6=GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c
+ ALLOWED_U7=GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+ 
++OWNERSHIP_ACQUIRED=0
+ CLAIM_APPENDED=0
+ WATCHER_PID=""
+ ORPHAN_REMAINING=0
+@@ -63,11 +68,58 @@
+   tr '\000' ' ' < "$cfile" 2>/dev/null | sed 's/[[:space:]]*$//' || true
+ }
+ 
++read_proc_environ_spaces() {
++  local efile="$1"
++  tr '\000' ' ' < "$efile" 2>/dev/null | sed 's/[[:space:]]*$//' || true
++}
++
+ pid_in_file() {
+   local target_pid="$1"
+   local list_file="$2"
+   [ -f "$list_file" ] || return 1
+   awk -v t="$target_pid" '$1 == t {found=1; exit 0} END {exit (found ? 0 : 1)}' "$list_file" 2>/dev/null
++}
++
++pid_has_run_id_or_ancestor() {
++  local pid="$1"
++  local anc_pid="$2"
++  local run_id="$3"
++  local proc_root="${4:-/proc}"
++  if [ -n "$run_id" ] && [ -f "$proc_root/$pid/environ" ]; then
++    local env_s
++    env_s=$(read_proc_environ_spaces "$proc_root/$pid/environ")
++    case " $env_s " in
++      *" CTS_STAGE_B_RUN_ID=$run_id "*) return 0 ;;
++    esac
++  fi
++  pid_has_ancestor "$pid" "$anc_pid" "$proc_root"
++}
++
++is_owned_stage_b_python_cmdline() {
++  local out_dir="$1"
++  local stage_dir="$2"
++  local st21_dir="$3"
++  local cmdline="$4"
++  [ -n "$cmdline" ] || return 1
++  case "$cmdline" in
++    *"$stage_dir/enc31_latents_exe54r.py"*"--out $out_dir/"*) return 0 ;;
++    *"$st21_dir/g2v13_enc_zstar_run_r3.py"*"--out $out_dir/"*) return 0 ;;
++    *) return 1 ;;
++  esac
++}
++
++is_owned_stage_b_wrapper_cmdline() {
++  local out_dir="$1"
++  local stage_dir="$2"
++  local st21_dir="$3"
++  local cmdline="$4"
++  [ -n "$cmdline" ] || return 1
++  case "$cmdline" in
++    *"exe54r_stage_b_server_v7_auto.sh"*) return 0 ;;
++    *"$stage_dir/enc31_latents_exe54r.py"*"--out $out_dir/"*) return 0 ;;
++    *"$st21_dir/g2v13_enc_zstar_run_r3.py"*"--out $out_dir/"*) return 0 ;;
++    *) return 1 ;;
++  esac
+ }
+ 
+ is_owned_stage_b_cmd_and_pid() {
+@@ -78,15 +130,44 @@
+   local st21_dir="$5"
+   local cmdline="$6"
+   local proc_root="${7:-/proc}"
+-  [ -n "$cmdline" ] || return 1
+-  if ! pid_in_file "$pid" "$out_dir/owned_python_pids.list"; then
+-    pid_has_ancestor "$pid" "$anc_pid" "$proc_root" || return 1
+-  fi
+-  case "$cmdline" in
+-    *"$stage_dir/enc31_latents_exe54r.py"*"--out $out_dir/"*) return 0 ;;
+-    *"$st21_dir/g2v13_enc_zstar_run_r3.py"*"--out $out_dir/"*) return 0 ;;
+-    *) return 1 ;;
+-  esac
++  local run_id="${8:-${CTS_STAGE_B_RUN_ID:-}}"
++  [ -d "$proc_root/$pid" ] || return 1
++  is_owned_stage_b_python_cmdline "$out_dir" "$stage_dir" "$st21_dir" "$cmdline" || return 1
++  if pid_in_file "$pid" "$out_dir/owned_python_pids.list"; then
++    pid_has_run_id_or_ancestor "$pid" "$anc_pid" "$run_id" "$proc_root" || return 1
++    return 0
++  fi
++  pid_has_ancestor "$pid" "$anc_pid" "$proc_root"
++}
++
++verify_current_owned_python_pid() {
++  local pid="$1"
++  local anc_pid="$2"
++  local out_dir="$3"
++  local stage_dir="$4"
++  local st21_dir="$5"
++  local proc_root="${6:-/proc}"
++  local run_id="${7:-${CTS_STAGE_B_RUN_ID:-}}"
++  [ -d "$proc_root/$pid" ] || return 1
++  local cmdline
++  cmdline=$(read_proc_cmdline_spaces "$proc_root/$pid/cmdline")
++  is_owned_stage_b_python_cmdline "$out_dir" "$stage_dir" "$st21_dir" "$cmdline" || return 1
++  pid_has_run_id_or_ancestor "$pid" "$anc_pid" "$run_id" "$proc_root"
++}
++
++verify_current_owned_wrapper_pid() {
++  local pid="$1"
++  local anc_pid="$2"
++  local out_dir="$3"
++  local stage_dir="$4"
++  local st21_dir="$5"
++  local proc_root="${6:-/proc}"
++  local run_id="${7:-${CTS_STAGE_B_RUN_ID:-}}"
++  [ -d "$proc_root/$pid" ] || return 1
++  local cmdline
++  cmdline=$(read_proc_cmdline_spaces "$proc_root/$pid/cmdline")
++  is_owned_stage_b_wrapper_cmdline "$out_dir" "$stage_dir" "$st21_dir" "$cmdline" || return 1
++  pid_has_run_id_or_ancestor "$pid" "$anc_pid" "$run_id" "$proc_root"
+ }
+ 
+ terminate_owned_children() {
+@@ -98,27 +179,44 @@
+   local py_targets=()
+   local wrap_targets=()
+   local all_targets=()
++  local skipped_unowned=()
+   local seen=" "
+ 
+-  # 1. Collect recorded Python child PIDs first (CC a1724e38 sec 2: Python children -> shell wrappers).
++  # 1. Collect recorded Python child PIDs ONLY if current /proc/$p ownership (cmdline + run_id/ancestry) matches.
+   if [ -f "$O/owned_python_pids.list" ]; then
+     for p in $(cat "$O/owned_python_pids.list" 2>/dev/null || true); do
+       if [ -n "$p" ] && [ "$p" != "$LAUNCHER_PID" ] && [ "$p" != "$WATCHER_PID" ] && [ "$p" != "$caller_pid" ] && [ "$p" != "$$" ] && [ "$p" != "${BASHPID:-$$}" ]; then
+         case "$seen" in
+           *" $p "*) ;;
+-          *) py_targets+=("$p"); all_targets+=("$p"); seen="$seen $p " ;;
++          *)
++            if [ -d "$proc_root/$p" ]; then
++              if verify_current_owned_python_pid "$p" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$proc_root" "$RUN_INSTANCE_ID"; then
++                py_targets+=("$p"); all_targets+=("$p"); seen="$seen $p "
++              else
++                skipped_unowned+=("$p"); seen="$seen $p "
++              fi
++            fi
++            ;;
+         esac
+       fi
+     done
+   fi
+ 
+-  # 2. Collect recorded shell wrapper PIDs and any remaining /proc descendants of LAUNCHER_PID before sending signals.
++  # 2. Collect recorded shell wrapper PIDs and any remaining /proc descendants of LAUNCHER_PID ONLY if currently owned.
+   if [ -f "$O/owned_wrapper_pids.list" ]; then
+     for p in $(cat "$O/owned_wrapper_pids.list" 2>/dev/null || true); do
+       if [ -n "$p" ] && [ "$p" != "$LAUNCHER_PID" ] && [ "$p" != "$WATCHER_PID" ] && [ "$p" != "$caller_pid" ] && [ "$p" != "$$" ] && [ "$p" != "${BASHPID:-$$}" ]; then
+         case "$seen" in
+           *" $p "*) ;;
+-          *) wrap_targets+=("$p"); all_targets+=("$p"); seen="$seen $p " ;;
++          *)
++            if [ -d "$proc_root/$p" ]; then
++              if verify_current_owned_wrapper_pid "$p" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$proc_root" "$RUN_INSTANCE_ID"; then
++                wrap_targets+=("$p"); all_targets+=("$p"); seen="$seen $p "
++              else
++                skipped_unowned+=("$p"); seen="$seen $p "
++              fi
++            fi
++            ;;
+         esac
+       fi
+     done
+@@ -128,16 +226,20 @@
+     [ -f "$s" ] || continue
+     p=$(echo "$s" | awk -F'/' '{print $(NF-1)}')
+     if [ -n "$p" ] && [ "$p" != "$LAUNCHER_PID" ] && [ "$p" != "$WATCHER_PID" ] && [ "$p" != "$caller_pid" ] && [ "$p" != "$$" ] && [ "$p" != "${BASHPID:-$$}" ]; then
+-      if pid_has_ancestor "$p" "$LAUNCHER_PID" "$proc_root"; then
+-        case "$seen" in
+-          *" $p "*) ;;
+-          *) wrap_targets+=("$p"); all_targets+=("$p"); seen="$seen $p " ;;
+-        esac
+-      fi
++      case "$seen" in
++        *" $p "*) ;;
++        *)
++          if verify_current_owned_python_pid "$p" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$proc_root" "$RUN_INSTANCE_ID"; then
++            py_targets+=("$p"); all_targets+=("$p"); seen="$seen $p "
++          elif verify_current_owned_wrapper_pid "$p" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$proc_root" "$RUN_INSTANCE_ID"; then
++            wrap_targets+=("$p"); all_targets+=("$p"); seen="$seen $p "
++          fi
++          ;;
++      esac
+     fi
+   done
+ 
+-  # 3. Send SIGTERM to Python children FIRST, then shell wrappers SECOND.
++  # 3. Send SIGTERM to verified Python children FIRST, then verified shell wrappers SECOND.
+   for p in "${py_targets[@]}"; do
+     if [ -d "$proc_root/$p" ]; then
+       kill -TERM "$p" 2>/dev/null || true
+@@ -175,7 +277,7 @@
+     fi
+   done
+ 
+-  echo "[TERMINATE_OWNED] caller=$caller_pid py_count=${#py_targets[@]} wrap_count=${#wrap_targets[@]} waited_s=$waited remaining_alive=$alive_count"
++  echo "[TERMINATE_OWNED] caller=$caller_pid py_count=${#py_targets[@]} wrap_count=${#wrap_targets[@]} skipped_unowned=${#skipped_unowned[@]} waited_s=$waited remaining_alive=$alive_count"
+   if [ "$alive_count" -gt 0 ]; then
+     ORPHAN_REMAINING=1
+     echo "[ORPHAN_OWNED_CHILD] remaining_pids=${alive_list[*]} after ${waited}s" | tee "$O/ORPHAN_OWNED_CHILD.flag"
+@@ -186,14 +288,20 @@
+ 
+ cleanup_and_release_claim() {
+   local self_pid="${BASHPID:-$$}"
++  local proc_root="${1:-/proc}"
++  local max_wait_sec="${2:-30}"
++  if [ "$OWNERSHIP_ACQUIRED" -ne 1 ]; then
++    echo "[CLEANUP_SKIP] ownership_acquired=0; no child termination or claim release attempted"
++    return 0
++  fi
+   if [ -n "$WATCHER_PID" ]; then
+     kill "$WATCHER_PID" 2>/dev/null || true
+   fi
+-  terminate_owned_children "$self_pid" "/proc" 30
++  terminate_owned_children "$self_pid" "$proc_root" "$max_wait_sec"
+   local term_rc=$?
+   if [ "$term_rc" -ne 0 ] || [ "$ORPHAN_REMAINING" -eq 1 ] || [ -e "$O/ORPHAN_OWNED_CHILD.flag" ]; then
+-    echo "[FATAL] Owned child process remained alive after 30s wait; refusing to release $CLAIMS_FILE (CC a1724e38 sec 2)"
+-    exit 1
++    echo "[FATAL] Owned child process remained alive after ${max_wait_sec}s wait; refusing to release $CLAIMS_FILE (CC a1724e38 sec 2)"
++    return 1
+   fi
+   if [ "$CLAIM_APPENDED" -eq 1 ]; then
+     REL_TS=$(date '+%Y-%m-%dT%H:%M:%S+09:00')
+@@ -201,13 +309,14 @@
+     echo "[GPU_CLAIMS_RELEASED] released_at=$REL_TS sha256=$(sha256sum "$CLAIMS_FILE" | cut -d' ' -f1)"
+     CLAIM_APPENDED=0
+   fi
+-}
+-trap cleanup_and_release_claim EXIT
++  return 0
++}
+ 
+ fail() { echo "[FATAL] $*"; echo "=== EXE54R STAGE B FAILED $(date '+%F %T') ==="; exit 1; }
+-echo "=== EXE54R STAGE B V6 AUTO $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) gpus=$GPU_UUID_CSV out=$O ==="
+-
+-[ "$O" != "$OLD_FAILED_O" ] && [ "$O" != "$OLD_V5_O" ] || fail "Refusing to reuse previous output dir $O (d6db558 sec 3.6)"
++echo "=== EXE54R STAGE B V7 AUTO $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) gpus=$GPU_UUID_CSV out=$O run_id=$RUN_INSTANCE_ID ==="
++
++# Pre-ownership validation of $O and arguments BEFORE installing EXIT trap (Codex 17f0381 sec 3.4 B-FRESH-CLEANUP fix)
++[ "$O" != "$OLD_FAILED_O" ] && [ "$O" != "$OLD_V5_O" ] && [ "$O" != "$OLD_V6_O" ] || fail "Refusing to reuse previous output dir $O (d6db558 sec 3.6)"
+ 
+ IFS=',' read -r -a TARGET_UUIDS <<< "$GPU_UUID_CSV"
+ NUM_SHARDS=${#TARGET_UUIDS[@]}
+@@ -230,26 +339,31 @@
+ done
+ U_PRIMARY="${TARGET_UUIDS[0]}"
+ 
+-(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v6_auto.txt) || fail "stage_b_v6_auto SHA mismatch"
+-(cd $ST21 && sha256sum -c SHA256SUMS.txt && sha256sum -c SHA256SUMS_r3.txt) || fail "enc21_stage SHA mismatch"
+-sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
+-
+-[ "$(sha256sum $ST21/enc_helpers.py | cut -d' ' -f1)" = "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e" ] || fail "enc_helpers sha"
+-[ "$(sha256sum $ST21/g2v13_enc_zstar_run_r3.py | cut -d' ' -f1)" = "fe41a35625a052522adee04bebe07053fafdab282b9cff8e9bd71346375ec6cb" ] || fail "g2v13_r3 sha"
+-[ "$(sha256sum $ENC_REF | cut -d' ' -f1)" = "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d" ] || fail "enc31 ref sha"
+-[ "$(sha256sum $ZSTAR_REF | cut -d' ' -f1)" = "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d" ] || fail "zstar31 ref sha"
+-
+ if [ "$MODE" = resume ]; then
+   [ -d "$O" ] || fail "resume without $O"
+ elif [ "$MODE" = fresh ]; then
+   if [ -e "$O" ]; then
+     fail "output dir already exists in fresh mode: $O"
+   fi
+-  mkdir -m 700 -p "$O"
++  mkdir -m 700 -p "$O" || fail "mkdir $O failed"
+ else
+   fail "Unknown MODE=$MODE (expected fresh or resume)"
+ fi
++
++# Ownership of $O is now acquired; install EXIT trap and initialize PID lists
++OWNERSHIP_ACQUIRED=1
++trap 'cleanup_and_release_claim "/proc" 30 || exit 1' EXIT
+ touch "$O/owned_python_pids.list" "$O/owned_wrapper_pids.list"
++echo "$RUN_INSTANCE_ID" >> "$O/run_instance_ids.list"
++
++(cd $STAGE && sha256sum -c SHA256SUMS_stage_b_v7_auto.txt) || fail "stage_b_v7_auto SHA mismatch"
++(cd $ST21 && sha256sum -c SHA256SUMS.txt && sha256sum -c SHA256SUMS_r3.txt) || fail "enc21_stage SHA mismatch"
++sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
++
++[ "$(sha256sum $ST21/enc_helpers.py | cut -d' ' -f1)" = "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e" ] || fail "enc_helpers sha"
++[ "$(sha256sum $ST21/g2v13_enc_zstar_run_r3.py | cut -d' ' -f1)" = "fe41a35625a052522adee04bebe07053fafdab282b9cff8e9bd71346375ec6cb" ] || fail "g2v13_r3 sha"
++[ "$(sha256sum $ENC_REF | cut -d' ' -f1)" = "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d" ] || fail "enc31 ref sha"
++[ "$(sha256sum $ZSTAR_REF | cut -d' ' -f1)" = "12510efb89b42ecbbda307d6eb22394eed83b65e271883f1d9f57373d1b3230d" ] || fail "zstar31 ref sha"
+ 
+ AV=$(df -B1 --output=avail "$B_ROOT" | tail -n 1 | tr -d ' ')
+ echo "[DISK] avail_bytes=$AV min_required_bytes=10737418240"
+@@ -263,9 +377,10 @@
+     idx=$(nvidia-smi --query-gpu=index --format=csv,noheader -i "$u" | tr -d ' ') || fail "nvidia-smi index query failed for $u"
+     m=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -i "$u" | tr -d ' ') || fail "nvidia-smi mem query failed for $u"
+     q_apps=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i "$u" 2>&1) || fail "nvidia-smi compute-apps query failed for $u"
+-    a=$(printf '%s\n' "$q_apps" | tr -d ' ' | grep -c '^[0-9]' || true)
+-    echo "[GPU_CHECK_PCI] index=$idx uuid=$u pci_bus_id=$bus mem_mib=$m apps=$a"
+-    [ "$m" -lt 1024 ] && [ "$a" -eq 0 ] || fail "GPU busy: $u (pci=$bus, mem=$m, apps=$a)"
++    na_cnt=$(printf '%s\n' "$q_apps" | grep -c 'N/A' || true)
++    a=$(printf '%s\n' "$q_apps" | tr -d ' ' | grep -c '^[0-9][0-9]*$' || true)
++    echo "[GPU_CHECK_PCI] index=$idx uuid=$u pci_bus_id=$bus mem_mib=$m numeric_apps=$a na_rows=$na_cnt"
++    [ "$m" -lt 1024 ] && [ "$a" -eq 0 ] && [ "$na_cnt" -eq 0 ] || fail "GPU busy or compute-apps query unavailable: $u (pci=$bus, mem=$m, numeric_apps=$a, na_rows=$na_cnt)"
+     $PY - "$u" "$idx" "$LAUNCHER_PID" "/proc" <<'PYEOF' || fail "Another running process references $u or index $idx in CUDA_VISIBLE_DEVICES (CC 122f783 sec 2.1)"
+ import glob, os, sys
+ u, idx_str, my_pid, proc_root = sys.argv[1], str(sys.argv[2]).strip(), int(sys.argv[3]), sys.argv[4]
+@@ -288,7 +403,7 @@
+                     cmd = open(f"{proc_root}/{pid}/cmdline", "rb").read().decode("utf-8", errors="ignore").replace(nul_sep, " ").strip()
+                 except Exception:
+                     cmd = "<unreadable>"
+-                if "exe54r_stage_b_server_v6_auto.sh" in cmd:
++                if "exe54r_stage_b_server_v7_auto.sh" in cmd:
+                     continue
+                 print(f"[ENV_CONFLICT] pid={pid} uuid={u} idx={idx_str} cvd={val} cmd={cmd[:120]}")
+                 sys.exit(1)
+@@ -323,7 +438,7 @@
+ CLAIM_APPENDED=1
+ echo "[GPU_CLAIMS_CLAIMED] claimed_at=$CLAIM_TS indices=$CLAIMED_INDICES_CSV uuids=$GPU_UUID_CSV sha256=$(sha256sum "$CLAIMS_FILE" | cut -d' ' -f1)"
+ 
+-# Background watcher covering all TARGET_UUIDS (CC d6db558 / a1724e38 sec 2)
++# Background watcher covering all TARGET_UUIDS (CC d6db558 / a1724e38 sec 2 / Codex 17f0381 sec 3.3)
+ (
+   WATCHER_SELF_PID=$BASHPID
+   cycle=0
+@@ -334,17 +449,17 @@
+     for u in "${TARGET_UUIDS[@]}"; do
+       q_out=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i "$u" 2>&1)
+       q_rc=$?
+-      if [ "$q_rc" -ne 0 ]; then
++      if [ "$q_rc" -ne 0 ] || printf '%s\n' "$q_out" | grep -q 'N/A'; then
+         echo "[WATCHER_QUERY_FAIL] uuid=$u rc=$q_rc out=$q_out" | tee "$O/WATCHER_ERROR.flag"
+         terminate_owned_children "$WATCHER_SELF_PID" "/proc" 30
+         exit 1
+       fi
+-      for pid in $(printf '%s\n' "$q_out" | tr -d ' ' | grep '^[0-9]' || true); do
++      for pid in $(printf '%s\n' "$q_out" | tr -d ' ' | grep '^[0-9][0-9]*$' || true); do
+         if [ ! -d "/proc/$pid" ]; then
+           continue
+         fi
+         cmdline=$(read_proc_cmdline_spaces "/proc/$pid/cmdline")
+-        if ! is_owned_stage_b_cmd_and_pid "$pid" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$cmdline" "/proc"; then
++        if ! is_owned_stage_b_cmd_and_pid "$pid" "$LAUNCHER_PID" "$O" "$STAGE" "$ST21" "$cmdline" "/proc" "$RUN_INSTANCE_ID"; then
+           echo "[INTRUSION_ABORT] Unowned or non-CTS process on $u: pid=$pid cmd=$cmdline" | tee "$O/NON_CTS_GPU_INTRUSION.flag"
+           terminate_owned_children "$WATCHER_SELF_PID" "/proc" 30
+           exit 1
+@@ -373,7 +488,7 @@
+   echo "[DEV25_E] start on U_PRIMARY ($U_PRIMARY) $(date '+%F %T')"
+   (
+     echo "$BASHPID" >> "$O/owned_python_pids.list"
+-    exec env CUDA_VISIBLE_DEVICES="$U_PRIMARY" nice -n 10 "$PY" -B "$STAGE/enc31_latents_exe54r.py" \
++    exec env CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" CUDA_VISIBLE_DEVICES="$U_PRIMARY" nice -n 10 "$PY" -B "$STAGE/enc31_latents_exe54r.py" \
+       --helper "$ST21/enc_helpers.py" \
+       --ids_json "$STAGE/dev25_ids.json" \
+       --out "$O/enc_dev25.pt" \
+@@ -423,7 +538,7 @@
+     echo 0 > "$O/reused_dev25_s$1"
+     (
+       echo "$BASHPID" >> "$O/owned_python_pids.list"
+-      exec env CUDA_VISIBLE_DEVICES="$2" nice -n 10 "$PY" -B "$ST21/g2v13_enc_zstar_run_r3.py" \
++      exec env CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" CUDA_VISIBLE_DEVICES="$2" nice -n 10 "$PY" -B "$ST21/g2v13_enc_zstar_run_r3.py" \
+         --items "$O/dev25_shard$1.json" \
+         --enc "$O/enc_dev25.pt" \
+         --helper "$ST21/enc_helpers.py" \
+@@ -558,7 +673,7 @@
+   echo "[F_E] start on U_PRIMARY ($U_PRIMARY) $(date '+%F %T')"
+   (
+     echo "$BASHPID" >> "$O/owned_python_pids.list"
+-    exec env CUDA_VISIBLE_DEVICES="$U_PRIMARY" nice -n 10 "$PY" -B "$STAGE/enc31_latents_exe54r.py" \
++    exec env CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" CUDA_VISIBLE_DEVICES="$U_PRIMARY" nice -n 10 "$PY" -B "$STAGE/enc31_latents_exe54r.py" \
+       --helper "$ST21/enc_helpers.py" \
+       --ids_json "$STAGE/F_ids.json" \
+       --out "$O/encF.pt" \
+@@ -600,7 +715,6 @@
+ run_f_deq() {
+   echo "$BASHPID" >> "$O/owned_wrapper_pids.list"
+   if [ -s "$O/zstarF_s$1.pt" ]; then
+-    echo "[F_Z s$1] already exists; verifying preserved rc_F_s$1==0 (Codex cbae12a sec 3.2)"
+     [ -f "$O/rc_F_s$1" ] && [ "$(cat "$O/rc_F_s$1")" = "0" ] || return 1
+     echo 1 > "$O/reused_F_s$1"
+     return 0
+@@ -608,12 +722,12 @@
+   echo 0 > "$O/reused_F_s$1"
+   (
+     echo "$BASHPID" >> "$O/owned_python_pids.list"
+-    exec env CUDA_VISIBLE_DEVICES="$2" nice -n 10 "$PY" -B "$ST21/g2v13_enc_zstar_run_r3.py" \
++    exec env CTS_STAGE_B_RUN_ID="$RUN_INSTANCE_ID" CUDA_VISIBLE_DEVICES="$2" nice -n 10 "$PY" -B "$ST21/g2v13_enc_zstar_run_r3.py" \
+       --items "$O/F_shard$1.json" \
+       --enc "$O/encF.pt" \
+       --helper "$ST21/enc_helpers.py" \
+       --out "$O/zstarF_s$1.pt" \
+-      --chunk 25
++      --chunk 50
+   ) >> "$O/zstarF_s$1.log" 2>&1 &
+   local py_pid=$!
+   echo "$py_pid" >> "$O/owned_python_pids.list"
+@@ -625,9 +739,9 @@
+ F_PIDS=()
+ for ((i=0; i<NUM_SHARDS; i++)); do
+   run_f_deq "$i" "${TARGET_UUIDS[$i]}" &
+-  pid_i=$!
+-  echo "$pid_i" >> "$O/owned_wrapper_pids.list"
+-  F_PIDS+=("$pid_i")
++  pid_f=$!
++  echo "$pid_f" >> "$O/owned_wrapper_pids.list"
++  F_PIDS+=("$pid_f")
+ done
+ wait "${F_PIDS[@]}"
+ 
+@@ -636,23 +750,21 @@
+   [ -f "$O/rc_F_s$i" ] || fail "Missing rc_F_s$i"
+   r=$(cat "$O/rc_F_s$i")
+   echo "[F_Z s$i] rc=$r $(grep -h SAVE "$O/zstarF_s$i.log" | tail -n 1 | cut -c1-200)"
+-  [ "$r" -eq 0 ] && [ -s "$O/zstarF_s$i.pt" ] || { tail -n 20 "$O/zstarF_s$i.log"; fail "zstarF shard $i failed"; }
++  [ "$r" -eq 0 ] && [ -s "$O/zstarF_s$i.pt" ] || { tail -n 25 "$O/zstarF_s$i.log"; fail "zstarF shard $i failed"; }
+ done
+ 
+ $PY -B "$STAGE/merge_and_manifest_f1200_server_v4.py" \
+-  --out_dir "$O" \
+-  --stage_dir "$STAGE" \
+   --f_ids "$STAGE/F_ids.json" \
+   --enc_f "$O/encF.pt" \
+-  --zstar_f "$O/zstarF.pt" \
++  --out_dir "$O" \
+   --num_shards "$NUM_SHARDS" \
+-  --gpus_used_csv "$GPU_UUID_CSV" > "$O/merge_f1200.log" 2>&1
++  --dev25_repro "$O/dev25_repro_server.json" > "$O/merge_and_manifest_f1200.log" 2>&1
+ rc_m=$?
+-cat "$O/merge_f1200.log"
++cat "$O/merge_and_manifest_f1200.log"
+ check_watcher_ok
+-[ $rc_m -eq 0 ] && [ -s "$O/zstarF.pt" ] && [ -s "$O/stage_b_server_manifest.json" ] || fail "merge_and_manifest_f1200_v4 failed"
+-
+-sha256sum "$STAGE"/* "$O/enc_dev25.pt" "$O/enc_dev25.pt.meta.json" "$O/zstar_dev25.pt" "$O/dev25_repro_server.json" "$O/encF.pt" "$O/encF.pt.meta.json" "$O/zstarF.pt" "$O/zstarF.pt.meta.json" "$O/stage_b_server_manifest.json" > "$O/SHA256SUMS_out.txt" || fail "sha256sum out"
++[ $rc_m -eq 0 ] && [ -s "$O/zstarF.pt" ] && [ -s "$O/stage_b_server_manifest.json" ] && [ -s "$O/SHA256SUMS_stage_b_out.txt" ] || fail "F merge/manifest failed (rc=$rc_m)"
++
++(cd "$O" && sha256sum -c SHA256SUMS_stage_b_out.txt) || fail "SHA256SUMS_stage_b_out verify failed"
+ check_watcher_ok
+ touch "$O/STAGE_B_DONE.flag"
+-echo "=== EXE54R STAGE B ALL DONE $(date '+%F %T') ==="
++echo "=== EXE54R STAGE B V7 AUTO DONE $(date '+%F %T') ==="

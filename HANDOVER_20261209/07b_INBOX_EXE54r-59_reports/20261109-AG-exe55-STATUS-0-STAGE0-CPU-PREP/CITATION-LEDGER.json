@@ -1,0 +1,164 @@
+{
+  "report_file": "STATUS-EXE55-0-STAGE0-CPU-PREP.md",
+  "report_sha256": "35799df70b2fff71f99d1f2109cc04ffc168ef7b3029477e1b3baefe5cb1d8d7",
+  "generator_script": "cite_exe55_status0_stage0_cpu_prep.py",
+  "generator_script_sha256": "653db9307e5a4359ca2b869d204d15d2eeeb79d3d7de02985f82b40606156806",
+  "git_head_at_generation": "f25a744f51caae81b0e5d1065c6d3e6848b6e408",
+  "generated_at_utc": "2026-11-09T12:05:44.855354+00:00",
+  "forbidden_words_checked": [
+    "통과",
+    "PASS",
+    "성공",
+    "달성",
+    "완료",
+    "완벽",
+    "비열등성",
+    "PerLayerCrossAttention"
+  ],
+  "forbidden_words_found": 0,
+  "sources": {
+    "EXE-261109-55-SELF-TARGET-STEP3T.md": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\EXE-261109-55-SELF-TARGET-STEP3T.md",
+      "sha256": "45498b6e1c649c458b6b0e50acb739d510971ae4a28abe830af9806fae298f7b"
+    },
+    "OUTBOX_20261109_AUDIT.json": {
+      "path": "D:\\AI\\CTS_file\\OUTBOX\\20261109-EXE55-CC-STEP3T-PREREG-DELTA\\AUDIT.json",
+      "sha256": "eff3a4cba1c65c2a2162bc0831aa8fa4d0cf864b365bf2c913c9359831e5f6ea",
+      "stage": "preregistration_only",
+      "x5_sha256": "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f"
+    },
+    "g2v10_train.py": {
+      "path": "D:\\AI\\cts\\scripts\\g2v10_train.py",
+      "sha256": "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f"
+    },
+    "solution_v1.py": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261031-AG-step3s-prep4\\solution_v1.py",
+      "sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    },
+    "self_v1.py": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1.py",
+      "sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8"
+    },
+    "step3_rgate_gradckpt_eval_memfix.py": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261101-AG-step3s-STATUS-2-SEED2047-ARMB-EVAL\\step3_rgate_gradckpt_eval_memfix.py",
+      "sha256": "51d4ace7c562e2a377983ab83e825038489b33582bf1efbcde6ddf02bdb564f9"
+    },
+    "step3t_rgate_gradckpt_eval_memfix_exe55_v1.py": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\step3t_rgate_gradckpt_eval_memfix_exe55_v1.py",
+      "sha256": "0c535b7905dd3b7338a1453f95a2f7df627e129e4cd57b775639297025ab06da"
+    },
+    "self_v1_stage0_cpu_manifest.json": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\self_v1_stage0_cpu_manifest.json",
+      "sha256": "d537ce369a5dda9291a62c0ba350f9a3baf2614ffa82ef5d98a40315f300457a"
+    },
+    "step3t_schedules_and_contract.json": {
+      "path": "D:\\AI\\CTS_file\\INBOX\\20261109-AG-exe55-STATUS-0-STAGE0-CPU-PREP\\step3t_schedules_and_contract.json",
+      "sha256": "550a246baf8c7f004e36b9acbe3fa2dbac2dae781dad88cf1919384581e458d2"
+    },
+    "AGENTS.md": {
+      "path": "D:\\AI\\cts\\AGENTS.md",
+      "sha256": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    }
+  },
+  "cited_metrics": {
+    "existing_train993_step3s_prompt_pure_gen_found": false,
+    "locked_train993_prompt_full_contract_sha256": "36bbf399aa73930b66d1d49f1f70f9aea031a7c8f9fd0e68c1457f174c3926a7",
+    "locked_train992_prompt_full_contract_sha256": "8003d49156ce4b7cd56762f3b614d5458410e87fd1472a601a1936bc2f207be6",
+    "train993_static_budget_and_exclusion_audit": {
+      "n_train_total": 993,
+      "n_eligible_with_gold_box_train992": 992,
+      "train992_eligible_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+      "excluded_no_gold_box_count": 1,
+      "excluded_no_gold_box_ids": [
+        1011
+      ],
+      "excluded_box_exceeds_480_budget_count": 0,
+      "excluded_box_exceeds_480_budget_ids": [],
+      "max_min_required_budget_tokens_conn_plus_box_plus_dot_eos": 44,
+      "max_possible_sequence_tokens_at_480_target_cap": 1481,
+      "excluded_seq_truncation_at_1536_count": 0,
+      "excluded_seq_truncation_at_2048_count": 0,
+      "skipped_training_samples_due_to_truncation_count": 0
+    },
+    "step3s_arm_b_reference_token_budget_per_seed": {
+      "2047": {
+        "seed": 2047,
+        "n_eligible_items": 878,
+        "steps": 1500,
+        "r_forward_passes": 6000,
+        "p_const_forward_passes": 3000,
+        "r_supervised_target_tokens": 1031942,
+        "r_total_sequence_tokens": 1349180,
+        "p_const_supervised_target_tokens": 515971,
+        "p_const_total_sequence_tokens": 674590,
+        "combined_r_plus_p_const_supervised_target_tokens": 1547913,
+        "combined_r_plus_p_const_total_sequence_tokens": 2023770
+      },
+      "2049": {
+        "seed": 2049,
+        "n_eligible_items": 878,
+        "steps": 1500,
+        "r_forward_passes": 6000,
+        "p_const_forward_passes": 3000,
+        "r_supervised_target_tokens": 1031738,
+        "r_total_sequence_tokens": 1347908,
+        "p_const_supervised_target_tokens": 515869,
+        "p_const_total_sequence_tokens": 673954,
+        "combined_r_plus_p_const_supervised_target_tokens": 1547607,
+        "combined_r_plus_p_const_total_sequence_tokens": 2021862
+      },
+      "2050": {
+        "seed": 2050,
+        "n_eligible_items": 878,
+        "steps": 1500,
+        "r_forward_passes": 6000,
+        "p_const_forward_passes": 3000,
+        "r_supervised_target_tokens": 1032564,
+        "r_total_sequence_tokens": 1350924,
+        "p_const_supervised_target_tokens": 516282,
+        "p_const_total_sequence_tokens": 675462,
+        "combined_r_plus_p_const_supervised_target_tokens": 1548846,
+        "combined_r_plus_p_const_total_sequence_tokens": 2026386
+      }
+    },
+    "suite_a_summary": {
+      "n_verified": 600,
+      "n_replaced_final": 191,
+      "n_appended_final": 409,
+      "n_budget_truncated": 372,
+      "n_replaced_converted_to_appended_by_budget": 10,
+      "target_tokens_incl_eos_mean": 400.28,
+      "target_tokens_incl_eos_median": 480,
+      "target_tokens_incl_eos_max": 480
+    },
+    "suite_b_summary": {
+      "n_train_total_tested": 993,
+      "n_eligible_train992_verified_full_and_empty": 992,
+      "n_ineligible_no_gold_box_verified": 1
+    },
+    "step3t_selftest_check_g": {
+      "self_v1_sha256": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+      "self_v1_stage0_cpu_manifest_sha256": "d537ce369a5dda9291a62c0ba350f9a3baf2614ffa82ef5d98a40315f300457a",
+      "all_unit_checks_passed": true,
+      "train992_eligible_count": 992,
+      "train992_eligible_ids_sha256": "ceb29110a8372e80919a71a3c5a1f7654cc71cf24f4819b3b01df3a3b0f43a91",
+      "unweighted_vs_mean_abs_err": 0.0,
+      "weighted_w5_vs_manual_abs_err": 1.5894571969710114e-07,
+      "rows_self_v1_seed2047": [
+        "row2_R_E_matched",
+        "row3_R_E_shuffled",
+        "row4_R_Z_matched",
+        "row5_R_Z_shuffled",
+        "row6_R_P_const",
+        "row7_R_none"
+      ],
+      "rows_self_v1_seed2049": [
+        "row2_R_E_matched",
+        "row3_R_E_shuffled",
+        "row4_R_Z_matched",
+        "row5_R_Z_shuffled",
+        "row6_R_P_const"
+      ]
+    }
+  }
+}

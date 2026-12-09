@@ -1,0 +1,63 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=50/600 mean_tok=393.76 vram_alloc_gb=13.988 vram_res_gb=14.387
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=100/600 mean_tok=372.95 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=150/600 mean_tok=373.72 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=200/600 mean_tok=367.97 vram_alloc_gb=13.988 vram_res_gb=14.053
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=250/600 mean_tok=373.08 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=300/600 mean_tok=380.43 vram_alloc_gb=13.988 vram_res_gb=15.281
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=350/600 mean_tok=389.65 vram_alloc_gb=13.988 vram_res_gb=14.09
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=400/600 mean_tok=391.93 vram_alloc_gb=13.988 vram_res_gb=14.721
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=450/600 mean_tok=400.80 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=500/600 mean_tok=407.65 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=550/600 mean_tok=411.85 vram_alloc_gb=13.988 vram_res_gb=14.814
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=600/600 mean_tok=407.40 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-DONE] policy=self_v1 row=row2_R_E_matched seed=2047 gen=gen_row2_R_E_matched_seed2047_full_stage3_self_v1.jsonl nll=nll_row2_R_E_matched_seed2047_full_stage3_self_v1.jsonl
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=50/600 mean_tok=371.14 vram_alloc_gb=13.988 vram_res_gb=14.387
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=100/600 mean_tok=345.51 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=150/600 mean_tok=349.39 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=200/600 mean_tok=344.00 vram_alloc_gb=13.988 vram_res_gb=14.082
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=250/600 mean_tok=353.11 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=300/600 mean_tok=357.07 vram_alloc_gb=13.988 vram_res_gb=15.305
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=350/600 mean_tok=369.54 vram_alloc_gb=13.988 vram_res_gb=14.09
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=400/600 mean_tok=377.00 vram_alloc_gb=13.988 vram_res_gb=14.721
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=450/600 mean_tok=388.16 vram_alloc_gb=13.988 vram_res_gb=14.027
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=500/600 mean_tok=396.18 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=550/600 mean_tok=399.12 vram_alloc_gb=13.988 vram_res_gb=14.814
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row3_R_E_shuffled idx=600/600 mean_tok=400.79 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-DONE] policy=self_v1 row=row3_R_E_shuffled seed=2047 gen=gen_row3_R_E_shuffled_seed2047_full_stage3_self_v1.jsonl nll=nll_row3_R_E_shuffled_seed2047_full_stage3_self_v1.jsonl
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=50/600 mean_tok=377.30 vram_alloc_gb=13.988 vram_res_gb=14.387
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=100/600 mean_tok=365.23 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=150/600 mean_tok=361.35 vram_alloc_gb=13.988 vram_res_gb=14.008
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=200/600 mean_tok=357.65 vram_alloc_gb=13.988 vram_res_gb=14.082
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=250/600 mean_tok=361.95 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=300/600 mean_tok=365.94 vram_alloc_gb=13.988 vram_res_gb=15.305
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=350/600 mean_tok=374.59 vram_alloc_gb=13.988 vram_res_gb=14.09
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=400/600 mean_tok=378.33 vram_alloc_gb=13.988 vram_res_gb=14.721
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=450/600 mean_tok=386.95 vram_alloc_gb=13.988 vram_res_gb=14.027
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=500/600 mean_tok=392.32 vram_alloc_gb=13.988 vram_res_gb=14.062
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=550/600 mean_tok=397.59 vram_alloc_gb=13.988 vram_res_gb=14.822
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row4_R_Z_matched idx=600/600 mean_tok=397.30 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-DONE] policy=self_v1 row=row4_R_Z_matched seed=2047 gen=gen_row4_R_Z_matched_seed2047_full_stage3_self_v1.jsonl nll=nll_row4_R_Z_matched_seed2047_full_stage3_self_v1.jsonl
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=50/600 mean_tok=339.20 vram_alloc_gb=13.988 vram_res_gb=14.354
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=100/600 mean_tok=340.95 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=150/600 mean_tok=342.88 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=200/600 mean_tok=334.05 vram_alloc_gb=13.988 vram_res_gb=14.082
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=250/600 mean_tok=345.88 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=300/600 mean_tok=351.31 vram_alloc_gb=13.988 vram_res_gb=15.305
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=350/600 mean_tok=363.83 vram_alloc_gb=13.988 vram_res_gb=14.102
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=400/600 mean_tok=371.34 vram_alloc_gb=13.988 vram_res_gb=14.721
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=450/600 mean_tok=383.07 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=500/600 mean_tok=388.22 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=550/600 mean_tok=390.66 vram_alloc_gb=13.988 vram_res_gb=14.814
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row5_R_Z_shuffled idx=600/600 mean_tok=390.88 vram_alloc_gb=13.988 vram_res_gb=14.062
+[EVAL-ROW-DONE] policy=self_v1 row=row5_R_Z_shuffled seed=2047 gen=gen_row5_R_Z_shuffled_seed2047_full_stage3_self_v1.jsonl nll=nll_row5_R_Z_shuffled_seed2047_full_stage3_self_v1.jsonl
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=50/600 mean_tok=375.52 vram_alloc_gb=13.988 vram_res_gb=14.387
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=100/600 mean_tok=362.21 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=150/600 mean_tok=357.05 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=200/600 mean_tok=354.74 vram_alloc_gb=13.988 vram_res_gb=14.082
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=250/600 mean_tok=364.16 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=300/600 mean_tok=371.69 vram_alloc_gb=13.988 vram_res_gb=15.305
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=350/600 mean_tok=383.39 vram_alloc_gb=13.988 vram_res_gb=14.102
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=400/600 mean_tok=387.67 vram_alloc_gb=13.988 vram_res_gb=14.721
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row6_R_P_const idx=450/600 mean_tok=394.58 vram_alloc_gb=13.988 vram_res_gb=14.057

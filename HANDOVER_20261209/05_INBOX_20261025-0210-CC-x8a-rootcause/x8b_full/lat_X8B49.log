@@ -1,0 +1,10 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  29%|██▉       | 598/2076 [00:00<00:00, 5972.00it/s]Loading weights:  58%|█████▊    | 1196/2076 [00:02<00:01, 494.78it/s]Loading weights:  70%|███████   | 1460/2076 [00:02<00:01, 508.60it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 779.82it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[100/600]
+[200/600]
+[300/600]
+[400/600]
+[500/600]
+[600/600]
+[SAVE] items 600 missing 0 -> /tmp/cts_x8b/latdev_X8B49.pt; res_last mean 0.04569

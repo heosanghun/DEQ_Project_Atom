@@ -1,0 +1,28 @@
+=== EXE59 full start 2026-11-15 14:23:10 launcher_sha cf64bccfd7b4bda25024a187a2072772cfbaf77eb1c429b9139a8da1ca88d207 ===
+cc_m3b_enc.py: OK
+cc_m3b_zstar_run.py: OK
+cc_m3b_train.py: OK
+cc_m3b_latents.py: OK
+enc_helpers.py: OK
+m3b_sources.json: OK
+cc_m3b_run_r3.sh: OK
+3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c  configs/s7_train_993.json
+6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c  results_s7/p6_item_order.json
+f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9  /home/shoon/checkpoints/m1_final_frozen.pt
+7024f1f2d9ff534c3ec43251ac9c8177fa0e384717e8752b330481f6aed91650  cts/deq/zstar_inject_v2.py
+bd8e4e96cf971de37c518dd09bf90dae2a38c22e59da664a5786ff64c7ef2157  configs/zstar_canonical.yaml
+[DISK] avail 76987125760
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a index=5 mem=19 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c index=6 mem=19 apps=0
+[CHECK] GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b index=7 mem=19 apps=0
+[ENC] rc=0 14:29:19
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt items 1593 scale 2.608383 zsrc_norm 290.45 enc_norm 111.35
+[SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_full.pt items 1593 scale 2.618935 zsrc_norm 290.45 enc_norm 110.90
+[SHARDS] [531, 531, 531]
+[C1 rc_c1_s0] rc=0 [SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s0.pt items 531 r_1000<1e-2 430/531 median 5.613e-03 total 28854s
+[C1 rc_c1_s1] rc=0 [SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s1.pt items 531 r_1000<1e-2 428/531 median 5.476e-03 total 28729s
+[C1 rc_c1_s2] rc=0 [SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/c1_s2.pt items 531 r_1000<1e-2 422/531 median 5.467e-03 total 28763s
+[MERGE C1] items 1593 nonfinite 0 sha cc177b6c5bed48b2dd724ecebb5a2216cd84616205dd745a2756ae44ab3023fc
+[TRAIN C2] rc=0 22:55:13
+[LAT C2] rc=0 22:58:12 [SAVE] /home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/latents_C2.pt items 1593 nonfinite 0 r_last median 0.0799 max 0.1045
+=== EXE59 full end 2026-11-15 22:58:44 ===

@@ -1,0 +1,50 @@
+{
+ "candidate_class_raw_norm": {
+  "finite": true,
+  "min": 0.15729645287380428,
+  "max": 0.9269725839525449
+ },
+ "n_classes": 345,
+ "dev_items_gold_class_shared_bytes": 182,
+ "features": {
+  "Z": {
+   "alpha": 10000.0,
+   "P_raw_norm_finite": true,
+   "P_raw_norm_min": 0.028033971553545433,
+   "P_raw_norm_max": 0.2769617518397584,
+   "P_abs_max": 0.019022912957518266,
+   "S_finite": true,
+   "rank_min": 0,
+   "rank_max": 339,
+   "items_with_score_ties_at_gold_class": 0,
+   "top1": 0.013333333333333334,
+   "top1_matches_saved_npy": true
+  },
+  "E": {
+   "alpha": 10000.0,
+   "P_raw_norm_finite": true,
+   "P_raw_norm_min": 0.02649407386410194,
+   "P_raw_norm_max": 0.303058477130074,
+   "P_abs_max": 0.02148124326967829,
+   "S_finite": true,
+   "rank_min": 0,
+   "rank_max": 336,
+   "items_with_score_ties_at_gold_class": 0,
+   "top1": 0.015,
+   "top1_matches_saved_npy": true
+  },
+  "BoW": {
+   "alpha": 10000.0,
+   "P_raw_norm_finite": true,
+   "P_raw_norm_min": 0.028752124699872414,
+   "P_raw_norm_max": 0.3179887213149806,
+   "P_abs_max": 0.02319496767868775,
+   "S_finite": true,
+   "rank_min": 0,
+   "rank_max": 343,
+   "items_with_score_ties_at_gold_class": 0,
+   "top1": 0.02,
+   "top1_matches_saved_npy": true
+  }
+ }
+}

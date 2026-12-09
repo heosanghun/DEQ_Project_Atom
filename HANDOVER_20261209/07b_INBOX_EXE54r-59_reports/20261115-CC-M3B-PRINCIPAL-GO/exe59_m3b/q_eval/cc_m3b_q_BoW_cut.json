@@ -1,0 +1,78 @@
+{
+ "version": "EXE59-Qb-r4 (from EXE58 q_eval r3)",
+ "condition": "BoW_cut",
+ "latents_sha256": "BoW:02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+ "meta_sha256": null,
+ "dev_order_sha256": "e93611a3994ce1aec34d1900955e511f2f699750b90bd2803d65b7ed0969f61d",
+ "inputs_sha256": {
+  "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+  "s7_train_993.json": "3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c",
+  "dev600_records.jsonl": "6ed3b4478db7e62759767d60464dc9bd41c0295b46fc93c5f700215d2277b543",
+  "enc31_a.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+  "features_file": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+  "m3b_sources.json": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+  "tokenizer.json": "12bac982b793c44b03d52a250a9f0d0b666813da566b910c24a6da0695fd11e6",
+  "model.safetensors": "43fb96cec3045b72852c787540300dc5b258634b7a025f7c80355ac0788b9651",
+  "train993_rows_json_sha256 (parsed lines only)": "3bcbc642d09d47ecf75577d84c08397af67915b6ffc7d6506bea0395845943d3"
+ },
+ "d1v2_per_item_sha256": "33640efc5f1a64eb02c676892e6dfa75c5664faaace06507bad2a1951a4c8210",
+ "n_train": 992,
+ "n_dev": 600,
+ "n_classes": 345,
+ "features": {
+  "N": {
+   "alpha_cv": {
+    "0.1": 0.112909,
+    "1.0": 0.130613,
+    "10.0": 0.170756,
+    "100.0": 0.216216,
+    "1000.0": 0.249547,
+    "10000.0": 0.247492,
+    "100000.0": 0.188208,
+    "1000000.0": 0.14814
+   },
+   "alpha": 1000.0,
+   "alpha_at_grid_edge": false,
+   "top1": 0.02666666666666667,
+   "top1_count": 16,
+   "top5": 0.07,
+   "mrr": 0.062357659629869854,
+   "null_mean": NaN,
+   "null_p95_idx189": NaN,
+   "null_max": NaN,
+   "null_alpha_counts": {
+    "0.1": 0,
+    "1.0": 0,
+    "10.0": 0,
+    "100.0": 0,
+    "1000.0": 0,
+    "10000.0": 0,
+    "100000.0": 0,
+    "1000000.0": 0
+   },
+   "real_pred_raw_norm_finite": true,
+   "real_pred_raw_norm_min": 0.0426744279612359,
+   "real_pred_raw_norm_max": 0.4632186767761071
+  }
+ },
+ "contrasts": {
+  "N - BoW": [
+   0.006667,
+   -0.01,
+   0.023333
+  ],
+  "N - E_ref": [
+   0.011667,
+   -0.001667,
+   0.026667
+  ]
+ },
+ "elapsed_s": 241.3,
+ "Q_vs_D1v2_prompt_baselines_REPORT_ONLY": {
+  "q1_beats_own_null": false,
+  "q2_lower_vs_BoW_gt0": false,
+  "q3_lower_vs_Eref_gt0": false,
+  "pass": false
+ },
+ "per_item_npy_sha256": "c047adfbb3b06f80a7649ba8f650211eda64a350875d9c0651b20eafa5f20358"
+}

@@ -1,0 +1,191 @@
+#!/usr/bin/env bash
+# EXE-261106-54R Stage B on Server (CC 3e30638 / 3a53787, 2026-11-06).
+# GPUs 5, 6, 7 only (GPU 4 forbidden). Checks < 1024 MiB & 0 apps before starting.
+# Checks disk avail >= 10 GB. Never deletes or overwrites existing files.
+# Step 1: dev600[:25] E (enc_dev25.pt) and Z (zstar_dev25.pt on 3 shards) -> compare_dev25_server.py.
+# Step 2: If and only if compare_dev25_server.py exits 0, immediately compute F (1,200 items)
+#         encF.pt (GPU 5) and zstarF.pt (3 shards on GPUs 5/6/7, chunk=25) -> merge_and_manifest_f1200_server.py.
+set -uo pipefail
+MODE=${1:-fresh}
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+cd /home/shoon/cts_e1_s5
+
+A21=/home/shoon/cts_e1_s5/results_s7/cc_archive_20261027
+ST21=$A21/enc21_stage
+ENC_REF=$A21/enc21/enc31.pt
+ZSTAR_REF=$A21/enc21b/zstar31.pt
+PY=/home/shoon/system1_5/.venv/bin/python
+
+B_ROOT=/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106
+STAGE=$B_ROOT/exe54r_stage_b_stage
+O=$B_ROOT/exe54r_stage_b_out
+
+U5=GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a
+U6=GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c
+U7=GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+
+fail() { echo "[FATAL] $*"; echo "=== EXE54R STAGE B FAILED $(date '+%F %T') ==="; exit 1; }
+echo "=== EXE54R STAGE B $MODE start $(date '+%F %T') launcher_sha $(sha256sum "$0" | cut -d' ' -f1) ==="
+
+(cd $STAGE && sha256sum -c SHA256SUMS_stage_b.txt) || fail "stage_b SHA mismatch"
+sha256sum $ST21/enc_helpers.py $ST21/g2v13_enc_zstar_run_r3.py $ENC_REF $ENC_REF.meta.json $ZSTAR_REF data/stage2/math_train_prompts_5000.jsonl /home/shoon/checkpoints/m1_final_frozen.pt /home/shoon/cts_e1/scratch/harness_A_v1.py cts/deq/zstar_inject_v2.py configs/zstar_canonical.yaml || fail "canonical inputs missing"
+
+[ "$(sha256sum $ST21/enc_helpers.py | cut -d' ' -f1)" = "c40687d70ee61580bc5a8a3164a373a13b1b8d83f3783b9dc196a3fb6fa4c608" ] || fail "enc_helpers sha"
+[ "$(sha256sum $ST21/g2v13_enc_zstar_run_r3.py | cut -d' ' -f1)" = "c7fc7aa6f480730e24455d9d1c2e7794a9145a9cb9d46458e2f8791470c7e62e" ] || fail "g2v13_r3 sha"
+[ "$(sha256sum $ENC_REF | cut -d' ' -f1)" = "c4287ad6738513b278ffbfacfb9b5e4743ae9ab246da882faeb992b33acbd0bb" ] || fail "enc31 ref sha"
+[ "$(sha256sum $ZSTAR_REF | cut -d' ' -f1)" = "11efccdd3038fc17d335c0495232b453db17f6a744aa771122e129d89c68df2a" ] || fail "zstar31 ref sha"
+
+if [ "$MODE" = resume ]; then
+  [ -d "$O" ] || fail "resume without $O"
+else
+  [ -e "$O" ] && fail "output dir already exists: $O"
+  mkdir -m 700 -p "$O"
+fi
+
+AV=$(df -B1 --output=avail "$B_ROOT" | tail -n 1 | tr -d ' ')
+echo "[DISK] avail_bytes=$AV"
+[ "$AV" -ge 10000000000 ] || fail "disk avail < 10GB"
+
+check_gpus() {
+  for u in $U5 $U6 $U7; do
+    m=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -i $u | tr -d ' ')
+    a=$(nvidia-smi --query-compute-apps=pid --format=csv,noheader -i $u | grep -c '^[0-9]' || true)
+    echo "[GPU_CHECK] $u mem_mib=$m apps=$a"
+    [ "$m" -lt 1024 ] && [ "$a" -eq 0 ] || fail "GPU busy: $u (mem=$m, apps=$a)"
+  done
+}
+
+check_gpus
+
+# ==============================================================================
+# STEP 1: dev600 first 25 items E & Z reproduction check (Stop Point 1 on Server)
+# ==============================================================================
+if [ ! -e "$O/enc_dev25.pt" ]; then
+  echo "[DEV25_E] start $(date '+%F %T')"
+  CUDA_VISIBLE_DEVICES=$U5 nice -n 10 $PY -B $STAGE/enc31_latents_exe54r.py     --helper $ST21/enc_helpers.py     --ids_json $STAGE/dev25_ids.json     --out $O/enc_dev25.pt     --scale_s 2.513243087120274 > $O/enc_dev25.log 2>&1
+  rc=$?
+  echo "[DEV25_E] rc=$rc $(date '+%F %T') $(grep -h SAVE $O/enc_dev25.log | cut -c1-200)"
+  [ $rc -eq 0 ] && [ -s "$O/enc_dev25.pt" ] || { tail -n 25 $O/enc_dev25.log; fail "enc_dev25 failed"; }
+else
+  echo "[DEV25_E] reuse existing $O/enc_dev25.pt"
+fi
+
+if [ ! -e "$O/zstar_dev25.pt" ]; then
+  $PY - "$STAGE/dev25_ids.json" "$O" <<'PYEOF'
+import json, os, sys
+dv_p, out_d = sys.argv[1:3]
+ids = [int(x) for x in json.load(open(dv_p))]
+for i in range(3):
+    sp = f"{out_d}/dev25_shard{i}.json"
+    if not os.path.exists(sp):
+        json.dump(ids[i::3], open(sp, "x"))
+print("[DEV25_SHARDS]", [len(ids[i::3]) for i in range(3)])
+PYEOF
+
+  run_dev25_deq() {
+    CUDA_VISIBLE_DEVICES=$2 nice -n 10 $PY -B $ST21/g2v13_enc_zstar_run_r3.py       --items $O/dev25_shard$1.json       --enc $O/enc_dev25.pt       --helper $ST21/enc_helpers.py       --out $O/zstar_dev25_s$1.pt       --chunk 25 >> $O/zstar_dev25_s$1.log 2>&1
+    echo $? > $O/rc_dev25_s$1
+  }
+
+  echo "[DEV25_Z] start 3 shards $(date '+%F %T')"
+  run_dev25_deq 0 $U5 &
+  run_dev25_deq 1 $U6 &
+  run_dev25_deq 2 $U7 &
+  wait
+
+  for i in 0 1 2; do
+    r=$(cat $O/rc_dev25_s$i)
+    echo "[DEV25_Z s$i] rc=$r $(grep -h SAVE $O/zstar_dev25_s$i.log | tail -n 1 | cut -c1-200)"
+    [ "$r" -eq 0 ] || { tail -n 20 $O/zstar_dev25_s$i.log; fail "zstar_dev25 shard $i failed"; }
+  done
+
+  $PY - "$STAGE/dev25_ids.json" "$O" <<'PYEOF'
+import json, sys, torch
+dv_p, O = sys.argv[1:3]
+ids = [int(x) for x in json.load(open(dv_p))]
+raw = {}
+for i in range(3):
+    d = torch.load(f"{O}/zstar_dev25_s{i}.pt", map_location="cpu", weights_only=False)
+    if set(d) & set(raw):
+        raise SystemExit("[FATAL] duplicate keys in dev25 shards")
+    raw.update(d)
+ordered = {f"q{q:04d}": raw[f"q{q:04d}"] for q in ids}
+with open(f"{O}/zstar_dev25.pt", "xb") as fh:
+    torch.save(ordered, fh)
+print("[DEV25_MERGE] items", len(ordered))
+PYEOF
+  [ -s "$O/zstar_dev25.pt" ] || fail "zstar_dev25 merge failed"
+else
+  echo "[DEV25_Z] reuse existing $O/zstar_dev25.pt"
+fi
+
+if [ ! -e "$O/dev25_repro_server.json" ]; then
+  $PY -B $STAGE/compare_dev25_server.py     --dev25_ids $STAGE/dev25_ids.json     --enc_new $O/enc_dev25.pt     --enc_ref $ENC_REF     --zstar_new $O/zstar_dev25.pt     --zstar_ref $ZSTAR_REF     --out_json $O/dev25_repro_server.json > $O/compare_dev25_server.log 2>&1
+  rc_cmp=$?
+  cat $O/compare_dev25_server.log
+  [ $rc_cmp -eq 0 ] && [ -s "$O/dev25_repro_server.json" ] || fail "Stop Point 1 failed on server (rc=$rc_cmp)"
+else
+  echo "[DEV25_CMP] reuse existing $O/dev25_repro_server.json"
+  cat $O/compare_dev25_server.log
+fi
+
+touch $O/DEV25_PASS.flag
+echo "=== STEP 1 (DEV25 REPRO) PASSED $(date '+%F %T') ==="
+
+# ==============================================================================
+# STEP 2: F (1,200 items) encF.pt and zstarF.pt across GPUs 5, 6, 7
+# ==============================================================================
+check_gpus
+
+if [ ! -e "$O/encF.pt" ]; then
+  echo "[F_E] start $(date '+%F %T')"
+  CUDA_VISIBLE_DEVICES=$U5 nice -n 10 $PY -B $STAGE/enc31_latents_exe54r.py     --helper $ST21/enc_helpers.py     --ids_json $STAGE/F_ids.json     --out $O/encF.pt     --scale_s 2.513243087120274 > $O/encF.log 2>&1
+  rc=$?
+  echo "[F_E] rc=$rc $(date '+%F %T') $(grep -h SAVE $O/encF.log | cut -c1-200)"
+  [ $rc -eq 0 ] && [ -s "$O/encF.pt" ] || { tail -n 25 $O/encF.log; fail "encF failed"; }
+else
+  echo "[F_E] reuse existing $O/encF.pt"
+fi
+
+$PY - "$STAGE/F_ids.json" "$O" <<'PYEOF'
+import json, os, sys
+f_p, out_d = sys.argv[1:3]
+ids = [int(x) for x in json.load(open(f_p))]
+assert len(ids) == 1200
+for i in range(3):
+    sp = f"{out_d}/F_shard{i}.json"
+    if not os.path.exists(sp):
+        json.dump(ids[i::3], open(sp, "x"))
+print("[F_SHARDS]", [len(ids[i::3]) for i in range(3)])
+PYEOF
+
+run_f_deq() {
+  if [ -s "$O/zstarF_s$1.pt" ]; then
+    echo "[F_Z s$1] already exists"
+    echo 0 > $O/rc_F_s$1
+    return 0
+  fi
+  CUDA_VISIBLE_DEVICES=$2 nice -n 10 $PY -B $ST21/g2v13_enc_zstar_run_r3.py     --items $O/F_shard$1.json     --enc $O/encF.pt     --helper $ST21/enc_helpers.py     --out $O/zstarF_s$1.pt     --chunk 25 >> $O/zstarF_s$1.log 2>&1
+  echo $? > $O/rc_F_s$1
+}
+
+echo "[F_Z] start 3 shards (400 items/shard) $(date '+%F %T')"
+run_f_deq 0 $U5 &
+run_f_deq 1 $U6 &
+run_f_deq 2 $U7 &
+wait
+
+for i in 0 1 2; do
+  r=$(cat $O/rc_F_s$i)
+  echo "[F_Z s$i] rc=$r $(grep -h SAVE $O/zstarF_s$i.log | tail -n 1 | cut -c1-200)"
+  [ "$r" -eq 0 ] && [ -s "$O/zstarF_s$i.pt" ] || { tail -n 20 $O/zstarF_s$i.log; fail "zstarF shard $i failed"; }
+done
+
+$PY -B $STAGE/merge_and_manifest_f1200_server.py   --out_dir $O   --stage_dir $STAGE   --f_ids $STAGE/F_ids.json   --enc_f $O/encF.pt   --zstar_f $O/zstarF.pt > $O/merge_f1200.log 2>&1
+rc_m=$?
+cat $O/merge_f1200.log
+[ $rc_m -eq 0 ] && [ -s "$O/zstarF.pt" ] && [ -s "$O/stage_b_server_manifest.json" ] || fail "merge_and_manifest_f1200 failed"
+
+sha256sum $STAGE/* $O/enc_dev25.pt $O/enc_dev25.pt.meta.json $O/zstar_dev25.pt $O/dev25_repro_server.json $O/encF.pt $O/encF.pt.meta.json $O/zstarF.pt $O/zstarF.pt.meta.json $O/stage_b_server_manifest.json > $O/SHA256SUMS_out.txt || fail "sha256sum out"
+touch $O/STAGE_B_DONE.flag
+echo "=== EXE54R STAGE B ALL DONE $(date '+%F %T') ==="

@@ -1,0 +1,70 @@
+{
+  "row": "row6_R_P_const",
+  "seed": 2047,
+  "run_id": "f1200_exe54r_r1",
+  "grader_wrapper": "codex_grade_local_exe54r_v3.py",
+  "grader_wrapper_sha256": "499e6f35ee955126f32f6bf09487b252cb57be2242693d4c6dd70782afd8af25",
+  "grade_out_file": "grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3.json",
+  "grade_out_sha256": "d2cd288d4d5b854cbbada913bea9d0183f1da54c210915edea7b275712f9d026",
+  "timeout_seconds_per_comparison": 5,
+  "n_total": 1200,
+  "timeout_item_count": 4,
+  "timeout_item_ids_in_order": [
+    4595,
+    3515,
+    3444,
+    4681
+  ],
+  "timeout_item_ids_sorted": [
+    3444,
+    3515,
+    4595,
+    4681
+  ],
+  "timeout_item_order_indices": [
+    213,
+    450,
+    675,
+    1058
+  ],
+  "timeout_item_flags": {
+    "4595": [
+      0,
+      0,
+      0
+    ],
+    "3515": [
+      0,
+      0,
+      0
+    ],
+    "3444": [
+      0,
+      0,
+      0
+    ],
+    "4681": [
+      0,
+      0,
+      0
+    ]
+  },
+  "full_1200_summary": {
+    "n": 1200,
+    "strict_correct": 171,
+    "strict_pct": 14.25,
+    "lenient_correct": 195,
+    "lenient_pct": 16.25,
+    "boxed_extracted": 776,
+    "boxed_pct": 64.67
+  },
+  "excluding_row_timeouts_summary": {
+    "n_non_timeout": 1196,
+    "strict_correct": 171,
+    "strict_pct": 14.3,
+    "lenient_correct": 195,
+    "lenient_pct": 16.3,
+    "boxed_extracted": 776,
+    "boxed_pct": 64.88
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "dtype": "BF16",
+ "shape": [
+  262144,
+  2560
+ ],
+ "n_token_ids": 120,
+ "rows_bitwise_equal": 120,
+ "max_abs_diff": 0.0,
+ "all_finite": true
+}

@@ -1,0 +1,103 @@
+{
+  "report_id": "STATUS-EXE54R-10",
+  "cc_decision_commit": "350577d45145deb32b3f08801b12b8af2bf71012",
+  "generated_at_kst": "2026-11-07T03:04:15.399396+09:00",
+  "directives": {
+    "exe54r_sha256": "ce4dfad7b177960cd6d0d7d03f88b947431bfb44a5293023c150283d79097c11",
+    "stage_b_4090_decision_sha256": "454f099d2188c5f0ef32357811f0a43b1233c13bc7dc26614a036fa879188fd0",
+    "canonical_grading_decision_sha256": "d57db83cbb937dac03b31e7f4c617dbe377bfbdf9299534593634a8a863e9854",
+    "agents_md_sha256": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+    "h2_comparison_computed": 0
+  },
+  "eval_seed2050": {
+    "seed": 2050,
+    "child_pid": 75020,
+    "returncode": 0,
+    "elapsed_seconds": 14929.52,
+    "manifest_elapsed_seconds": 14926.39,
+    "runner_sha256": "d40c931bfcddfd88ecf25abd6bf48d31e5963d6ce1dd575ac85b397f3459da22",
+    "log_sha256": "a02b7ff4b7f5f25a4f34cf99affd81dbc118cf1221a98ea8c0652b6401e07096",
+    "gen_sha256": "789e0a9dc3f93f34d10b3c6863e836addb66ef40879e756b0d9b6e0d00c75f17",
+    "eval_manifest_sha256": "e0130d9da62b5cfefe142505b1a1017c664bf3fc6393fe09ff789cbcae6edaba",
+    "startup_sidecar_sha256": "9d69dc3e49d0050836a0f56a7e3d8edf1e941f7ee8206ee53f4375b87039a972",
+    "sitecustomize_loaded": 0,
+    "usercustomize_loaded": 0,
+    "runtime_loaded_modules_unchanged": 1,
+    "pre_binding_verified": 1,
+    "post_binding_verified": 1,
+    "donor_self_matches": 0,
+    "n_items": 1200,
+    "prefix_tokens_len_min": 27,
+    "prefix_tokens_len_median": 68,
+    "prefix_tokens_len_max": 1692,
+    "removed_problem_tokens_len_max": 0,
+    "prefix_ids_sha256_unique_count": 1200,
+    "tokens_mean": 239.38,
+    "tokens_median": 170,
+    "tokens_max": 512,
+    "eos_stop_rate": 0.765,
+    "r_ckpt_sha256": "dfda77f14f8bc9ef30c73358484b9730ce69b89cc128af46f46fcb95fd0f1964",
+    "p_ckpt_sha256": "2cdf697f00efe007967de4e6a65943866afae12263d9d205c68532d3bd82e763",
+    "eval_ids_sha256": "5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21",
+    "gpu_memory_used_mib": 1441,
+    "gpu_memory_total_mib": 24564,
+    "post_init_bus_verified": 1
+  },
+  "v3_r1_grading": {
+    "grader_wrapper": "codex_grade_local_exe54r_v3_r1.py",
+    "grader_wrapper_sha256": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+    "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+    "returncode": 0,
+    "elapsed_seconds": 21.16,
+    "grade_spec_sha256": "551dd2a704394aa6160603a8599519fc228b2a2dea3acc730fa05030880cfc72",
+    "grade_out_sha256": "f49909b8d0c19f0e8631b51b59c0b706e2571e16158082e19171830676e0143d",
+    "grade_timeouts_sidecar_sha256": "41d9d1d4431c151d366165e511c9237b43e03eca025e9c0724e74d9e4242ef81",
+    "grade_log_sha256": "dd7262d51d6f07eb1a8f54c94ab66eb2c1c411877e3679227f0d280c3da5771d",
+    "timeout_item_count": 2,
+    "timeout_item_ids_in_order": [
+      4595,
+      3544
+    ],
+    "timeout_items": [
+      {
+        "item_id": 4595,
+        "order_index": 213,
+        "elapsed_seconds": 5.067,
+        "timeout_event_count": 1,
+        "timeout_seconds": 5.0,
+        "async_exc_rc": 1,
+        "alive_after_post_join_1s": 0
+      },
+      {
+        "item_id": 3544,
+        "order_index": 786,
+        "elapsed_seconds": 5.048,
+        "timeout_event_count": 1,
+        "timeout_seconds": 5.0,
+        "async_exc_rc": 1,
+        "alive_after_post_join_1s": 0
+      }
+    ],
+    "abnormal_timeout_event_count": 0,
+    "recheck_required": 0,
+    "recheck_status": "정상(async_exc_rc=1, alive_after_post_join_1s=false)",
+    "full_1200_summary": {
+      "n": 1200,
+      "strict_correct": 191,
+      "strict_pct": 15.92,
+      "lenient_correct": 208,
+      "lenient_pct": 17.33,
+      "boxed_extracted": 812,
+      "boxed_pct": 67.67
+    },
+    "excluding_row_timeouts_summary": {
+      "n_non_timeout": 1198,
+      "strict_correct": 191,
+      "strict_pct": 15.94,
+      "lenient_correct": 208,
+      "lenient_pct": 17.36,
+      "boxed_extracted": 812,
+      "boxed_pct": 67.78
+    }
+  }
+}

@@ -1,0 +1,7 @@
+grade sha 35c2cb8e0e03fa0435be7bec2064bd4b034280301f429e226b106d4916adb72c
+F sha 5ef0cb9fdc4eaacc2086f397b2371f725dc477d1e509489162ecb12868cb0f21
+rows 10 n 1200 idsets equal F
+F order lenient H1 (1.58, 0.25, 2.94) H2 (-1.28, -3.33, 0.72)
+F order strict H1 (1.44, 0.19, 2.72) H2 (0.58, -1.42, 2.56)
+sorted int lenient H1 (1.58, 0.25, 2.92) H2 (-1.28, -3.28, 0.72)
+sorted int strict H1 (1.44, 0.19, 2.72) H2 (0.58, -1.42, 2.61)

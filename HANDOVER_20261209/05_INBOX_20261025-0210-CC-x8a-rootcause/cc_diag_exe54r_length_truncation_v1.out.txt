@@ -1,0 +1,34 @@
+grade 35c2cb8e0e03fa04
+gen_row6_R_P_const_seed2050_full_f1200_exe54r_r1.jsonl 789e0a9dc3f93f34 row6_R_P_const_seed2050 1200
+gen_row1_pure_seed2047_full_f1200_exe54r_r1.jsonl a075e1bd8eae4c99 row1_pure_seed2047 1200
+gen_row6_R_P_const_seed2047_full_f1200_exe54r_r1.jsonl cbed2c9c95f2df57 row6_R_P_const_seed2047 1200
+gen_row6_R_P_const_seed2049_full_f1200_exe54r_r1.jsonl f676074181e2ac44 row6_R_P_const_seed2049 1200
+gen_row4_R_Z_matched_seed2047_full_f1200_exe54r_r2.jsonl 8c2498b49e971760 row4_R_Z_matched_seed2047 1200
+gen_row4_R_Z_matched_seed2049_full_f1200_exe54r_r2.jsonl a97d687fc34c3d56 row4_R_Z_matched_seed2049 1200
+gen_row4_R_Z_matched_seed2050_full_f1200_exe54r_r2.jsonl 98efba28d7fb9936 row4_R_Z_matched_seed2050 1200
+gen_row5_R_Z_shuffled_seed2047_full_f1200_exe54r_r2.jsonl 15a75179fe375e7e row5_R_Z_shuffled_seed2047 1200
+gen_row5_R_Z_shuffled_seed2049_full_f1200_exe54r_r2.jsonl 64d5a1622d5bc613 row5_R_Z_shuffled_seed2049 1200
+gen_row5_R_Z_shuffled_seed2050_full_f1200_exe54r_r2.jsonl ca03bb865955dc09 row5_R_Z_shuffled_seed2050 1200
+
+| row | mean tok | median | hit 512 | has boxed | stop_id | lenient | n non-trunc | acc non-trunc | acc trunc |
+| row6_R_P_const_seed2047 | 237.8 | 172.5 | 261 | 795 | {1: 939, None: 261} | 16.25 | 939 | 20.23 | 1.92 |
+| row6_R_P_const_seed2049 | 239.3 | 171.0 | 261 | 885 | {None: 260, 1: 940} | 16.33 | 939 | 20.34 | 1.92 |
+| row6_R_P_const_seed2050 | 239.4 | 169.0 | 282 | 830 | {1: 918, None: 282} | 17.33 | 918 | 22.0 | 2.13 |
+| row4_R_Z_matched_seed2047 | 191.3 | 130.0 | 175 | 920 | {1: 1025, None: 175} | 15.0 | 1025 | 16.78 | 4.57 |
+| row5_R_Z_shuffled_seed2047 | 196.0 | 128.0 | 189 | 919 | {1: 1012, None: 188} | 12.83 | 1011 | 14.84 | 2.12 |
+| row4_R_Z_matched_seed2049 | 203.2 | 133.0 | 206 | 921 | {1: 994, None: 206} | 16.17 | 994 | 19.11 | 1.94 |
+| row5_R_Z_shuffled_seed2049 | 207.0 | 135.0 | 213 | 922 | {1: 987, None: 213} | 13.75 | 987 | 16.41 | 1.41 |
+| row4_R_Z_matched_seed2050 | 196.8 | 133.0 | 189 | 946 | {1: 1011, None: 189} | 15.83 | 1011 | 18.3 | 2.65 |
+| row5_R_Z_shuffled_seed2050 | 187.5 | 125.0 | 172 | 955 | {None: 172, 1: 1028} | 15.67 | 1028 | 18.0 | 1.74 |
+| row1_pure_seed2047 | 416.5 | 512.0 | 725 | 789 | {1: 475, None: 725} | 17.92 | 475 | 37.05 | 5.38 |
+
+| comparison | pure ok, R wrong | R ok, pure wrong | of pure-ok-R-wrong: R truncated | R non-truncated, pure non-truncated |
+| row6_R_P_const_seed2047 vs pure | 107 | 87 | 13 | 75 |
+| row6_R_P_const_seed2049 vs pure | 107 | 88 | 14 | 75 |
+| row6_R_P_const_seed2050 vs pure | 105 | 98 | 15 | 72 |
+| row4_R_Z_matched_seed2047 vs pure | 116 | 81 | 9 | 85 |
+| row5_R_Z_shuffled_seed2047 vs pure | 136 | 75 | 10 | 102 |
+| row4_R_Z_matched_seed2049 vs pure | 112 | 91 | 6 | 85 |
+| row5_R_Z_shuffled_seed2049 vs pure | 128 | 78 | 17 | 94 |
+| row4_R_Z_matched_seed2050 vs pure | 118 | 93 | 6 | 86 |
+| row5_R_Z_shuffled_seed2050 vs pure | 120 | 93 | 16 | 84 |

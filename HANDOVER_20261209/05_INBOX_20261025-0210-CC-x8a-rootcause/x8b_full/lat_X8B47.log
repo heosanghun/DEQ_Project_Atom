@@ -1,0 +1,10 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 752/2076 [00:00<00:01, 862.64it/s]Loading weights:  40%|████      | 839/2076 [00:01<00:02, 616.92it/s]Loading weights:  43%|████▎     | 894/2076 [00:01<00:01, 605.48it/s]Loading weights:  46%|████▌     | 945/2076 [00:01<00:01, 590.35it/s]Loading weights:  48%|████▊     | 997/2076 [00:01<00:01, 567.64it/s]Loading weights:  51%|█████     | 1052/2076 [00:01<00:01, 563.41it/s]Loading weights:  54%|█████▎    | 1115/2076 [00:01<00:01, 557.41it/s]Loading weights:  56%|█████▋    | 1168/2076 [00:01<00:01, 510.07it/s]Loading weights:  59%|█████▊    | 1217/2076 [00:02<00:01, 496.47it/s]Loading weights:  61%|██████    | 1265/2076 [00:02<00:01, 490.23it/s]Loading weights:  63%|██████▎   | 1313/2076 [00:02<00:01, 444.42it/s]Loading weights:  66%|██████▌   | 1360/2076 [00:02<00:01, 449.90it/s]Loading weights:  69%|██████▊   | 1423/2076 [00:02<00:01, 493.42it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 810.34it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[100/600]
+[200/600]
+[300/600]
+[400/600]
+[500/600]
+[600/600]
+[SAVE] items 600 missing 0 -> /tmp/cts_x8b/latdev_X8B47.pt; res_last mean 0.04973

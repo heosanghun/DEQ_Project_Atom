@@ -1,0 +1,69 @@
+--- run_and_grade_seed2049_pconst_f1200_r1.py
++++ run_and_grade_row1_pure_seed2047_f1200_r1_v3r1.py
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env python3
+ # -*- coding: utf-8 -*-
+-"""Run and grade EXE-54R Stage C auxiliary row 2: Seed 2049 row6_R_P_const on F_ids.json (1,200 items, RTX 4090)."""
++"""Run and grade EXE-54R Stage C auxiliary row 4: Seed 2047 row1_pure on F_ids.json (1,200 items, RTX 4090, v3_r1 grader)."""
+ from __future__ import annotations
+ 
+ import datetime
+@@ -39,7 +39,7 @@
+     pkg_dir = Path(__file__).resolve().parent
+     inbox_root = pkg_dir.parent
+     status1_dir = inbox_root / "20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT"
+-    status7c_dir = inbox_root / "20261106-AG-exe54r-STATUS-7C-WATCHER-NUL-AND-GRADER-PIN-FIX"
++    status8b_dir = inbox_root / "20261106-AG-exe54r-STATUS-8B-GRADER-V3-REGRESSION"
+     status8_dir = inbox_root / "20261106-AG-exe54r-STATUS-8-SEED2047-PCONST-F1200"
+     local_root = Path(r"D:\AI\cts_step3_local")
+ 
+@@ -47,9 +47,9 @@
+     if not v4_runner.exists():
+         shutil.copy2(status8_dir / "step3_rgate_gradckpt_eval_memfix_exe54r_v4.py", v4_runner)
+ 
+-    grader_py = pkg_dir / "codex_grade_local_exe54r_v2.py"
++    grader_py = pkg_dir / "codex_grade_local_exe54r_v3_r1.py"
+     if not grader_py.exists():
+-        shutil.copy2(status7c_dir / "codex_grade_local_exe54r_v2.py", grader_py)
++        shutil.copy2(status8b_dir / "codex_grade_local_exe54r_v3_r1.py", grader_py)
+ 
+     f_ids_path = status1_dir / "F_ids.json"
+     data_jsonl_path = local_root / "source_root" / "data" / "stage2" / "math_train_prompts_5000.jsonl"
+@@ -58,8 +58,8 @@
+ 
+     gpu_uuid = get_local_4090_uuid()
+     run_id = "f1200_exe54r_r1"
+-    seed = 2049
+-    row_name = "row6_R_P_const"
++    seed = 2047
++    row_name = "row1_pure"
+ 
+     eval_log_p = pkg_dir / f"eval_seed{seed}_armb_full_{row_name}_{run_id}.log"
+     eval_prov_p = pkg_dir / f"process_provenance_eval_seed{seed}_full_{row_name}_{run_id}.json"
+@@ -158,11 +158,12 @@
+     if rc_eval != 0:
+         raise RuntimeError(f"Evaluation failed with rc={rc_eval}; see {eval_log_p}")
+ 
+-    # Step 2: Grade with locked grader via codex_grade_local_exe54r_v2.py
+-    grade_spec_p = pkg_dir / f"grade_spec_{row_name}_seed{seed}_{run_id}_v2.json"
+-    grade_out_p = pkg_dir / f"grade_out_{row_name}_seed{seed}_{run_id}_v2.json"
+-    grade_log_p = pkg_dir / f"grade_seed{seed}_{row_name}_{run_id}_v2.log"
+-    grade_prov_p = pkg_dir / f"grade_provenance_seed{seed}_{row_name}_{run_id}_v2.json"
++    # Step 2: Grade with locked grader via codex_grade_local_exe54r_v3_r1.py
++    grade_spec_p = pkg_dir / f"grade_spec_{row_name}_seed{seed}_{run_id}_v3_r1.json"
++    grade_out_p = pkg_dir / f"grade_out_{row_name}_seed{seed}_{run_id}_v3_r1.json"
++    grade_timeouts_p = Path(str(grade_out_p) + ".timeouts.json")
++    grade_log_p = pkg_dir / f"grade_seed{seed}_{row_name}_{run_id}_v3_r1.log"
++    grade_prov_p = pkg_dir / f"grade_provenance_seed{seed}_{row_name}_{run_id}_v3_r1.json"
+ 
+     spec_obj = {
+         f"{row_name}_seed{seed}": [str(gen_jsonl_p), str(f_ids_path)],
+@@ -204,6 +205,8 @@
+         "grade_spec_sha256": sha256_file(grade_spec_p),
+         "grade_out_file": grade_out_p.name if grade_out_p.exists() else None,
+         "grade_out_sha256": sha256_file(grade_out_p) if grade_out_p.exists() else None,
++        "grade_timeouts_sidecar_file": grade_timeouts_p.name if grade_timeouts_p.exists() else None,
++        "grade_timeouts_sidecar_sha256": sha256_file(grade_timeouts_p) if grade_timeouts_p.exists() else None,
+         "grade_log_file": grade_log_p.name,
+         "grade_log_sha256": sha256_file(grade_log_p),
+     }

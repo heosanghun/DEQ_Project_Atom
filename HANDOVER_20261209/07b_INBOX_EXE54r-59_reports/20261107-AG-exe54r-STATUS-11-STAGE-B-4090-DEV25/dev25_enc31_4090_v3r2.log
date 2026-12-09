@@ -1,0 +1,4 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\dev25\enc_dev25_4090_v3r2.pt.part0000.pt items 25
+[SAVE] D:\AI\cts_step3_local\exe54r_stage_b_4090\dev25\enc_dev25_4090_v3r2.pt items 25 scale 2.513243087120274 stretched 19

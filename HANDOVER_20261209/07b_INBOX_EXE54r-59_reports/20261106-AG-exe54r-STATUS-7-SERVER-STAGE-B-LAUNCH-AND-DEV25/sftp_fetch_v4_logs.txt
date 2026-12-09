@@ -1,0 +1,3 @@
+get /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/stage_b_v4_master.log D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7-SERVER-STAGE-B-LAUNCH-AND-DEV25/server_retrieved/stage_b_v4_master.log
+get /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_out/enc_dev25.log D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7-SERVER-STAGE-B-LAUNCH-AND-DEV25/server_retrieved/enc_dev25.log
+get /home/shoon/GPU_CLAIMS.md D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7-SERVER-STAGE-B-LAUNCH-AND-DEV25/server_retrieved/GPU_CLAIMS_after_release.md

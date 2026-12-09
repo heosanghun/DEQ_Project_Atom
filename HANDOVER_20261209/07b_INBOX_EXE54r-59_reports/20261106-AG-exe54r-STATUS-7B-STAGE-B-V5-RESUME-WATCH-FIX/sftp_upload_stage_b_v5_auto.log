@@ -1,0 +1,10 @@
+sftp> cd /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+sftp> put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7B-STAGE-B-V5-RESUME-WATCH-FIX/exe54r_stage_b_server_v5_auto.sh exe54r_stage_b_server_v5_auto.sh
+sftp> put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7B-STAGE-B-V5-RESUME-WATCH-FIX/merge_and_manifest_f1200_server_v4.py merge_and_manifest_f1200_server_v4.py
+sftp> put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7B-STAGE-B-V5-RESUME-WATCH-FIX/SHA256SUMS_stage_b_v5_auto.txt SHA256SUMS_stage_b_v5_auto.txt
+sftp> ls -l exe54r_stage_b_server_v5_auto.sh
+-rwx******    ? 8001     8001        23702 Nov  6  2026 exe54r_stage_b_server_v5_auto.sh
+sftp> ls -l merge_and_manifest_f1200_server_v4.py
+-rwx******    ? 8001     8001        13033 Nov  6  2026 merge_and_manifest_f1200_server_v4.py
+sftp> ls -l SHA256SUMS_stage_b_v5_auto.txt
+-rw-******    ? 8001     8001          541 Nov  6  2026 SHA256SUMS_stage_b_v5_auto.txt

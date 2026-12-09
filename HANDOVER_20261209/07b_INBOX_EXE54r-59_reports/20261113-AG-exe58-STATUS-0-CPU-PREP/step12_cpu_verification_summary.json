@@ -1,0 +1,97 @@
+{
+  "script_sha256": "1f55cec5f17a80da6f8cd6b1d0a7f67637532fb7d4dc9980683e17c60b858e22",
+  "inputs_sha256": {
+    "EXE-261113-58-M3ALITE-LATENT-ANSWER-INFO.md": "ec5888ec8d33f79519b915524ef062b5bb21258c20cd8c3b55ec97e7aea10733",
+    "exe58_SHA256SUMS_r2": "21d6e9e2f9e215950ea43071b23dfc8d159fc2cf0cbbaa77e2ea03c4704662ee",
+    "g2v10_train.py": "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f",
+    "self_v1.py": "0fd084b1913e382ec8d7bb22167f98467a64ff05b676560b938b6db5cd7491d8",
+    "s7_train_993.json": "3088a153f1d7ffabf77423a9354cd97795b9dae2daa7f429255bacfd4293784c",
+    "p6_item_order.json": "6c76ddb7cc4a1ee901291eee76ed99763ec5ebfec202cb30ba17f9bcee487e7c",
+    "math_train_prompts_5000.jsonl (whole-file hash; only train993 rows parsed)": "f2cf899a4e26ec3ba645b2b825ebd3c7249400c0aca399e3a50e7df976c921df",
+    "enc31_a.pt": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+    "AGENTS.md": "08de870b77c291631802e11faffc1e27386c4cce6af0f68dc8a9faf22a4ae116"
+  },
+  "step1_sha256sums_r2_verified_count": 6,
+  "step1_sha256sums_r2_all_match": true,
+  "step1_sha256sums_r2_details": [
+    {
+      "entry": "cc_m3alite_train.py",
+      "resolved_path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\exe58_m3alite\\cc_m3alite_train.py",
+      "expected_sha256": "0920aebc58f1d1b4f9f4c5a4e391d09e9e930440580e9a363ba1d7929674d15b",
+      "actual_sha256": "0920aebc58f1d1b4f9f4c5a4e391d09e9e930440580e9a363ba1d7929674d15b",
+      "match": true
+    },
+    {
+      "entry": "cc_m3alite_latents.py",
+      "resolved_path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\exe58_m3alite\\cc_m3alite_latents.py",
+      "expected_sha256": "a217e84874c0254ce921228948381740eeff48691130ed1b51b20998dbce12b0",
+      "actual_sha256": "a217e84874c0254ce921228948381740eeff48691130ed1b51b20998dbce12b0",
+      "match": true
+    },
+    {
+      "entry": "cc_m3alite_q_eval.py",
+      "resolved_path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\exe58_m3alite\\cc_m3alite_q_eval.py",
+      "expected_sha256": "b2e78e6a618d2435dc5255acfe8201889ee545b0425253f69bb04d1b3ad223a6",
+      "actual_sha256": "b2e78e6a618d2435dc5255acfe8201889ee545b0425253f69bb04d1b3ad223a6",
+      "match": true
+    },
+    {
+      "entry": "cc_m3alite_compare.py",
+      "resolved_path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\exe58_m3alite\\cc_m3alite_compare.py",
+      "expected_sha256": "b8d25028b62eaac38e988adeb0c57b476f871e5b0eae68ae62e0ebf67b3832b3",
+      "actual_sha256": "b8d25028b62eaac38e988adeb0c57b476f871e5b0eae68ae62e0ebf67b3832b3",
+      "match": true
+    },
+    {
+      "entry": "ADDENDUM-CC-EXE58-R2-DATA-SCOPE-PROVENANCE-20261113.md",
+      "resolved_path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\exe58_m3alite\\ADDENDUM-CC-EXE58-R2-DATA-SCOPE-PROVENANCE-20261113.md",
+      "expected_sha256": "fc421ffe883c3a57cd5ee4583041f8ab469c96b63b807f58376cd6c75f01d6b7",
+      "actual_sha256": "fc421ffe883c3a57cd5ee4583041f8ab469c96b63b807f58376cd6c75f01d6b7",
+      "match": true
+    },
+    {
+      "entry": "../EXE-261113-58-M3ALITE-LATENT-ANSWER-INFO.md",
+      "resolved_path": "D:\\AI\\CTS_file\\INBOX\\20261025-0210-CC-x8a-rootcause\\EXE-261113-58-M3ALITE-LATENT-ANSWER-INFO.md",
+      "expected_sha256": "ec5888ec8d33f79519b915524ef062b5bb21258c20cd8c3b55ec97e7aea10733",
+      "actual_sha256": "ec5888ec8d33f79519b915524ef062b5bb21258c20cd8c3b55ec97e7aea10733",
+      "match": true
+    }
+  ],
+  "step2_gold_answer_comparison": {
+    "n_train_ids_checked": 993,
+    "n_lines_in_5000_file": 5000,
+    "n_lines_parsed_from_5000_file": 993,
+    "diff_raw_count": 0,
+    "diff_raw_ids": [],
+    "diff_norm_count": 0,
+    "diff_norm_ids": [],
+    "valid_gold_count": 992,
+    "no_gold_g2v10_ids": [
+      1011
+    ],
+    "no_gold_self_v1_ids": [
+      1011
+    ],
+    "empty_after_norm_ids": [],
+    "stop_condition_triggered": false
+  },
+  "attempt_history": [
+    {
+      "script": "verify_exe58_step12_cpu.py",
+      "outcome": "FileNotFoundError on D:\\AI\\cts\\results_s7\\p6_item_order.json (canonical local path is INBOX/20261020-0750-pkg-b/data/p6_item_order.json)"
+    },
+    {
+      "script": "verify_exe58_step12_cpu_v2.py",
+      "outcome": "Non-zero exit with empty stdout when simultaneously importing torch + safetensors + tokenizers on Windows (same native DLL/mmap crash class reported in M1 attempt 1)"
+    },
+    {
+      "script": "verify_exe58_step12_cpu_v3.py",
+      "outcome": "Pure Python stdlib execution completed cleanly (exit 0)"
+    }
+  ],
+  "agents_md_gate": {
+    "agents_md_sha256": "08de870b77c291631802e11faffc1e27386c4cce6af0f68dc8a9faf22a4ae116",
+    "has_exe58_rule1_rule6_exception": false
+  },
+  "elapsed_s": 10.79
+}

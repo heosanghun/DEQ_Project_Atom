@@ -1,0 +1,39 @@
+--- g2v13_enc_zstar_run_r3_exe54r_v3.py
++++ g2v13_enc_zstar_run_r3_exe54r_v3_bf16.py
+@@ -19,16 +19,16 @@
+ from pathlib import Path
+ import torch
+ 
+-BASE_S5_DIR = "/home/shoon/cts_e1_s5"; SYS_DIR = "/home/shoon/cts_e1"; SCRATCH_DIR = "/home/shoon/cts_e1/scratch"
+-for p in [BASE_S5_DIR, SYS_DIR, SCRATCH_DIR]:
++BASE_S5_DIR = "/home/shoon/cts_e1_s5"; SYS_DIR = "/home/shoon/cts_e1"; HARNESS_DIR = os.path.dirname(os.path.abspath(__file__))
++for p in [BASE_S5_DIR, SYS_DIR, HARNESS_DIR]:
+     if p not in sys.path:
+         sys.path.insert(0, p)
+ import cts, cts.deq  # noqa: E402
+ s5_deq = os.path.join(BASE_S5_DIR, "cts", "deq")
+ if s5_deq not in cts.deq.__path__:
+     cts.deq.__path__.insert(0, s5_deq)
+-import harness_A_v1  # noqa: E402
+-from harness_A_v1 import get_model  # noqa: E402
++import harness_A_v1_exe54r_bf16 as harness_A_v1  # noqa: E402
++from harness_A_v1_exe54r_bf16 import get_model  # noqa: E402
+ from cts.deq.zstar_inject_v2 import compute_zstar_lowest_v2  # noqa: E402
+ 
+ CFG = os.path.join(BASE_S5_DIR, "configs", "zstar_canonical.yaml")
+@@ -68,6 +68,7 @@
+         'gemma_snapshot_sha256': compute_dir_or_file_sha256(gemma_snap),
+         'frozen_ckpt_sha256': compute_dir_or_file_sha256(ckpt_path),
+         'zstar_cfg_sha256': compute_dir_or_file_sha256(cfg_path),
++        'harness_sha256': compute_dir_or_file_sha256(getattr(harness_A_v1, '__file__', '')),
+         'enc_sha256': enc_sha,
+     }
+     h = hashlib.sha256()
+@@ -114,6 +115,7 @@
+         'scale_s': s_val,
+         'shard_ids_sha256': sha(a.items),
+         'helper_sha256': sha(a.helper),
++        'harness_sha256': sha(harness_A_v1.__file__),
+         'data_sha256': sha(e.DATA),
+         'enc_sha256': enc_sha,
+         'max_nfe': int(a.max_nfe),

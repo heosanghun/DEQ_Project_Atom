@@ -1,0 +1,78 @@
+{
+  "grader_wrapper": "codex_grade_local_exe54r_v3_r1.py",
+  "grader_wrapper_sha256": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "shim_description": "windows: math-verify 5s daemon-thread timeout shim with PyThreadState_SetAsyncExc rc check, post-join check, and per-item timeout ID export",
+  "labels": {
+    "row6_R_P_const_seed2050": {
+      "n_total": 1200,
+      "timeout_item_count": 2,
+      "timeout_item_ids_in_order": [
+        4595,
+        3544
+      ],
+      "timeout_item_ids_sorted": [
+        3544,
+        4595
+      ],
+      "timed_out_items_detail": [
+        {
+          "item_id": 4595,
+          "order_index": 213,
+          "elapsed_seconds": 5.067,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2050",
+              "item_id": 4595,
+              "order_index": 213,
+              "func_name": "compare_single_extraction",
+              "timeout_seconds": 5,
+              "async_exc_rc": 1,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        },
+        {
+          "item_id": 3544,
+          "order_index": 786,
+          "elapsed_seconds": 5.048,
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "timeout_event_count": 1,
+          "events": [
+            {
+              "label": "row6_R_P_const_seed2050",
+              "item_id": 3544,
+              "order_index": 786,
+              "func_name": "compare_single_extraction",
+              "timeout_seconds": 5,
+              "async_exc_rc": 1,
+              "alive_after_post_join_1s": false
+            }
+          ]
+        }
+      ],
+      "full_1200_summary": {
+        "n": 1200,
+        "strict_correct": 191,
+        "lenient_correct": 208,
+        "boxed_extracted": 812
+      },
+      "excluding_row_timeouts_summary": {
+        "n_non_timeout": 1198,
+        "strict_correct": 191,
+        "lenient_correct": 208,
+        "boxed_extracted": 812
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+=== DATE ===
+2026-11-13T16:33:46+09:00
+=== NVIDIA_SMI_GPUS ===
+index, uuid, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, NVIDIA RTX A6000, 29 MiB, 49140 MiB, 0 %
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, NVIDIA RTX A6000, 19 MiB, 49140 MiB, 0 %
+=== NVIDIA_SMI_APPS ===
+gpu_uuid, pid, process_name, used_gpu_memory [MiB]
+=== PS_HRM_PYTHON ===
+=== GPU_CLAIMS ===
+NO_GPU_CLAIMS_MD
+=== DOCKER_PS ===
+CONTAINER ID   NAMES                                                             STATUS                      IMAGE
+c665c9e03b2d   cts_aplan_smoke                                                   Exited (0) 3 months ago     cts_stage2:mv
+32b673df522c   cts_b5g3_gpu7                                                     Exited (0) 3 months ago     cts_stage2:mv
+d22bb19ae309   s15_full_biasone                                                  Exited (137) 3 months ago   system15:latest
+96d96be8c105   cts_real_zstar_run                                                Exited (0) 3 months ago     ba092b9a108c
+b08f7d060266   cts_verification_run_gpu1                                         Exited (0) 3 months ago     ba092b9a108c
+442d3e8b05a5   cts_decode_diagnostics_gpu1                                       Exited (0) 3 months ago     ba092b9a108c
+dcac9018cb19   equiphase_stage1_sensitivity_diagnostic_v4_20260725T2020KST       Exited (2) 3 months ago     system15:latest
+9fc56dc580e1   cts_text_prefix_control_v1_gpu1                                   Exited (0) 3 months ago     ba092b9a108c
+64a05cf8972b   equiphase_stage1_prompt_residual_train2_v3_20260725T2015KST       Exited (1) 3 months ago     system15:latest
+568c9abdf957   equiphase_stage1_lr2e4_train2_v2_20260725T2005KST                 Exited (1) 3 months ago     system15:latest
+3ae47ef3a666   equiphase_exact_resume_compare_v8_20260725T1915KST                Exited (0) 3 months ago     system15:latest
+ff4a42a29060   equiphase_exact_resume_compare_v7_20260725T1905KST                Exited (1) 3 months ago     system15:latest
+05801fce8869   equiphase_exact_resume_compare_v6_20260725T1900KST                Exited (1) 3 months ago     system15:latest
+48a9982a3257   equiphase_stage1_convergence_uninterrupted4_v5_20260725T1800KST   Exited (1) 3 months ago     system15:latest
+43ac9a88193e   equiphase_stage1_convergence_resume4_v4_20260725T1755KST          Exited (1) 3 months ago     system15:latest
+9fa5e23a444c   equiphase_stage1_convergence_train2_v3_20260725T1750KST           Exited (1) 3 months ago     system15:latest
+f2b126348710   equiphase_stage1_convergence_audit_v2_20260725T1747KST            Exited (1) 3 months ago     system15:latest
+8e2df32b46f0   equiphase_stage1_convergence_audit_v1_20260725T1745KST            Exited (1) 3 months ago     system15:latest
+890129d9c74a   cts_decode_recovery_v3_gpu1                                       Exited (0) 3 months ago     ba092b9a108c
+8dea7593a3c6   cts_decode_recovery_v2_gpu1                                       Exited (1) 3 months ago     ba092b9a108c
+ba4e3a565f0d   equiphase_convfinqa_solver_preflight_v5_20260725T1720KST          Exited (1) 3 months ago     system15:latest
+2227fe03e95d   equiphase_convfinqa_solver_preflight_v4_20260725T1715KST          Exited (1) 3 months ago     system15:latest
+b60d0771a2af   equiphase_stage2_gpu0_recovery_v3_20260725T1710KST_smoke          Exited (255) 5 weeks ago    system15:latest
+46efd3ed1d64   equiphase_stage2_gpu0_recovery_v2_20260725T1700KST_smoke          Exited (255) 5 weeks ago    system15:latest
+2654136e0220   equiphase_stage2_gpu0_recovery_v1_20260725T1655KST_smoke          Exited (255) 5 weeks ago    system15:latest
+18dee0bfcfc3   equiphase_diag_gpu3                                               Exited (0) 3 months ago     system15:latest
+273c4d2c8800   system4_controls_gpu7                                             Exited (255) 5 weeks ago    pytorch/pytorch:2.4.0-cuda12.1-cudnn9-devel
+13d25213754d   system3_train_gpu0                                                Exited (0) 3 months ago     system3:latest
+1b4d1d0676a4   system3_train_gpu0_v2                                             Exited (0) 3 months ago     system3:latest
+70da890efcfb   equiphase_run_gpu3                                                Exited (1) 3 months ago     system15:latest
+2566d5af9010   system25_gpu1                                                     Exited (255) 5 weeks ago    cogni-os-dev:v0.4.1-cu128
+3108fcf43197   system3_gpu0                                                      Up 3 days                   cogni-os-dev:v0.4.1-cu128
+6d426aa584a7   deq_revival_gpu5                                                  Exited (255) 5 weeks ago    deq-revival-runtime:torch211
+f6d655a4910a   deq_revival_gpu4                                                  Exited (255) 5 weeks ago    deq-revival-runtime:torch211
+531939c30926   deq_revival_gpu3                                                  Exited (255) 5 weeks ago    deq-revival-runtime:torch211
+e78d3da7dd90   deq_revival_gpu0                                                  Exited (255) 5 weeks ago    deq-revival-runtime:torch211
+854ac07328d2   deq_revival_gpu1                                                  Exited (255) 5 weeks ago    my-pytorch-runtime:2.11.0
+948b377feefb   equiphase_sft_b0                                                  Exited (0) 3 months ago     system15:latest
+f14eb5b4aefc   equiphase_full_gpu3                                               Exited (255) 5 weeks ago    system15:latest
+8dc8f5fa46bc   cogniboard-frontend-1                                             Up 3 days                   cogniboard-frontend
+cfd61aed9462   cogniboard-backend-1                                              Up 3 days                   cogniboard-backend
+2b1726a8e31b   cts_eval_container                                                Exited (255) 5 weeks ago    pytorch/pytorch:2.2.0-cuda12.1-cudnn8-runtime
+8eab4c130e03   rotem2024-dev                                                     Up 3 days                   rotem2024-dev:cu128
+d858cc1411b6   node-exporter                                                     Up 3 days                   prom/node-exporter:latest
+e19c7891e670   dcgm-exporter                                                     Up 3 days                   nvidia/dcgm-exporter:latest
+=== TMUX_LS ===
+NO_TMUX
+=== PYTHON_CANDIDATES ===
+FOUND_PY: /usr/bin/python3
+  ver: 3.10.12
+FOUND_PY: /home/shoon/miniconda3/bin/python
+  ver: 3.14.6
+=== CUINIT_ELIGIBLE_IDLE_ONLY ===
+GPU 0 (GPU-71be98b0-6b81-9257-c622-97dc97d46480): SKIPPED_FORBIDDEN_INDEX
+GPU 1 (GPU-9410691f-6857-1642-ec7c-7596970e2f48): mem=19MiB util=0 cuInit_stdout=0 cuInit_rc=0 stderr=
+GPU 2 (GPU-c81311d8-d210-3857-843e-bb38d24771e1): SKIPPED_FORBIDDEN_INDEX
+GPU 3 (GPU-a9fed959-7113-e747-dac4-a515ac50c160): mem=19MiB util=0 cuInit_stdout=0 cuInit_rc=0 stderr=
+GPU 4 (GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5): SKIPPED_FORBIDDEN_INDEX
+GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a): mem=19MiB util=0 cuInit_stdout=0 cuInit_rc=0 stderr=
+GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c): mem=19MiB util=0 cuInit_stdout=0 cuInit_rc=0 stderr=
+GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b): mem=19MiB util=0 cuInit_stdout=0 cuInit_rc=0 stderr=
+=== SERVER_PATHS_CHECK ===
+-rw-rw-r-- 1 shoon shoon 5.7K 10월  4 17:37 /home/shoon/cts_e1_s5/configs/s7_train_993.json
+-rw-rw-r-- 1 shoon shoon 5.8K 10월  7 12:06 /home/shoon/cts_e1_s5/results_s7/p6_item_order.json
+-rw-rw-r-- 1 shoon shoon 997M 10월 27 23:46 /home/shoon/cts_e1_s5/results_s7/cc_archive_20261027/enc21/enc31.pt
+-rw-rw-r-- 1 shoon shoon 15G  8월 24 01:03 /home/shoon/checkpoints/m1_final_frozen.pt

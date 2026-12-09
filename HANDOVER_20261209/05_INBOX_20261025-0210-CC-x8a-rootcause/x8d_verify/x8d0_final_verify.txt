@@ -1,0 +1,16 @@
+[GRADE] rc=0
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0] C_fmt: n 600 strict 77 lenient 94 boxed 213
+[S0] X8D0: n 600 strict 76 lenient 95 boxed 241
+[S0] shuf_X8D0: n 600 strict 83 lenient 100 boxed 246
+[S0-DONE] /tmp/cc_audit/x8d0_items.json
+--- generation shuffled
+  "status": "PASS",
+  "rows": 600,
+  "sha256": "cd651d7a5e247c1f83c9eb42aaa5b0153436c8ec3037add73884cbaf48293136"
+--- grades 3
+  "status": "PASS",
+  "sha256": "664234ba37e22ddc7db7de2012470da98a892694fda906aac76c2572dc4a2c37",
+  "grader_source_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"
+bf30bac309a6e56c010240a680c94c3bc79c90a4bdd45bf39dab0bbb3e7ab9d3  /tmp/cc_audit/s0spec_x8d0_full.json
+664234ba37e22ddc7db7de2012470da98a892694fda906aac76c2572dc4a2c37  /tmp/cc_audit/x8d0_items.json

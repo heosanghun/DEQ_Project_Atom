@@ -1,0 +1,15 @@
+[LOCAL-SHIM] windows: math-verify 5s daemon-thread timeout shim with PyThreadState_SetAsyncExc rc check, post-join check, and per-item timeout ID export
+[GRADER-VERIFIED] scripts/s5_eval_grader_v2.py SHA: 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13
+[S0] row4_R_Z_matched_seed2047: n 1200 strict 160 lenient 180 boxed 918 timeout_items 0 ids=[]
+[S0-ITEM-TIMEOUT] row5_R_Z_shuffled_seed2047 order_idx=213 item_id=4595 events=1 elapsed_s=5.054 flags=[0, 0, 0]
+[S0] row5_R_Z_shuffled_seed2047: n 1200 strict 138 lenient 153 boxed 915 timeout_items 1 ids=[4595]
+[S0] row4_R_Z_matched_seed2049: n 1200 strict 186 lenient 194 boxed 919 timeout_items 0 ids=[]
+[S0-ITEM-TIMEOUT] row5_R_Z_shuffled_seed2049 order_idx=39 item_id=2598 events=1 elapsed_s=5.038 flags=[0, 0, 0]
+[S0-ITEM-TIMEOUT] row5_R_Z_shuffled_seed2049 order_idx=786 item_id=3544 events=1 elapsed_s=5.044 flags=[0, 0, 0]
+[S0] row5_R_Z_shuffled_seed2049: n 1200 strict 156 lenient 165 boxed 917 timeout_items 2 ids=[2598, 3544]
+[S0] row4_R_Z_matched_seed2050: n 1200 strict 175 lenient 190 boxed 944 timeout_items 0 ids=[]
+[S0] row5_R_Z_shuffled_seed2050: n 1200 strict 174 lenient 188 boxed 955 timeout_items 0 ids=[]
+[S0-DONE] D:\AI\CTS_file\INBOX\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\grade_out_h1_6rows_f1200_exe54r_r2_v3_r1.json timeouts_sidecar: D:\AI\CTS_file\INBOX\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\grade_out_h1_6rows_f1200_exe54r_r2_v3_r1.json.timeouts.json
+Timeout during comparison
+Timeout during comparison
+Timeout during comparison

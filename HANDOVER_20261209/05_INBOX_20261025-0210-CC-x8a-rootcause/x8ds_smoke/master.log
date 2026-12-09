@@ -1,0 +1,54 @@
+=== X8DS smoke start 2026-10-25 19:46:44 launcher_sha 7b581c09d559cc06aec07dd96834537aed9d69db8b2f8f328b2a3b44fe6fb665 ===
+/          1150308352
+/home      2719301632
+g2v15_x8ds_train.py: OK
+x8b_runtime.py: OK
+x8c_objectives.py: OK
+x8d_guards.py: OK
+x8ds_objectives.py: OK
+[CHECK] GPU6 mem=13 apps=0
+[TRAIN16] [14, 29, 30, 31, 41, 53, 55, 62, 75, 79, 80, 82, 84, 89, 91, 98]
+[TR-legacy] rc=0 19:47:56
+[DATA] items 16 of 16 | targets rows dup 0 empty 0 | {'replaced': 8, 'appended': 8, 'skip_no_gold': 0, 'skip_no_target': 0, 'budget_truncated': 5, 'skip_answer_truncated': 0, 'finished_own': 11} | answer_weight 5.0 gen_b
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[Step    0] loss 8.2752 ans_ce 8.2752 l_fp 0.00000 res 0.0004 gates [0.001, -0.008, -0.033, 0.024] (15s)
+[Step    4] loss 8.2041 ans_ce 8.2041 l_fp 0.00007 res 0.0089 gates [0.001, -0.008, -0.033, 0.024] (20s)
+[READER-legacy] rc=0 "status":"PASS","same_keys_dtype_shape_values":true,
+[TR-undamped_previous] rc=0 19:49:10
+[DATA] items 16 of 16 | targets rows dup 0 empty 0 | {'replaced': 8, 'appended': 8, 'skip_no_gold': 0, 'skip_no_target': 0, 'budget_truncated': 5, 'skip_answer_truncated': 0, 'finished_own': 11} | answer_weight 5.0 gen_b
+[DEQ] trainable tensors 218 (3,980,801 weights), map_mode parallel
+[Step    0] loss 8.2752 ans_ce 8.2752 l_fp 0.00000 res 0.0004 gates [0.001, -0.008, -0.033, 0.024] (16s)
+[Step    4] loss 8.1843 ans_ce 8.1842 l_fp 0.00112 res 0.0090 gates [0.001, -0.008, -0.033, 0.024] (21s)
+[READER-undamped_previous] rc=0 "status":"PASS","same_keys_dtype_shape_values":true,
+[INIT-EQ] legacy vs undamped_previous initial identical: True | tensors 436 | dtypes ['torch.float32']
+[LAT-initial] rc=0 [SAVE] items 16 missing 0 -> /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_initial.pt; res_last mean 0.00040
+[R-initial] mean 0.001488 median 0.001482 max 0.001661 below_0p01 16 / 16
+[LAT-legacy] rc=0 [SAVE] items 16 missing 0 -> /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_legacy.pt; res_last mean 0.01046
+[R-legacy] mean 0.036775 median 0.037303 max 0.038772 below_0p01 0 / 16
+[LAT-undamped_previous] rc=0 [SAVE] items 16 missing 0 -> /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_undamped_previous.pt; res_last mean 0.01047
+[R-undamped_previous] mean 0.036831 median 0.037404 max 0.038813 below_0p01 0 / 16
+0f9440cd1c3b6521b22720bc264b96c680d93251536906dd9b76588c2933ea51  /tmp/cts_x8ds_stage/g2v15_x8ds_train.py
+226148d25faaf1f1237a22077435c78c0c748ed078d2e9d8999acfcd5b110583  /tmp/cts_x8ds_stage/x8b_runtime.py
+6a703251aacb117a9df48a00e668de94c8445db0cd64e83c80c8987c5d3d015f  /tmp/cts_x8ds_stage/x8c_objectives.py
+ad75516a5948d67a6df4757272021f35098f81755d6e8a25eccd2e4b21979317  /tmp/cts_x8ds_stage/x8d_guards.py
+03d9e43b9adc174168cec9ca472ae9d39ebd92d28dc655379ca072d4a3caebfe  /tmp/cts_x8ds_stage/x8ds_objectives.py
+16aa5923c544a0654a6f29b40f3e8fd653683e5a340e410568156352e1a3b454  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/train16.json
+eb685c8de8613d0ee249b694033468073810052ec03ade5bb18f2791feb35d39  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/initial.pt
+6af0ee00a906aa7593721148e1e37ae18ad5d90e1bcd25e61487c13b1afbf9e2  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/undamped_previous/initial.pt
+cd155c12769786fa7be1303ef9eb815e06ee8afde501cf172e635cd462550ad0  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/deq.pt
+82b219099d85a4fa1a625d6c586295677413930bcc1e479c4c0480a7b2b8a214  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/undamped_previous/deq.pt
+b83abd391ffa3848e900cdc95b32c15b16874a838fec83a55776005963eac31b  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/bridge.pt
+de591e0dc834dd65243c63d9707f5e73f645f45cfe81f2ab50598b837897b294  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/undamped_previous/bridge.pt
+14f4d4a1bdb315fa7616b9192688eff6ba62c0810d09e160114d749f336e583e  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/manifest.json
+5cfec1d76977dd11eccb787b926f7e4511247f3a2d7f9c3addf1c7d623b5e1fb  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/undamped_previous/manifest.json
+d94748ee3377246fcd96daef0ff11b23a3f56d0be4267fa49fbff5e330779af8  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_initial.pt
+be9d3bb46608c2a9195d4a2af82f411f503404a762c9ad8e45817d22a2ac8724  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_legacy.pt
+c32cb4431e4568cf53c5bcc434b62cde38fbe35161ca2be2fc06aad0a2920c18  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_undamped_previous.pt
+44a48a18ee5626c10eebd1899b0e9d704c5b8b2c29b706b65f768f4d334fe9cd  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_initial.pt.res.json
+2860245c510439b867152e90062612e2a6f0242c76c6ffcba75637c381791992  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_legacy.pt.res.json
+a169944353158fd71a4da503f2c7c67ddf09713b2b613e3730ed4f28a1047190  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/lat_train16_undamped_previous.pt.res.json
+005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a  results_s7/g2v2/zstar_zsrcinj_train1000.pt
+340ef5c2bfb718fc371c932746476555d8d5a2bcd54c7413acc40e35840e45a7  results_s7/zsrc_train1000_P4.pt
+/          1150222336
+/home      2417958912
+=== X8DS smoke end 2026-10-25 19:50:49 ===

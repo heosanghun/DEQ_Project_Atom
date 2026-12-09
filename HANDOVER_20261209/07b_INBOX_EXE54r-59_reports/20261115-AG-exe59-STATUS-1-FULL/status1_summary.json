@@ -1,0 +1,296 @@
+{
+  "report_id": "STATUS-EXE59-1-FULL-RETRIEVAL",
+  "decision_ref": "INBOX/20261115-CC-M3B-PRINCIPAL-GO/DECISION-CC-EXE59-GPU-GO-20261115.md",
+  "decision_sha256": "8e00c4c89d042d42b6c2ace61cd3eb52e7c46c2bed117e1385c7d4c87fd2a7f2",
+  "agents_md_sha256": "ddbdda11a61ca4145eff8ba453c4f54c6cd4ca83e5d7d59e9d2bd99214f11bb4",
+  "server_run": {
+    "stage_dir": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3",
+    "out_dir": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full",
+    "tmux_session": "s5_exe40:exe59_full",
+    "python_bin": "/home/shoon/system1_5/.venv/bin/python",
+    "torch_version": "2.11.0+cu128",
+    "pythonpath_readonly_deps": "/home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps",
+    "pythonpath_deps_sha256": [
+      "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps/g2v10_train.py",
+      "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps/g2v3_m3_eval_latents_v2.py",
+      "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps/g2v3_m3_full_train.py",
+      "524df1796848d6d435adbc742071244d7a3b9b0508102b9c77a6b6bea874acbc  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps/g2v9_train.py",
+      "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d  /home/shoon/cts_e1_s5/exe58_m3alite_20261113/deps/g2v9_xattn.py"
+    ],
+    "gpus": [
+      {
+        "index": 5,
+        "uuid": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+        "role": "ENC + C1 shard0 + C2 train/latents"
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+        "role": "C1 shard1"
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b",
+        "role": "C1 shard2"
+      }
+    ],
+    "start_kst": "2026-11-15 14:23:10 +0900",
+    "enc_end_kst": "2026-11-15 14:29:19 +0900",
+    "c2_train_end_kst": "2026-11-15 22:55:13 +0900",
+    "c2_lat_end_kst": "2026-11-15 22:58:12 +0900",
+    "end_kst": "2026-11-15 22:58:44 +0900",
+    "full_rc": 0,
+    "mutations_or_deletions_or_kills": 0
+  },
+  "metrics_numeric_only": {
+    "e_cut": {
+      "n_items": 1593,
+      "scale_s": 2.6083827745111616,
+      "zsrc_train_mean_slot_norm": 290.44512939453125,
+      "enc_train_mean_slot_norm_before_scale": 111.35065460205078,
+      "out_sha256": "831175414b9cc961856a46671677565164f60bda500ac32783bb5cad803b2fca"
+    },
+    "e_full": {
+      "n_items": 1593,
+      "scale_s": 2.6189351702989225,
+      "zsrc_train_mean_slot_norm": 290.44512939453125,
+      "enc_train_mean_slot_norm_before_scale": 110.90199279785156,
+      "out_sha256": "d186c37a4bf5115e310abe7f538cf3afa070ca55f7e9d38cc1c4cf9f0052cf54"
+    },
+    "c1": {
+      "n_items": 1593,
+      "n_nonfinite": 0,
+      "r_1000_median": 0.005497272019005961,
+      "r_1000_lt_1e-2": 1280,
+      "shard0": {
+        "items": 531,
+        "r_1000_lt_1e-2": 430,
+        "median": 0.005613,
+        "total_s": 28854
+      },
+      "shard1": {
+        "items": 531,
+        "r_1000_lt_1e-2": 428,
+        "median": 0.005476,
+        "total_s": 28729
+      },
+      "shard2": {
+        "items": 531,
+        "r_1000_lt_1e-2": 422,
+        "median": 0.005467,
+        "total_s": 28763
+      },
+      "out_sha256": "cc177b6c5bed48b2dd724ecebb5a2216cd84616205dd745a2756ae44ab3023fc"
+    },
+    "c2": {
+      "seed": 2047,
+      "k_unroll": 4,
+      "aux_weight": 1.0,
+      "n_items_trained": 992,
+      "n_updates": 1500,
+      "deq_trainable_weights": 3980801,
+      "final_aux_last200": 0.6156810393184423,
+      "final_lfp_last200": 0.006476887472672388,
+      "final_res_last200": 0.08066896064206958,
+      "train_elapsed_s": 1424.0,
+      "latents_n_items": 1593,
+      "latents_n_nonfinite": 0,
+      "latents_r_last_median": 0.07985053956508636,
+      "latents_r_last_max": 0.1044539362192154,
+      "deq_state_sha256": "0dc861492f3425b9a4e0f8ec177e4ca8d661169cbdd130ac5e4bbb1b9591aaa4",
+      "latents_out_sha256": "e3f51134de520e39884f46dc00824719a364efe9133f4910458a7e56f2c72133"
+    }
+  },
+  "local_retrieval_dir": "D:\\AI\\cts_step3_local\\exe59_m3b",
+  "sha256_verification_18_of_18_matched": true,
+  "sha256_entries": [
+    {
+      "category": "stage_r3_input",
+      "basename": "cc_m3b_enc.py",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_enc.py",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\cc_m3b_enc.py",
+      "bytes": 5100,
+      "server_sha256": "4ad0a295ec4dc9b3ec92d9e54b84d12d0646347681f2a7bb5d29214a8c5bf41d",
+      "local_sha256": "4ad0a295ec4dc9b3ec92d9e54b84d12d0646347681f2a7bb5d29214a8c5bf41d",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "cc_m3b_latents.py",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_latents.py",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\cc_m3b_latents.py",
+      "bytes": 4711,
+      "server_sha256": "6eb208cec3878aa2f7c26ea3b36302cb457ffd32de1250c5d7990e02c9740b62",
+      "local_sha256": "6eb208cec3878aa2f7c26ea3b36302cb457ffd32de1250c5d7990e02c9740b62",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "cc_m3b_run_r3.sh",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_run_r3.sh",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\cc_m3b_run_r3.sh",
+      "bytes": 7331,
+      "server_sha256": "cf64bccfd7b4bda25024a187a2072772cfbaf77eb1c429b9139a8da1ca88d207",
+      "local_sha256": "cf64bccfd7b4bda25024a187a2072772cfbaf77eb1c429b9139a8da1ca88d207",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "cc_m3b_train.py",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_train.py",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\cc_m3b_train.py",
+      "bytes": 12519,
+      "server_sha256": "3fa9e75a2265005c997afda39f2e783d32a0dcb5582e80464c530c9daff9e235",
+      "local_sha256": "3fa9e75a2265005c997afda39f2e783d32a0dcb5582e80464c530c9daff9e235",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "cc_m3b_zstar_run.py",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/cc_m3b_zstar_run.py",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\cc_m3b_zstar_run.py",
+      "bytes": 6773,
+      "server_sha256": "9b77a50c95cd44e75f5f6e0a0a2f1173431fe0fbc6f67f430096321a55039736",
+      "local_sha256": "9b77a50c95cd44e75f5f6e0a0a2f1173431fe0fbc6f67f430096321a55039736",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "enc_helpers.py",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/enc_helpers.py",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\enc_helpers.py",
+      "bytes": 1734,
+      "server_sha256": "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e",
+      "local_sha256": "fde29da80911f200bcd380883b5e7a1c9dba883ed3c7f1b11531486ddf5e955e",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "m3b_sources.json",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/m3b_sources.json",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\m3b_sources.json",
+      "bytes": 13882644,
+      "server_sha256": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+      "local_sha256": "02a6c4868aab108dcd55dc5e2019112ba305718e4ec1bcdc4dbe96859051e1f8",
+      "match": true
+    },
+    {
+      "category": "stage_r3_input",
+      "basename": "SHA256SUMS",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/stage_r3/SHA256SUMS",
+      "local_path": "D:\\AI\\CTS_file\\INBOX\\20261115-CC-M3B-PRINCIPAL-GO\\exe59_m3b\\stage_r3\\SHA256SUMS",
+      "bytes": 579,
+      "server_sha256": "d332488cc15212aff719e260f8c3b7414a1ee3d12e540130ebe05a9c15bfedaa",
+      "local_sha256": "d332488cc15212aff719e260f8c3b7414a1ee3d12e540130ebe05a9c15bfedaa",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "e_cut.pt",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\e_cut.pt",
+      "bytes": 2088887589,
+      "server_sha256": "831175414b9cc961856a46671677565164f60bda500ac32783bb5cad803b2fca",
+      "local_sha256": "831175414b9cc961856a46671677565164f60bda500ac32783bb5cad803b2fca",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "e_full.pt",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_full.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\e_full.pt",
+      "bytes": 2088887589,
+      "server_sha256": "d186c37a4bf5115e310abe7f538cf3afa070ca55f7e9d38cc1c4cf9f0052cf54",
+      "local_sha256": "d186c37a4bf5115e310abe7f538cf3afa070ca55f7e9d38cc1c4cf9f0052cf54",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "e_cut.pt.meta.json",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_cut.pt.meta.json",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\e_cut.pt.meta.json",
+      "bytes": 241279,
+      "server_sha256": "9a55084162d0f744718016b7a2658a19c9bab8b9bae0e4f79fac53f82e936e9d",
+      "local_sha256": "9a55084162d0f744718016b7a2658a19c9bab8b9bae0e4f79fac53f82e936e9d",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "e_full.pt.meta.json",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/e_full.pt.meta.json",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\e_full.pt.meta.json",
+      "bytes": 241290,
+      "server_sha256": "ec0f7379f2d9c967966b97dd4df2645faef138ec0c32119d705db9ffe968396a",
+      "local_sha256": "ec0f7379f2d9c967966b97dd4df2645faef138ec0c32119d705db9ffe968396a",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "latents_C1.pt",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/latents_C1.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\latents_C1.pt",
+      "bytes": 2089843813,
+      "server_sha256": "cc177b6c5bed48b2dd724ecebb5a2216cd84616205dd745a2756ae44ab3023fc",
+      "local_sha256": "cc177b6c5bed48b2dd724ecebb5a2216cd84616205dd745a2756ae44ab3023fc",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "meta_C1.json",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/meta_C1.json",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\meta_C1.json",
+      "bytes": 404,
+      "server_sha256": "39ef0d11b5768a4510311a17d745d5d06de27c5258719ce25c122f06f48d80f2",
+      "local_sha256": "39ef0d11b5768a4510311a17d745d5d06de27c5258719ce25c122f06f48d80f2",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "deq_state_C2.pt",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/deq_state_C2.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\deq_state_C2.pt",
+      "bytes": 34928575,
+      "server_sha256": "0dc861492f3425b9a4e0f8ec177e4ca8d661169cbdd130ac5e4bbb1b9591aaa4",
+      "local_sha256": "0dc861492f3425b9a4e0f8ec177e4ca8d661169cbdd130ac5e4bbb1b9591aaa4",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "latents_C2.pt",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/latents_C2.pt",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\latents_C2.pt",
+      "bytes": 1044464795,
+      "server_sha256": "e3f51134de520e39884f46dc00824719a364efe9133f4910458a7e56f2c72133",
+      "local_sha256": "e3f51134de520e39884f46dc00824719a364efe9133f4910458a7e56f2c72133",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "meta_C2.json",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/meta_C2.json",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\meta_C2.json",
+      "bytes": 110084,
+      "server_sha256": "124ca1cfe41c989232b404528d5f5f78d0bc77ca0f66deb5b6c6812089b055c8",
+      "local_sha256": "124ca1cfe41c989232b404528d5f5f78d0bc77ca0f66deb5b6c6812089b055c8",
+      "match": true
+    },
+    {
+      "category": "out_r3_full_output",
+      "basename": "train_manifest_C2.json",
+      "server_path": "/home/shoon/cts_e1_s5/exe59_m3b_20261115/out_r3_full/train_manifest_C2.json",
+      "local_path": "D:\\AI\\cts_step3_local\\exe59_m3b\\train_manifest_C2.json",
+      "bytes": 232101,
+      "server_sha256": "4ec191dac29f4502a885450f555220ca4b32bac587e8479911b7cd40c1f3fbc9",
+      "local_sha256": "4ec191dac29f4502a885450f555220ca4b32bac587e8479911b7cd40c1f3fbc9",
+      "match": true
+    }
+  ],
+  "gpu_claims_exe59_rows": [
+    "| 2026-11-15T14:13:22+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | E_cut/E_full + C1 shard0 + C2 train/latents (smoke+full) | tmux:s5_exe40 | ACTIVE |",
+    "| 2026-11-15T14:13:22+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | C1 shard1 (smoke standby + full) | tmux:s5_exe40 | ACTIVE |",
+    "| 2026-11-15T14:13:22+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | C1 shard2 (smoke standby + full) | tmux:s5_exe40 | ACTIVE |",
+    "| 2026-11-15T22:58:44+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 5 (GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a) | full completed (rc=0) | tmux:s5_exe40 | RELEASED |",
+    "| 2026-11-15T22:58:44+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 6 (GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c) | full completed (rc=0) | tmux:s5_exe40 | RELEASED |",
+    "| 2026-11-15T22:58:44+09:00 | AG | EXE-261115-59 (M3b stage_r3) | GPU 7 (GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b) | full completed (rc=0) | tmux:s5_exe40 | RELEASED |"
+  ]
+}

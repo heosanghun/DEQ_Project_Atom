@@ -1,0 +1,13 @@
+--- shuffled XC47
+  "status": "PASS",
+  "sha256": "4f238c6bc0b438106709f22824829cfbc73c79a0326d3a1ccb9ebf7c6d04354b"
+--- shuffled XC49
+  "status": "PASS",
+  "sha256": "99dfa763211380e3299953ac2875e92369801b87152fbbb11bbf77a33f6577db"
+--- shuffled XC50
+  "status": "PASS",
+  "sha256": "e944e49650d0fa2826f3f4dd90b17c821e83655f95e4c605894ec71418d7608a"
+--- grades 7
+  "status": "PASS",
+  "sha256": "7724526f69288cf2a3c9aef8b22afda9d05af61aaa2716d64b7436359044d326",
+  "grader_source_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13"

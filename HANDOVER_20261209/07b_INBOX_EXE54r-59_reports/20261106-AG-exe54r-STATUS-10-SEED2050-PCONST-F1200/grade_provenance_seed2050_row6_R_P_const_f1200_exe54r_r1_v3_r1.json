@@ -1,0 +1,24 @@
+{
+  "grader_wrapper": "codex_grade_local_exe54r_v3_r1.py",
+  "grader_wrapper_sha256": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "argv": [
+    "C:\\Python313\\python.exe",
+    "-B",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-10-SEED2050-PCONST-F1200\\codex_grade_local_exe54r_v3_r1.py",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-10-SEED2050-PCONST-F1200\\grade_spec_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-10-SEED2050-PCONST-F1200\\grade_out_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json"
+  ],
+  "start_time_utc": "2026-11-06T18:03:36.386882+00:00",
+  "end_time_utc": "2026-11-06T18:03:57.551377+00:00",
+  "elapsed_seconds": 21.16,
+  "returncode": 0,
+  "grade_spec_file": "grade_spec_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json",
+  "grade_spec_sha256": "551dd2a704394aa6160603a8599519fc228b2a2dea3acc730fa05030880cfc72",
+  "grade_out_file": "grade_out_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json",
+  "grade_out_sha256": "f49909b8d0c19f0e8631b51b59c0b706e2571e16158082e19171830676e0143d",
+  "grade_timeouts_sidecar_file": "grade_out_row6_R_P_const_seed2050_f1200_exe54r_r1_v3_r1.json.timeouts.json",
+  "grade_timeouts_sidecar_sha256": "41d9d1d4431c151d366165e511c9237b43e03eca025e9c0724e74d9e4242ef81",
+  "grade_log_file": "grade_seed2050_row6_R_P_const_f1200_exe54r_r1_v3_r1.log",
+  "grade_log_sha256": "dd7262d51d6f07eb1a8f54c94ab66eb2c1c411877e3679227f0d280c3da5771d"
+}

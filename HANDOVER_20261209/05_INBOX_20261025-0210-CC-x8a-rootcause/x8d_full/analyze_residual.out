@@ -1,0 +1,4 @@
+X8D47 k 2 alpha 0.25 g0 0.25 | rho_1 mean 0.14171 rho_last mean 0.13553 | r_output min/median/max 0.43369 0.50872 0.59738 below 1e-2: 0 | precision fp32_trainables_bf16_frozen_v1
+X8D49 k 2 alpha 0.25 g0 0.25 | rho_1 mean 0.14169 rho_last mean 0.13551 | r_output min/median/max 0.43368 0.50866 0.59728 below 1e-2: 0 | precision fp32_trainables_bf16_frozen_v1
+X8D50 k 2 alpha 0.25 g0 0.25 | rho_1 mean 0.1417 rho_last mean 0.13553 | r_output min/median/max 0.43369 0.50873 0.5974 below 1e-2: 0 | precision fp32_trainables_bf16_frozen_v1
+X8D0 k 2 alpha 0.25 g0 0.25 | rho_1 mean 0.00043 rho_last mean 0.0004 | r_output min/median/max 0.0013 0.00149 0.00179 below 1e-2: 600 | precision fp32_trainables_bf16_frozen_v1

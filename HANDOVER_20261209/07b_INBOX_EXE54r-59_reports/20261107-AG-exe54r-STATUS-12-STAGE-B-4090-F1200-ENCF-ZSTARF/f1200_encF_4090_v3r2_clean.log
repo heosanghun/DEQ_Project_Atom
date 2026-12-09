@@ -1,0 +1,59 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+C:\Users\Sims\AppData\Roaming\Python\Python313\site-packages\transformers\models\gemma4\modeling_gemma4.py:1102: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  base ** (torch.arange(0, dim, 2, dtype=torch.int64).to(device=device, dtype=torch.float) / dim)
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0000.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0001.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0002.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0003.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0004.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0005.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0006.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0007.pt items 25
+[200/1200]
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0008.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0009.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0010.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0011.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0012.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0013.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0014.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0015.pt items 25
+[400/1200]
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0016.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0017.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0018.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0019.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0020.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0021.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0022.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0023.pt items 25
+[600/1200]
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0024.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0025.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0026.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0027.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0028.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0029.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0030.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0031.pt items 25
+[800/1200]
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0032.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0033.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0034.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0035.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0036.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0037.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0038.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0039.pt items 25
+[1000/1200]
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0040.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0041.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0042.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0043.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0044.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0045.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0046.pt items 25
+[PART] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt.part0047.pt items 25
+[1200/1200]
+[SAVE] D:\AI\cts_step3_local\exe54r_stage_b_4090\f1200_bf16_clean\encF.pt items 1200 scale 2.513243087120274 stretched 759

@@ -1,0 +1,20 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 617/2076 [00:00<00:00, 6160.24it/s]Loading weights:  59%|█████▉    | 1234/2076 [00:02<00:01, 515.08it/s]Loading weights:  73%|███████▎  | 1507/2076 [00:02<00:01, 546.33it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 811.73it/s]
+/tmp/cts_x_stage/g2v9_gen.py:52: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  print(f"[BRIDGE-LOADED] layers {ck['layers']} cond {a.cond} gates {[round(float(torch.tanh(ad.gate)),3) for ad in br.adapters.values()]}", flush=True)
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[BRIDGE-LOADED] layers [10, 20, 30, 40] cond shuffled gates [-0.001, -0.016, 0.043, 0.036]
+[50/600] 874s
+[100/600] 1665s
+[150/600] 2487s
+[200/600] 3296s
+[250/600] 4200s
+[300/600] 5078s
+[350/600] 5946s
+[400/600] 6764s
+[450/600] 7707s
+[500/600] 8669s
+[550/600] 9662s
+[600/600] 10500s
+[DONE] results_s7/p6r/g2v9x8b/genB1_X8B49.jsonl rows_new 600 sha ea729c6710fdab85

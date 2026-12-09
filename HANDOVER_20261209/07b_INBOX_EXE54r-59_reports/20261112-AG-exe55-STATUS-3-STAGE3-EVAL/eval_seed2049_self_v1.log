@@ -1,0 +1,8 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+[CTS] Offloaded vision/audio encoders (meta), loaded language_model to CUDA
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=50/600 mean_tok=382.56 vram_alloc_gb=13.988 vram_res_gb=14.385
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=100/600 mean_tok=358.71 vram_alloc_gb=13.988 vram_res_gb=14.516
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=150/600 mean_tok=370.71 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=200/600 mean_tok=371.12 vram_alloc_gb=13.988 vram_res_gb=14.084
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=250/600 mean_tok=369.17 vram_alloc_gb=13.988 vram_res_gb=15.32
+[EVAL-ROW-PROGRESS] policy=self_v1 row=row2_R_E_matched idx=300/600 mean_tok=371.26 vram_alloc_gb=13.988 vram_res_gb=15.305

@@ -1,0 +1,7 @@
+# verify_artifacts.py (SHA 4064a1965a48e8cd87bd99f6fc63ec48d0b8973fdb9b7c5e7fe4a60e05b0a7f8) on server, CPU, 2026-10-25 13:0x KST
+selftest: Ran 7 tests in 0.010s OK
+generation X8D47 matched: {"status":"PASS","rows":600,"sha256":"783c476b271185e252cb732059ea937472d94bb4003e59c31dd76c335e0b302c"} rc=0
+generation X8D49 matched: {"status":"PASS","rows":600,"sha256":"2380aeb88753e37890c794450278763fa564fbe4b69697d33df74649a64b71c2"} rc=0
+generation X8D50 matched: {"status":"PASS","rows":600,"sha256":"257fdabc5cb0f67b44e65eaedea384dc47802770baf3534cdc99b814f4f73337"} rc=0
+grades (--grader scripts/g2v5_s0_grade.py, as in HANDOFF example): ValueError: locked grader source mismatch (g2v5_s0_grade.py SHA 56ab79106bdbc99a6fceaa2e89af8823fe9a57005e29857848e204ff2aecd95f)
+grades (--grader scripts/s5_eval_grader_v2.py): PASS; counts C_fmt [77,94,213] X8D47 [100,117,274] X8D49 [100,111,283] X8D50 [97,110,282]; sha256 be7730d43dc2f7ed3d11d71ab0995ac7822526edcdd4bbe113144d04e96d2e1d; grader_source_sha256 90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13

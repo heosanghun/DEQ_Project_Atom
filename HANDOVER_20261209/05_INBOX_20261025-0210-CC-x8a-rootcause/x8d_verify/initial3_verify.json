@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "three saved initial DEQ states; does not prove full runtime determinism",
+  "seeds": [
+    2047,
+    2049,
+    2050
+  ],
+  "same_keys_dtype_shape_values": true,
+  "tensors": 436,
+  "hashes": {
+    "/tmp/cts_x8d0/deq_initial2047.pt": "02a70021166b1059b907f1b90b103289b93246b79f20d9552f8618cb28c29aa9",
+    "/tmp/cts_x8d0/deq_initial2049.pt": "fa206b0335051b0d673e11dba503cb8581167e18b85d7ddec89c3fb0d6758f1a",
+    "/tmp/cts_x8d0_extra/deq_initial2050.pt": "a59034f416925f9f78cc67a910880cc1f3c4219a6348cd8a8d6bb1bd2528caa3"
+  }
+}

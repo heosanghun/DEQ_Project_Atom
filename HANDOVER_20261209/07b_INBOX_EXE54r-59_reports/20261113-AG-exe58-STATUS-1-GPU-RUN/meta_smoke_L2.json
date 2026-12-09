@@ -1,0 +1,36 @@
+{
+ "condition": "L2",
+ "k_unroll": 1,
+ "n_items": 5,
+ "n_trainable_keys": 436,
+ "n_nonfinite": 0,
+ "r_last_median": 0.09058138728141785,
+ "r_last_max": 0.09372785687446594,
+ "deq_state_sha256": "4718777de70be69fcafe19b8d61977b9d048b133e7b5c8f8f714ad3c6726d4ea",
+ "enc31_sha256": "576cb980a61fd711ea393fc0cf525230fcbcbc1d49843a46a0be1efee39e369d",
+ "backbone_sha256": "f2119bbe5c0ad914ee00c34e9109674d15de07c5e028e288ab05b88dd448d1f9",
+ "out_sha256": "20e54cef53a3113087dccb3ed3330f9b8d681d8d70d44476cf5a5db95f43c938",
+ "script_sha256": "a217e84874c0254ce921228948381740eeff48691130ed1b51b20998dbce12b0",
+ "per_item": {
+  "14": {
+   "r_last": 0.0926593691110611,
+   "finite": true
+  },
+  "29": {
+   "r_last": 0.09058138728141785,
+   "finite": true
+  },
+  "30": {
+   "r_last": 0.09372785687446594,
+   "finite": true
+  },
+  "31": {
+   "r_last": 0.08857642114162445,
+   "finite": true
+  },
+  "41": {
+   "r_last": 0.09024375677108765,
+   "finite": true
+  }
+ }
+}

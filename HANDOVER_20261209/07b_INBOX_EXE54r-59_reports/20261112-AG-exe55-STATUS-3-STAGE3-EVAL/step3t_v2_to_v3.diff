@@ -1,0 +1,285 @@
+--- step3t_rgate_gradckpt_eval_memfix_exe55_v2.py
++++ step3t_rgate_gradckpt_eval_memfix_exe55_v3.py
+@@ -2831,6 +2831,7 @@
+             row7_q0_exact = None
+ 
+         row_outputs_summary = {}
++        resumed_rows_overlap_verification = {}
+         reused_pure_binding_verification = None
+         # Optional reuse of Step 3 row1_pure artifacts (`DECISION-CC-STEP3S-DRAFT-REV1-20261031.md` §5 & `DECISION-CC-STEP3S-PREP-FIXES-20261031.md` §1.7)
+         if (
+@@ -3013,11 +3014,59 @@
+             elif bridge is not None:
+                 bridge.detach()
+ 
++            prior_gen_records = []
++            prior_nll_records = []
++            copy_prefix_count = 0
++            overlap_start_idx = 0
++            overlap_end_idx = 0
++            overlap_verified_count = 0
++            prior_run_id_str = getattr(args, "resume_prior_run_id", "").strip()
++            overlap_req = max(20, int(getattr(args, "resume_overlap_verify", 20)))
++            if prior_run_id_str:
++                prior_sfx = f"_{prior_run_id_str}"
++                prior_gen_p = out_dir / f"gen_{row_name}_seed{args.seed}_{args.prompt_mode}{prior_sfx}.jsonl"
++                prior_nll_p = out_dir / f"nll_{row_name}_seed{args.seed}_{args.prompt_mode}{prior_sfx}.jsonl"
++                if prior_gen_p.exists() and prior_nll_p.exists():
++                    raw_g = [ln for ln in prior_gen_p.read_text(encoding="utf-8").splitlines() if ln.strip()]
++                    raw_n = [ln for ln in prior_nll_p.read_text(encoding="utf-8").splitlines() if ln.strip()]
++                    k_prior = min(len(raw_g), len(raw_n))
++                    if k_prior >= overlap_req:
++                        for idx_p in range(k_prior):
++                            og = json.loads(raw_g[idx_p])
++                            on = json.loads(raw_n[idx_p])
++                            if int(og["id"]) != int(dev_order[idx_p]) or int(on["id"]) != int(dev_order[idx_p]):
++                                raise ValueError(
++                                    f"Prior resume file id mismatch at idx {idx_p}: gen={og.get('id')}, nll={on.get('id')}, expected={dev_order[idx_p]}"
++                                )
++                            prior_gen_records.append((og, raw_g[idx_p]))
++                            prior_nll_records.append((on, raw_n[idx_p]))
++                        copy_prefix_count = k_prior - overlap_req
++                        overlap_start_idx = copy_prefix_count
++                        overlap_end_idx = k_prior
++
+             token_lengths = []
+             eos_stop_count = 0
+             try:
+                 with torch.inference_mode(), gen_path.open("x", encoding="utf-8", newline="\n") as fg, nll_path.open("x", encoding="utf-8", newline="\n") as fn:
+                     for item_idx, q in enumerate(dev_order):
++                        if item_idx < copy_prefix_count:
++                            og, raw_g_line = prior_gen_records[item_idx]
++                            on, raw_n_line = prior_nll_records[item_idx]
++                            fn.write(raw_n_line + "\n")
++                            fg.write(raw_g_line + "\n")
++                            token_lengths.append(int(og["tokens"]))
++                            if og.get("stop_id") is not None:
++                                eos_stop_count += 1
++                            if (item_idx + 1) % 50 == 0 or (item_idx + 1) == copy_prefix_count:
++                                fn.flush()
++                                fg.flush()
++                                print(
++                                    f"[EVAL-ROW-PROGRESS] policy={args.target_policy} row={row_name} idx={item_idx + 1}/{len(dev_order)} "
++                                    f"mean_tok={sum(token_lengths)/len(token_lengths):.2f} copied_from={prior_run_id_str}",
++                                    flush=True,
++                                )
++                            continue
++
+                         item = prepared[q]
+                         dq = donors[q]
+                         if not attach_bridge or latent_mode == "none":
+@@ -3051,7 +3100,10 @@
+                         else:
+                             raise ValueError(f"Unknown latent_mode: {latent_mode}")
+ 
+-                        # 1. Conditional NLL
++                        # 1. Conditional NLL (WAKE-CC-to-AG-EXE55-STAGE3-OOM-20261111.md §2.2: synchronize & empty_cache before NLL)
++                        if dev.type == "cuda":
++                            torch.cuda.synchronize()
++                            torch.cuda.empty_cache()
+                         if not item.get("eligible", True):
+                             nll_decomp = {
+                                 "eligible": False,
+@@ -3069,18 +3121,26 @@
+                                 return_dict=True,
+                                 **({"per_layer_inputs": pli} if pli is not None else {}),
+                             )
++                            last_h = out_lm.last_hidden_state
++                            out_lm = pli = None
++                            if dev.type == "cuda":
++                                torch.cuda.synchronize()
++                                torch.cuda.empty_cache()
+                             if not is_train993_pure_gen and args.target_policy in ("solution_v1_eos", "self_v1"):
+                                 assert sol1 is not None
+                                 sol_nll = sol1.compute_solution_and_eos_nll(
+                                     head,
+-                                    out_lm.last_hidden_state,
++                                    last_h,
+                                     ids_t,
+                                     item["solution_positions"],
+                                     item["final_boxed_positions_in_solution"],
+                                     item["eos_position"],
+                                     softcap=softcap,
+                                 )
+-                                ids_t = pli = out_lm = None
++                                ids_t = last_h = None
++                                if dev.type == "cuda":
++                                    torch.cuda.synchronize()
++                                    torch.cuda.empty_cache()
+                                 item_ao2 = prepared_ao2[q]
+                                 ids_ao2 = torch.tensor(item_ao2["input_ids"], device=dev, dtype=torch.long).unsqueeze(0)
+                                 pli_ao2 = lm.get_per_layer_inputs(ids_ao2, None) if hasattr(lm, "get_per_layer_inputs") else None
+@@ -3090,10 +3150,15 @@
+                                     return_dict=True,
+                                     **({"per_layer_inputs": pli_ao2} if pli_ao2 is not None else {}),
+                                 )
++                                last_h_ao2 = out_ao2.last_hidden_state
++                                out_ao2 = pli_ao2 = None
++                                if dev.type == "cuda":
++                                    torch.cuda.synchronize()
++                                    torch.cuda.empty_cache()
+                                 ao2_nll = ao2.compute_answer_and_eos_nll(
+-                                    head, out_ao2.last_hidden_state, ids_ao2, item_ao2["box_positions"], item_ao2["eos_position"], softcap=softcap
++                                    head, last_h_ao2, ids_ao2, item_ao2["box_positions"], item_ao2["eos_position"], softcap=softcap
+                                 )
+-                                ids_ao2 = pli_ao2 = out_ao2 = None
++                                ids_ao2 = last_h_ao2 = None
+                                 nll_decomp = {
+                                     "final_logit_softcapping": softcap,
+                                     "solution_plus_eos": sol_nll["solution_plus_eos"],
+@@ -3111,28 +3176,30 @@
+                                 }
+                             else:
+                                 nll_decomp = ao2.compute_answer_and_eos_nll(
+-                                    head, out_lm.last_hidden_state, ids_t, item["box_positions"], item["eos_position"], softcap=softcap
++                                    head, last_h, ids_t, item["box_positions"], item["eos_position"], softcap=softcap
+                                 )
+-                                ids_t = pli = out_lm = None
++                                ids_t = last_h = None
+                             tok_contract_val = evidence_token_contract(item)
+                             ao2_contract_val = evidence_ao2_token_contract(prepared_ao2[q])
+-                        if dev.type == "cuda" and torch.cuda.memory_reserved() > 16_500_000_000:
++                        if dev.type == "cuda":
++                            torch.cuda.synchronize()
+                             torch.cuda.empty_cache()
++                        nll_rec_obj = {
++                            "id": q,
++                            "row": row_name,
++                            "seed": int(args.seed),
++                            "prompt_mode": args.prompt_mode,
++                            "target_policy": args.target_policy,
++                            "latent_donor": donor_used,
++                            "r_ckpt_sha256": r_ckpt_sha,
++                            "p_ckpt_sha256": p_ckpt_sha,
++                            "token_contract": tok_contract_val,
++                            "answer_only_v2_token_contract": ao2_contract_val,
++                            "nll": nll_decomp,
++                        }
+                         fn.write(
+                             json.dumps(
+-                                {
+-                                    "id": q,
+-                                    "row": row_name,
+-                                    "seed": int(args.seed),
+-                                    "prompt_mode": args.prompt_mode,
+-                                    "target_policy": args.target_policy,
+-                                    "latent_donor": donor_used,
+-                                    "r_ckpt_sha256": r_ckpt_sha,
+-                                    "p_ckpt_sha256": p_ckpt_sha,
+-                                    "token_contract": tok_contract_val,
+-                                    "answer_only_v2_token_contract": ao2_contract_val,
+-                                    "nll": nll_decomp,
+-                                },
++                                nll_rec_obj,
+                                 ensure_ascii=False,
+                             )
+                             + "\n"
+@@ -3144,33 +3211,77 @@
+                         gen_ids = greedy_generate_ids(
+                             lm, head, emb, prompt_ids, max_new=int(args.max_new_tokens), softcap=softcap, ao2_mod=ao2
+                         )
+-                        if dev.type == "cuda" and torch.cuda.memory_reserved() > 16_500_000_000:
++                        if dev.type == "cuda":
++                            torch.cuda.synchronize()
+                             torch.cuda.empty_cache()
+                         gen_txt = tok.decode(gen_ids, skip_special_tokens=True).strip()
+                         stop_id = gen_ids[-1] if gen_ids[-1] in EOS_STOP_IDS else None
+                         token_lengths.append(len(gen_ids))
+                         if stop_id is not None:
+                             eos_stop_count += 1
++                        gen_rec_obj = {
++                            "id": q,
++                            "seed": int(args.seed),
++                            "row": row_name,
++                            "prompt_mode": args.prompt_mode,
++                            "target_policy": args.target_policy,
++                            "latent_id": donor_used,
++                            "prompt_ids_sha256": item["prefix_ids_sha256"],
++                            "generated_token_ids": gen_ids,
++                            "generation": gen_txt,
++                            "tokens": len(gen_ids),
++                            "stop_id": stop_id,
++                        }
+                         fg.write(
+                             json.dumps(
+-                                {
+-                                    "id": q,
+-                                    "seed": int(args.seed),
+-                                    "row": row_name,
+-                                    "prompt_mode": args.prompt_mode,
+-                                    "target_policy": args.target_policy,
+-                                    "latent_id": donor_used,
+-                                    "prompt_ids_sha256": item["prefix_ids_sha256"],
+-                                    "generated_token_ids": gen_ids,
+-                                    "generation": gen_txt,
+-                                    "tokens": len(gen_ids),
+-                                    "stop_id": stop_id,
+-                                },
++                                gen_rec_obj,
+                                 ensure_ascii=False,
+                             )
+                             + "\n"
+                         )
+                         fg.flush()
++                        if overlap_start_idx <= item_idx < overlap_end_idx:
++                            prior_g_obj = prior_gen_records[item_idx][0]
++                            prior_n_obj = prior_nll_records[item_idx][0]
++                            if (
++                                int(gen_rec_obj["id"]) != int(prior_g_obj["id"])
++                                or gen_rec_obj["generated_token_ids"] != prior_g_obj["generated_token_ids"]
++                                or gen_rec_obj["generation"] != prior_g_obj["generation"]
++                                or nll_rec_obj["nll"] != prior_n_obj["nll"]
++                            ):
++                                raise RuntimeError(
++                                    f"Overlap determinism verification failed at idx={item_idx} id={q} against {prior_run_id_str}"
++                                )
++                            overlap_verified_count += 1
++                            if item_idx + 1 == overlap_end_idx:
++                                ov_summary = {
++                                    "row": row_name,
++                                    "seed": int(args.seed),
++                                    "prior_run_id": prior_run_id_str,
++                                    "prior_gen_jsonl": prior_gen_p.name,
++                                    "prior_gen_sha256": sha256_file(prior_gen_p),
++                                    "prior_nll_jsonl": prior_nll_p.name,
++                                    "prior_nll_sha256": sha256_file(prior_nll_p),
++                                    "prior_completed_items": overlap_end_idx,
++                                    "copied_prefix_items": copy_prefix_count,
++                                    "overlap_regenerated_and_verified_items": overlap_verified_count,
++                                    "overlap_idx_start": overlap_start_idx,
++                                    "overlap_idx_end_inclusive": overlap_end_idx - 1,
++                                    "overlap_first_id": int(dev_order[overlap_start_idx]),
++                                    "overlap_last_id": int(dev_order[overlap_end_idx - 1]),
++                                    "id_match_count": overlap_verified_count,
++                                    "generated_token_ids_match_count": overlap_verified_count,
++                                    "generation_match_count": overlap_verified_count,
++                                    "nll_match_count": overlap_verified_count,
++                                    "diff_count": 0,
++                                }
++                                resumed_rows_overlap_verification[row_name] = ov_summary
++                                print(
++                                    f"[EVAL-RESUME-OVERLAP-VERIFIED] row={row_name} seed={args.seed} prior_run_id={prior_run_id_str} "
++                                    f"prior_completed={overlap_end_idx} copied_prefix={copy_prefix_count} "
++                                    f"overlap_verified={overlap_verified_count} idx_range=[{overlap_start_idx},{overlap_end_idx - 1}] diff_count=0",
++                                    flush=True,
++                                )
+                         if (item_idx + 1) % 50 == 0 or (item_idx + 1) == len(dev_order):
+                             v_alloc = round(torch.cuda.memory_allocated() / (1024**3), 3) if dev.type == "cuda" else 0.0
+                             v_res = round(torch.cuda.memory_reserved() / (1024**3), 3) if dev.type == "cuda" else 0.0
+@@ -3274,6 +3385,7 @@
+             "start_time": start_time,
+             "end_time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+             "elapsed_seconds": round(time.time() - t0, 2),
++            "resumed_rows_overlap_verification": resumed_rows_overlap_verification,
+             "rows": row_outputs_summary,
+             "rows_summary": row_outputs_summary,
+         }
+@@ -3320,6 +3432,8 @@
+     ap.add_argument("--eval_pure", action="store_true", help="Include Row 1 pure generation & NLL when --rows=auto or step3s_auto")
+     ap.add_argument("--rows", default="auto", help="Row selection: auto, all, seed_rows, step3s_auto, row1_pure, or comma-separated row names")
+     ap.add_argument("--run_id", default="", help="Optional run_id suffix for restarting interrupted eval_rows without deleting files")
++    ap.add_argument("--resume_prior_run_id", default="", help="Optional prior run_id to resume partial row with >=20 overlapping rows verification")
++    ap.add_argument("--resume_overlap_verify", type=int, default=20, help="Number of overlapping items (>=20) to regenerate and verify on resume")
+     ap.add_argument("--seed", type=int, default=2047)
+     ap.add_argument("--steps", type=int, default=1500)
+     ap.add_argument("--lr", type=float, default=3e-4)

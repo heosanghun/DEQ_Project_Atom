@@ -1,0 +1,7 @@
+cd /home/shoon/cts_e1_s5/results_s7/cc_archive_20261106/exe54r_stage_b_stage
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7B-STAGE-B-V5-RESUME-WATCH-FIX/exe54r_stage_b_server_v5_auto.sh exe54r_stage_b_server_v5_auto.sh
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7B-STAGE-B-V5-RESUME-WATCH-FIX/merge_and_manifest_f1200_server_v4.py merge_and_manifest_f1200_server_v4.py
+put D:/AI/CTS_file/INBOX/20261106-AG-exe54r-STATUS-7B-STAGE-B-V5-RESUME-WATCH-FIX/SHA256SUMS_stage_b_v5_auto.txt SHA256SUMS_stage_b_v5_auto.txt
+ls -l exe54r_stage_b_server_v5_auto.sh
+ls -l merge_and_manifest_f1200_server_v4.py
+ls -l SHA256SUMS_stage_b_v5_auto.txt

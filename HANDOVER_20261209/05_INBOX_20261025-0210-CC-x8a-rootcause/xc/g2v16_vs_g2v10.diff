@@ -1,0 +1,91 @@
+--- ../server_src/tmp/cts_x_stage/g2v10_train.py	2026-10-20 08:43:38.000000000 +0900
++++ g2v16_contrast_train.py	2026-10-26 00:04:22.554371200 +0900
+@@ -1,6 +1,11 @@
+ #!/usr/bin/env python3
+ # -*- coding: utf-8 -*-
+-"""scripts/g2v10_train.py - X5 bridge training with STYLE-MATCHED targets + answer-span weighting (CC 2026-10-20, rev2).
++"""g2v16_contrast_train.py (CC 2026-10-26) = g2v10_train.py (48b71ffb...) + ONE added term, the latent-content contrast:
++  for each answer-bearing sample, a second forward with a donor latent Z[d] (d != q, uniform over training items, own RNG stream)
++  on the SAME tokens; loss += contrast_lambda * relu(contrast_margin - (ansCE_donor - ansCE_matched)) / batch_size,
++  ansCE = mean CE over the \boxed{gold} span. contrast_lambda=0 reproduces g2v10 exactly (no second forward).
++Original docstring follows.
++scripts/g2v10_train.py - X5 bridge training with STYLE-MATCHED targets + answer-span weighting (CC 2026-10-20, rev2).
+ Plan: shared/proposals/X_INTERFACE_PLAN_20261019.md ("X5 설계" + 10/20 정정). Same mechanism as X3-min rev2 (g2v9_xattn.LatentXAttnBridge,
+ frozen pure Gemma). Differences from g2v9_train.py:
+   * targets are the pure model's OWN C-fmt generations on the training items (--targets jsonl: id, generation, tokens, stop_id),
+@@ -86,6 +91,8 @@
+     ap.add_argument("--answer_weight", type=float, default=5.0); ap.add_argument("--seed", type=int, default=2047)
+     ap.add_argument("--gen_budget", type=int, default=480, help="target (generated-token) length limit so the answer fits eval max_new_tokens=512")
+     ap.add_argument("--max_seq_len", type=int, default=1536); ap.add_argument("--device", default="cuda:0")
++    ap.add_argument("--contrast_lambda", type=float, default=0.0); ap.add_argument("--contrast_margin", type=float, default=1.0)
++    ap.add_argument("--max_items", type=int, default=0, help="smoke only: limit training items")
+     a = ap.parse_args()
+     torch.manual_seed(a.seed); rng = np.random.default_rng(a.seed)
+     dev = torch.device(a.device)
+@@ -145,6 +152,8 @@
+         s_ans = [False] * len(ids_pre) + [True] * len(ids_box) + [False] * len(ids_post)
+         T[q] = (s_ids, s_w, s_ans)
+     items = [q for q in items_all if q in T]
++    if a.max_items: items = items[: a.max_items]
++    drng = np.random.default_rng(a.seed + 7919)  # donor stream, independent of the original RNG so lambda=0 is unchanged
+     zd = torch.load(a.zfile, map_location="cpu")
+     Z = {q: extract_tensor(zd, q).float().reshape(64, 2560) for q in items}
+     print(f"[DATA] items {len(items)} of {len(items_all)} | targets rows dup {n_dup} empty {n_empty} missing {n_missing} | {C} | answer_weight {a.answer_weight} gen_budget {a.gen_budget}", flush=True)
+@@ -163,6 +172,7 @@
+     print(f"[BRIDGE] layers {layers} of {n_layers}, params {br.n_params():,}, center norm/slot {float(br.center.norm(dim=-1).mean()):.1f}", flush=True)
+     tel, ptr, n_drop, n_ldrop, n_updates, n_seq_trunc, n_ans_cut, t0 = [], 0, 0, 0, 0, 0, 0, time.time()
+     contrib_ids, n_visits = set(), 0
++    c_sum, c_n, gap_sum, c_active = 0.0, 0, 0.0, 0
+     for step in range(a.max_steps):
+         opt.zero_grad(set_to_none=True); bl = 0.0; ans_sum = 0.0; ans_n = 0; any_grad = False
+         for _ in range(a.batch_size):
+@@ -195,6 +205,21 @@
+             loss = (ce[sup] * w[sup]).sum() / w[sup].sum() / a.batch_size  # R1: only supervised positions enter the scalar
+             if not bool(torch.isfinite(loss)):
+                 raise RuntimeError(f"non-finite weighted loss at step {step} item {q}")
++            if a.contrast_lambda > 0 and not ldrop and bool(am.any()):
++                d = q
++                while d == q:
++                    d = items[int(drng.integers(len(items)))]
++                br.set_latent(Z[d].to(dev))
++                out_d = lm(inputs_embeds=emb(x), return_dict=True, **({"per_layer_inputs": pli} if pli is not None else {}))
++                lg_d = head(out_d.last_hidden_state[:, :-1, :]).float()
++                ce_d = F.cross_entropy(lg_d.reshape(-1, lg_d.size(-1)), x[:, 1:].reshape(-1), reduction="none")
++                gap = ce_d[am].mean() - ce[am].mean()
++                l_c = a.contrast_lambda * F.relu(a.contrast_margin - gap) / a.batch_size
++                if not bool(torch.isfinite(l_c)):
++                    raise RuntimeError(f"non-finite contrast loss at step {step} item {q}")
++                loss = loss + l_c
++                c_sum += float(l_c.detach()) * a.batch_size; c_n += 1; gap_sum += float(gap.detach()); c_active += int(float(gap.detach()) < a.contrast_margin)
++                br.set_latent(Z[q].to(dev))
+             if loss.requires_grad:
+                 loss.backward(); any_grad = True; contrib_ids.add(q)
+             bl += float(loss.detach())
+@@ -203,14 +228,16 @@
+         if any_grad:
+             torch.nn.utils.clip_grad_norm_(br.adapters.parameters(), 1.0); opt.step(); n_updates += 1
+         bl_ans = ans_sum / ans_n if ans_n else float("nan")
+-        tel.append({"step": step, "loss": bl, "ans_ce": bl_ans, "ans_n": ans_n})
++        tel.append({"step": step, "loss": bl, "ans_ce": bl_ans, "ans_n": ans_n, "contrast_loss_mean": c_sum / c_n if c_n else None, "gap_mean": gap_sum / c_n if c_n else None, "hinge_active": c_active, "contrast_n": c_n})
++        step_gap = gap_sum / c_n if c_n else float("nan"); c_sum, c_n, gap_sum, c_active = 0.0, 0, 0.0, 0
+         if step % 50 == 0 or step == a.max_steps - 1:
+             gates = [round(float(torch.tanh(ad.gate)), 3) for ad in br.adapters.values()]
+-            print(f"[Step {step:4d}] loss {bl:.4f} ans_ce {bl_ans:.4f} (n {ans_n}) gates {gates} ({time.time()-t0:.0f}s)", flush=True)
++            mem = torch.cuda.max_memory_allocated(dev) / 2**30 if dev.type == "cuda" else 0.0
++            print(f"[Step {step:4d}] loss {bl:.4f} ans_ce {bl_ans:.4f} (n {ans_n}) gap {step_gap:.4f} gates {gates} maxmem {mem:.1f}GiB ({time.time()-t0:.0f}s)", flush=True)
+     br.set_latent(None); br.detach()
+     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+     torch.save({"bridge_state": br.state_dict(), "layers": layers, "k_latent": 64, "d_model": 2560, "zfile": a.zfile, "seed": a.seed, "steps": a.max_steps,
+-                "targets": a.targets, "answer_weight": a.answer_weight, "gen_budget": a.gen_budget}, a.out)
++                "targets": a.targets, "answer_weight": a.answer_weight, "gen_budget": a.gen_budget, "contrast_lambda": a.contrast_lambda, "contrast_margin": a.contrast_margin, "experiment": "XC"}, a.out)
+     ans_vals = [t["ans_ce"] for t in tel[-200:] if t["ans_n"]]
+     json.dump({"zfile": a.zfile, "zfile_sha256": sha256(a.zfile), "targets": a.targets, "targets_sha256": sha256(a.targets), "items": a.items, "items_sha256": sha256(a.items),
+                "dev_order": a.dev_order, "dev_order_sha256": sha256(a.dev_order), "tokenizer": getattr(tok, "name_or_path", str(type(tok).__name__)), "eos_token_id": eos,
+@@ -219,6 +246,7 @@
+                "answer_span_policy": "pre/box/post tokenised separately and concatenated (exact span)",
+                "n_items_trained": len(items), "n_items_listed": len(items_all), "targets_dup_rows": n_dup, "targets_empty_rows": n_empty, "targets_missing_ids": n_missing,
+                "target_counts": C, "targets_rows": n_rows, "count_policy": "dup/empty counted on raw rows; first row of an id is the only candidate", "n_updates": n_updates, "n_sample_visits": n_visits, "n_seq_truncated": n_seq_trunc, "n_samples_skipped_answer_or_eos_cut": n_ans_cut, "n_unique_ids_contributing_grad": len(contrib_ids),
++               "contrast_lambda": a.contrast_lambda, "contrast_margin": a.contrast_margin, "max_items": a.max_items, "base_trainer": "g2v10_train.py 48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f",
+                "layers": layers, "params": br.n_params(), "final_loss_last200": float(np.mean([t["loss"] for t in tel[-200:]])),
+                "final_ans_ce_last200": float(np.mean(ans_vals)) if ans_vals else None, "telemetry": tel}, open(a.manifest, "w"), indent=1)
+     print(f"[SAVE] {a.out} ({os.path.getsize(a.out):,} bytes) updates {n_updates} seq_trunc {n_seq_trunc} skipped {n_ans_cut}", flush=True)

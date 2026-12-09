@@ -1,0 +1,109 @@
+{
+  "collected_at_utc": "2026-11-08T08:12:56.610913+00:00",
+  "child_pid": 2972,
+  "argv": [
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-11-ROW1-PURE-F1200\\step3_rgate_gradckpt_eval_memfix_exe54r_v4.py",
+    "--mode",
+    "eval_rows",
+    "--target_policy",
+    "solution_v1_eos",
+    "--seed",
+    "2047",
+    "--prompt_mode",
+    "full",
+    "--eval_phase",
+    "generation_only",
+    "--rows",
+    "row1_pure",
+    "--source_root",
+    "D:\\AI\\cts_step3_local\\source_root",
+    "--work_dir",
+    "D:\\AI\\cts_step3_local\\out_step3s\\arm_b_sol1\\work",
+    "--eval_out_dir",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-11-ROW1-PURE-F1200",
+    "--eval_ids_json",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-1-STAGE-A-F-EXTRACT\\F_ids.json",
+    "--data",
+    "D:\\AI\\cts_step3_local\\source_root\\data\\stage2\\math_train_prompts_5000.jsonl",
+    "--gpu_claims_path",
+    "D:\\AI\\cts_step3_local\\GPU_CLAIMS_local.md",
+    "--host_profile",
+    "local4090",
+    "--device",
+    "cuda:0",
+    "--run_id",
+    "f1200_exe54r_r1"
+  ],
+  "sitecustomize_loaded": false,
+  "usercustomize_loaded": false,
+  "sys_flags": {
+    "debug": 0,
+    "inspect": 0,
+    "interactive": 0,
+    "optimize": 0,
+    "dont_write_bytecode": 1,
+    "no_user_site": 0,
+    "no_site": 0,
+    "ignore_environment": 0,
+    "verbose": 0,
+    "bytes_warning": 0,
+    "quiet": 0,
+    "hash_randomization": 1,
+    "isolated": 0,
+    "utf8_mode": 1,
+    "safe_path": 0,
+    "int_max_str_digits": 4300
+  },
+  "site_status": {
+    "sitecustomize_loaded": false,
+    "usercustomize_loaded": false,
+    "enable_user_site": true,
+    "user_site": "C:\\Users\\Sims\\AppData\\Roaming\\Python\\Python313\\site-packages",
+    "pythonpath_env": ""
+  },
+  "p_core_pin_info": {
+    "pinned": true,
+    "affinity_mask": "0xFFFF",
+    "priority_class": "HIGH_PRIORITY_CLASS",
+    "set_priority_rc": 1,
+    "set_affinity_rc": 1
+  },
+  "oom_and_memory_config": {
+    "gradient_checkpointing_enabled": false,
+    "gradient_checkpointing_detail": null,
+    "cuda_per_process_memory_fraction": null,
+    "pytorch_cuda_alloc_conf": "expandable_segments:True",
+    "module_params_sha256_mode": "chunked_cpu_16777216_elems_zero_gpu_copy_if_contiguous",
+    "explicit_microbatch_and_post_loop_cleanup": true
+  },
+  "runtime_loaded_modules": {
+    "answer_only_v2": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\answer_only_v2.py",
+      "module_sha256": "90f21335d1b7e158ade1ce001961ce94ef2c7d36d40b921be960a6a414ae7458"
+    },
+    "cts.model.gemma_loader": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\cts\\model\\gemma_loader.py",
+      "module_sha256": "161d73a4b73bd6db342737c28ac3594d4352a103d6d07306c0b45e7734026609"
+    },
+    "g2v3_m3_eval_latents_v2": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_eval_latents_v2.py",
+      "module_sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+    },
+    "g2v3_m3_full_train": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v3_m3_full_train.py",
+      "module_sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+    },
+    "g2v9_xattn": {
+      "module_file": "D:\\AI\\cts_step3_local\\source_root\\scripts\\g2v9_xattn.py",
+      "module_sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+    },
+    "p0_diag": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261030-AG-exe52-local\\p0_x8d47_unmeasured_diag.py",
+      "module_sha256": "27be2b7983cf264ab876df742d0d990ee4f49e86ffee33b86fdd0bcd044124cc"
+    },
+    "solution_v1": {
+      "module_file": "D:\\AI\\CTS_file\\INBOX\\20261101-AG-step3s-STATUS-2-SEED2047-ARMB-EVAL\\solution_v1.py",
+      "module_sha256": "5e1980978d6ed03952dd1ae1a91766b9badddffdcb9ce0a5e5542453d0792bf1"
+    }
+  }
+}

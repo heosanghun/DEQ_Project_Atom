@@ -1,0 +1,4 @@
+get /home/shoon/cts_e1_s5/results_s7/exe54r_canonical_grade_f1200_r1/grade_out_10rows_f1200_exe54r_server_linux_v1.json "D:/AI/CTS_file/INBOX/20261109-AG-exe54r-STATUS-14-STAGE-C-FINAL-CANONICAL-GRADING/grade_out_10rows_f1200_exe54r_server_linux_v1.json"
+get /home/shoon/cts_e1_s5/results_s7/exe54r_canonical_grade_f1200_r1/grade_out_10rows_f1200_exe54r_server_linux_v1.json.timeouts.json "D:/AI/CTS_file/INBOX/20261109-AG-exe54r-STATUS-14-STAGE-C-FINAL-CANONICAL-GRADING/grade_out_10rows_f1200_exe54r_server_linux_v1.json.timeouts.json"
+get /home/shoon/cts_e1_s5/results_s7/exe54r_canonical_grade_f1200_r1/grade_10rows_f1200_exe54r_server_linux_v1.log "D:/AI/CTS_file/INBOX/20261109-AG-exe54r-STATUS-14-STAGE-C-FINAL-CANONICAL-GRADING/grade_10rows_f1200_exe54r_server_linux_v1.log"
+get /home/shoon/cts_e1_s5/results_s7/exe54r_canonical_grade_f1200_r1/server_SHA256SUMS.txt "D:/AI/CTS_file/INBOX/20261109-AG-exe54r-STATUS-14-STAGE-C-FINAL-CANONICAL-GRADING/server_SHA256SUMS.txt"

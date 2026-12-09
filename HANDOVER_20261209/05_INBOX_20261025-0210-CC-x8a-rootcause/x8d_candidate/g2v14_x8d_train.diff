@@ -1,0 +1,81 @@
+--- g2v13_x8c_train.py	2026-10-25 08:52:51.789595000 +0900
++++ g2v14_x8d_train.py	2026-10-25 08:52:51.861693000 +0900
+@@ -1,6 +1,9 @@
+ #!/usr/bin/env python3
+ # -*- coding: utf-8 -*-
+-"""Controlled X8C candidate. Explicit repair_mode baseline/S/T; no auto-run.
++"""X8-D candidate (CC 2026-10-25): X8C trainer + frozen reader. --bridge_init loads a trained bridge (e.g. oracle bridge_X5O47.pt)
++and --freeze_bridge excludes all bridge parameters from the optimizer, so only the DEQ (FP32 LoRA/routing/gamma) is trained
++under the chosen read objective (use --repair_mode T for answer-span CE). Original X8C candidate text follows.
++Controlled X8C candidate. Explicit repair_mode baseline/S/T; no auto-run.
+ Base recipe: joint training of the CTS DEQ (trainable LoRA/routing/gamma, as in M3) with the
+ cross-attention latent bridge under the X5 readout objective (CC 2026-10-23). Plan: shared/proposals/X8_READABLE_LATENT_DEQ_20261021.md §1-2, §7.
+ 
+@@ -60,9 +63,11 @@
+     ap.add_argument("--max_seq_len", type=int, default=1536); ap.add_argument("--seed", type=int, default=2047); ap.add_argument("--device", default="cuda:0")
+     ap.add_argument("--max_items", type=int, default=0, help="smoke: limit items"); ap.add_argument("--target_mode", choices=["style", "mask_prefix", "answer_only"], default="style"); ap.add_argument("--spectral_policy", choices=["legacy", "per_step"], default="legacy"); ap.add_argument("--probe_every", type=int, default=25)
+     ap.add_argument("--repair_mode", choices=["baseline", "S", "T"], required=True)
++    ap.add_argument("--bridge_init", default="", help="X8-D: path of a trained bridge checkpoint to load (bridge_state incl. center)")
++    ap.add_argument("--freeze_bridge", action="store_true", help="X8-D: train DEQ only; bridge params excluded from optimizer")
+     a = ap.parse_args()
+     repair_contract = validate_contract(a)
+-    own_sources = {name: sha256(os.path.join(os.path.dirname(os.path.abspath(__file__)), name)) for name in ("g2v13_x8c_train.py", "x8c_objectives.py", "x8b_runtime.py")}
++    own_sources = {name: sha256(os.path.join(os.path.dirname(os.path.abspath(__file__)), name)) for name in ("g2v14_x8d_train.py", "x8c_objectives.py", "x8b_runtime.py")}
+     reserve_outputs([a.out_bridge, a.out_deq, a.manifest])
+     torch.manual_seed(a.seed); rng = np.random.default_rng(a.seed); dev = torch.device(a.device)
+     j = json.load(open(a.items)); items_all = [int(x) for x in (j["indices"] if isinstance(j, dict) else j)]
+@@ -139,9 +144,23 @@
+     br = LatentXAttnBridge(layers).to(dev).float()
+     with torch.no_grad():
+         br.center.copy_(torch.stack([Z0[q] for q in items]).mean(0).to(dev))
+-    br.attach(lm); br.train(); bb.train()
++    bridge_init_sha = None
++    if a.bridge_init:
++        ckb = torch.load(a.bridge_init, map_location="cpu")
++        assert [int(x) for x in ckb["layers"]] == layers, ("bridge_init layers differ", ckb["layers"], layers)
++        br.load_state_dict(ckb["bridge_state"], strict=True); br.to(dev).float(); bridge_init_sha = sha256(a.bridge_init)
++        print(f"[BRIDGE-INIT] {a.bridge_init} sha {bridge_init_sha[:12]} gates {[round(float(torch.tanh(ad.gate)), 3) for ad in br.adapters.values()]} center norm/slot {float(br.center.norm(dim=-1).mean()):.1f}", flush=True)
++    if a.freeze_bridge:
++        for p in br.parameters(): p.requires_grad_(False)
++        br.eval()
++    else:
++        br.train()
++    br.attach(lm); bb.train()
+     if a.spectral_policy == "per_step": freeze_spectral_updates(bb)
+-    opt = torch.optim.AdamW([{"params": br.adapters.parameters(), "lr": a.lr, "weight_decay": 0.01}, {"params": deq_params, "lr": a.lr_deq, "weight_decay": 0.001}])
++    groups = ([] if a.freeze_bridge else [{"params": br.adapters.parameters(), "lr": a.lr, "weight_decay": 0.01}]) + [{"params": deq_params, "lr": a.lr_deq, "weight_decay": 0.001}]
++    opt = torch.optim.AdamW(groups)
++    clip_params = ([] if a.freeze_bridge else list(br.adapters.parameters())) + deq_params
++    print(f"[X8D] bridge_init {bool(a.bridge_init)} freeze_bridge {a.freeze_bridge} optimizer_groups {len(groups)} clip_params {len(clip_params)}", flush=True)
+     print(f"[BRIDGE] layers {layers}, params {br.n_params():,}, center norm/slot {float(br.center.norm(dim=-1).mean()):.1f}", flush=True)
+     tel, ptr, n_updates, n_visits, n_skip, contrib, t0 = [], 0, 0, 0, 0, set(), time.time()
+     update_telemetry = []
+@@ -178,7 +197,7 @@
+             bl += float(loss.detach()); bl_fp += float(l_fp.detach()) / a.batch_size
+             if bool(am.any()): ans_sum += float(ce.detach()[am].mean()); ans_n += 1
+         if any_grad:
+-            torch.nn.utils.clip_grad_norm_(list(br.adapters.parameters()) + deq_params, 1.0); opt.step(); n_updates += 1
++            torch.nn.utils.clip_grad_norm_(clip_params, 1.0); opt.step(); n_updates += 1
+         if probing:
+             check_optimizer_precision(opt, deq_params)
+             update_telemetry.append({"step": step, "task_gradient": task_probe, "updates": update_summary(bb, before)})
+@@ -190,8 +209,8 @@
+         if torch.cuda.is_available(): torch.cuda.empty_cache()
+     br.set_latent(None); br.detach()
+     if a.spectral_policy == "per_step": refresh_spectral_once(bb)
+-    save_new({"bridge_state": br.state_dict(), "layers": layers, "k_latent": 64, "d_model": 2560, "zfile": a.zstar, "seed": a.seed, "steps": a.max_steps, "x8a": False, "experiment": "X8C-" + a.repair_mode, "repair_contract": repair_contract, "own_sources": own_sources, "precision_policy": PRECISION_POLICY, "spectral_policy": a.spectral_policy, "target_mode": a.target_mode}, a.out_bridge)
+-    save_new({"state_dict": {k: v.detach().cpu() for k, v in bb.state_dict().items() if any(t in k for t in TRAINABLE_KEYS)}, "k_unroll": a.k_unroll, "alpha": a.alpha, "g0": a.g0, "seed": a.seed, "steps": a.max_steps, "precision_policy": PRECISION_POLICY, "spectral_policy": a.spectral_policy, "experiment": "X8C-" + a.repair_mode, "repair_contract": repair_contract, "own_sources": own_sources}, a.out_deq)
++    save_new({"bridge_state": br.state_dict(), "layers": layers, "k_latent": 64, "d_model": 2560, "zfile": a.zstar, "seed": a.seed, "steps": a.max_steps, "x8a": False, "experiment": "X8D-" + a.repair_mode, "bridge_init": a.bridge_init, "bridge_init_sha256": bridge_init_sha, "freeze_bridge": a.freeze_bridge, "repair_contract": repair_contract, "own_sources": own_sources, "precision_policy": PRECISION_POLICY, "spectral_policy": a.spectral_policy, "target_mode": a.target_mode}, a.out_bridge)
++    save_new({"state_dict": {k: v.detach().cpu() for k, v in bb.state_dict().items() if any(t in k for t in TRAINABLE_KEYS)}, "k_unroll": a.k_unroll, "alpha": a.alpha, "g0": a.g0, "seed": a.seed, "steps": a.max_steps, "precision_policy": PRECISION_POLICY, "spectral_policy": a.spectral_policy, "experiment": "X8D-" + a.repair_mode, "bridge_init": a.bridge_init, "bridge_init_sha256": bridge_init_sha, "freeze_bridge": a.freeze_bridge, "repair_contract": repair_contract, "own_sources": own_sources}, a.out_deq)
+     json.dump({"items": a.items, "zstar": a.zstar, "zstar_sha256": sha256(a.zstar), "zsrc": a.zsrc, "zsrc_sha256": sha256(a.zsrc), "targets": a.targets, "targets_sha256": sha256(a.targets),
+                "backbone_ckpt": a.backbone_ckpt, "backbone_sha256": sha256(a.backbone_ckpt), "seed": a.seed, "steps": a.max_steps, "batch_size": a.batch_size, "lr": a.lr, "lr_deq": a.lr_deq,
+                "k_unroll": a.k_unroll, "alpha": a.alpha, "g0": a.g0, "lambda_fp": a.lambda_fp, "answer_weight": a.answer_weight, "gen_budget": a.gen_budget, "layers": layers,
+@@ -199,7 +218,7 @@
+                "n_updates": n_updates, "n_sample_visits": n_visits, "n_samples_skipped": n_skip, "n_unique_ids_contributing_grad": len(contrib),
+                "final_loss_last200": float(np.mean([t["loss"] for t in tel[-200:]])), "final_ans_ce_last200": float(np.nanmean([t["ans_ce"] for t in tel[-200:]])),
+                "final_lfp_last200": float(np.mean([t["l_fp"] for t in tel[-200:]])), "final_res_last200": float(np.mean([t["res_mean"] for t in tel[-200:] if t["res_mean"] is not None])),
+-               "telemetry": tel, "repair_contract": repair_contract, "own_sources": own_sources, "precision_policy": PRECISION_POLICY, "spectral_policy": a.spectral_policy, "target_mode": a.target_mode, "update_telemetry": update_telemetry, "sources": SOURCE_OBSERVED, "torch_version": torch.__version__}, open(a.manifest, "x"), indent=1)
++               "telemetry": tel, "bridge_init": a.bridge_init, "bridge_init_sha256": bridge_init_sha, "freeze_bridge": a.freeze_bridge, "repair_contract": repair_contract, "own_sources": own_sources, "precision_policy": PRECISION_POLICY, "spectral_policy": a.spectral_policy, "target_mode": a.target_mode, "update_telemetry": update_telemetry, "sources": SOURCE_OBSERVED, "torch_version": torch.__version__}, open(a.manifest, "x"), indent=1)
+     print(f"[SAVE] {a.out_bridge} {a.out_deq} updates {n_updates} skipped {n_skip}", flush=True)
+ 
+ 

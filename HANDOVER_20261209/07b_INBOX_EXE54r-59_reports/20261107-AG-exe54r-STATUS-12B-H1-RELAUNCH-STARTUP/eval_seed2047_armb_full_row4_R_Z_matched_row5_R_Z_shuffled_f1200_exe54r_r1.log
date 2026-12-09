@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\AI\CTS_file\INBOX\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\step3_rgate_gradckpt_eval_memfix_exe54r_v4_r1.py", line 3892, in <module>
+    main()
+    ~~~~^^
+  File "D:\AI\CTS_file\INBOX\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\step3_rgate_gradckpt_eval_memfix_exe54r_v4_r1.py", line 3888, in main
+    run_server_eval_rows(args)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\AI\CTS_file\INBOX\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\step3_rgate_gradckpt_eval_memfix_exe54r_v4_r1.py", line 2868, in run_server_eval_rows
+    runtime_meta_start = collect_explicit_runtime_meta({
+        "g2v9_xattn": real_xattn,
+    ...<2 lines>...
+        "p0_diag": diag_mod,
+    })
+  File "D:\AI\CTS_file\INBOX\20261107-AG-exe54r-STATUS-13-STAGE-C-H1-6ROWS-4090\step3_rgate_gradckpt_eval_memfix_exe54r_v4_r1.py", line 664, in collect_explicit_runtime_meta
+    raise RuntimeError(f"Forbidden sitecustomize/usercustomize loaded: site={site_loaded}, user={user_loaded}")
+RuntimeError: Forbidden sitecustomize/usercustomize loaded: site=True, user=False

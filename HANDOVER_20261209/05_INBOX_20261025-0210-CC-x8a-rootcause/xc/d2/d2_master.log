@@ -1,0 +1,23 @@
+=== D2-XC47 start 2026-10-26 08:07:26 launcher_sha de632f46be574a1f093690cbb0752b171b9d8592354c717d23017aba5b838c43 ===
+1216fad996cbbfcfd0728b1701b680bcc11df44478b68e8359ac91797bfc76d9  /tmp/cts_d2_stage/d2_fixed_prefix_nll.py
+b229c06a4b77d45e6a1e921120b52266a38b29332425b3da492703db6503849b  /tmp/cts_d2_stage/d2_helpers.py
+6efa1351c7c470aca06cd0426ef8cad37c60650ef953bc4b3a8ae7e3f47ea17b  /tmp/cts_xc/bridge_XC47.pt
+005e622d50ec5efdfa309a6dd8e4663880194f9c10e13c276573e636050aee8a  results_s7/g2v2/zstar_zsrcinj_train1000.pt
+d43613d6b640b965c9c8a3d6ad422d7a8492fe0b0c2eed9a379064495c200433  results_s7/g2v2/zstar_zsrcinj_dev600.pt
+fa8c909db87a6a1df3d347e274cb6cdb061a04da938aa1cde67269ac467b5e01  results_s7/p6r/g2v6s1/gen_C.jsonl
+0c026ea2d7e863d3035a7918cec23dd83206794db7ea2c092ed3aa97c62fad69  results_s7/p6r/g2v9x5base/gen_Ctrain.jsonl
+[CHECK] GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a mem=13 apps=0
+[CHECK] GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c mem=13 apps=0
+[D2-XC47-train-own] rc=0 08:08:44 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_train200_own.jsonl
+[D2-XC47-dev-own] rc=0 08:08:45 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_dev200_own.jsonl
+[D2-XC47-dev-empty] rc=0 08:09:31 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_dev200_empty.jsonl
+[D2-XC47-train-empty] rc=0 08:09:33 [D2-DONE] /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_train200_empty.jsonl
+87388e2b34411ba21e7420487b4c7f6170fe0f71fb9365d3a3c3d7947126b042  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_dev200_empty.jsonl
+b905c6f78d1a32aef7d414556e3c4595f87341f91830446dd3ff9a4bddd25221  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_dev200_own.jsonl
+c9ef023d5c1e9eeabdbfe8013a8f72f7a6d1da67ad07e06f2becc998b95f5e04  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_train200_empty.jsonl
+051853dcb7be10ae64df6c8d1b7b2a921fb128c5cabf850949afc0aa88173a64  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_train200_own.jsonl
+989327522198ea4a922dcabfa79e81289aedcd67d6bdc0cbe91100c833973d73  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_dev200_empty.summary.json
+79d3307884edf6d81072cca85fc2e531ad622451f78640a18620ad9ee2708e2d  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_dev200_own.summary.json
+80ceae912718b83f5a51dcdd7a0ec5f80eb524d71f1392100875c565d5c5333d  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_train200_empty.summary.json
+58643c698b61077da24dbcd392f434abd2844c21369da2a546219cd09b553acf  /home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/d2_xc/d2_XC47_train200_own.summary.json
+=== D2-XC47 end 2026-10-26 08:09:33 ===

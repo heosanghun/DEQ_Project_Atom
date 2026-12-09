@@ -1,0 +1,128 @@
+{
+ "T1/T3 Z matched - pure | strict": [
+  2.5,
+  -0.0556,
+  5.1111,
+  5.1111
+ ],
+ "T1/T3 Z matched - pure | lenient": [
+  1.1667,
+  -1.4444,
+  3.8333,
+  3.8333
+ ],
+ "T1/T3 Z matched - pure | boxed": [
+  12.9444,
+  8.7778,
+  17.0,
+  17.0
+ ],
+ "T2 Z matched - Z shuffled | strict": [
+  -0.1667,
+  -1.9444,
+  1.6667,
+  1.6667
+ ],
+ "T2 Z matched - Z shuffled | lenient": [
+  -0.3889,
+  -2.1667,
+  1.4444,
+  1.4444
+ ],
+ "T2 Z matched - Z shuffled | boxed": [
+  -1.2778,
+  -4.1111,
+  1.6111,
+  1.6111
+ ],
+ "T4 Z matched - E matched | strict": [
+  0.4444,
+  -1.0,
+  1.9444,
+  1.9444
+ ],
+ "T4 Z matched - E matched | lenient": [
+  0.1111,
+  -1.4444,
+  1.7222,
+  1.7222
+ ],
+ "T4 Z matched - E matched | boxed": [
+  0.6111,
+  -1.7222,
+  2.9444,
+  2.9444
+ ],
+ "Z matched - P_const | strict": [
+  -2.4444,
+  -4.3889,
+  -0.5,
+  -0.5
+ ],
+ "Z matched - P_const | lenient": [
+  -2.7222,
+  -4.7222,
+  -0.7778,
+  -0.7222
+ ],
+ "Z matched - P_const | boxed": [
+  2.3889,
+  -0.5,
+  5.2222,
+  5.2778
+ ],
+ "E matched - E shuffled | strict": [
+  -0.0,
+  -1.7222,
+  1.6667,
+  1.6667
+ ],
+ "E matched - E shuffled | lenient": [
+  0.1111,
+  -1.6667,
+  1.8889,
+  1.8889
+ ],
+ "E matched - E shuffled | boxed": [
+  -3.1111,
+  -5.8889,
+  -0.3889,
+  -0.3889
+ ],
+ "E matched - pure | strict": [
+  2.0556,
+  -0.2222,
+  4.3889,
+  4.3889
+ ],
+ "E matched - pure | lenient": [
+  1.0556,
+  -1.4444,
+  3.5556,
+  3.5556
+ ],
+ "E matched - pure | boxed": [
+  12.3333,
+  8.4444,
+  16.1667,
+  16.1667
+ ],
+ "P_const - pure | strict": [
+  4.9444,
+  2.5556,
+  7.2778,
+  7.3333
+ ],
+ "P_const - pure | lenient": [
+  3.8889,
+  1.5,
+  6.2778,
+  6.2778
+ ],
+ "P_const - pure | boxed": [
+  10.5556,
+  6.6667,
+  14.4444,
+  14.4444
+ ]
+}

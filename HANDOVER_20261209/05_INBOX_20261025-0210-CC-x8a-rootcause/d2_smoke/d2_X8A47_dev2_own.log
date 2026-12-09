@@ -1,0 +1,6 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  26%|██▌       | 538/2076 [00:00<00:00, 5355.83it/s]Loading weights:  52%|█████▏    | 1074/2076 [00:01<00:01, 505.80it/s]Loading weights:  63%|██████▎   | 1313/2076 [00:02<00:01, 503.58it/s]Loading weights:  71%|███████   | 1466/2076 [00:02<00:01, 531.21it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 789.24it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[D2] 1/2 elapsed=0.9s
+[D2] 2/2 elapsed=1.1s
+[D2-DONE] /tmp/cts_d2_smoke/d2_X8A47_dev2_own.jsonl

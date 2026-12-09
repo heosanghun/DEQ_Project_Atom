@@ -1,0 +1,49 @@
+2026-11-09T21:18:09+09:00
+=== GPU_TABLE ===
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, NVIDIA RTX A6000, 30 MiB, 49140 MiB, [N/A]
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, NVIDIA RTX A6000, 19 MiB, 49140 MiB, [N/A]
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, NVIDIA RTX A6000, 19 MiB, 49140 MiB, [N/A]
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, NVIDIA RTX A6000, 19 MiB, 49140 MiB, [N/A]
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, NVIDIA RTX A6000, 32538 MiB, 49140 MiB, 100 %
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, NVIDIA RTX A6000, 32554 MiB, 49140 MiB, 100 %
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, NVIDIA RTX A6000, 32554 MiB, 49140 MiB, 100 %
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, NVIDIA RTX A6000, 32538 MiB, 49140 MiB, 100 %
+=== COMPUTE_APPS ===
+GPU-71be98b0-6b81-9257-c622-97dc97d46480, [N/A], [N/A], [N/A]
+GPU-9410691f-6857-1642-ec7c-7596970e2f48, [N/A], [N/A], [N/A]
+GPU-c81311d8-d210-3857-843e-bb38d24771e1, [N/A], [N/A], [N/A]
+GPU-a9fed959-7113-e747-dac4-a515ac50c160, [N/A], [N/A], [N/A]
+GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 2294896, /home/shoon/HRM_repro/.venv/bin/python3, 32512 MiB
+GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 2294897, /home/shoon/HRM_repro/.venv/bin/python3, 32528 MiB
+GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 2294898, /home/shoon/HRM_repro/.venv/bin/python3, 32528 MiB
+GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 2294899, /home/shoon/HRM_repro/.venv/bin/python3, 32512 MiB
+=== RESET_REQUIRED_CHECK ===
+GPU 00000000:6F:00.0
+    GPU UUID                                           : GPU-71be98b0-6b81-9257-c622-97dc97d46480
+    Minor Number                                       : 0
+GPU 00000000:72:00.0
+    GPU UUID                                           : GPU-9410691f-6857-1642-ec7c-7596970e2f48
+    Minor Number                                       : 1
+GPU 00000000:76:00.0
+    GPU UUID                                           : GPU-c81311d8-d210-3857-843e-bb38d24771e1
+    Minor Number                                       : 2
+GPU 00000000:77:00.0
+    GPU UUID                                           : GPU-a9fed959-7113-e747-dac4-a515ac50c160
+    Minor Number                                       : 3
+GPU 00000000:D1:00.0
+    GPU UUID                                           : GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5
+    Minor Number                                       : 4
+GPU 00000000:D2:00.0
+    GPU UUID                                           : GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a
+    Minor Number                                       : 5
+GPU 00000000:D5:00.0
+    GPU UUID                                           : GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c
+    Minor Number                                       : 6
+GPU 00000000:D6:00.0
+    GPU UUID                                           : GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b
+    Minor Number                                       : 7
+=== TORCH_CUDA_PROBE_GPU1_GPU3 ===
+Probing GPU 1 (GPU-9410691f-6857-1642-ec7c-7596970e2f48):
+bash: line 12: /home/shoon/miniconda3/envs/cts/bin/python: No such file or directory
+Probing GPU 3 (GPU-a9fed959-7113-e747-dac4-a515ac50c160):
+bash: line 12: /home/shoon/miniconda3/envs/cts/bin/python: No such file or directory

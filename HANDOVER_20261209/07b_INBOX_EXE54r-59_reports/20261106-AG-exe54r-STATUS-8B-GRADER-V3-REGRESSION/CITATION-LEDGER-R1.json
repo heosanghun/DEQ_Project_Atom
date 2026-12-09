@@ -1,0 +1,1169 @@
+{
+  "report_file": "STATUS-EXE54R-8B-GRADER-V3R1-REGRESSION-AND-TIMEOUT-LOG.md",
+  "manifest_file": "status8b_v3_r1_regression_manifest.json",
+  "total_citations": 166,
+  "citations": [
+    {
+      "index": 1,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/timeout_seconds_per_comparison",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 2,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 3,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 4,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diff_count_vs_server",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 5,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diff_item_ids_vs_server/0",
+      "raw_value": 1503,
+      "rendered": "1503"
+    },
+    {
+      "index": 6,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/events/0/async_exc_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 7,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/events/0/alive_after_post_join_1s",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 8,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_provenance/grade_out_identical_to_v3",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 9,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 10,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_provenance/returncode",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 11,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_provenance/elapsed_seconds",
+      "raw_value": 80.44,
+      "rendered": "80.44"
+    },
+    {
+      "index": 12,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_provenance/grade_out_identical_to_v3",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 13,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diff_item_ids_vs_server/0",
+      "raw_value": 1503,
+      "rendered": "1503"
+    },
+    {
+      "index": 14,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 15,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/elapsed_seconds",
+      "raw_value": 4.45,
+      "rendered": "4.45"
+    },
+    {
+      "index": 16,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/server_strict_correct",
+      "raw_value": 77,
+      "rendered": "77"
+    },
+    {
+      "index": 17,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/server_lenient_correct",
+      "raw_value": 94,
+      "rendered": "94"
+    },
+    {
+      "index": 18,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/server_boxed_extracted",
+      "raw_value": 213,
+      "rendered": "213"
+    },
+    {
+      "index": 19,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/v3_strict_correct",
+      "raw_value": 77,
+      "rendered": "77"
+    },
+    {
+      "index": 20,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/v3_lenient_correct",
+      "raw_value": 93,
+      "rendered": "93"
+    },
+    {
+      "index": 21,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/v3_boxed_extracted",
+      "raw_value": 213,
+      "rendered": "213"
+    },
+    {
+      "index": 22,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 23,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diff_count_vs_server",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 24,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 25,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/lenient_diff_count_vs_server",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 26,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 27,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 28,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/elapsed_seconds",
+      "raw_value": 4.7,
+      "rendered": "4.70"
+    },
+    {
+      "index": 29,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/server_strict_correct",
+      "raw_value": 43,
+      "rendered": "43"
+    },
+    {
+      "index": 30,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/server_lenient_correct",
+      "raw_value": 45,
+      "rendered": "45"
+    },
+    {
+      "index": 31,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/server_boxed_extracted",
+      "raw_value": 491,
+      "rendered": "491"
+    },
+    {
+      "index": 32,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/v3_strict_correct",
+      "raw_value": 43,
+      "rendered": "43"
+    },
+    {
+      "index": 33,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/v3_lenient_correct",
+      "raw_value": 45,
+      "rendered": "45"
+    },
+    {
+      "index": 34,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/v3_boxed_extracted",
+      "raw_value": 491,
+      "rendered": "491"
+    },
+    {
+      "index": 35,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 36,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 37,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 38,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/lenient_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 39,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O47/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 40,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 41,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/elapsed_seconds",
+      "raw_value": 4.93,
+      "rendered": "4.93"
+    },
+    {
+      "index": 42,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/server_strict_correct",
+      "raw_value": 36,
+      "rendered": "36"
+    },
+    {
+      "index": 43,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/server_lenient_correct",
+      "raw_value": 37,
+      "rendered": "37"
+    },
+    {
+      "index": 44,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/server_boxed_extracted",
+      "raw_value": 474,
+      "rendered": "474"
+    },
+    {
+      "index": 45,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/v3_strict_correct",
+      "raw_value": 36,
+      "rendered": "36"
+    },
+    {
+      "index": 46,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/v3_lenient_correct",
+      "raw_value": 37,
+      "rendered": "37"
+    },
+    {
+      "index": 47,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/v3_boxed_extracted",
+      "raw_value": 474,
+      "rendered": "474"
+    },
+    {
+      "index": 48,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 49,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 50,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 51,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/lenient_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 52,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O47/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 53,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 54,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/elapsed_seconds",
+      "raw_value": 4.99,
+      "rendered": "4.99"
+    },
+    {
+      "index": 55,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/server_strict_correct",
+      "raw_value": 54,
+      "rendered": "54"
+    },
+    {
+      "index": 56,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/server_lenient_correct",
+      "raw_value": 56,
+      "rendered": "56"
+    },
+    {
+      "index": 57,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/server_boxed_extracted",
+      "raw_value": 484,
+      "rendered": "484"
+    },
+    {
+      "index": 58,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/v3_strict_correct",
+      "raw_value": 54,
+      "rendered": "54"
+    },
+    {
+      "index": 59,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/v3_lenient_correct",
+      "raw_value": 56,
+      "rendered": "56"
+    },
+    {
+      "index": 60,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/v3_boxed_extracted",
+      "raw_value": 484,
+      "rendered": "484"
+    },
+    {
+      "index": 61,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 62,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 63,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 64,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/lenient_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 65,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O49/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 66,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 67,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/elapsed_seconds",
+      "raw_value": 5.03,
+      "rendered": "5.03"
+    },
+    {
+      "index": 68,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/server_strict_correct",
+      "raw_value": 54,
+      "rendered": "54"
+    },
+    {
+      "index": 69,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/server_lenient_correct",
+      "raw_value": 54,
+      "rendered": "54"
+    },
+    {
+      "index": 70,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/server_boxed_extracted",
+      "raw_value": 504,
+      "rendered": "504"
+    },
+    {
+      "index": 71,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/v3_strict_correct",
+      "raw_value": 54,
+      "rendered": "54"
+    },
+    {
+      "index": 72,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/v3_lenient_correct",
+      "raw_value": 54,
+      "rendered": "54"
+    },
+    {
+      "index": 73,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/v3_boxed_extracted",
+      "raw_value": 504,
+      "rendered": "504"
+    },
+    {
+      "index": 74,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 75,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 76,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 77,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/lenient_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 78,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O49/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 79,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 80,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/elapsed_seconds",
+      "raw_value": 5.09,
+      "rendered": "5.09"
+    },
+    {
+      "index": 81,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/server_strict_correct",
+      "raw_value": 44,
+      "rendered": "44"
+    },
+    {
+      "index": 82,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/server_lenient_correct",
+      "raw_value": 44,
+      "rendered": "44"
+    },
+    {
+      "index": 83,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/server_boxed_extracted",
+      "raw_value": 517,
+      "rendered": "517"
+    },
+    {
+      "index": 84,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/v3_strict_correct",
+      "raw_value": 44,
+      "rendered": "44"
+    },
+    {
+      "index": 85,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/v3_lenient_correct",
+      "raw_value": 44,
+      "rendered": "44"
+    },
+    {
+      "index": 86,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/v3_boxed_extracted",
+      "raw_value": 517,
+      "rendered": "517"
+    },
+    {
+      "index": 87,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 88,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 89,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 90,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/lenient_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 91,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/X1O50/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 92,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 93,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/elapsed_seconds",
+      "raw_value": 6.33,
+      "rendered": "6.33"
+    },
+    {
+      "index": 94,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/server_strict_correct",
+      "raw_value": 32,
+      "rendered": "32"
+    },
+    {
+      "index": 95,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/server_lenient_correct",
+      "raw_value": 34,
+      "rendered": "34"
+    },
+    {
+      "index": 96,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/server_boxed_extracted",
+      "raw_value": 532,
+      "rendered": "532"
+    },
+    {
+      "index": 97,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/v3_strict_correct",
+      "raw_value": 32,
+      "rendered": "32"
+    },
+    {
+      "index": 98,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/v3_lenient_correct",
+      "raw_value": 34,
+      "rendered": "34"
+    },
+    {
+      "index": 99,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/v3_boxed_extracted",
+      "raw_value": 532,
+      "rendered": "532"
+    },
+    {
+      "index": 100,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/timeout_item_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 101,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 102,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/strict_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 103,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/lenient_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 104,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/shuf_X1O50/boxed_diff_count_vs_server",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 105,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/item_id",
+      "raw_value": 1503,
+      "rendered": "1503"
+    },
+    {
+      "index": 106,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/server_flags/0",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 107,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/server_flags/1",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 108,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/server_flags/2",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 109,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/v3_local_flags/0",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 110,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/v3_local_flags/1",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 111,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/v3_local_flags/2",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 112,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/strict_diff",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 113,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/lenient_diff",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 114,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/boxed_diff",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 115,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/order_index",
+      "raw_value": 213,
+      "rendered": "213"
+    },
+    {
+      "index": 116,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/item_id",
+      "raw_value": 4595,
+      "rendered": "4595"
+    },
+    {
+      "index": 117,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/elapsed_seconds",
+      "raw_value": 5.049,
+      "rendered": "5.049"
+    },
+    {
+      "index": 118,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/timeout_event_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 119,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/events/0/async_exc_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 120,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/events/0/alive_after_post_join_1s",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 121,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/flags/0",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 122,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/flags/1",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 123,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/0/flags/2",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 124,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/order_index",
+      "raw_value": 450,
+      "rendered": "450"
+    },
+    {
+      "index": 125,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/item_id",
+      "raw_value": 3515,
+      "rendered": "3515"
+    },
+    {
+      "index": 126,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/elapsed_seconds",
+      "raw_value": 5.066,
+      "rendered": "5.066"
+    },
+    {
+      "index": 127,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/timeout_event_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 128,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/events/0/async_exc_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 129,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/events/0/alive_after_post_join_1s",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 130,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/flags/0",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 131,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/flags/1",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 132,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/1/flags/2",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 133,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/order_index",
+      "raw_value": 675,
+      "rendered": "675"
+    },
+    {
+      "index": 134,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/item_id",
+      "raw_value": 3444,
+      "rendered": "3444"
+    },
+    {
+      "index": 135,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/elapsed_seconds",
+      "raw_value": 11.129,
+      "rendered": "11.129"
+    },
+    {
+      "index": 136,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/timeout_event_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 137,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/events/0/async_exc_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 138,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/events/0/alive_after_post_join_1s",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 139,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/flags/0",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 140,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/flags/1",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 141,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/2/flags/2",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 142,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/order_index",
+      "raw_value": 1058,
+      "rendered": "1058"
+    },
+    {
+      "index": 143,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/item_id",
+      "raw_value": 4681,
+      "rendered": "4681"
+    },
+    {
+      "index": 144,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/elapsed_seconds",
+      "raw_value": 48.294,
+      "rendered": "48.294"
+    },
+    {
+      "index": 145,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/timeout_event_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 146,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/events/0/async_exc_rc",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 147,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/events/0/alive_after_post_join_1s",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 148,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/flags/0",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 149,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/flags/1",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 150,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/v3_r1_timeouts/labels/row6_R_P_const_seed2047/timed_out_items_detail/3/flags/2",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 151,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/n",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 152,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/timeout_item_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 153,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/strict_correct",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "index": 154,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/strict_pct",
+      "raw_value": 14.25,
+      "rendered": "14.25"
+    },
+    {
+      "index": 155,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/lenient_correct",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "index": 156,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/lenient_pct",
+      "raw_value": 16.25,
+      "rendered": "16.25"
+    },
+    {
+      "index": 157,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/boxed_extracted",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "index": 158,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/full_1200_summary/boxed_pct",
+      "raw_value": 64.67,
+      "rendered": "64.67"
+    },
+    {
+      "index": 159,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/n_non_timeout",
+      "raw_value": 1196,
+      "rendered": "1196"
+    },
+    {
+      "index": 160,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/strict_correct",
+      "raw_value": 171,
+      "rendered": "171"
+    },
+    {
+      "index": 161,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/strict_pct",
+      "raw_value": 14.3,
+      "rendered": "14.30"
+    },
+    {
+      "index": 162,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/lenient_correct",
+      "raw_value": 195,
+      "rendered": "195"
+    },
+    {
+      "index": 163,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/lenient_pct",
+      "raw_value": 16.3,
+      "rendered": "16.30"
+    },
+    {
+      "index": 164,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/boxed_extracted",
+      "raw_value": 776,
+      "rendered": "776"
+    },
+    {
+      "index": 165,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/seed2047_timeout_sidecar/excluding_row_timeouts_summary/boxed_pct",
+      "raw_value": 64.88,
+      "rendered": "64.88"
+    },
+    {
+      "index": 166,
+      "source_file": "status8b_v3_r1_regression_manifest.json",
+      "json_pointer": "/regression/rows/C_fmt/diffs_vs_server_detail/0/item_id",
+      "raw_value": 1503,
+      "rendered": "1503"
+    }
+  ]
+}

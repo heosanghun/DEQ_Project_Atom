@@ -1,0 +1,1985 @@
+{
+  "report_file": "STATUS-EXE54R-5-RUNNER-V3-AND-SERVER-GPU567-BUSY.md",
+  "report_sha256": "b1adcfe71876d930c088d2597c76ea2cbec17baa9783d9288baf9b81c065e87a",
+  "cite_script_file": "cite_exe54r_status5_v3_and_server_stage_b.py",
+  "cite_script_sha256": "564d169f12cf6556aceceb727017a8e3dc4c6f11e5229cd68e369e427817169c",
+  "manifest_file": "status5_v3_and_server_stage_b_manifest.json",
+  "manifest_sha256": "659ea887f51c6033725712d75c40534b07555469ae75d2a7f6f19a4c2c81f1e0",
+  "citations_count": 282,
+  "citations": [
+    {
+      "index": 1,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.selftest_summary.codex_3_defects_now_rejected_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 2,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "total_cases_count",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "index": 3,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_cases_count",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 4,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "extra_v3_negative_cases_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 5,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "selftest_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 6,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.cpu_check1_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 7,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.cpu_check2_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 8,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 9,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 10,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 11,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.memory_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 12,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.memory_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 13,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.compute_apps_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 14,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 15,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 16,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 17,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 18,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.memory_used_mib",
+      "raw_value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 19,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 20,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 21,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 22,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 23,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.selftest_summary.codex_3_defects_now_rejected_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 24,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.v3_runner_lines",
+      "raw_value": 3871,
+      "rendered": "3871"
+    },
+    {
+      "index": 25,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.v3_runner_bytes",
+      "raw_value": 209422,
+      "rendered": "209422"
+    },
+    {
+      "index": 26,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.v3_runner_sha256",
+      "raw_value": "c8e70fff3c452362c7aa949ec7d882cb2b9e4d1d3a5cccd635b7db8516de9fb1",
+      "rendered": "c8e70fff3c452362c7aa949ec7d882cb2b9e4d1d3a5cccd635b7db8516de9fb1"
+    },
+    {
+      "index": 27,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.diff_v2_to_v3_lines",
+      "raw_value": 132,
+      "rendered": "132"
+    },
+    {
+      "index": 28,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.diff_exe53_v2_to_v3_lines",
+      "raw_value": 546,
+      "rendered": "546"
+    },
+    {
+      "index": 29,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_cases_count",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 30,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "extra_v3_negative_cases_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 31,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "total_cases_count",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "index": 32,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_3_defects_now_rejected_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 33,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "selftest_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 34,
+      "file": "stage_c_v3_cpu_check1_dev600.json",
+      "json_path": "n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 35,
+      "file": "stage_c_v3_cpu_check2_f1200.json",
+      "json_path": "n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 36,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "transcript_and_agents_provenance.transcript_steps_count",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 37,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.0",
+      "raw_value": 120314,
+      "rendered": "120314"
+    },
+    {
+      "index": 38,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.1",
+      "raw_value": 120315,
+      "rendered": "120315"
+    },
+    {
+      "index": 39,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.2",
+      "raw_value": 120336,
+      "rendered": "120336"
+    },
+    {
+      "index": 40,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.3",
+      "raw_value": 120337,
+      "rendered": "120337"
+    },
+    {
+      "index": 41,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.4",
+      "raw_value": 120340,
+      "rendered": "120340"
+    },
+    {
+      "index": 42,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.5",
+      "raw_value": 120341,
+      "rendered": "120341"
+    },
+    {
+      "index": 43,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.6",
+      "raw_value": 120353,
+      "rendered": "120353"
+    },
+    {
+      "index": 44,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "step_indices.7",
+      "raw_value": 120355,
+      "rendered": "120355"
+    },
+    {
+      "index": 45,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.completion_step_index",
+      "raw_value": 120337,
+      "rendered": "120337"
+    },
+    {
+      "index": 46,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.parsed_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 47,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.completion_step_index",
+      "raw_value": 120355,
+      "rendered": "120355"
+    },
+    {
+      "index": 48,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.parsed_exit_code",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 49,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "transcript_and_agents_provenance.agents_md_lines",
+      "raw_value": 43,
+      "rendered": "43"
+    },
+    {
+      "index": 50,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "transcript_and_agents_provenance.agents_md_bytes",
+      "raw_value": 6087,
+      "rendered": "6087"
+    },
+    {
+      "index": 51,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "transcript_and_agents_provenance.agents_md_sha256",
+      "raw_value": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1",
+      "rendered": "14afc4dff28fe3da5a1ece9f2ac69a09f47c22918f85c6ecb417b7dae13b7fb1"
+    },
+    {
+      "index": 52,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_stage_b_launcher_v2_sha256",
+      "raw_value": "88e0fd395f984bb8537d8c7ae956c0686aeb7cf15e20d5f3f964937981d7d02e",
+      "rendered": "88e0fd395f984bb8537d8c7ae956c0686aeb7cf15e20d5f3f964937981d7d02e"
+    },
+    {
+      "index": 53,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_linux_canonical_inputs_verified_count",
+      "raw_value": 10,
+      "rendered": "10"
+    },
+    {
+      "index": 54,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_disk_avail_bytes",
+      "raw_value": 96270864384,
+      "rendered": "96270864384"
+    },
+    {
+      "index": 55,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_disk_min_required_bytes",
+      "raw_value": 10737418240,
+      "rendered": "10737418240"
+    },
+    {
+      "index": 56,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 57,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_preflight_failed_gpu_mem_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 58,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_preflight_failed_gpu_apps",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 59,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.v3_runner_lines",
+      "raw_value": 3871,
+      "rendered": "3871"
+    },
+    {
+      "index": 60,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.v3_runner_bytes",
+      "raw_value": 209422,
+      "rendered": "209422"
+    },
+    {
+      "index": 61,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.diff_v2_to_v3_lines",
+      "raw_value": 132,
+      "rendered": "132"
+    },
+    {
+      "index": 62,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "runner_v3.diff_exe53_v2_to_v3_lines",
+      "raw_value": 546,
+      "rendered": "546"
+    },
+    {
+      "index": 63,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "total_cases_count",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "index": 64,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_cases_count",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 65,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "extra_v3_negative_cases_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 66,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_cases_count",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 67,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_accepted_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 68,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_rejected_count",
+      "raw_value": 15,
+      "rendered": "15"
+    },
+    {
+      "index": 69,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_19_none_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 70,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "codex_3_defects_now_rejected_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 71,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "extra_v3_negative_rejected_count",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 72,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "selftest_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 73,
+      "file": "stage_c_v3_cpu_check1_dev600.json",
+      "json_path": "n_items",
+      "raw_value": 600,
+      "rendered": "600"
+    },
+    {
+      "index": 74,
+      "file": "stage_c_v3_cpu_check1_dev600.json",
+      "json_path": "donor_self_matches",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 75,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.cpu_check1_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 76,
+      "file": "stage_c_v3_cpu_check2_f1200.json",
+      "json_path": "n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 77,
+      "file": "stage_c_v3_cpu_check2_f1200.json",
+      "json_path": "donor_self_matches",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 78,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.cpu_check2_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 79,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.0.case_number",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 80,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.0.case",
+      "raw_value": "fixed_F_pure_metadata_accepted",
+      "rendered": "fixed_F_pure_metadata_accepted"
+    },
+    {
+      "index": 81,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.0.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 82,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.0.v3_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 83,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.1.case_number",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 84,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.1.case",
+      "raw_value": "reject_dev_order_sha",
+      "rendered": "reject_dev_order_sha"
+    },
+    {
+      "index": 85,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.1.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 86,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.1.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 87,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.2.case_number",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 88,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.2.case",
+      "raw_value": "reject_dev_order",
+      "rendered": "reject_dev_order"
+    },
+    {
+      "index": 89,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.2.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 90,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.2.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 91,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.3.case_number",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 92,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.3.case",
+      "raw_value": "reject_donor_map_sha256",
+      "rendered": "reject_donor_map_sha256"
+    },
+    {
+      "index": 93,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.3.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 94,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.3.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 95,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.4.case_number",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 96,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.4.case",
+      "raw_value": "reject_prompt_ids_contract_sha256",
+      "rendered": "reject_prompt_ids_contract_sha256"
+    },
+    {
+      "index": 97,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.4.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 98,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.4.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 99,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.5.case_number",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 100,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.5.case",
+      "raw_value": "reject_ordered_prefix_list_sha256",
+      "rendered": "reject_ordered_prefix_list_sha256"
+    },
+    {
+      "index": 101,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.5.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 102,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.5.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 103,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.6.case_number",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 104,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.6.case",
+      "raw_value": "reject_z_raw_q_ids",
+      "rendered": "reject_z_raw_q_ids"
+    },
+    {
+      "index": 105,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.6.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 106,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.6.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 107,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.7.case_number",
+      "raw_value": 8,
+      "rendered": "8"
+    },
+    {
+      "index": 108,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.7.case",
+      "raw_value": "reject_z_has_synthetic_flag",
+      "rendered": "reject_z_has_synthetic_flag"
+    },
+    {
+      "index": 109,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.7.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 110,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.7.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 111,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.8.case_number",
+      "raw_value": 9,
+      "rendered": "9"
+    },
+    {
+      "index": 112,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.8.case",
+      "raw_value": "reject_expected_zstar_latents_sha256",
+      "rendered": "reject_expected_zstar_latents_sha256"
+    },
+    {
+      "index": 113,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.8.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 114,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.8.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 115,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.9.case_number",
+      "raw_value": 10,
+      "rendered": "10"
+    },
+    {
+      "index": 116,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.9.case",
+      "raw_value": "reject_expected_zstar_latents_sha256",
+      "rendered": "reject_expected_zstar_latents_sha256"
+    },
+    {
+      "index": 117,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.9.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 118,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.9.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 119,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.10.case_number",
+      "raw_value": 11,
+      "rendered": "11"
+    },
+    {
+      "index": 120,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.10.case",
+      "raw_value": "no_latent_tensor_work_cpu_metadata_mode",
+      "rendered": "no_latent_tensor_work_cpu_metadata_mode"
+    },
+    {
+      "index": 121,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.10.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 122,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.10.v3_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 123,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.11.case_number",
+      "raw_value": 12,
+      "rendered": "12"
+    },
+    {
+      "index": 124,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.11.case",
+      "raw_value": "DEFECT_arbitrary_expected_SHA_bypasses_fixed_F_contracts",
+      "rendered": "DEFECT_arbitrary_expected_SHA_bypasses_fixed_F_contracts"
+    },
+    {
+      "index": 125,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.11.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 126,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.11.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 127,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.12.case_number",
+      "raw_value": 13,
+      "rendered": "13"
+    },
+    {
+      "index": 128,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.12.case",
+      "raw_value": "post_valid_metadata",
+      "rendered": "post_valid_metadata"
+    },
+    {
+      "index": 129,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.12.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 130,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.12.v3_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 131,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.13.case_number",
+      "raw_value": 14,
+      "rendered": "14"
+    },
+    {
+      "index": 132,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.13.case",
+      "raw_value": "post_reject_latent_id",
+      "rendered": "post_reject_latent_id"
+    },
+    {
+      "index": 133,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.13.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 134,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.13.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 135,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.14.case_number",
+      "raw_value": 15,
+      "rendered": "15"
+    },
+    {
+      "index": 136,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.14.case",
+      "raw_value": "post_reject_seed",
+      "rendered": "post_reject_seed"
+    },
+    {
+      "index": 137,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.14.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 138,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.14.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 139,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.15.case_number",
+      "raw_value": 16,
+      "rendered": "16"
+    },
+    {
+      "index": 140,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.15.case",
+      "raw_value": "post_reject_prompt_ids_sha256",
+      "rendered": "post_reject_prompt_ids_sha256"
+    },
+    {
+      "index": 141,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.15.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 142,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.15.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 143,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.16.case_number",
+      "raw_value": 17,
+      "rendered": "17"
+    },
+    {
+      "index": 144,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.16.case",
+      "raw_value": "DEFECT_post_accepts_wrong_summary_file_SHA",
+      "rendered": "DEFECT_post_accepts_wrong_summary_file_SHA"
+    },
+    {
+      "index": 145,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.16.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 146,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.16.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 147,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.17.case_number",
+      "raw_value": 18,
+      "rendered": "18"
+    },
+    {
+      "index": 148,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.17.case",
+      "raw_value": "DEFECT_post_accepts_wrong_phase_and_prefix_length",
+      "rendered": "DEFECT_post_accepts_wrong_phase_and_prefix_length"
+    },
+    {
+      "index": 149,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.17.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 150,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.17.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 151,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.18.case_number",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 152,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.18.case",
+      "raw_value": "post_without_generation_returns_none",
+      "rendered": "post_without_generation_returns_none"
+    },
+    {
+      "index": 153,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.18.v2_outcome",
+      "raw_value": "none",
+      "rendered": "none"
+    },
+    {
+      "index": 154,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.18.v3_outcome",
+      "raw_value": "none",
+      "rendered": "none"
+    },
+    {
+      "index": 155,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.19.case_number",
+      "raw_value": 20,
+      "rendered": "20"
+    },
+    {
+      "index": 156,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.19.case",
+      "raw_value": "v3_extra_reject_non_F_expected_eval_ids_sha256_with_F_order",
+      "rendered": "v3_extra_reject_non_F_expected_eval_ids_sha256_with_F_order"
+    },
+    {
+      "index": 157,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.19.v2_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 158,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.19.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 159,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.20.case_number",
+      "raw_value": 21,
+      "rendered": "21"
+    },
+    {
+      "index": 160,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.20.case",
+      "raw_value": "v3_extra_reject_empty_prompt_mode_on_registered_F",
+      "rendered": "v3_extra_reject_empty_prompt_mode_on_registered_F"
+    },
+    {
+      "index": 161,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.20.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 162,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.20.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 163,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.21.case_number",
+      "raw_value": 22,
+      "rendered": "22"
+    },
+    {
+      "index": 164,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.21.case",
+      "raw_value": "v3_extra_post_reject_wrong_eval_phase_with_matching_summary_sha",
+      "rendered": "v3_extra_post_reject_wrong_eval_phase_with_matching_summary_sha"
+    },
+    {
+      "index": 165,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.21.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 166,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.21.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 167,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.22.case_number",
+      "raw_value": 23,
+      "rendered": "23"
+    },
+    {
+      "index": 168,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.22.case",
+      "raw_value": "v3_extra_post_reject_wrong_prefix_tokens_len_with_matching_summary_sha_and_phase",
+      "rendered": "v3_extra_post_reject_wrong_prefix_tokens_len_with_matching_summary_sha_and_phase"
+    },
+    {
+      "index": 169,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.22.v2_outcome",
+      "raw_value": "accepted",
+      "rendered": "accepted"
+    },
+    {
+      "index": 170,
+      "file": "v3_codex_19cases_selftest.json",
+      "json_path": "cases.22.v3_outcome",
+      "raw_value": "rejected",
+      "rendered": "rejected"
+    },
+    {
+      "index": 171,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 172,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_uuid",
+      "raw_value": "GPU-71be98b0-6b81-9257-c622-97dc97d46480",
+      "rendered": "GPU-71be98b0-6b81-9257-c622-97dc97d46480"
+    },
+    {
+      "index": 173,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.memory_used_mib",
+      "raw_value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 174,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 175,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 176,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 177,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 178,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_uuid",
+      "raw_value": "GPU-9410691f-6857-1642-ec7c-7596970e2f48",
+      "rendered": "GPU-9410691f-6857-1642-ec7c-7596970e2f48"
+    },
+    {
+      "index": 179,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 180,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 181,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 182,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 183,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 184,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_uuid",
+      "raw_value": "GPU-c81311d8-d210-3857-843e-bb38d24771e1",
+      "rendered": "GPU-c81311d8-d210-3857-843e-bb38d24771e1"
+    },
+    {
+      "index": 185,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 186,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 187,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 188,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 189,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 190,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_uuid",
+      "raw_value": "GPU-a9fed959-7113-e747-dac4-a515ac50c160",
+      "rendered": "GPU-a9fed959-7113-e747-dac4-a515ac50c160"
+    },
+    {
+      "index": 191,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 192,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 193,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 194,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": true,
+      "rendered": "True"
+    },
+    {
+      "index": 195,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.pid",
+      "raw_value": 357229,
+      "rendered": "357229"
+    },
+    {
+      "index": 196,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.gpu_index",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 197,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.gpu_uuid",
+      "raw_value": "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5",
+      "rendered": "GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5"
+    },
+    {
+      "index": 198,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.memory_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 199,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 200,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.compute_apps_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 201,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 202,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.pid",
+      "raw_value": 357230,
+      "rendered": "357230"
+    },
+    {
+      "index": 203,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 204,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_uuid",
+      "raw_value": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a",
+      "rendered": "GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a"
+    },
+    {
+      "index": 205,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.memory_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 206,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 207,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.compute_apps_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 208,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 209,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.pid",
+      "raw_value": 357231,
+      "rendered": "357231"
+    },
+    {
+      "index": 210,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 211,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_uuid",
+      "raw_value": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c",
+      "rendered": "GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c"
+    },
+    {
+      "index": 212,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.memory_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 213,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 214,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.compute_apps_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 215,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 216,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.pid",
+      "raw_value": 357232,
+      "rendered": "357232"
+    },
+    {
+      "index": 217,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 218,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_uuid",
+      "raw_value": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b",
+      "rendered": "GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b"
+    },
+    {
+      "index": 219,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.memory_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 220,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.memory_total_mib",
+      "raw_value": 49140,
+      "rendered": "49140"
+    },
+    {
+      "index": 221,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.compute_apps_count",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 222,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.meets_idle_threshold_lt_1024mib_and_0_apps",
+      "raw_value": false,
+      "rendered": "False"
+    },
+    {
+      "index": 223,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.launch_step_index",
+      "raw_value": 120314,
+      "rendered": "120314"
+    },
+    {
+      "index": 224,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.bg_step_index",
+      "raw_value": 120315,
+      "rendered": "120315"
+    },
+    {
+      "index": 225,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.launch_step_index",
+      "raw_value": 120340,
+      "rendered": "120340"
+    },
+    {
+      "index": 226,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.bg_step_index",
+      "raw_value": 120341,
+      "rendered": "120341"
+    },
+    {
+      "index": 227,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.notify_step_index",
+      "raw_value": 120336,
+      "rendered": "120336"
+    },
+    {
+      "index": 228,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.completion_step_index",
+      "raw_value": 120337,
+      "rendered": "120337"
+    },
+    {
+      "index": 229,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.notify_step_index",
+      "raw_value": 120353,
+      "rendered": "120353"
+    },
+    {
+      "index": 230,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.completion_step_index",
+      "raw_value": 120355,
+      "rendered": "120355"
+    },
+    {
+      "index": 231,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.tool_created_at",
+      "raw_value": "2026-11-06T11:28:37+09:00",
+      "rendered": "2026-11-06T11:28:37+09:00"
+    },
+    {
+      "index": 232,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.tool_created_at",
+      "raw_value": "2026-11-06T11:31:55+09:00",
+      "rendered": "2026-11-06T11:31:55+09:00"
+    },
+    {
+      "index": 233,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.tool_completed_at",
+      "raw_value": "2026-11-06T02:31:15Z",
+      "rendered": "2026-11-06T02:31:15Z"
+    },
+    {
+      "index": 234,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.tool_completed_at",
+      "raw_value": "2026-11-06T02:32:43Z",
+      "rendered": "2026-11-06T02:32:43Z"
+    },
+    {
+      "index": 235,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "e_task_120315.parsed_exit_code",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 236,
+      "file": "transcript_steps_120314_120355_excerpt.json",
+      "json_path": "z_task_120341.parsed_exit_code",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 237,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 238,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 239,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 240,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 241,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 242,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 243,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.gpu_index",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 244,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 245,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 246,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 247,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_hrm_repro_master_pid",
+      "raw_value": 357222,
+      "rendered": "357222"
+    },
+    {
+      "index": 248,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_hrm_repro_elapsed",
+      "raw_value": "7-05:28:24",
+      "rendered": "7-05:28:24"
+    },
+    {
+      "index": 249,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.pid",
+      "raw_value": 357229,
+      "rendered": "357229"
+    },
+    {
+      "index": 250,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.pid",
+      "raw_value": 357230,
+      "rendered": "357230"
+    },
+    {
+      "index": 251,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.pid",
+      "raw_value": 357231,
+      "rendered": "357231"
+    },
+    {
+      "index": 252,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.pid",
+      "raw_value": 357232,
+      "rendered": "357232"
+    },
+    {
+      "index": 253,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.memory_used_mib",
+      "raw_value": 32402,
+      "rendered": "32402"
+    },
+    {
+      "index": 254,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.memory_used_mib",
+      "raw_value": 32418,
+      "rendered": "32418"
+    },
+    {
+      "index": 255,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 256,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 257,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 258,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 259,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.memory_used_mib",
+      "raw_value": 30,
+      "rendered": "30"
+    },
+    {
+      "index": 260,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 261,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 262,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.memory_used_mib",
+      "raw_value": 19,
+      "rendered": "19"
+    },
+    {
+      "index": 263,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.compute_apps_count",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 264,
+      "file": "stage_c_v3_cpu_check2_f1200.json",
+      "json_path": "n_items",
+      "raw_value": 1200,
+      "rendered": "1200"
+    },
+    {
+      "index": 265,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.5.gpu_index",
+      "raw_value": 5,
+      "rendered": "5"
+    },
+    {
+      "index": 266,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.6.gpu_index",
+      "raw_value": 6,
+      "rendered": "6"
+    },
+    {
+      "index": 267,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.7.gpu_index",
+      "raw_value": 7,
+      "rendered": "7"
+    },
+    {
+      "index": 268,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 269,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 270,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 271,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 272,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.selftest_summary.codex_3_defects_now_rejected_count",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 273,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 274,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 275,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 276,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.1.gpu_index",
+      "raw_value": 1,
+      "rendered": "1"
+    },
+    {
+      "index": 277,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.2.gpu_index",
+      "raw_value": 2,
+      "rendered": "2"
+    },
+    {
+      "index": 278,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 279,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.4.gpu_index",
+      "raw_value": 4,
+      "rendered": "4"
+    },
+    {
+      "index": 280,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.0.gpu_index",
+      "raw_value": 0,
+      "rendered": "0"
+    },
+    {
+      "index": 281,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "server_stage_b_and_gpu_diag.server_gpu_table.3.gpu_index",
+      "raw_value": 3,
+      "rendered": "3"
+    },
+    {
+      "index": 282,
+      "file": "status5_v3_and_server_stage_b_manifest.json",
+      "json_path": "cpu_checks_and_selftest.selftest_summary.codex_3_defects_now_rejected_count",
+      "raw_value": 3,
+      "rendered": "3"
+    }
+  ]
+}

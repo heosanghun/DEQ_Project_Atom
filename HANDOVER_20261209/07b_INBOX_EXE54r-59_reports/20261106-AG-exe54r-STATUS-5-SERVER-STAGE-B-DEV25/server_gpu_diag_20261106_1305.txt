@@ -1,0 +1,208 @@
+Command exited with code 0.
+
+Command output:
+===GPUS===
+0, GPU-71be98b0-6b81-9257-c622-97dc97d46480, NVIDIA RTX A6000, 30 MiB, 49140 MiB
+1, GPU-9410691f-6857-1642-ec7c-7596970e2f48, NVIDIA RTX A6000, 19 MiB, 49140 MiB
+2, GPU-c81311d8-d210-3857-843e-bb38d24771e1, NVIDIA RTX A6000, 19 MiB, 49140 MiB
+3, GPU-a9fed959-7113-e747-dac4-a515ac50c160, NVIDIA RTX A6000, 19 MiB, 49140 MiB
+4, GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, NVIDIA RTX A6000, 32402 MiB, 49140 MiB
+5, GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, NVIDIA RTX A6000, 32418 MiB, 49140 MiB
+6, GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, NVIDIA RTX A6000, 32418 MiB, 49140 MiB
+7, GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, NVIDIA RTX A6000, 32402 MiB, 49140 MiB
+===APPS===
+GPU-71be98b0-6b81-9257-c622-97dc97d46480, [N/A], [N/A], [N/A]
+GPU-9410691f-6857-1642-ec7c-7596970e2f48, [N/A], [N/A], [N/A]
+GPU-c81311d8-d210-3857-843e-bb38d24771e1, [N/A], [N/A], [N/A]
+GPU-a9fed959-7113-e747-dac4-a515ac50c160, [N/A], [N/A], [N/A]
+GPU-e27bdb0d-9534-1cb5-ea0e-7d427b1e8fe5, 357229, /home/shoon/HRM_repro/.venv/bin/python3, 32376 MiB
+GPU-84d7eeb0-65e0-a5b1-d7db-d09ef59fe03a, 357230, /home/shoon/HRM_repro/.venv/bin/python3, 32392 MiB
+GPU-f99bbac4-fb7d-cc1f-3edd-3495951ff44c, 357231, /home/shoon/HRM_repro/.venv/bin/python3, 32392 MiB
+GPU-0eb58a21-c10d-3ad0-14c1-9e8b8b1ebf5b, 357232, /home/shoon/HRM_repro/.venv/bin/python3, 32376 MiB
+===PS===
+   1670 root      8-16:53:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+   1807 root      8-16:53:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+   2905 root      8-16:52:45 /usr/local/bin/python3.12 /usr/local/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000
+   4059 nvidia-+  8-16:52:35 /usr/bin/nvidia-persistenced --user nvidia-persistenced --no-persistence-mode --verbose
+ 357222 shoon     7-05:28:24 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/bin/torchrun --nproc-per-node 4 --master-port 29631 pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357229 shoon     7-05:28:22 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357230 shoon     7-05:28:22 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357231 shoon     7-05:28:22 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357232 shoon     7-05:28:22 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357307 shoon     7-05:28:18 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357309 shoon     7-05:28:18 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357311 shoon     7-05:28:18 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357313 shoon     7-05:28:18 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357339 shoon     7-05:28:17 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/wandb/bin/wandb-core --port-filename /tmp/tmpjf1byw68/port-357229.txt --pid 357229
+ 357356 shoon     7-05:28:17 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357365 shoon     7-05:28:17 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357368 shoon     7-05:28:17 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357377 shoon     7-05:28:17 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 357387 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357389 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357391 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357392 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357394 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357397 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357399 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357401 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357403 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357405 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357407 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357409 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357411 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357413 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357415 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357417 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357419 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357421 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357423 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357425 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357427 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357429 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357431 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357433 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357435 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357437 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357439 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357441 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357443 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357445 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357447 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357449 shoon     7-05:28:16 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357229 --read-fd=92 --write-fd=95
+ 357454 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357456 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357458 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357460 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357461 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357464 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357466 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357468 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357470 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357472 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357474 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357476 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357478 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357480 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357482 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357483 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357486 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357488 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357490 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357492 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357493 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357496 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357498 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357500 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357502 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357504 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357506 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357508 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357510 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357512 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357514 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357516 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357231 --read-fd=92 --write-fd=95
+ 357521 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357524 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357526 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357527 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357528 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357530 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357532 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357535 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357537 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357538 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357541 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357542 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357545 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357546 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357549 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357550 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357553 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357555 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357557 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357558 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357561 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357563 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357565 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357566 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357570 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357571 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357573 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357574 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357577 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357579 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357582 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357583 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357586 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357587 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357589 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357590 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357593 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357594 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357598 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357599 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357601 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357602 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357606 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357607 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357610 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357611 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357613 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357615 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357618 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357619 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357621 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357623 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357625 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357627 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357629 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357630 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357633 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357634 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357637 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357640 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357642 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357644 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357232 --read-fd=92 --write-fd=95
+ 357646 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 357649 shoon     7-05:28:15 /home/shoon/HRM_repro/.venv/bin/python3 /home/shoon/HRM_repro/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py --workers=32 --parent=357230 --read-fd=92 --write-fd=95
+ 544622 shoon     6-10:18:13 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 544624 shoon     6-10:18:13 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 544626 shoon     6-10:18:13 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+ 544630 shoon     6-10:18:13 /home/shoon/HRM_repro/.venv/bin/python3 -u pretrain.py data_path=data/arc-aug-1000 +project_name=srv_arc1 +run_name=seed0 +seed=0
+===TMUX===
+s5_exe40:0: bash* (1 panes) [80x24] 
+===ARCHIVE===
+/home/shoon/cts_e1_s5/results_s7/cc_archive_20261025:
+total 44
+drwxrwxr-x 11 shoon shoon 4096 10월 26 08:41 .
+drwxrwxr-x 20 shoon shoon 4096 11월  6 12:55 ..
+drwx------  2 shoon shoon 4096 10월 25 23:59 content_probe
+drwx------  3 shoon shoon 4096 10월 25 22:16 d2_x8d
+drwx------  2 shoon shoon 4096 10월 26 08:09 d2_xc
+drwx------  2 shoon shoon 4096 10월 26 08:29 info_probe
+drwx------  2 shoon shoon 4096 10월 25 23:54 iter_probe
+drwxrwxr-x  2 shoon shoon 4096 10월 25 15:58 x8d0
+drwx------  4 shoon shoon 4096 10월 25 19:50 x8ds_smoke
+drwx------  2 shoon shoon 4096 10월 26 09:25 x8e2_feat
+drwx------  2 shoon shoon 4096 10월 26 08:35 x8e_feat
+
+/home/shoon/cts_e1_s5/results_s7/cc_archive_20261027:
+total 48
+drwxrwxr-x  8 shoon shoon  4096 10월 28 09:41 .
+drwxrwxr-x 20 shoon shoon  4096 11월  6 12:55 ..
+drwx------  2 shoon shoon  4096 10월 27 23:46 enc21
+drwx------  2 shoon shoon  4096 10월 28 09:45 enc21b
+-rw-rw-r--  1 shoon shoon  3263 10월 28 09:34 enc21b_master.log
+-rw-rw-r--  1 shoon shoon 11001 10월 28 09:45 enc21_finalize.log
+drwx------  2 shoon shoon  4096 10월 27 23:34 enc21_smoke
+drwx------  2 shoon shoon  4096 10월 27 23:42 enc21_smoke_233822
+drwx------  2 shoon shoon  4096 10월 28 07:23 enc21_stage
+drwx------  2 shoon shoon  4096 10월 27 23:07 enc_stage1_r2
+
+/home/shoon/cts_e1_s5/results_s7/cc_archive_20261106:
+total 16
+drwxrwxr-x  4 shoon shoon 4096 11월  6 13:04 .
+drwxrwxr-x 20 shoon shoon 4096 11월  6 12:55 ..
+drwx------  2 shoon shoon 4096 11월  6 13:04 exe54r_stage_b_out
+drwxrwxr-x  2 shoon shoon 4096 11월  6 13:02 exe54r_stage_b_stage

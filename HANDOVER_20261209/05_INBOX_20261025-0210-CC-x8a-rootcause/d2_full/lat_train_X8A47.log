@@ -1,0 +1,13 @@
+[BACKBONE-EVIDENCE] loading from: /home/shoon/.cache/huggingface/hub/models--google--gemma-4-e4b/snapshots/58c4d7b5cbe175834bd5cde6fcdbe0cfcf739377
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 504/2076 [00:00<00:00, 5028.52it/s]Loading weights:  49%|████▊     | 1007/2076 [00:01<00:02, 481.61it/s]Loading weights:  59%|█████▉    | 1232/2076 [00:02<00:01, 485.15it/s]Loading weights:  66%|██████▋   | 1377/2076 [00:02<00:01, 477.88it/s]Loading weights:  77%|███████▋  | 1596/2076 [00:02<00:00, 625.48it/s]Loading weights: 100%|██████████| 2076/2076 [00:02<00:00, 753.45it/s]
+[CTS] Offloaded vision/audio encoders, saved ~0.88 GB VRAM
+[100/993]
+[200/993]
+[300/993]
+[400/993]
+[500/993]
+[600/993]
+[700/993]
+[800/993]
+[900/993]
+[SAVE] items 993 missing 0 -> /tmp/cts_d2_full/lat_train_X8A47.pt; res_last mean 0.03533

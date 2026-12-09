@@ -1,0 +1,30 @@
+{
+  "grader_wrapper": "codex_grade_local_exe54r_v3_r1.py",
+  "grader_wrapper_sha256": "8a17142fd554db4ea332250a845d69730899ad6141c077377f9ec04c33f045a5",
+  "v2_to_v3_r1_diff_file": "codex_grade_local_v2_to_v3_r1.diff",
+  "v2_to_v3_r1_diff_sha256": "8a1a15050ee2ad416a312e1dc38ddb68947d167f7e6e2ff3187679370e22c4cd",
+  "v3_to_v3_r1_diff_file": "codex_grade_local_v3_to_v3_r1.diff",
+  "v3_to_v3_r1_diff_sha256": "64ccf4ecd9d7ef55ee1217bfac76d9cf3df9b51fb085c9d0cc57489111354ba3",
+  "locked_grader_sha256": "90cc93e4b76704b209291ac43999a3f829ac79f7234c60362f95bccadd12fa13",
+  "argv": [
+    "C:\\Python313\\python.exe",
+    "-B",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-8B-GRADER-V3-REGRESSION\\codex_grade_local_exe54r_v3_r1.py",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-8B-GRADER-V3-REGRESSION\\grade_spec_row6_R_P_const_seed2047_f1200_exe54r_r1_v3_r1.json",
+    "D:\\AI\\CTS_file\\INBOX\\20261106-AG-exe54r-STATUS-8B-GRADER-V3-REGRESSION\\grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3_r1.json"
+  ],
+  "start_time_utc": "2026-11-06T10:19:46.640406+00:00",
+  "end_time_utc": "2026-11-06T10:21:07.079484+00:00",
+  "elapsed_seconds": 80.44,
+  "returncode": 0,
+  "grade_spec_file": "grade_spec_row6_R_P_const_seed2047_f1200_exe54r_r1_v3_r1.json",
+  "grade_spec_sha256": "0c223eb3015558641b52219c1807827e7911266b0aa3d74424f17920078ddc2c",
+  "grade_out_file": "grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3_r1.json",
+  "grade_out_sha256": "d2cd288d4d5b854cbbada913bea9d0183f1da54c210915edea7b275712f9d026",
+  "v3_grade_out_sha256": "d2cd288d4d5b854cbbada913bea9d0183f1da54c210915edea7b275712f9d026",
+  "grade_out_identical_to_v3": 1,
+  "grade_timeouts_sidecar_file": "grade_out_row6_R_P_const_seed2047_f1200_exe54r_r1_v3_r1.json.timeouts.json",
+  "grade_timeouts_sidecar_sha256": "d7de8ba050c25bc689e00a0b8cb8b223ec1fd365d4ed55bd7b2df0606cc22dda",
+  "grade_log_file": "grade_seed2047_row6_R_P_const_f1200_exe54r_r1_v3_r1.log",
+  "grade_log_sha256": "e8b4363d3befb5e4dbf6c65af06e83eea93935bb88619a71af7f841edc0fa9dd"
+}

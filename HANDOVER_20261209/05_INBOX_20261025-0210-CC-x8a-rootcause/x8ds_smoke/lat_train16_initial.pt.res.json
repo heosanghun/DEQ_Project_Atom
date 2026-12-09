@@ -1,0 +1,146 @@
+{
+ "items": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/train16.json",
+ "deq_state": "/home/shoon/cts_e1_s5/results_s7/cc_archive_20261025/x8ds_smoke/legacy/initial.pt",
+ "k_unroll": 2,
+ "alpha": 0.25,
+ "g0": 0.25,
+ "n_items": 16,
+ "n_missing": 0,
+ "res_last_mean": 0.0003995660772488918,
+ "res_last_max": 0.00044510888983495533,
+ "res_by_item": {
+  "14": [
+   0.0004591373144648969,
+   0.0004196874797344208
+  ],
+  "29": [
+   0.00043898896547034383,
+   0.00040002650348469615
+  ],
+  "30": [
+   0.0004092736344318837,
+   0.0003793670912273228
+  ],
+  "31": [
+   0.00043003458995372057,
+   0.00039729566196911037
+  ],
+  "41": [
+   0.00045251488336361945,
+   0.0004166526487097144
+  ],
+  "53": [
+   0.00042898356332443655,
+   0.000399678508983925
+  ],
+  "55": [
+   0.00041515904013067484,
+   0.0003800776321440935
+  ],
+  "62": [
+   0.00044387910747900605,
+   0.00040565739618614316
+  ],
+  "75": [
+   0.0004145188140682876,
+   0.000386775063816458
+  ],
+  "79": [
+   0.00045238606981001794,
+   0.00041642982978373766
+  ],
+  "80": [
+   0.0004108325520064682,
+   0.0003798461111728102
+  ],
+  "82": [
+   0.00043342349817976356,
+   0.00039962359005585313
+  ],
+  "84": [
+   0.0004802023177035153,
+   0.00044510888983495533
+  ],
+  "89": [
+   0.00041853776201605797,
+   0.00037930431426502764
+  ],
+  "91": [
+   0.00042912951903417706,
+   0.0003969131503254175
+  ],
+  "98": [
+   0.0004218336252961308,
+   0.0003906133642885834
+  ]
+ },
+ "res_definition": "rho_k=||z(k+1)-z(k)||/||z(k)||; NOT output residual",
+ "r_output_by_item": {
+  "14": 0.0015219102495627561,
+  "29": 0.0014881140329008212,
+  "30": 0.0014139778641506617,
+  "31": 0.0014802461998287796,
+  "41": 0.0015668161306500914,
+  "53": 0.001482422362238616,
+  "55": 0.001423051727504555,
+  "62": 0.0014923745952617,
+  "75": 0.0014493015147398881,
+  "79": 0.0015430729201788948,
+  "80": 0.001422590044480386,
+  "82": 0.001501996145603826,
+  "84": 0.0016610391918626013,
+  "89": 0.0014076182660645998,
+  "91": 0.0014720742067532654,
+  "98": 0.001474298752691924
+ },
+ "r_output_definition": "fresh ||F_theta(z_K)-z_K||/||z_K||, FP64 norm",
+ "r_output_mean": 0.0014875565127795854,
+ "r_output_below_0p01": 16,
+ "precision_policy": "fp32_trainables_bf16_frozen_v1",
+ "sources": {
+  "g2v9_xattn": {
+   "path": "/tmp/cts_x_stage/g2v9_xattn.py",
+   "sha256": "ef3fbd5ed5d227c5b765fc01b95bcd920d4433b005e32e3057dcb479f2d1457d"
+  },
+  "g2v9_train": {
+   "path": "/tmp/cts_x_stage/g2v9_train.py",
+   "sha256": "524df1796848d6d435adbc742071244d7a3b9b0508102b9c77a6b6bea874acbc"
+  },
+  "g2v10_train": {
+   "path": "/tmp/cts_x_stage/g2v10_train.py",
+   "sha256": "48b71ffb94263284f611a35ce4a58bc9fb7609d9b74c18fe31cc95c8c3afe48f"
+  },
+  "g2v3_m3_full_train": {
+   "path": "/home/shoon/cts_e1_s5/scripts/g2v3_m3_full_train.py",
+   "sha256": "36e0f18addc8d46f6d8bf376cd95e89cf9eb75a1f15c4e8b714141efe5a49c99"
+  },
+  "g2v3_m3_eval_latents_v2": {
+   "path": "/home/shoon/cts_e1_s5/scripts/g2v3_m3_eval_latents_v2.py",
+   "sha256": "73db9dafd33e49e963d48aad4797c6b0eb7856e5e8e847fbb3b8dc0e5109921b"
+  },
+  "cts.model.gemma_loader": {
+   "path": "/home/shoon/cts_e1_s5/cts/model/gemma_loader.py",
+   "sha256": "dda80724c3607ba7c06ddf74a1d40c3080fa3287af31b900e0341fe2e620a78d"
+  },
+  "cts.backbone.gemma_adapter": {
+   "path": "/home/shoon/cts_e1_s5/cts/backbone/gemma_adapter.py",
+   "sha256": "0a9a70c68b80de7fac75b6c129cb57985861a29d9eb962f3758200572e1ae903"
+  },
+  "cts.train.lora_compat": {
+   "path": "/home/shoon/cts_e1_s5/cts/train/lora_compat.py",
+   "sha256": "e3a32ea78fefefe1c381a8b0507236a1a754a61afd056cbd4e5231f555c23b04"
+  },
+  "cts.routing.sparse_moe_ref": {
+   "path": "/home/shoon/cts_e1_s5/cts/routing/sparse_moe_ref.py",
+   "sha256": "33028c0b292a8c88feb8b59bade110a4379eaa77504c1bdee53813f87e693b3b"
+  },
+  "cts.deq.gemma_latent_forward": {
+   "path": "/home/shoon/cts_e1_s5/cts/deq/gemma_latent_forward.py",
+   "sha256": "f30de30846e5982f0a19356d9a0a09ce27c51bafad769ab93440dabc16ca2e90"
+  },
+  "cts.model.module_partition": {
+   "path": "/home/shoon/cts_e1_s5/cts/model/module_partition.py",
+   "sha256": "0b117db52c14dffedc4f18420a92db24ac2dd048b496522d0e96ee0076825b37"
+  }
+ }
+}
